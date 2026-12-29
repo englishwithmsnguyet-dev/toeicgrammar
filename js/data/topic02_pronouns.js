@@ -39,13 +39,13 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "ETS 2019 · T02 · P5 #115",
     "question": "Daniel Nishida, the chief supply officer, asked that ______ be given full responsibility for approving all invoices.",
     "options": {
-      "A": "him",
+      "A": "he",
       "B": "his",
-      "C": "he",
+      "C": "him",
       "D": "himself"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> là mệnh đề giả định có động từ <code>be given</code>, nên cần đại từ chủ ngữ chỉ <code>Daniel Nishida</code>. → chọn đại từ chủ ngữ <code>he</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>him</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>his</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>he</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code><br><strong>• Dịch nghĩa:</strong> Daniel Nishida, giám đốc cung ứng, yêu cầu ông được trao toàn quyền phê duyệt mọi hóa đơn."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> là mệnh đề giả định có động từ <code>be given</code>, nên cần đại từ chủ ngữ chỉ <code>Daniel Nishida</code>. → chọn đại từ chủ ngữ <code>he</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>he</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>his</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>him</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code><br><strong>• Dịch nghĩa:</strong> Daniel Nishida, giám đốc cung ứng, yêu cầu ông được trao toàn quyền phê duyệt mọi hóa đơn."
   },
   {
     "id": 4,
@@ -114,12 +114,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "During the peer review, colleagues gave constructive feedback to ______.",
     "options": {
-      "A": "each other",
-      "B": "other",
+      "A": "other",
+      "B": "each other",
       "C": "others",
       "D": "another"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động hai chiều 'lẫn nhau' giữa các đồng nghiệp → chọn đại từ tương hỗ <strong>each other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong buổi đánh giá chéo, các đồng nghiệp đã đóng góp ý kiến xây dựng cho nhau.</em>"
   },
   {
@@ -189,12 +189,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Both departments achieved their targets, but ______ finished three weeks ahead of schedule.",
     "options": {
-      "A": "ours",
+      "A": "we",
       "B": "our",
       "C": "us",
-      "D": "we"
+      "D": "ours"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ thay cho <code>our department</code> (<code>but ______ finished...</code>) → chọn đại từ sở hữu <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả hai phòng ban đều đạt mục tiêu, nhưng phòng của chúng tôi hoàn thành sớm hơn kế hoạch ba tuần.</em>"
   },
   {
@@ -234,12 +234,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "______ was confirmed yesterday when the vendor sent the signed delivery receipt.",
     "options": {
-      "A": "That",
-      "B": "Those",
+      "A": "Those",
+      "B": "That",
       "C": "These",
       "D": "They"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho cả một thông tin/sự việc đã nhắc đến trước đó và đi với động từ số ít <code>was</code> → chọn đại từ chỉ định <strong>That</strong>.<br><br><strong>Dịch câu:</strong><br><em>Điều đó đã được xác nhận ngày hôm qua khi nhà cung cấp gửi biên nhận giao hàng đã ký.</em>"
   },
   {
@@ -264,12 +264,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "One copy of the contract goes to Legal, and ______ should be filed in Finance.",
     "options": {
-      "A": "the other",
-      "B": "others",
+      "A": "others",
+      "B": "the other",
       "C": "another",
       "D": "other"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khi có 2 bản/2 đối tượng xác định ('một bản... và bản còn lại...') → chọn đại từ <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một bản hợp đồng chuyển cho Bộ phận Pháp chế, và bản còn lại nên được lưu tại Phòng Tài chính.</em>"
   },
   {
@@ -295,11 +295,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "Without ______ willing to take minutes, the committee agreed to postpone the vote.",
     "options": {
       "A": "nobody",
-      "B": "someone",
+      "B": "everything",
       "C": "nothing",
-      "D": "everything"
+      "D": "someone"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ phủ định <code>Without</code> chỉ người ('không có ai sẵn lòng ghi biên bản') → dùng <strong>someone</strong> (tránh phủ định kép với <code>nobody</code>).<br><br><strong>Dịch câu:</strong><br><em>Vì không có ai sẵn lòng ghi biên bản nên ủy ban đã đồng ý hoãn cuộc bỏ phiếu.</em>"
   },
   {
@@ -399,13 +399,13 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "ETS 2019 · T09 · P5 #113",
     "question": "Cook the meat for 30 minutes to ensure ______ readiness to be eaten.",
     "options": {
-      "A": "both",
-      "B": "its",
+      "A": "its",
+      "B": "both",
       "C": "this",
       "D": "that"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>readiness</code> chỉ tính chất của <code>the meat</code> nên cần tính từ sở hữu <code>its</code>. → chọn tính từ sở hữu <code>its</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>both</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>its</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>this</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Nấu thịt trong 30 phút để đảm bảo thịt đã chín sẵn sàng để dùng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>readiness</code> chỉ tính chất của <code>the meat</code> nên cần tính từ sở hữu <code>its</code>. → chọn tính từ sở hữu <code>its</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>its</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>both</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>this</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Nấu thịt trong 30 phút để đảm bảo thịt đã chín sẵn sàng để dùng."
   },
   {
     "id": 28,
@@ -461,10 +461,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "he",
       "B": "his",
-      "C": "himself",
-      "D": "him"
+      "C": "him",
+      "D": "himself"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>for</code> cần đại từ tân ngữ (<code>for Ms. Ali and him</code>) → chọn <strong>him</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ban tổ chức hội thảo đã đặt riêng hàng ghế đầu cho bà Ali và ông ấy.</em>"
   },
   {
@@ -474,12 +474,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "No folder on this shelf is ______; please check the archive cabinet on the second floor.",
     "options": {
-      "A": "your",
+      "A": "yours",
       "B": "you",
-      "C": "yours",
+      "C": "your",
       "D": "yourself"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>is</code> không có danh từ theo sau → chọn đại từ sở hữu <strong>yours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không có tập hồ sơ nào trên kệ này là của bạn; vui lòng kiểm tra tủ lưu trữ trên tầng hai.</em>"
   },
   {
@@ -565,11 +565,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "Please contact Ms. Davis or ______ directly if you cannot attend the client dinner.",
     "options": {
       "A": "anyone",
-      "B": "someone",
-      "C": "nobody",
+      "B": "nobody",
+      "C": "someone",
       "D": "something"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Ms. Davis or ______</code> chỉ 'hoặc một ai đó' trong câu khẳng định → chọn đại từ bất định <strong>someone</strong> (tự nhiên hơn <code>anyone</code> trong lời dặn cụ thể).<br><br><strong>Dịch câu:</strong><br><em>Vui lòng liên hệ trực tiếp với bà Davis hoặc ai đó nếu bạn không thể dự bữa tối với khách hàng.</em>"
   },
   {
@@ -579,13 +579,13 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "ETS 2020 · T08 · P5 #128",
     "question": "Ms. Jha assured the client that ______ would deliver the contract that afternoon.",
     "options": {
-      "A": "she",
-      "B": "her",
+      "A": "her",
+      "B": "she",
       "C": "hers",
       "D": "herself"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> và trước động từ <code>would deliver</code> cần đại từ chủ ngữ chỉ <code>Ms. Jha</code>. → chọn đại từ chủ ngữ <code>she</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>her</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Bà Jha cam đoan với khách hàng rằng bà sẽ giao hợp đồng vào chiều hôm đó."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> và trước động từ <code>would deliver</code> cần đại từ chủ ngữ chỉ <code>Ms. Jha</code>. → chọn đại từ chủ ngữ <code>she</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>her</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>she</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Bà Jha cam đoan với khách hàng rằng bà sẽ giao hợp đồng vào chiều hôm đó."
   },
   {
     "id": 40,
@@ -595,12 +595,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "______ account will be credited after we receive the returned merchandise.",
     "options": {
       "A": "You",
-      "B": "Your",
-      "C": "Yours",
+      "B": "Yours",
+      "C": "Your",
       "D": "Yourself"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng đầu câu trước danh từ <code>account</code> cần tính từ sở hữu <code>Your</code>. → chọn tính từ sở hữu <code>Your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>You</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Your</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Yours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Yourself</code><br><strong>• Dịch nghĩa:</strong> Tài khoản của bạn sẽ được ghi có sau khi chúng tôi nhận được hàng hoàn trả."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng đầu câu trước danh từ <code>account</code> cần tính từ sở hữu <code>Your</code>. → chọn tính từ sở hữu <code>Your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>You</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Yours</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Your</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Yourself</code><br><strong>• Dịch nghĩa:</strong> Tài khoản của bạn sẽ được ghi có sau khi chúng tôi nhận được hàng hoàn trả."
   },
   {
     "id": 41,
@@ -669,12 +669,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Ms. Nguyen reviewed her department's proposal before reading ______ from the sales team.",
     "options": {
-      "A": "our",
+      "A": "ours",
       "B": "us",
       "C": "we",
-      "D": "ours"
+      "D": "our"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>reading</code> không có danh từ đi kèm, mang nghĩa 'bản đề xuất của chúng tôi' → chọn đại từ sở hữu <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Nguyễn đã xem lại đề xuất của phòng mình trước khi đọc đề xuất của chúng tôi từ đội bán hàng.</em>"
   },
   {
@@ -684,13 +684,13 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "ETS 2020 · T05 · P5 #105",
     "question": "Apply to Joneston Stores today so as not to miss ______ chance to join a great sales team.",
     "options": {
-      "A": "your",
+      "A": "yours",
       "B": "you",
-      "C": "yours",
+      "C": "your",
       "D": "yourself"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>chance</code> cần tính từ sở hữu <code>your</code>. → chọn tính từ sở hữu <code>your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>your</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>you</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>yourself</code><br><strong>• Dịch nghĩa:</strong> Hãy ứng tuyển vào Joneston Stores ngay hôm nay để không bỏ lỡ cơ hội gia nhập đội ngũ bán hàng tuyệt vời của bạn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>chance</code> cần tính từ sở hữu <code>your</code>. → chọn tính từ sở hữu <code>your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>you</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>your</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>yourself</code><br><strong>• Dịch nghĩa:</strong> Hãy ứng tuyển vào Joneston Stores ngay hôm nay để không bỏ lỡ cơ hội gia nhập đội ngũ bán hàng tuyệt vời của bạn."
   },
   {
     "id": 47,
@@ -699,12 +699,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "The two design teams worked closely and shared templates regularly with ______.",
     "options": {
-      "A": "another",
+      "A": "one another",
       "B": "other",
-      "C": "one another",
+      "C": "another",
       "D": "the other"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả hành động tương hỗ qua lại giữa các nhóm ('lẫn nhau') → chọn đại từ tương hỗ <strong>one another</strong> (tương đương <code>each other</code>).<br><br><strong>Dịch câu:</strong><br><em>Hai đội thiết kế đã phối hợp chặt chẽ và thường xuyên chia sẻ mẫu với nhau.</em>"
   },
   {
@@ -851,10 +851,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "another",
       "B": "other",
-      "C": "others",
-      "D": "the other"
+      "C": "the other",
+      "D": "others"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đối chiếu kinh điển <code>Some ... while others ...</code> → chọn đại từ bất định <strong>others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một số nhân viên thích làm việc từ xa, trong khi những người khác lại thích cộng tác tại văn phòng.</em>"
   },
   {
@@ -864,13 +864,13 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "ETS 2021 · T01 · P5 #125",
     "question": "Immediately after the decrease in production was announced, everyone began discussing how ______ would impact work schedules.",
     "options": {
-      "A": "us",
+      "A": "it",
       "B": "theirs",
       "C": "yours",
-      "D": "it"
+      "D": "us"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>how</code> và trước động từ <code>would impact</code> cần đại từ chủ ngữ số ít <code>it</code> thay cho <code>the decrease in production</code>. → chọn đại từ chủ ngữ <code>it</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>us</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>it</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngay sau khi thông báo cắt giảm sản lượng, mọi người bắt đầu thảo luận việc đó sẽ ảnh hưởng ra sao đến lịch làm việc."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>how</code> và trước động từ <code>would impact</code> cần đại từ chủ ngữ số ít <code>it</code> thay cho <code>the decrease in production</code>. → chọn đại từ chủ ngữ <code>it</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>it</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>us</code><br><strong>• Dịch nghĩa:</strong> Ngay sau khi thông báo cắt giảm sản lượng, mọi người bắt đầu thảo luận việc đó sẽ ảnh hưởng ra sao đến lịch làm việc."
   },
   {
     "id": 59,
@@ -880,11 +880,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "The technicians installed the cables ______ instead of hiring an external contractor.",
     "options": {
       "A": "they",
-      "B": "their",
-      "C": "themselves",
+      "B": "themselves",
+      "C": "their",
       "D": "them"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh chính chủ ngữ <code>The technicians</code> tự lắp đặt → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã tự mình lắp đặt hệ thống cáp thay vì thuê nhà thầu bên ngoài.</em>"
   },
   {
@@ -971,12 +971,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "Mr. Sweeney is most pleased when ______ press releases are published unedited.",
     "options": {
       "A": "he",
-      "B": "his",
-      "C": "him",
+      "B": "him",
+      "C": "his",
       "D": "himself"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>press releases</code> cần tính từ sở hữu chỉ <code>Mr. Sweeney</code>. → chọn tính từ sở hữu <code>his</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>he</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>his</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>him</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code><br><strong>• Dịch nghĩa:</strong> Ông Sweeney hài lòng nhất khi các thông cáo báo chí của ông được đăng nguyên bản."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>press releases</code> cần tính từ sở hữu chỉ <code>Mr. Sweeney</code>. → chọn tính từ sở hữu <code>his</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>he</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>him</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>his</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code><br><strong>• Dịch nghĩa:</strong> Ông Sweeney hài lòng nhất khi các thông cáo báo chí của ông được đăng nguyên bản."
   },
   {
     "id": 66,
@@ -1031,12 +1031,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Mr. Patel missed Monday's briefing, so his assistant sent ______ a summary of the action items.",
     "options": {
-      "A": "he",
+      "A": "him",
       "B": "his",
-      "C": "him",
+      "C": "he",
       "D": "himself"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>sent</code> làm tân ngữ gián tiếp (<code>send sb sth</code>) thay cho <code>Mr. Patel</code> → chọn đại từ tân ngữ <strong>him</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Patel lỡ buổi họp giao ban thứ Hai nên trợ lý đã gửi cho ông bản tóm tắt các đầu việc cần làm.</em>"
   },
   {
@@ -1092,11 +1092,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "The regional sales leads met earlier today, and ______ agreed to adjust the Q4 pricing model.",
     "options": {
       "A": "we",
-      "B": "us",
-      "C": "they",
+      "B": "they",
+      "C": "us",
       "D": "them"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước động từ <code>agreed</code> trong mệnh đề độc lập thứ hai, thay cho <code>The regional sales leads</code> (ngôi thứ ba số nhiều) → chọn đại từ chủ ngữ <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các trưởng nhóm bán hàng khu vực đã họp sáng nay và họ đồng ý điều chỉnh mô hình giá quý 4.</em>"
   },
   {
@@ -1182,11 +1182,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "Please keep a copy of the agreement for ______ and return the signed original to HR.",
     "options": {
       "A": "you",
-      "B": "yourself",
-      "C": "your",
+      "B": "your",
+      "C": "yourself",
       "D": "yours"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>for</code> hướng về chủ ngữ ngầm <code>you</code> ('giữ lại cho chính mình') → chọn đại từ phản thân <strong>yourself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng giữ lại một bản sao thỏa thuận cho riêng mình và gửi trả bản gốc đã ký cho phòng nhân sự.</em>"
   },
   {
@@ -1198,10 +1198,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "you",
       "B": "yours",
-      "C": "your",
-      "D": "yourself"
+      "C": "yourself",
+      "D": "your"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>travel arrangements</code> → cần tính từ sở hữu → chọn <strong>your</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi chốt kế hoạch đi lại của bạn, vui lòng xác nhận giá khách sạn với phòng kế toán.</em>"
   },
   {
@@ -1242,11 +1242,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "The neighboring firm's delivery fleet is noticeably larger than ______.",
     "options": {
       "A": "our",
-      "B": "us",
-      "C": "ours",
+      "B": "ours",
+      "C": "us",
       "D": "ourselves"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong phép so sánh <code>larger than ______</code> thay cho <code>our delivery fleet</code> → cần đại từ sở hữu → chọn <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội xe giao hàng của công ty bên cạnh lớn hơn rõ rệt so với đội xe của chúng tôi.</em>"
   },
   {
@@ -1257,11 +1257,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "Mr. Tanaka asked the team to submit ______ weekly progress reports by Friday afternoon.",
     "options": {
       "A": "them",
-      "B": "their",
+      "B": "they",
       "C": "themselves",
-      "D": "they"
+      "D": "their"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước cụm danh từ <code>weekly progress reports</code> (các báo cáo tiến độ hàng tuần) → cần một tính từ sở hữu.<br>- Chủ ngữ là <code>the team</code> (danh từ tập hợp chỉ nhóm người), nộp báo cáo của họ → chọn tính từ sở hữu <strong class=\"hl-vocab\">their</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka đã yêu cầu cả nhóm nộp các báo cáo tiến độ hàng tuần của họ trước chiều thứ Sáu.</em>"
   },
   {
@@ -1286,12 +1286,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "ETS 2024 · T08 · P6 #141",
     "question": "I will be hiring temporary staff to ensure that ______ can meet these increased demands.",
     "options": {
-      "A": "it",
-      "B": "we",
+      "A": "we",
+      "B": "it",
       "C": "both",
       "D": "something"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Tiêu đề bản ghi nhớ ghi rõ <code>To: All Ferrese Hotel Employees • From: Sergio Prieto, Hotel Manager</code> (Quản lý khách sạn gửi toàn thể nhân viên). Câu liền sau tiếp tục dùng tính từ sở hữu ngôi thứ nhất số nhiều <code>our</code> (<code>help them learn our routines</code>).<br>• <strong>Lý do chọn:</strong> Chỗ trống làm chủ ngữ trong mệnh đề <code>to ensure that [141] can meet these increased demands</code>. Vì người quản lý đang nói thay mặt toàn thể tập thể khách sạn (bao gồm cả mình và các nhân viên), đại từ nhân xưng chính xác là <strong>we</strong> (chúng ta).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. it</strong> (nó — đại từ số ít không có danh từ thay thế phù hợp gần nhất và lệch với tính từ sở hữu <code>our</code> ở câu sau)<br>&nbsp;&nbsp;– <strong>C. both</strong> (cả hai — không quy chiếu về hai đối tượng cụ thể nào)<br>&nbsp;&nbsp;– <strong>D. something</strong> (một thứ gì đó — sai nghĩa hoàn toàn, không thể làm chủ thể đáp ứng nhu cầu khách hàng).<br><strong>Dịch câu:</strong> <em>Tôi sẽ thuê nhân viên thời vụ để đảm bảo rằng chúng ta có thể đáp ứng những nhu cầu gia tăng này.</em>"
   },
   {
@@ -1376,12 +1376,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Before ______ signs the rental lease, the tenant must submit proof of current employment.",
     "options": {
-      "A": "she",
-      "B": "her",
+      "A": "her",
+      "B": "she",
       "C": "hers",
       "D": "herself"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>Before</code> và trước động từ số ít <code>signs</code> cần đại từ chủ ngữ số ít thay cho <code>the tenant</code> → chọn <strong>she</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi bà ấy ký hợp đồng thuê nhà, người thuê phải nộp giấy tờ chứng minh công việc hiện tại.</em>"
   },
   {
@@ -1497,11 +1497,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "______ must be done immediately to fix the leaky pipe above the server racks.",
     "options": {
       "A": "Nothing",
-      "B": "Something",
-      "C": "Anyone",
+      "B": "Anyone",
+      "C": "Something",
       "D": "No one"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nghĩa khẩn cấp: 'Phải làm gì đó ngay lập tức để sửa ống nước bị rò' → chọn đại từ bất định <strong>Something</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phải làm gì đó ngay lập tức để sửa đường ống rò rỉ phía trên các tủ máy chủ.</em>"
   },
   {
@@ -1526,12 +1526,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "That umbrella near the lobby door is not mine; I believe it must be ______.",
     "options": {
-      "A": "your",
+      "A": "yours",
       "B": "you",
       "C": "yourself",
-      "D": "yours"
+      "D": "your"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>be</code> không có danh từ theo sau, mang nghĩa 'cái ô của bạn' → chọn đại từ sở hữu <strong>yours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chiếc ô gần cửa sảnh không phải của tôi; tôi nghĩ hẳn nó là của bạn.</em>"
   },
   {
@@ -1587,12 +1587,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "All committee members reminded ______ to avoid disclosing confidential merger details.",
     "options": {
-      "A": "themselves",
+      "A": "their",
       "B": "them",
-      "C": "their",
+      "C": "themselves",
       "D": "theirs"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ đều là <code>All committee members</code> (tự nhắc nhở chính mình) → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả thành viên ủy ban đều tự nhắc mình tránh tiết lộ các chi tiết bảo mật về thương vụ sáp nhập.</em>"
   },
   {
@@ -1603,11 +1603,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "The salary range for senior developers exceeds ______ of entry-level software engineers.",
     "options": {
       "A": "these",
-      "B": "those",
-      "C": "that",
+      "B": "that",
+      "C": "those",
       "D": "them"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay thế cho danh từ số ít <code>The salary range</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mức lương của lập trình viên cao cấp vượt xa mức lương của kỹ sư phần mềm mới vào nghề.</em>"
   },
   {
@@ -1722,12 +1722,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "We are proud to announce that ______ downtown showroom won a national architecture award.",
     "options": {
-      "A": "our",
+      "A": "we",
       "B": "us",
-      "C": "we",
+      "C": "our",
       "D": "ours"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>downtown showroom</code> → cần tính từ sở hữu → chọn <strong>our</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi tự hào thông báo rằng phòng trưng bày trung tâm của chúng tôi đã giành giải thưởng kiến trúc quốc gia.</em>"
   },
   {
@@ -1752,12 +1752,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "As soon as ______ receives the signed nondisclosure form, Legal will release the draft contract.",
     "options": {
-      "A": "it",
-      "B": "its",
+      "A": "its",
+      "B": "it",
       "C": "itself",
       "D": "them"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>As soon as</code> và trước động từ số ít <code>receives</code> cần đại từ chủ ngữ thay cho bộ phận pháp chế <code>Legal</code> (danh từ tập hợp số ít) → chọn <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngay khi nhận được biểu mẫu bảo mật đã ký, Bộ phận Pháp chế sẽ gửi bản dự thảo hợp đồng.</em>"
   },
   {
@@ -1799,10 +1799,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "many",
       "B": "all",
-      "C": "both",
-      "D": "each"
+      "C": "each",
+      "D": "both"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ đếm được số ít <code>member</code> → loại <code>many</code>, <code>all</code>, <code>both</code> (đều đi với danh từ số nhiều) → chọn <strong>each</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Patel yêu cầu từng thành viên trong đội bán hàng chia sẻ một mục tiêu quý.</em>"
   },
   {
@@ -1842,12 +1842,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Several managers arrived early to inspect the venue, yet ______ brought the printed seating chart.",
     "options": {
-      "A": "no one",
+      "A": "someone",
       "B": "everyone",
-      "C": "someone",
+      "C": "no one",
       "D": "anyone"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Liên từ đối lập <code>yet</code> sau <code>arrived early</code> ('đến sớm nhưng không ai mang sơ đồ chỗ ngồi') → chọn đại từ bất định phủ định <strong>no one</strong>.<br>• Loại <code>everyone</code> (mọi người), <code>someone</code> (ai đó) và <code>anyone</code> (bất kỳ ai) vì sai nghĩa đối lập.<br><br><strong>Dịch câu:</strong><br><em>Một vài quản lý đã đến sớm để kiểm tra địa điểm, nhưng không ai mang theo sơ đồ chỗ ngồi bản in.</em>"
   },
   {
@@ -1859,10 +1859,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "them",
       "B": "their",
-      "C": "they",
-      "D": "themselves"
+      "C": "themselves",
+      "D": "they"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng đầu mệnh đề phụ sau <code>Although</code> và làm chủ ngữ cho <code>arrived</code> → cần đại từ chủ ngữ số nhiều thay cho <code>both interns</code> → chọn <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mặc dù họ đến buổi định hướng muộn, cả hai thực tập sinh vẫn hoàn thành bảng kiểm an toàn đúng hạn.</em>"
   },
   {
@@ -1962,12 +1962,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Our hotel pridefully positions ______ as the region's most eco-friendly conference venue.",
     "options": {
-      "A": "it",
+      "A": "itself",
       "B": "its",
       "C": "it's",
-      "D": "itself"
+      "D": "it"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ <code>position oneself as</code> với chủ ngữ <code>Our hotel</code> → chọn đại từ phản thân <strong>itself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách sạn của chúng tôi tự hào định vị mình là địa điểm hội nghị thân thiện môi trường nhất khu vực.</em>"
   },
   {
@@ -2082,12 +2082,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Ms. Kim was delighted to learn that ______ attending the summit had been fully approved.",
     "options": {
-      "A": "she",
+      "A": "her",
       "B": "hers",
-      "C": "her",
+      "C": "she",
       "D": "herself"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng trước danh động từ <code>attending</code> (<code>possessive + V-ing</code>) → cần tính từ sở hữu → chọn <strong>her</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Kim rất vui khi biết việc bà tham dự hội nghị thượng đỉnh đã được phê duyệt toàn bộ.</em>"
   },
   {
@@ -2097,12 +2097,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "After the merger, staff from both offices gradually learned to trust ______.",
     "options": {
-      "A": "one another",
+      "A": "others",
       "B": "other",
-      "C": "others",
+      "C": "one another",
       "D": "another"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tương hỗ 'tin tưởng lẫn nhau' → chọn đại từ tương hỗ <strong>one another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau vụ sáp nhập, nhân viên từ cả hai văn phòng dần học cách tin tưởng lẫn nhau.</em>"
   },
   {
@@ -2172,12 +2172,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "______ who wish to participate in the charity marathon must register online by May 10.",
     "options": {
-      "A": "This",
+      "A": "Those",
       "B": "That",
-      "C": "Those",
+      "C": "This",
       "D": "Them"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm kinh điển TOEIC <code>those who + V</code> (những người mà...) → chọn đại từ chỉ định <strong>Those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những ai muốn tham gia giải chạy từ thiện phải đăng ký trực tuyến trước ngày 10 tháng 5.</em>"
   },
   {
@@ -2187,12 +2187,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Mr. Park finished drafting the brochure early and forwarded ______ to the marketing director.",
     "options": {
-      "A": "it",
-      "B": "its",
+      "A": "its",
+      "B": "it",
       "C": "itself",
       "D": "their"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>forwarded</code> làm tân ngữ trực tiếp thay cho <code>the brochure</code> (số ít) → chọn đại từ tân ngữ <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Park hoàn thành bản nháp tờ rơi sớm và chuyển tiếp nó cho giám đốc tiếp thị.</em>"
   },
   {
@@ -2232,12 +2232,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "The auditors questioned the invoice total because ______ did not match the purchase order.",
     "options": {
-      "A": "it",
+      "A": "they",
       "B": "its",
       "C": "them",
-      "D": "they"
+      "D": "it"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>because</code> và trước <code>did not match</code> cần đại từ chủ ngữ số ít thay cho <code>the invoice total</code> → chọn <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kiểm toán viên đặt câu hỏi về tổng số tiền hóa đơn vì nó không khớp với đơn đặt hàng.</em>"
   },
   {
@@ -2279,10 +2279,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "its",
       "B": "them",
-      "C": "itself",
-      "D": "it"
+      "C": "it",
+      "D": "itself"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>returns</code> cần đại từ tân ngữ số ít thay cho sản phẩm/thiết bị được bảo hành (ngầm hiểu số ít) → chọn <strong>it</strong> (không dùng <code>its</code> hay <code>itself</code>).<br><br><strong>Dịch câu:</strong><br><em>Chính sách bảo hành chỉ áp dụng nếu chủ sở hữu ban đầu gửi trả nó kèm hóa đơn mua hàng có ghi ngày.</em>"
   },
   {
@@ -2322,12 +2322,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Take time to prepare ______ thoroughly before attending the technical panel interview.",
     "options": {
-      "A": "yourself",
-      "B": "you",
+      "A": "you",
+      "B": "yourself",
       "C": "your",
       "D": "yours"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu mệnh lệnh có chủ ngữ ngầm là <code>you</code> → tân ngữ <code>yourself</code> (<code>prepare oneself</code> = tự chuẩn bị).<br><br><strong>Dịch câu:</strong><br><em>Hãy dành thời gian tự chuẩn bị thật kỹ lưỡng trước khi tham gia buổi phỏng vấn hội đồng kỹ thuật.</em>"
   },
   {
@@ -2397,12 +2397,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "No one knows the exact launch date yet, because ______ depends on final regulatory approval.",
     "options": {
-      "A": "everyone",
+      "A": "everything",
       "B": "someone",
-      "C": "everything",
+      "C": "everyone",
       "D": "anyone"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>depends on</code> chỉ toàn bộ kế hoạch ra mắt → chọn đại từ bất định <strong>everything</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chưa ai biết ngày ra mắt chính xác vì mọi thứ đều phụ thuộc vào phê duyệt cuối cùng từ cơ quan quản lý.</em>"
   },
   {
@@ -2427,12 +2427,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "Please tell the delivery drivers that ______ should unload all crates at the rear entrance.",
     "options": {
-      "A": "their",
+      "A": "they",
       "B": "them",
       "C": "themselves",
-      "D": "they"
+      "D": "their"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>that</code> và trước <code>should unload</code> cần đại từ chủ ngữ số nhiều thay cho <code>the delivery drivers</code> → chọn <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng báo với các tài xế giao hàng rằng họ nên dỡ tất cả thùng hàng tại lối vào phía sau.</em>"
   },
   {
@@ -2502,12 +2502,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Ôn tập Part 5 · Đề 04 #9",
     "question": "Each employee should check ______ schedule to confirm shift assignments.",
     "options": {
-      "A": "he",
-      "B": "his",
+      "A": "his",
+      "B": "he",
       "C": "him",
       "D": "himself"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>schedule</code> (lịch trình) → cần tính từ sở hữu bổ nghĩa.<br>- Chọn tính từ sở hữu <strong class=\"hl-vocab\">his</strong> (của anh ấy/của mình).<br><br><strong>Dịch câu:</strong><br><em>Mỗi nhân viên nên kiểm tra lịch làm việc của mình để xác nhận các ca trực được phân công.</em>"
   },
   {
@@ -2532,12 +2532,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "The printer cannot repair ______ when a paper jam triggers an internal error code.",
     "options": {
-      "A": "it",
+      "A": "itself",
       "B": "its",
       "C": "it's",
-      "D": "itself"
+      "D": "it"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ trùng nhau (<code>The printer ... itself</code>) → chọn đại từ phản thân <strong>itself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy in không thể tự sửa chính nó khi kẹt giấy làm kích hoạt mã lỗi bên trong.</em>"
   },
   {
@@ -2547,12 +2547,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "The energy efficiency of our new heat pump surpasses ______ of any model sold last year.",
     "options": {
-      "A": "that",
-      "B": "those",
+      "A": "those",
+      "B": "that",
       "C": "these",
       "D": "them"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay thế cho danh từ không đếm được <code>The energy efficiency</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hiệu suất năng lượng của máy bơm nhiệt mới vượt trội hơn bất kỳ mẫu nào bán năm ngoái.</em>"
   },
   {
@@ -2579,10 +2579,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "my",
       "B": "me",
-      "C": "mine",
-      "D": "myself"
+      "C": "myself",
+      "D": "mine"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>borrow</code> thay cho <code>my security pass</code> → cần đại từ sở hữu → chọn <strong>mine</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì bạn đã làm thất lạc thẻ ra vào rồi, cứ mượn tạm thẻ của tôi đến thứ Sáu nhé.</em>"
   },
   {
@@ -2592,12 +2592,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "The hospital upgraded ______ patient scheduling software to shorten telephone waiting times.",
     "options": {
-      "A": "it",
+      "A": "its",
       "B": "itself",
       "C": "it's",
-      "D": "its"
+      "D": "it"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>patient scheduling software</code> → cần tính từ sở hữu thay cho <code>The hospital</code> → chọn <strong>its</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bệnh viện đã nâng cấp phần mềm đặt lịch khám của mình để rút ngắn thời gian chờ điện thoại.</em>"
   },
   {
@@ -2623,11 +2623,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "The regional managers ______ requested a revised training calendar for the third quarter.",
     "options": {
       "A": "them",
-      "B": "their",
-      "C": "themselves",
+      "B": "themselves",
+      "C": "their",
       "D": "they"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh ngay sau chủ ngữ số nhiều <code>The regional managers</code> → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chính các quản lý khu vực đã yêu cầu một lịch đào tạo sửa đổi cho quý ba.</em>"
   },
   {
@@ -2638,11 +2638,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "Compared with last month's sales figures, ______ for June show a remarkable twelve percent jump.",
     "options": {
       "A": "that",
-      "B": "those",
+      "B": "it",
       "C": "this",
-      "D": "it"
+      "D": "those"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>sales figures</code> đi với động từ số nhiều <code>show</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>So với số liệu doanh số tháng trước, số liệu của tháng Sáu cho thấy mức tăng đáng kể mười hai phần trăm.</em>"
   },
   {
@@ -2682,12 +2682,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "There are two shuttle buses departing at 7:00; ______ stops directly outside the main gate.",
     "options": {
-      "A": "both",
-      "B": "neither",
+      "A": "neither",
+      "B": "both",
       "C": "many",
       "D": "several"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>stops</code> → loại <code>both</code>, <code>many</code>, <code>several</code>; chỉ có <strong>neither</strong> chia với động từ số ít (không xe nào trong hai xe dừng trước cổng chính).<br><br><strong>Dịch câu:</strong><br><em>Có hai xe buýt đưa đón khởi hành lúc 7 giờ; không xe nào trong số đó dừng ngay trước cổng chính.</em>"
   },
   {
@@ -2698,11 +2698,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "The blue envelopes contain invoices; please sort the white ______ into the tax folder.",
     "options": {
       "A": "one",
-      "B": "ones",
-      "C": "other",
+      "B": "other",
+      "C": "ones",
       "D": "another"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>envelopes</code> sau tính từ <code>the white</code> → chọn đại từ thay thế <strong>ones</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những phong bì màu xanh chứa hóa đơn; vui lòng phân loại những phong bì trắng vào thư mục thuế.</em>"
   },
   {
@@ -2802,12 +2802,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "______ who brings a reusable cup to the café receives a fifty-cent discount.",
     "options": {
-      "A": "Anyone",
-      "B": "Both",
+      "A": "Both",
+      "B": "Anyone",
       "C": "Several",
       "D": "Few"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đi với động từ số ít <code>receives</code> và chỉ bất kỳ người nào → chọn đại từ bất định <strong>Anyone</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ ai mang cốc tái sử dụng đến quán cà phê đều được giảm năm mươi xu.</em>"
   },
   {
@@ -2863,11 +2863,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "Ms. Patel prefers her office near the elevator, whereas Mr. Choi prefers ______ by the window.",
     "options": {
       "A": "him",
-      "B": "his",
+      "B": "himself",
       "C": "he",
-      "D": "himself"
+      "D": "his"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>prefers</code> thay cho <code>his office</code> → cần đại từ sở hữu → chọn <strong>his</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Patel thích văn phòng gần thang máy, còn ông Choi thích văn phòng của mình cạnh cửa sổ.</em>"
   },
   {
@@ -2893,11 +2893,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "These leather binders are durable, whereas the plastic ______ tend to crack within months.",
     "options": {
       "A": "one",
-      "B": "ones",
-      "C": "other",
+      "B": "other",
+      "C": "ones",
       "D": "each"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>binders</code> sau tính từ <code>the plastic</code> → chọn đại từ thay thế <strong>ones</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những bìa hồ sơ bằng da này bền, trong khi loại bằng nhựa thường nứt chỉ sau vài tháng.</em>"
   },
   {
@@ -2909,10 +2909,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "me",
       "B": "my",
-      "C": "I",
-      "D": "myself"
+      "C": "myself",
+      "D": "I"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nằm trong cụm chủ ngữ kép <code>Ms. Delgado and ______</code> đứng trước <code>will co-host</code> → phải dùng đại từ chủ ngữ <strong>I</strong> (không dùng <code>me</code>).<br><br><strong>Dịch câu:</strong><br><em>Bà Delgado và tôi sẽ đồng tổ chức hội thảo trực tuyến vào thứ Năm tới về năng suất làm việc nhóm từ xa.</em>"
   },
   {
@@ -2924,10 +2924,10 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "options": {
       "A": "this",
       "B": "that",
-      "C": "it",
-      "D": "those"
+      "C": "those",
+      "D": "it"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>comfortable chairs</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khu vực lễ tân có những chiếc ghế êm ái tương tự loại ghế được sử dụng trong phòng chờ VIP.</em>"
   },
   {
@@ -2952,12 +2952,12 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "source": "Biên soạn thêm",
     "question": "The startup attracted venture funding thanks to ______ innovative approach to urban recycling.",
     "options": {
-      "A": "its",
+      "A": "itself",
       "B": "it",
       "C": "it's",
-      "D": "itself"
+      "D": "its"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>innovative approach</code> → cần tính từ sở hữu thay cho <code>The startup</code> → chọn <strong>its</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty khởi nghiệp thu hút được vốn đầu tư mạo hiểm nhờ cách tiếp cận sáng tạo của mình đối với tái chế đô thị.</em>"
   },
   {
@@ -2968,11 +2968,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "We have reviewed ______ submitted so far and will announce the shortlist tomorrow.",
     "options": {
       "A": "anyone",
-      "B": "someone",
+      "B": "everything",
       "C": "no one",
-      "D": "everything"
+      "D": "someone"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ của <code>reviewed</code> chỉ tất cả hồ sơ/thông tin đã nộp → chọn đại từ bất định <strong>everything</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem xét mọi thứ được nộp cho đến nay và sẽ công bố danh sách rút gọn vào ngày mai.</em>"
   },
   {
@@ -2983,11 +2983,11 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
     "question": "I locked ______ out of the accounting portal after entering the wrong passcode three times.",
     "options": {
       "A": "me",
-      "B": "myself",
-      "C": "my",
+      "B": "my",
+      "C": "myself",
       "D": "mine"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ <code>I</code> tự làm mình bị khóa tài khoản → chọn đại từ phản thân <strong>myself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi đã tự khóa mình khỏi cổng kế toán sau khi nhập sai mật mã ba lần.</em>"
   },
   {

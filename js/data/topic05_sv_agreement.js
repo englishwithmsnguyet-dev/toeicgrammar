@@ -24,12 +24,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Ôn tập Part 5 · Đề 04 #25",
     "question": "Neither the manager nor the team members ______ present at the meeting.",
     "options": {
-      "A": "was",
-      "B": "were",
+      "A": "were",
+      "B": "was",
       "C": "is",
       "D": "being"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc liên từ tương hợp <code>Neither S1 nor S2</code>, động từ chia theo chủ ngữ gần nhất S2 là danh từ số nhiều <code>the team members</code>, bổ ngữ quá khứ chỉ cuộc họp diễn ra → chọn động từ chia số nhiều ở quá khứ.<br>- Chọn động từ to be số nhiều <strong class=\"hl-vocab\">were</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả quản lý và các thành viên trong nhóm đều không có mặt tại cuộc họp.</em>"
   },
   {
@@ -39,13 +39,13 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "ETS 2021 · T05 · P5 #101",
     "question": "Free Internet service ______ available in the lobby but not in the guest rooms.",
     "options": {
-      "A": "is",
+      "A": "to be",
       "B": "being",
-      "C": "to be",
+      "C": "is",
       "D": "are"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Sự hòa hợp Chủ ngữ – Động từ / Cụm đi kèm (along with/as well as)<br><strong>• Phân tích:</strong> Chủ ngữ là danh từ không đếm được số ít <code>Free Internet service</code> → bắt buộc chia động từ số ít <code>is</code>. → chọn động từ số ít <code>is</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>is</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>being</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to be</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>are</code><br><strong>• Dịch nghĩa:</strong> Dịch vụ Internet miễn phí có sẵn ở sảnh nhưng không có trong các phòng nghỉ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Sự hòa hợp Chủ ngữ – Động từ / Cụm đi kèm (along with/as well as)<br><strong>• Phân tích:</strong> Chủ ngữ là danh từ không đếm được số ít <code>Free Internet service</code> → bắt buộc chia động từ số ít <code>is</code>. → chọn động từ số ít <code>is</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to be</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>being</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>is</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>are</code><br><strong>• Dịch nghĩa:</strong> Dịch vụ Internet miễn phí có sẵn ở sảnh nhưng không có trong các phòng nghỉ."
   },
   {
     "id": 4,
@@ -205,11 +205,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "The quality of the fabrics supplied by our new mill ______ noticeably improved.",
     "options": {
       "A": "have",
-      "B": "has",
+      "B": "were",
       "C": "are",
-      "D": "were"
+      "D": "has"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ chính số ít <code>The quality</code> (không chia theo <code>fabrics</code>) → chia <strong>động từ số ít</strong> <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chất lượng vải do nhà máy mới cung cấp đã được cải thiện rõ rệt.</em>"
   },
   {
@@ -236,10 +236,10 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "options": {
       "A": "is",
       "B": "was",
-      "C": "are",
-      "D": "has been"
+      "C": "has been",
+      "D": "are"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>A growing number of + N số nhiều</code> → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngày càng nhiều người đi làm lựa chọn xe scooter điện cho các chặng ngắn.</em>"
   },
   {
@@ -309,12 +309,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Either the operations lead or the two technicians ______ responsible for resetting the alarm.",
     "options": {
-      "A": "is",
-      "B": "are",
+      "A": "are",
+      "B": "is",
       "C": "was",
       "D": "has been"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Với <code>Either A or B</code>, động từ chia theo chủ ngữ gần nhất <code>the two technicians</code> (số nhiều) → chọn <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hoặc trưởng bộ phận vận hành hoặc hai kỹ thuật viên chịu trách nhiệm cài lại chuông báo động.</em>"
   },
   {
@@ -369,12 +369,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Nothing in the updated contract ______ the agreed hourly consulting rate.",
     "options": {
-      "A": "changes",
+      "A": "are changing",
       "B": "change",
-      "C": "are changing",
+      "C": "changes",
       "D": "have changed"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ bất định <code>Nothing</code> luôn chia <strong>động từ số ít</strong> → chọn <strong>changes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không có điều gì trong hợp đồng cập nhật làm thay đổi mức phí tư vấn theo giờ đã thống nhất.</em>"
   },
   {
@@ -445,11 +445,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "A variety of complimentary beverages ______ available inside the VIP lounge.",
     "options": {
       "A": "is",
-      "B": "are",
-      "C": "was",
+      "B": "was",
+      "C": "are",
       "D": "has been"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>A variety of + N số nhiều</code> (= nhiều loại khác nhau) chia <strong>động từ số nhiều</strong> → chọn <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhiều loại đồ uống miễn phí khác nhau có sẵn trong phòng chờ VIP.</em>"
   },
   {
@@ -491,10 +491,10 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "options": {
       "A": "is",
       "B": "was",
-      "C": "are",
-      "D": "has been"
+      "C": "has been",
+      "D": "are"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ chính số nhiều <code>Instructions</code> → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hướng dẫn cách cấu hình phần mềm VPN đã được đính kèm trong email chào mừng.</em>"
   },
   {
@@ -519,12 +519,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Only a few specialized tools ______ needed to recalibrate the packaging sensor.",
     "options": {
-      "A": "are",
-      "B": "is",
+      "A": "is",
+      "B": "are",
       "C": "was",
       "D": "has been"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>Only a few specialized tools</code> → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ cần một vài dụng cụ chuyên dụng để hiệu chỉnh lại cảm biến đóng gói.</em>"
   },
   {
@@ -549,12 +549,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Every member of the design staff ______ encouraged to attend Friday's showcase.",
     "options": {
-      "A": "is",
+      "A": "have been",
       "B": "are",
       "C": "were",
-      "D": "have been"
+      "D": "is"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ <code>Every member</code> luôn chia <strong>động từ số ít</strong> → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi thành viên của đội thiết kế đều được khuyến khích tham dự buổi trưng bày thứ Sáu.</em>"
   },
   {
@@ -565,11 +565,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Contracts exceeding fifty thousand dollars ______ approval from the executive board.",
     "options": {
       "A": "needs",
-      "B": "is needing",
+      "B": "need",
       "C": "has needed",
-      "D": "need"
+      "D": "is needing"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>Contracts</code> (bỏ qua <code>exceeding fifty thousand dollars</code>) → chia <strong>động từ số nhiều</strong> <strong>need</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các hợp đồng vượt quá năm mươi nghìn đô la cần sự phê duyệt từ hội đồng điều hành.</em>"
   },
   {
@@ -580,11 +580,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "The founder and CEO of Harbor Foods ______ speaking at the sustainability summit.",
     "options": {
       "A": "are",
-      "B": "is",
-      "C": "were",
+      "B": "were",
+      "C": "is",
       "D": "have been"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỉ có một mạo từ <code>The</code> trước <code>founder and CEO</code> → cùng 1 người giữ hai vai trò → chia <strong>động từ số ít</strong> <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhà sáng lập kiêm tổng giám đốc Harbor Foods sẽ phát biểu tại hội nghị phát triển bền vững.</em>"
   },
   {
@@ -596,10 +596,10 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "options": {
       "A": "has",
       "B": "is",
-      "C": "have",
-      "D": "was"
+      "C": "was",
+      "D": "have"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>Suggestions</code> → chia <strong>động từ số nhiều</strong> <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những đề xuất thu thập từ các đội bán hàng khu vực đã được thêm vào lịch họp tháng tới.</em>"
   },
   {
@@ -639,12 +639,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "A number of experienced editors ______ already signed up for the style seminar.",
     "options": {
-      "A": "has",
+      "A": "have",
       "B": "is",
       "C": "was",
-      "D": "have"
+      "D": "has"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>A number of + N số nhiều</code> (= một số, nhiều) luôn chia <strong>động từ số nhiều</strong> → chọn <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một số biên tập viên giàu kinh nghiệm đã đăng ký tham dự buổi hội thảo văn phong.</em>"
   },
   {
@@ -685,11 +685,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "The guidelines specifying how to handle confidential customer records ______ available on the company intranet.",
     "options": {
       "A": "is",
-      "B": "are",
-      "C": "was",
+      "B": "was",
+      "C": "are",
       "D": "has been"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bẫy mệnh đề phân từ hiện tại (Present Participle Phrase): Cụm <code>specifying how to handle confidential customer records</code> là cụm V-ing bổ nghĩa cho danh từ đứng trước.<br>- Chủ ngữ chính của câu là <strong>The guidelines</strong> (danh từ số nhiều) → động từ to be phải chia số nhiều ở hiện tại → chọn <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các hướng dẫn chỉ rõ cách xử lý hồ sơ mật của khách hàng hiện có sẵn trên mạng nội bộ của công ty.</em>"
   },
   {
@@ -699,12 +699,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Neither the regional brochures nor the main poster ______ arrived from the printer yet.",
     "options": {
-      "A": "have",
+      "A": "has",
       "B": "are",
-      "C": "has",
+      "C": "have",
       "D": "were"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Với <code>Neither A nor B</code>, chia theo chủ ngữ gần nhất <code>the main poster</code> (số ít) → chọn <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả tờ rơi khu vực lẫn áp phích chính đều chưa từ nhà in giao tới.</em>"
   },
   {
@@ -729,12 +729,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "The variety of vegetarian entrées offered at the canteen ______ impressive.",
     "options": {
-      "A": "are",
+      "A": "is",
       "B": "were",
-      "C": "is",
+      "C": "are",
       "D": "have been"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>The variety of</code> (= sự đa dạng — 1 danh từ trừu tượng) chia <strong>động từ số ít</strong> → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sự đa dạng của các món chay tại căn-tin thật ấn tượng.</em>"
   },
   {
@@ -774,12 +774,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "The director of human resources across all five branches ______ tomorrow morning.",
     "options": {
-      "A": "arrives",
-      "B": "arrive",
+      "A": "arrive",
+      "B": "arrives",
       "C": "are arriving",
       "D": "have arrived"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số ít <code>The director</code> (bỏ qua <code>all five branches</code>) → chia <strong>động từ số ít</strong> <strong>arrives</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám đốc nhân sự phụ trách cả năm chi nhánh sẽ tới vào sáng mai.</em>"
   },
   {
@@ -835,11 +835,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Both of my colleagues who visited Milan ______ preparing brief summary memos.",
     "options": {
       "A": "is",
-      "B": "was",
+      "B": "are",
       "C": "has been",
-      "D": "are"
+      "D": "was"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Both of</code> luôn chia <strong>động từ số nhiều</strong> → chọn <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả hai đồng nghiệp từng đến Milan của tôi đều đang soạn bản ghi nhớ tóm tắt ngắn.</em>"
   },
   {
@@ -850,11 +850,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "The noise from the construction cranes outside ______ making phone calls difficult.",
     "options": {
       "A": "are",
-      "B": "is",
-      "C": "were",
+      "B": "were",
+      "C": "is",
       "D": "have been"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số ít không đếm được <code>The noise</code> (không chia theo <code>cranes</code>) → chia <strong>động từ số ít</strong> <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tiếng ồn từ cần cẩu công trường bên ngoài khiến việc gọi điện trở nên khó khăn.</em>"
   },
   {
@@ -865,11 +865,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "The accountant and the auditor ______ meeting privately in Conference Room C.",
     "options": {
       "A": "is",
-      "B": "was",
-      "C": "are",
+      "B": "are",
+      "C": "was",
       "D": "has been"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hai mạo từ riêng (<code>The accountant and the auditor</code>) chỉ 2 người khác nhau → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kế toán viên và kiểm toán viên đang họp riêng trong Phòng hội nghị C.</em>"
   },
   {
@@ -894,12 +894,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "The installation of energy-saving rooftop solar panels ______ scheduled for early May.",
     "options": {
-      "A": "remains",
+      "A": "are remaining",
       "B": "remain",
-      "C": "are remaining",
+      "C": "remains",
       "D": "have remained"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số ít <code>The installation</code> (không chia theo <code>panels</code>) → chia <strong>động từ số ít</strong> <strong>remains</strong>.<br><br><strong>Dịch câu:</strong><br><em>Việc lắp đặt tấm pin mặt trời tiết kiệm điện trên mái vẫn dự kiến vào đầu tháng Năm.</em>"
   },
   {
@@ -1060,11 +1060,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Employees holding valid downtown parking permits ______ entitled to priority gate access.",
     "options": {
       "A": "is",
-      "B": "was",
+      "B": "are",
       "C": "has been",
-      "D": "are"
+      "D": "was"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>Employees</code> (bỏ qua <code>holding valid downtown parking permits</code>) → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những nhân viên có giấy phép đỗ xe trung tâm hợp lệ được ưu tiên qua cổng.</em>"
   },
   {
@@ -1104,12 +1104,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Next to the main reception counter ______ two self-service badge printers.",
     "options": {
-      "A": "stand",
+      "A": "is standing",
       "B": "stands",
-      "C": "is standing",
+      "C": "stand",
       "D": "has stood"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đảo ngữ địa điểm → chủ ngữ thật nằm sau chỗ trống: <code>two self-service badge printers</code> (số nhiều) → chọn <strong>stand</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngay cạnh quầy lễ tân chính đặt hai máy in thẻ tự phục vụ.</em>"
   },
   {
@@ -1119,12 +1119,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Most of the information inside the old brochure ______ no longer accurate.",
     "options": {
-      "A": "is",
-      "B": "are",
+      "A": "are",
+      "B": "is",
       "C": "were",
       "D": "have been"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Most of + danh từ không đếm được</code> (<code>information</code>) → chia <strong>động từ số ít</strong> <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết thông tin trong tờ rơi cũ không còn chính xác nữa.</em>"
   },
   {
@@ -1149,12 +1149,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Either the quarterly graphs or the executive summary ______ missing from this folder.",
     "options": {
-      "A": "is",
+      "A": "have been",
       "B": "are",
       "C": "were",
-      "D": "have been"
+      "D": "is"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chia theo chủ ngữ gần nhất <code>the executive summary</code> (số ít) → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hoặc biểu đồ quý hoặc bản tóm tắt điều hành đang bị thiếu khỏi tập hồ sơ này.</em>"
   },
   {
@@ -1195,11 +1195,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Someone who forgot to log out ______ left the shared spreadsheet unlocked.",
     "options": {
       "A": "have",
-      "B": "has",
-      "C": "are",
+      "B": "are",
+      "C": "has",
       "D": "were"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ bất định <code>Someone</code> luôn chia <strong>động từ số ít</strong> → chọn <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ai đó quên đăng xuất đã để mở bảng tính dùng chung.</em>"
   },
   {
@@ -1209,12 +1209,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Seventy percent of the surveyed commuters ______ satisfied with the new bus route.",
     "options": {
-      "A": "is",
+      "A": "are",
       "B": "was",
-      "C": "are",
+      "C": "is",
       "D": "has been"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>70% of + danh từ số nhiều</code> (<code>commuters</code>) → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bảy mươi phần trăm hành khách được khảo sát hài lòng với tuyến xe buýt mới.</em>"
   },
   {
@@ -1254,12 +1254,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Giáo trình · Ch07 #20",
     "question": "One of the technicians who ______ responsible for maintaining the ventilation network noticed the pressure drop.",
     "options": {
-      "A": "are",
+      "A": "was",
       "B": "is",
-      "C": "was",
+      "C": "are",
       "D": "has been"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bẫy cực hiểm trong đề thi TOEIC: Cấu trúc <strong>One of the + N số nhiều + WHO/THAT + V</strong>. Đại từ quan hệ <em>who</em> thay thế trực tiếp cho danh từ số nhiều đứng ngay trước nó là <strong>the technicians</strong> (những kỹ thuật viên phụ trách việc...), do đó động từ trong mệnh đề quan hệ phải chia ở <strong>số nhiều</strong>.<br>- (Lưu ý: Động từ chính của cả câu là <code>noticed</code> chia theo <code>One of...</code>). Chỗ trống nằm trong mệnh đề quan hệ nên chia số nhiều → chọn <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một trong những kỹ thuật viên chịu trách nhiệm bảo trì mạng lưới thông gió đã nhận thấy sự sụt giảm áp suất.</em>"
   },
   {
@@ -1315,11 +1315,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Many of our longtime subscribers ______ renewed early to lock in last year's rate.",
     "options": {
       "A": "has",
-      "B": "is",
-      "C": "have",
+      "B": "have",
+      "C": "is",
       "D": "was"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Many of</code> luôn đi với <strong>động từ số nhiều</strong> → chọn <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhiều người đăng ký lâu năm của chúng tôi đã gia hạn sớm để giữ nguyên giá năm ngoái.</em>"
   },
   {
@@ -1330,11 +1330,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Installing LED lighting across all corridors ______ noticeable savings on electricity.",
     "options": {
       "A": "yield",
-      "B": "yields",
+      "B": "have yielded",
       "C": "are yielding",
-      "D": "have yielded"
+      "D": "yields"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh động từ <code>Installing LED lighting ...</code> làm chủ ngữ → chia <strong>động từ số ít</strong> <strong>yields</strong>.<br><br><strong>Dịch câu:</strong><br><em>Việc lắp đèn LED dọc mọi hành lang mang lại mức tiết kiệm điện rõ rệt.</em>"
   },
   {
@@ -1404,12 +1404,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "The total amount of overtime logged this week ______ exceeded department limits.",
     "options": {
-      "A": "have",
+      "A": "has",
       "B": "are",
       "C": "were",
-      "D": "has"
+      "D": "have"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>The total amount of + N không đếm được</code> → luôn chia <strong>động từ số ít</strong> <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tổng số giờ làm thêm ghi nhận tuần này đã vượt hạn mức phòng ban.</em>"
   },
   {
@@ -1419,12 +1419,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "The report outlining projected merger savings ______ ready for shareholder review.",
     "options": {
-      "A": "looks",
+      "A": "are looking",
       "B": "look",
-      "C": "are looking",
+      "C": "looks",
       "D": "have looked"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ chính số ít <code>The report</code> (không chia theo <code>savings</code>) → chia <strong>động từ số ít</strong> <strong>looks</strong>.<br><br><strong>Dịch câu:</strong><br><em>Báo cáo phác thảo mức tiết kiệm dự kiến sau sáp nhập trông đã sẵn sàng trình cổ đông.</em>"
   },
   {
@@ -1494,12 +1494,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Plenty of affordable lunch cafés ______ within walking distance of the new office.",
     "options": {
-      "A": "is",
+      "A": "are",
       "B": "was",
-      "C": "are",
+      "C": "is",
       "D": "has been"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Plenty of + N đếm được số nhiều</code> (<code>lunch cafés</code>) → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Rất nhiều quán ăn trưa giá phải chăng nằm trong khoảng đi bộ từ văn phòng mới.</em>"
   },
   {
@@ -1599,12 +1599,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Half of the shipment crates ______ already been unloaded onto the warehouse floor.",
     "options": {
-      "A": "have",
+      "A": "is",
       "B": "has",
-      "C": "is",
+      "C": "have",
       "D": "was"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Half of + danh từ số nhiều</code> (<code>crates</code>) → chia <strong>động từ số nhiều</strong> <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một nửa số thùng hàng đã được dỡ xuống sàn kho rồi.</em>"
   },
   {
@@ -1614,12 +1614,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Why the shipment bypassed the central hub ______ still being investigated by Logistics.",
     "options": {
-      "A": "are",
+      "A": "is",
       "B": "were",
-      "C": "is",
+      "C": "are",
       "D": "have been"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề danh ngữ <code>Why ...</code> làm chủ ngữ → chia <strong>động từ số ít</strong> <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Lý do lô hàng đi vòng qua trung tâm vẫn đang được Bộ phận Hậu cần điều tra.</em>"
   },
   {
@@ -1690,11 +1690,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Three-quarters of the seminar attendees ______ returned their evaluation sheets.",
     "options": {
       "A": "has",
-      "B": "have",
+      "B": "was",
       "C": "is",
-      "D": "was"
+      "D": "have"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Three-quarters of + N số nhiều</code> (<code>attendees</code>) → chia <strong>động từ số nhiều</strong> <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ba phần tư người tham dự hội thảo đã nộp lại phiếu đánh giá.</em>"
   },
   {
@@ -1749,12 +1749,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Our newly updated employee savings guidelines ______ easy to follow for everyone.",
     "options": {
-      "A": "are",
+      "A": "was",
       "B": "is",
-      "C": "was",
+      "C": "are",
       "D": "has been"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ chính số nhiều <code>guidelines</code> → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hướng dẫn tiết kiệm mới cập nhật cho nhân viên rất dễ làm theo đối với mọi người.</em>"
   },
   {
@@ -1779,12 +1779,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Plenty of natural daylight ______ into the renovated open-plan design studio.",
     "options": {
-      "A": "flows",
+      "A": "are flowing",
       "B": "flow",
-      "C": "are flowing",
+      "C": "flows",
       "D": "have flowed"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Plenty of + N không đếm được</code> (<code>natural daylight</code>) → chia <strong>động từ số ít</strong> <strong>flows</strong>.<br><br><strong>Dịch câu:</strong><br><em>Rất nhiều ánh sáng tự nhiên tràn vào xưởng thiết kế không gian mở mới cải tạo.</em>"
   },
   {
@@ -1796,10 +1796,10 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "options": {
       "A": "earns",
       "B": "is earning",
-      "C": "earn",
-      "D": "has earned"
+      "C": "has earned",
+      "D": "earn"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>Products</code> → chia <strong>động từ số nhiều</strong> <strong>earn</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các sản phẩm gắn nhãn chứng nhận sinh thái nhận được sự tin tưởng cao hơn từ khách hàng.</em>"
   },
   {
@@ -1839,12 +1839,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Either Ms. Park or Mr. Chen ______ going to lead Monday's orientation session.",
     "options": {
-      "A": "are",
+      "A": "is",
       "B": "were",
-      "C": "is",
+      "C": "are",
       "D": "have been"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Với <code>Either A or B</code>, cả hai đều số ít (gần nhất <code>Mr. Chen</code>) → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hoặc bà Park hoặc ông Chen sẽ chủ trì buổi định hướng sáng thứ Hai.</em>"
   },
   {
@@ -1884,12 +1884,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Half of the conference budget ______ allocated specifically for venue rental fees.",
     "options": {
-      "A": "are",
+      "A": "is",
       "B": "were",
       "C": "have been",
-      "D": "is"
+      "D": "are"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Half of + danh từ không đếm được/số ít</code> (<code>budget</code>) → chia <strong>động từ số ít</strong> <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một nửa ngân sách hội nghị được phân bổ riêng cho chi phí thuê địa điểm.</em>"
   },
   {
@@ -1975,11 +1975,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "A large amount of paper waste ______ recycled each month at headquarters.",
     "options": {
       "A": "are",
-      "B": "were",
-      "C": "is",
+      "B": "is",
+      "C": "were",
       "D": "have been"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>A large amount of + N không đếm được</code> (<code>paper waste</code>) → chia <strong>động từ số ít</strong> <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một lượng lớn giấy phế liệu được tái chế mỗi tháng tại trụ sở.</em>"
   },
   {
@@ -2081,10 +2081,10 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "options": {
       "A": "host",
       "B": "are hosting",
-      "C": "have hosted",
-      "D": "hosts"
+      "C": "hosts",
+      "D": "have hosted"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Each of + N số nhiều</code> chia <strong>động từ số ít</strong> → chọn <strong>hosts</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi chi nhánh quốc tế của chúng tôi tự tổ chức sự kiện gây quỹ từ thiện riêng hàng quý.</em>"
   },
   {
@@ -2094,12 +2094,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "A list of recommended nearby hotels ______ attached to your confirmation email.",
     "options": {
-      "A": "comes",
-      "B": "come",
+      "A": "come",
+      "B": "comes",
       "C": "are coming",
       "D": "have come"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số ít <code>A list</code> (bỏ qua <code>hotels</code>) → chia <strong>động từ số ít</strong> <strong>comes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Danh sách các khách sạn gần đây được gợi ý đi kèm trong email xác nhận của bạn.</em>"
   },
   {
@@ -2275,11 +2275,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Either of the proposed conference rooms ______ spacious enough for sixty guests.",
     "options": {
       "A": "are",
-      "B": "is",
+      "B": "have been",
       "C": "were",
-      "D": "have been"
+      "D": "is"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Either of + N số nhiều</code> chia <strong>động từ số ít</strong> → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng hội nghị nào trong hai phòng đề xuất cũng đủ rộng cho sáu mươi khách.</em>"
   },
   {
@@ -2319,12 +2319,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "The regional offices, along with the main depot, ______ closed for the national holiday.",
     "options": {
-      "A": "is",
+      "A": "are",
       "B": "was",
       "C": "has been",
-      "D": "are"
+      "D": "is"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bỏ qua <code>along with the main depot</code> → chia theo <code>The regional offices</code> (số nhiều) → chọn <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các văn phòng khu vực cùng kho chính sẽ đóng cửa nghỉ lễ quốc gia.</em>"
   },
   {
@@ -2334,12 +2334,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "The rest of the catering trays ______ stored temporarily inside the cold room.",
     "options": {
-      "A": "are",
-      "B": "is",
+      "A": "is",
+      "B": "are",
       "C": "was",
       "D": "has been"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>The rest of + danh từ số nhiều</code> (<code>trays</code>) → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những khay đồ ăn còn lại được cất tạm trong kho lạnh.</em>"
   },
   {
@@ -2380,11 +2380,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "The photos taken during last weekend's charity gala ______ now available online.",
     "options": {
       "A": "is",
-      "B": "was",
-      "C": "are",
+      "B": "are",
+      "C": "was",
       "D": "has been"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>The photos</code> → chia <strong>động từ số nhiều</strong> <strong>are</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những bức ảnh chụp trong đêm tiệc từ thiện cuối tuần qua hiện đã có trên mạng.</em>"
   },
   {
@@ -2469,12 +2469,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Everyone attending the morning workshop ______ asked to sign in at the kiosk.",
     "options": {
-      "A": "are",
+      "A": "is",
       "B": "were",
       "C": "have been",
-      "D": "is"
+      "D": "are"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ bất định <code>Everyone</code> luôn chia <strong>động từ số ít</strong> → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi người tham dự hội thảo sáng đều được yêu cầu điểm danh tại ki-ốt.</em>"
   },
   {
@@ -2514,12 +2514,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Monthly maintenance, as well as software updates, ______ covered under the annual plan.",
     "options": {
-      "A": "is",
+      "A": "have been",
       "B": "are",
       "C": "were",
-      "D": "have been"
+      "D": "is"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bỏ qua <code>as well as software updates</code> → chia theo <code>Monthly maintenance</code> (số ít) → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bảo trì hàng tháng cũng như cập nhật phần mềm đều nằm trong gói năm.</em>"
   },
   {
@@ -2529,12 +2529,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Two weeks ______ been allotted for finalizing the graphic layout before printing.",
     "options": {
-      "A": "have",
+      "A": "has",
       "B": "are",
       "C": "were",
-      "D": "has"
+      "D": "have"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian <code>Two weeks</code> được xem là 1 quỹ thời gian duy nhất → chia <strong>động từ số ít</strong> <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hai tuần đã được phân bổ để hoàn thiện bố cục đồ họa trước khi in.</em>"
   },
   {
@@ -2560,11 +2560,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Nobody on the executive committee ______ opposed to extending the pilot period.",
     "options": {
       "A": "are",
-      "B": "were",
-      "C": "is",
+      "B": "is",
+      "C": "were",
       "D": "have been"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ bất định <code>Nobody</code> luôn chia <strong>động từ số ít</strong> → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không ai trong ủy ban điều hành phản đối việc gia hạn giai đoạn thí điểm.</em>"
   },
   {
@@ -2621,10 +2621,10 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "options": {
       "A": "are",
       "B": "were",
-      "C": "have been",
-      "D": "is"
+      "C": "is",
+      "D": "have been"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>The rest of + danh từ số ít</code> (<code>agenda</code>) → chia <strong>động từ số ít</strong> <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phần còn lại của chương trình sáng được dành cho việc xem xét báo giá nhà cung cấp.</em>"
   },
   {
@@ -2695,11 +2695,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "The main server, connected to three backup drives, ______ nightly integrity checks.",
     "options": {
       "A": "perform",
-      "B": "performs",
+      "B": "have performed",
       "C": "are performing",
-      "D": "have performed"
+      "D": "performs"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bỏ qua <code>connected to three backup drives</code> → chia theo <code>The main server</code> (số ít) → chọn <strong>performs</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy chủ chính kết nối với ba ổ dự phòng chạy kiểm tra tính toàn vẹn hàng đêm.</em>"
   },
   {
@@ -2799,12 +2799,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Giáo trình · Ch07 #15",
     "question": "Not only the regional sales representatives but also the vice president ______ optimistic about meeting this year's targets.",
     "options": {
-      "A": "seem",
+      "A": "is",
       "B": "are",
       "C": "were",
-      "D": "is"
+      "D": "seem"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc liên từ tương quan: <strong>Not only S1 but also S2</strong> → động từ chia theo chủ ngữ gần nhất là S2.<br>- S2 ở đây là <strong>the vice president</strong> (Phó chủ tịch - ngôi thứ ba số ít). Do đó, động từ to be phải chia số ít → chọn <strong>is</strong> (loại seem, are, were vì là số nhiều).<br><br><strong>Dịch câu:</strong><br><em>Không chỉ các đại diện bán hàng khu vực mà cả Phó chủ tịch cũng cảm thấy lạc quan về việc đạt được các mục tiêu của năm nay.</em>"
   },
   {
@@ -2934,12 +2934,12 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "source": "Biên soạn thêm",
     "question": "Some of the coffee delivered this morning ______ spilled inside the outer carton.",
     "options": {
-      "A": "were",
-      "B": "was",
+      "A": "was",
+      "B": "were",
       "C": "are",
       "D": "have been"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Some of + danh từ không đếm được</code> (<code>coffee</code>) → chia <strong>động từ số ít</strong> <strong>was</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một ít cà phê giao sáng nay đã bị đổ bên trong thùng các-tông ngoài.</em>"
   },
   {
@@ -2995,11 +2995,11 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
     "question": "Mr. Grant, accompanied by our lead architect, ______ touring the new plaza site.",
     "options": {
       "A": "are",
-      "B": "were",
-      "C": "is",
+      "B": "is",
+      "C": "were",
       "D": "have been"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bỏ qua <code>accompanied by ...</code> → chia theo <code>Mr. Grant</code> (số ít) → chọn <strong>is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Grant cùng kiến trúc sư trưởng đang tham quan địa điểm quảng trường mới.</em>"
   }
 ];

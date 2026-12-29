@@ -24,13 +24,13 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "ETS 2020 · T03 · P5 #128",
     "question": "After the lease ______, customers have the option of purchasing the car or returning it to their local dealer.",
     "options": {
-      "A": "expired",
+      "A": "expires",
       "B": "is expiring",
       "C": "will be expiring",
-      "D": "expires"
+      "D": "expired"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại đơn<br><strong>• Phân tích:</strong> Trong mệnh đề trạng ngữ thời gian bắt đầu bằng <code>After</code>, ta dùng hiện tại đơn (chủ ngữ số ít <code>the lease</code>) → <code>expires</code>. → chọn thì hiện tại đơn <code>expires</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>expired</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is expiring</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will be expiring</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>expires</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sau khi hợp đồng thuê hết hạn, khách hàng có thể chọn mua xe hoặc trả lại đại lý địa phương."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại đơn<br><strong>• Phân tích:</strong> Trong mệnh đề trạng ngữ thời gian bắt đầu bằng <code>After</code>, ta dùng hiện tại đơn (chủ ngữ số ít <code>the lease</code>) → <code>expires</code>. → chọn thì hiện tại đơn <code>expires</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>expires</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is expiring</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will be expiring</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>expired</code><br><strong>• Dịch nghĩa:</strong> Sau khi hợp đồng thuê hết hạn, khách hàng có thể chọn mua xe hoặc trả lại đại lý địa phương."
   },
   {
     "id": 3,
@@ -40,12 +40,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "context": "Subsequently, the gardens were restored to appear as they did when the first generation of Krays moved into the villa.",
     "question": "During the museum's opening festivities, a live band ______ music that was popular in the late nineteenth century.",
     "options": {
-      "A": "will perform",
-      "B": "had to perform",
+      "A": "had to perform",
+      "B": "will perform",
       "C": "was performing",
       "D": "could have performed"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Soi mốc thời gian ở đoạn 1: bài báo đề ngày <code>May 2</code>, thông báo lễ khai trương sẽ diễn ra vào <code>May 29</code> với các động từ chia tương lai (<code>will take place</code>, <code>will be held</code>). Cụm đầu câu 134 là <code>During the museum's opening festivities</code> (Trong dịp lễ hội khai trương của bảo tàng).<br>• <strong>Lý do chọn:</strong> Sự kiện lễ khai trương chưa diễn ra tính từ ngày viết bài (2/5) → hoạt động biểu diễn của ban nhạc sống phải chia thì <strong>Tương lai đơn</strong> → chọn <strong>will perform</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>B. had to perform</strong> (quá khứ đơn – \"đã phải biểu diễn\", sai mốc thời gian)<br>&nbsp;&nbsp;– <strong>C. was performing</strong> (quá khứ tiếp diễn – \"đang biểu diễn\", sai thì tương lai)<br>&nbsp;&nbsp;– <strong>D. could have performed</strong> (động từ khiếm khuyết hoàn thành – diễn tả khả năng giả định trong quá khứ nhưng không xảy ra, sai hoàn toàn về thì và nghĩa).<br><strong>Dịch câu:</strong> <em>Trong các hoạt động lễ hội khai trương của bảo tàng, một ban nhạc sống sẽ biểu diễn các bản nhạc từng thịnh hành vào cuối thế kỷ 19.</em>"
   },
   {
@@ -70,12 +70,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "ETS 2024 · T07 · P6 #135",
     "question": "The Oakville Horticulture Club ______ a plant sale on Saturday, 9 September.",
     "options": {
-      "A": "host",
+      "A": "is hosting",
       "B": "hosted",
-      "C": "is hosting",
+      "C": "host",
       "D": "has hosted"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chủ ngữ <code>The Oakville Horticulture Club</code> là một câu lạc bộ (danh từ số ít). Các câu liền sau đều chia thì tương lai: <code>The sale will be held...</code> và <code>There will be great deals...</code>, cho thấy buổi bán cây cảnh là sự kiện <strong>sắp diễn ra</strong>.<br>• <strong>Lý do chọn:</strong> Thì hiện tại tiếp diễn <strong>is hosting</strong> dùng để diễn tả một kế hoạch, lịch trình sự kiện đã được ấn định chắc chắn trong tương lai gần, đồng thời hòa hợp với chủ ngữ số ít.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>A. host</strong> (động từ nguyên mẫu/số nhiều — sai hòa hợp chủ–vị với chủ ngữ số ít)<br>&nbsp;&nbsp;– <strong>B. hosted</strong> (thì quá khứ đơn — sai mốc thời gian vì sự kiện chưa diễn ra)<br>&nbsp;&nbsp;– <strong>D. has hosted</strong> (thì hiện tại hoàn thành — diễn tả việc đã tổ chức xong hoặc kéo dài tới hiện tại, mâu thuẫn với <code>will be held</code>).<br><strong>Dịch câu:</strong> <em>Câu lạc bộ Làm vườn Oakville sẽ tổ chức một buổi bán cây cảnh vào thứ Bảy, ngày 9 tháng 9.</em>"
   },
   {
@@ -146,11 +146,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Mr. Park rarely ______ overseas trips unless a major contract negotiation requires it.",
     "options": {
       "A": "took",
-      "B": "takes",
-      "C": "is taking",
+      "B": "is taking",
+      "C": "takes",
       "D": "will take"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>rarely</code> (hiếm khi) → chia <strong>thì hiện tại đơn</strong> → <strong>takes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Park hiếm khi đi công tác nước ngoài trừ khi có cuộc đàm phán hợp đồng lớn cần ông có mặt.</em>"
   },
   {
@@ -161,11 +161,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Our technicians ______ notify affected accounts before beginning overnight system upgrades.",
     "options": {
       "A": "are",
-      "B": "have",
-      "C": "will",
+      "B": "will",
+      "C": "have",
       "D": "were"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước động từ nguyên mẫu <code>notify</code> chỉ hành động sắp làm → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên của chúng tôi sẽ thông báo cho các tài khoản bị ảnh hưởng trước khi nâng cấp hệ thống qua đêm.</em>"
   },
   {
@@ -266,11 +266,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Many regional suppliers ______ raised their freight charges over the last six months.",
     "options": {
       "A": "are",
-      "B": "will",
-      "C": "have",
+      "B": "have",
+      "C": "will",
       "D": "were"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>over the last six months</code> + chủ ngữ số nhiều → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhiều nhà cung cấp khu vực đã tăng cước vận chuyển trong sáu tháng qua.</em>"
   },
   {
@@ -280,12 +280,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "The editor ______ the final layout proof before sending it to the printing press today.",
     "options": {
-      "A": "checks",
+      "A": "is checking",
       "B": "checked",
       "C": "had checked",
-      "D": "is checking"
+      "D": "checks"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang tiến hành hôm nay trước khi in → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is checking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Biên tập viên đang kiểm tra bản dàn trang cuối trước khi gửi nhà in hôm nay.</em>"
   },
   {
@@ -296,12 +296,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Mr. Sokolov ______ a positive review of his stay at the Olana Hotel.",
     "options": {
       "A": "write",
-      "B": "writing",
-      "C": "wrote",
+      "B": "wrote",
+      "C": "writing",
       "D": "was written"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ số ít <code>Mr. Sokolov</code> + tân ngữ <code>a positive review</code> → động từ chủ động quá khứ đơn <code>wrote</code>. → chọn thì quá khứ đơn <code>wrote</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>write</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>writing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>wrote</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was written</code><br><strong>• Dịch nghĩa:</strong> Ông Sokolov đã viết một đánh giá tích cực về kỳ lưu trú tại Khách sạn Olana."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ số ít <code>Mr. Sokolov</code> + tân ngữ <code>a positive review</code> → động từ chủ động quá khứ đơn <code>wrote</code>. → chọn thì quá khứ đơn <code>wrote</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>write</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>wrote</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>writing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was written</code><br><strong>• Dịch nghĩa:</strong> Ông Sokolov đã viết một đánh giá tích cực về kỳ lưu trú tại Khách sạn Olana."
   },
   {
     "id": 21,
@@ -460,12 +460,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Our CEO ______ already signed the vendor agreement, so production can start Monday.",
     "options": {
-      "A": "has",
+      "A": "was",
       "B": "had",
-      "C": "was",
+      "C": "has",
       "D": "did"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>already</code> + hệ quả hiện tại (<code>can start Monday</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tổng giám đốc của chúng tôi đã ký thỏa thuận nhà cung cấp rồi nên sản xuất có thể bắt đầu thứ Hai.</em>"
   },
   {
@@ -536,11 +536,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "The board unanimously ______ the merger agreement at the special meeting in June.",
     "options": {
       "A": "approves",
-      "B": "approved",
-      "C": "has approved",
+      "B": "has approved",
+      "C": "approved",
       "D": "is approving"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sự kiện đã kết thúc trong quá khứ (<code>at the special meeting in June</code>) → chia <strong>thì quá khứ đơn</strong> → <strong>approved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hội đồng quản trị đã nhất trí thông qua thỏa thuận sáp nhập tại cuộc họp đặc biệt hồi tháng Sáu.</em>"
   },
   {
@@ -566,11 +566,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "The city's bike-share program ______ steadily in popularity ever since its 2020 launch.",
     "options": {
       "A": "grows",
-      "B": "has grown",
-      "C": "grew",
+      "B": "grew",
+      "C": "has grown",
       "D": "will grow"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>ever since</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has grown</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chương trình xe đạp công cộng của thành phố ngày càng được ưa chuộng kể từ khi ra mắt năm 2020.</em>"
   },
   {
@@ -580,12 +580,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "We ______ a brief maintenance pause tonight so customers can test the faster portal.",
     "options": {
-      "A": "scheduled",
-      "B": "are planning",
+      "A": "are planning",
+      "B": "scheduled",
       "C": "plans",
       "D": "had planned"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự định/kế hoạch đang triển khai cho tối nay (<code>tonight</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are planning</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang lên kế hoạch tạm dừng bảo trì ngắn tối nay để khách hàng dùng thử cổng thông tin nhanh hơn.</em>"
   },
   {
@@ -595,12 +595,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Because of the rail strike yesterday, many commuters ______ to work remotely.",
     "options": {
-      "A": "opted",
+      "A": "have opted",
       "B": "opt",
-      "C": "have opted",
+      "C": "opted",
       "D": "will opt"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian <code>yesterday</code> → chia <strong>thì quá khứ đơn</strong> → <strong>opted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Do cuộc đình công đường sắt hôm qua, nhiều người đi làm đã chọn làm việc từ xa.</em>"
   },
   {
@@ -610,12 +610,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "If demand stays strong, our factory ______ an extra weekend shift next month.",
     "options": {
-      "A": "added",
+      "A": "will add",
       "B": "has added",
-      "C": "will add",
+      "C": "added",
       "D": "adds"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện loại 1 (<code>If + HTĐ, S + will + V₀</code>) → chia <strong>thì tương lai đơn</strong> → <strong>will add</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu nhu cầu tiếp tục cao, nhà máy của chúng tôi sẽ bổ sung thêm một ca cuối tuần tháng tới.</em>"
   },
   {
@@ -715,12 +715,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "At 10:00 A.M. tomorrow, our CEO ______ to investors at the Frankfurt financial forum.",
     "options": {
-      "A": "will be speaking",
+      "A": "has spoken",
       "B": "spoke",
       "C": "speaks",
-      "D": "has spoken"
+      "D": "will be speaking"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm xác định trong tương lai <code>At 10:00 A.M. tomorrow</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be speaking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào lúc 10 giờ sáng mai, tổng giám đốc sẽ đang phát biểu trước các nhà đầu tư tại diễn đàn Frankfurt.</em>"
   },
   {
@@ -790,12 +790,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "After the team ______ all customer feedback, it released a cleaner mobile menu.",
     "options": {
-      "A": "collects",
+      "A": "had collected",
       "B": "has collected",
       "C": "will collect",
-      "D": "had collected"
+      "D": "collects"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>After + had V3, V2</code> nhấn mạnh hành động trước sau rõ rệt → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had collected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau khi đội ngũ thu thập hết phản hồi khách hàng, họ đã tung ra giao diện di động gọn hơn.</em>"
   },
   {
@@ -866,11 +866,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "By the time we phoned the courier, the package ______ already left the sorting hub.",
     "options": {
       "A": "has",
-      "B": "is",
-      "C": "had",
+      "B": "had",
+      "C": "is",
       "D": "was"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>By the time + V2, S + had + already + V3</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào lúc chúng tôi gọi cho đơn vị vận chuyển, kiện hàng đã rời kho phân loại rồi.</em>"
   },
   {
@@ -882,10 +882,10 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "options": {
       "A": "answers",
       "B": "has answered",
-      "C": "is answering",
-      "D": "answered"
+      "C": "answered",
+      "D": "is answering"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu quá khứ <code>last evening</code> → chia <strong>thì quá khứ đơn</strong> → <strong>answered</strong>.<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính đã trả lời hơn bốn mươi câu hỏi từ khán giả tối hôm qua.</em>"
   },
   {
@@ -896,11 +896,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Our team ______ completed all pre-launch audits, so the website goes live Friday.",
     "options": {
       "A": "is",
-      "B": "did",
+      "B": "has",
       "C": "was",
-      "D": "has"
+      "D": "did"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động vừa hoàn tất có kết quả ở hiện tại (<code>so the website goes live Friday</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm chúng tôi đã hoàn tất mọi đợt kiểm toán trước khi ra mắt nên trang web sẽ hoạt động vào thứ Sáu.</em>"
   },
   {
@@ -956,11 +956,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "By the close of the summit, over 1,200 delegates ______ our keynote sessions.",
     "options": {
       "A": "attend",
-      "B": "attended",
-      "C": "will have attended",
+      "B": "will have attended",
+      "C": "attended",
       "D": "are attending"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the close of the summit</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have attended</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đến lúc hội nghị khép lại, hơn 1.200 đại biểu sẽ đã tham dự các phiên phát biểu chính của chúng tôi.</em>"
   },
   {
@@ -1001,11 +1001,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "This time next week, our sales representatives ______ potential distributors in Singapore.",
     "options": {
       "A": "met",
-      "B": "meet",
+      "B": "will be meeting",
       "C": "have met",
-      "D": "will be meeting"
+      "D": "meet"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>This time next week</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be meeting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giờ này tuần tới, các đại diện bán hàng sẽ đang gặp gỡ các nhà phân phối tiềm năng ở Singapore.</em>"
   },
   {
@@ -1076,11 +1076,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "By 2021, the nonprofit ______ clean drinking systems across forty rural villages.",
     "options": {
       "A": "builds",
-      "B": "had built",
-      "C": "has built",
+      "B": "has built",
+      "C": "had built",
       "D": "will build"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc <code>By + năm quá khứ</code> (<code>By 2021</code>) → bắt buộc chia <strong>thì quá khứ hoàn thành</strong> → <strong>had built</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến năm 2021, tổ chức phi lợi nhuận đã xây dựng hệ thống nước sạch cho bốn mươi làng quê.</em>"
   },
   {
@@ -1151,11 +1151,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "In the last decade, remote work ______ how companies recruit specialized talent.",
     "options": {
       "A": "transforms",
-      "B": "has transformed",
+      "B": "will transform",
       "C": "transformed",
-      "D": "will transform"
+      "D": "has transformed"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>In the last decade</code> (trong thập kỷ qua tính tới hiện tại) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has transformed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, làm việc từ xa đã thay đổi cách các công ty tuyển dụng nhân tài chuyên môn.</em>"
   },
   {
@@ -1181,11 +1181,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "On Monday, the hiring committee ______ three finalists for the regional trainer position.",
     "options": {
       "A": "selects",
-      "B": "selected",
-      "C": "has selected",
+      "B": "has selected",
+      "C": "selected",
       "D": "will select"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kể lại sự kiện đã diễn ra thứ Hai vừa qua → chia <strong>thì quá khứ đơn</strong> → <strong>selected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào thứ Hai, hội đồng tuyển dụng đã chọn ba ứng viên chung khảo cho vị trí đào tạo khu vực.</em>"
   },
   {
@@ -1210,12 +1210,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Ms. Patel ______ a replacement supplier while our usual vendor recovers from flooding.",
     "options": {
-      "A": "seeks",
+      "A": "is seeking",
       "B": "sought",
       "C": "had sought",
-      "D": "is seeking"
+      "D": "seeks"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tạm thời song song với <code>while</code> ở hiện tại → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is seeking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Patel đang tìm nhà cung cấp thay thế trong lúc đối tác quen thuộc khắc phục hậu quả lũ lụt.</em>"
   },
   {
@@ -1286,11 +1286,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Please use the side entrance tomorrow because crews ______ the main glass awning.",
     "options": {
       "A": "cleaned",
-      "B": "will be cleaning",
-      "C": "clean",
+      "B": "clean",
+      "C": "will be cleaning",
       "D": "have cleaned"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động sẽ đang diễn ra trong lúc khách ra vào ngày mai → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be cleaning</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đi lối phụ vào ngày mai vì đội vệ sinh sẽ đang lau mái kính chính.</em>"
   },
   {
@@ -1360,12 +1360,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Mr. Tanaka thanked the staff because they ______ all urgent orders before he returned.",
     "options": {
-      "A": "complete",
+      "A": "had completed",
       "B": "have completed",
-      "C": "had completed",
+      "C": "complete",
       "D": "will complete"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xảy ra trước <code>thanked</code> và <code>returned</code> (quá khứ đơn) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had completed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka cảm ơn nhân viên vì họ đã hoàn thành mọi đơn hàng khẩn trước khi ông quay về.</em>"
   },
   {
@@ -1421,11 +1421,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "All workshop recordings ______ remain accessible on the portal for ninety days after the event.",
     "options": {
       "A": "are",
-      "B": "have",
-      "C": "will",
+      "B": "will",
+      "C": "have",
       "D": "were"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>remain</code> (nguyên mẫu) nói về thời hạn sau sự kiện → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả bản ghi hình hội thảo sẽ vẫn truy cập được trên cổng thông tin trong chín mươi ngày sau sự kiện.</em>"
   },
   {
@@ -1451,11 +1451,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Please be quiet near Studio B because the crew ______ a product training video.",
     "options": {
       "A": "recorded",
-      "B": "records",
-      "C": "is recording",
+      "B": "is recording",
+      "C": "records",
       "D": "had recorded"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời nhắc <code>Please be quiet</code> báo hành động đang diễn ra ngay lúc này → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is recording</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng giữ yên lặng gần Studio B vì ê-kíp đang quay video đào tạo sản phẩm.</em>"
   },
   {
@@ -1465,12 +1465,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Every branch manager ______ a concise sales summary at the Monday morning meeting.",
     "options": {
-      "A": "presented",
-      "B": "presents",
+      "A": "presents",
+      "B": "presented",
       "C": "will present",
       "D": "presenting"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thói quen định kỳ <code>at the Monday morning meeting</code> + <code>Every branch manager</code> (số ít) → chia <strong>thì hiện tại đơn</strong> → <strong>presents</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi quản lý chi nhánh đều trình bày bản tóm tắt doanh số ngắn gọn tại cuộc họp sáng thứ Hai.</em>"
   },
   {
@@ -1480,12 +1480,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Have the catering coordinators ______ the vegetarian menu count for tomorrow's gala?",
     "options": {
-      "A": "confirmed",
-      "B": "confirm",
+      "A": "confirm",
+      "B": "confirmed",
       "C": "confirming",
       "D": "confirms"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc nghi vấn <code>Have + S + V3/ed</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>confirmed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các điều phối viên ẩm thực đã xác nhận số lượng suất ăn chay cho đêm tiệc ngày mai chưa?</em>"
   },
   {
@@ -1525,12 +1525,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Giáo trình · Ch02 #7",
     "question": "By this time next year, the company ______ three new branches.",
     "options": {
-      "A": "will open",
+      "A": "will have opened",
       "B": "has opened",
-      "C": "will have opened",
+      "C": "will open",
       "D": "opens"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc <code>By + mốc thời gian trong tương lai</code> (Tính đến thời điểm này năm tới) yêu cầu chia thì Tương lai hoàn thành <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>will have opened</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will have opened</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến thời điểm này năm tới, công ty sẽ đã mở được ba chi nhánh mới.</em>"
   },
   {
@@ -1572,10 +1572,10 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "options": {
       "A": "performs",
       "B": "performed",
-      "C": "will be performing",
-      "D": "has performed"
+      "C": "has performed",
+      "D": "will be performing"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian cụ thể tương lai <code>Between 2:00 and 4:00 P.M. Friday</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be performing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Từ 2 giờ đến 4 giờ chiều thứ Sáu, bộ phận CNTT sẽ đang cập nhật định kỳ cổng thanh toán.</em>"
   },
   {
@@ -1630,12 +1630,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "So far this month, our online store ______ nearly 4,000 reusable travel mugs.",
     "options": {
-      "A": "sold",
-      "B": "has sold",
+      "A": "has sold",
+      "B": "sold",
       "C": "sells",
       "D": "will sell"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>So far this month</code> (tính đến nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has sold</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến nay trong tháng này, cửa hàng trực tuyến của chúng tôi đã bán gần 4.000 ly giữ nhiệt tái sử dụng.</em>"
   },
   {
@@ -1750,12 +1750,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "The company ______ its hiring criteria to attract more multilingual customer agents.",
     "options": {
-      "A": "is expanding",
+      "A": "will have expanded",
       "B": "expanded",
       "C": "has been expanded",
-      "D": "will have expanded"
+      "D": "is expanding"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả thay đổi đang diễn ra (hiện tại chủ động) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is expanding</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty đang mở rộng tiêu chí tuyển dụng để thu hút thêm nhân viên chăm sóc khách hàng đa ngôn ngữ.</em>"
   },
   {
@@ -1765,12 +1765,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "The keynote speaker arrived breathless because her connecting flight ______ delayed.",
     "options": {
-      "A": "had been",
-      "B": "has been",
+      "A": "has been",
+      "B": "had been",
       "C": "is",
       "D": "will be"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nguyên nhân xảy ra trước <code>arrived</code> (quá khứ) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had been</strong>.<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính tới nơi hớt hải vì chuyến bay nối chuyến của bà đã bị hoãn.</em>"
   },
   {
@@ -2051,11 +2051,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Hardly ______ the webinar started when technical issues interrupted the screen share.",
     "options": {
       "A": "has",
-      "B": "does",
+      "B": "had",
       "C": "was",
-      "D": "had"
+      "D": "does"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đảo ngữ cố định <code>Hardly had + S + V3 + when + V2</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hội thảo trực tuyến vừa mới bắt đầu thì sự cố kỹ thuật đã làm gián đoạn chia sẻ màn hình.</em>"
   },
   {
@@ -2065,12 +2065,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "By next quarter, our mobile app ______ over two million active subscribers worldwide.",
     "options": {
-      "A": "reached",
-      "B": "will have reached",
+      "A": "will have reached",
+      "B": "reached",
       "C": "reaches",
       "D": "is reaching"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By next quarter</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have reached</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến quý tới, ứng dụng di động của chúng tôi sẽ đạt mốc hơn hai triệu người dùng hoạt động toàn cầu.</em>"
   },
   {
@@ -2080,12 +2080,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Our automated database ______ duplicate client entries whenever data is imported.",
     "options": {
-      "A": "flags",
-      "B": "flagged",
+      "A": "flagged",
+      "B": "flags",
       "C": "flagging",
       "D": "will flag"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sự thật/quy trình luôn xảy ra mỗi khi nhập liệu (<code>whenever</code>) → chia <strong>thì hiện tại đơn</strong> → <strong>flags</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cơ sở dữ liệu tự động của chúng tôi gắn cờ các hồ sơ khách hàng trùng lặp mỗi khi dữ liệu được nhập vào.</em>"
   },
   {
@@ -2095,12 +2095,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Mr. Rivera ______ taught business writing workshops for more than fifteen years.",
     "options": {
-      "A": "has",
+      "A": "was",
       "B": "had",
-      "C": "was",
+      "C": "has",
       "D": "is"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu khoảng thời gian <code>for more than fifteen years</code> kéo dài đến nay → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Rivera đã giảng dạy các khóa viết thư tín thương mại hơn mười lăm năm nay.</em>"
   },
   {
@@ -2185,12 +2185,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Giáo trình · Ch02 #3",
     "question": "We ______ the new software system next Monday morning.",
     "options": {
-      "A": "will install",
-      "B": "install",
+      "A": "install",
+      "B": "will install",
       "C": "installed",
       "D": "installing"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm chỉ thời gian tương lai <code>next Monday morning</code> (sáng thứ Hai tới) yêu cầu chia thì Tương lai đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>will install</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will install</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi sẽ cài đặt hệ thống phần mềm mới vào sáng thứ Hai tới.</em>"
   },
   {
@@ -2215,12 +2215,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "We ______ applications for the assistant architect role through the end of this week.",
     "options": {
-      "A": "are accepting",
+      "A": "have accepted",
       "B": "accepted",
-      "C": "have accepted",
+      "C": "are accepting",
       "D": "accept"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang mở nhận hồ sơ tạm thời trong tuần này (<code>through the end of this week</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are accepting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang nhận hồ sơ ứng tuyển vị trí trợ lý kiến trúc sư cho đến hết tuần này.</em>"
   },
   {
@@ -2245,12 +2245,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "By the end of this fiscal year, our firm ______ over fifty renewable-energy projects.",
     "options": {
-      "A": "will have funded",
+      "A": "has funded",
       "B": "funded",
       "C": "funds",
-      "D": "has funded"
+      "D": "will have funded"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of this fiscal year</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have funded</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến cuối năm tài chính này, công ty sẽ tài trợ xong hơn năm mươi dự án năng lượng tái tạo.</em>"
   },
   {
@@ -2261,11 +2261,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Technicians ______ fiber cables along Harbor Boulevard since Tuesday morning.",
     "options": {
       "A": "laid",
-      "B": "lay",
+      "B": "have been laying",
       "C": "will lay",
-      "D": "have been laying"
+      "D": "lay"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>since Tuesday morning</code> nhấn mạnh việc đang làm dở → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been laying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã lắp đặt cáp quang dọc đại lộ Harbor liên tục từ sáng thứ Ba.</em>"
   },
   {
@@ -2305,12 +2305,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Management ______ announce the official holiday closure schedule later this afternoon.",
     "options": {
-      "A": "will",
+      "A": "was",
       "B": "has",
-      "C": "was",
+      "C": "will",
       "D": "did"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm sắp tới <code>later this afternoon</code> + động từ nguyên mẫu <code>announce</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý sẽ công bố lịch nghỉ lễ chính thức vào cuối chiều nay.</em>"
   },
   {
@@ -2336,11 +2336,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Temporary signs ______ visitors to the east entrance while the lobby doors are painted.",
     "options": {
       "A": "directed",
-      "B": "are directing",
-      "C": "had directed",
+      "B": "had directed",
+      "C": "are directing",
       "D": "directs"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tạm thời đang diễn ra (<code>while the lobby doors are painted</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are directing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Biển báo tạm thời đang hướng dẫn khách đi lối vào phía đông trong lúc cửa sảnh được sơn.</em>"
   },
   {
@@ -2367,10 +2367,10 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "options": {
       "A": "deliver",
       "B": "delivered",
-      "C": "will have delivered",
-      "D": "have delivered"
+      "C": "have delivered",
+      "D": "will have delivered"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of the training week</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have delivered</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi kết thúc tuần đào tạo, các thực tập sinh sẽ thực hiện xong ít nhất ba bài thuyết trình giả định.</em>"
   },
   {
@@ -2381,11 +2381,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Next spring, Oakwood Publishing ______ its tenth annual anthology of short business essays.",
     "options": {
       "A": "released",
-      "B": "will release",
-      "C": "has released",
+      "B": "has released",
+      "C": "will release",
       "D": "releases"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc tương lai <code>Next spring</code> → chia <strong>thì tương lai đơn</strong> → <strong>will release</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mùa xuân tới, Oakwood Publishing sẽ phát hành tuyển tập thường niên thứ mười về các bài luận kinh doanh ngắn.</em>"
   },
   {
@@ -2396,11 +2396,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "To date, fewer than ten applicants ______ passed the advanced cybersecurity exam.",
     "options": {
       "A": "are",
-      "B": "have",
+      "B": "did",
       "C": "were",
-      "D": "did"
+      "D": "have"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>To date</code> (tính đến hôm nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến hôm nay, chưa tới mười ứng viên vượt qua kỳ thi an ninh mạng nâng cao.</em>"
   },
   {
@@ -2516,12 +2516,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Prior to joining Apex Motors, Mr. Okafor ______ in automotive quality control for eight years.",
     "options": {
-      "A": "works",
+      "A": "had worked",
       "B": "has worked",
       "C": "will work",
-      "D": "had worked"
+      "D": "works"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc trước một sự kiện quá khứ (<code>Prior to joining</code> + ngầm hiểu đã gia nhập) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had worked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi gia nhập Apex Motors, ông Okafor đã làm việc trong kiểm soát chất lượng ô tô tám năm.</em>"
   },
   {
@@ -2606,12 +2606,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Throughout the past year, our engineering unit ______ twelve software updates.",
     "options": {
-      "A": "releases",
+      "A": "has released",
       "B": "released",
       "C": "will release",
-      "D": "has released"
+      "D": "releases"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Throughout the past year</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has released</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong suốt năm qua, bộ phận kỹ thuật đã phát hành mười hai bản cập nhật phần mềm.</em>"
   },
   {
@@ -2637,11 +2637,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "They could not enter the archive room because someone ______ the access passcode.",
     "options": {
       "A": "changes",
-      "B": "has changed",
-      "C": "had changed",
+      "B": "had changed",
+      "C": "has changed",
       "D": "will change"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Việc đổi mật mã xảy ra trước lúc <code>could not enter</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had changed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Họ không thể vào phòng lưu trữ vì ai đó đã đổi mật mã truy cập.</em>"
   },
   {
@@ -2773,11 +2773,11 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "question": "Since adopting automated scheduling, clinic waiting times ______ by thirty percent.",
     "options": {
       "A": "drop",
-      "B": "have dropped",
+      "B": "will drop",
       "C": "dropped",
-      "D": "will drop"
+      "D": "have dropped"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>Since + V-ing</code> → mệnh đề chính chia <strong>thì hiện tại hoàn thành</strong> → <strong>have dropped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi áp dụng đặt lịch tự động, thời gian chờ ở phòng khám đã giảm ba mươi phần trăm.</em>"
   },
   {
@@ -2802,12 +2802,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "The conference tickets ______ out completely three weeks before the event started.",
     "options": {
-      "A": "sold",
-      "B": "had sold",
+      "A": "had sold",
+      "B": "sold",
       "C": "sell",
       "D": "have sold"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước mốc quá khứ <code>three weeks before ... started</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had sold</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vé hội nghị đã bán hết sạch từ ba tuần trước khi sự kiện bắt đầu.</em>"
   },
   {
@@ -2937,12 +2937,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "She felt confident during the interview since she ______ the firm's annual reports thoroughly.",
     "options": {
-      "A": "had studied",
+      "A": "will study",
       "B": "studies",
       "C": "has studied",
-      "D": "will study"
+      "D": "had studied"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nguyên nhân hoàn tất trước thời điểm <code>felt confident</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had studied</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cô ấy cảm thấy tự tin trong buổi phỏng vấn vì đã nghiên cứu kỹ báo cáo thường niên của công ty.</em>"
   },
   {
@@ -2952,12 +2952,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "While our buyers ______ in Milan, the headquarters team prepared the spring display.",
     "options": {
-      "A": "negotiate",
-      "B": "were negotiating",
+      "A": "were negotiating",
+      "B": "negotiate",
       "C": "have negotiated",
       "D": "will negotiate"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề sau <code>While</code> + động từ nền quá khứ <code>prepared</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were negotiating</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong lúc các nhân viên thu mua đang đàm phán ở Milan, đội trụ sở chính chuẩn bị khu trưng bày mùa xuân.</em>"
   },
   {
@@ -2969,10 +2969,10 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "options": {
       "A": "reviews",
       "B": "reviewed",
-      "C": "has been reviewing",
-      "D": "will review"
+      "C": "will review",
+      "D": "has been reviewing"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>for nearly four hours straight</code> → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been reviewing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội kiểm toán đã kiểm tra biên lai chi tiêu lặt vặt suốt gần bốn tiếng liền.</em>"
   },
   {
@@ -2982,12 +2982,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "The courier ______ arrive before 5:00 P.M. unless unexpected traffic blocks the bridge.",
     "options": {
-      "A": "will",
+      "A": "was",
       "B": "has",
-      "C": "was",
+      "C": "will",
       "D": "did"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện tương lai với <code>unless + HTĐ</code> → mệnh đề chính chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên giao hàng sẽ tới trước 5 giờ chiều trừ khi kẹt xe bất ngờ chắn ngang cầu.</em>"
   },
   {
@@ -2997,12 +2997,12 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
     "source": "Biên soạn thêm",
     "question": "Our logistics partners ______ delays at the port due to ongoing customs upgrades.",
     "options": {
-      "A": "are experiencing",
+      "A": "had experienced",
       "B": "experienced",
       "C": "experience",
-      "D": "had experienced"
+      "D": "are experiencing"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>ongoing</code> ('đang tiếp diễn') → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are experiencing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các đối tác hậu cần của chúng tôi đang gặp chậm trễ tại cảng do hệ thống hải quan đang nâng cấp.</em>"
   }
 ];

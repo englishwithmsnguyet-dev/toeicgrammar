@@ -84,12 +84,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Our renovation requires ______ attention to electrical safety codes in the basement.",
     "options": {
-      "A": "much",
+      "A": "both",
       "B": "many",
       "C": "several",
-      "D": "both"
+      "D": "much"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>attention</code> là danh từ không đếm được → chọn từ chỉ số lượng <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Việc cải tạo của chúng tôi đòi hỏi nhiều sự chú ý tới quy chuẩn an toàn điện dưới tầng hầm.</em>"
   },
   {
@@ -175,11 +175,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "The marketing survey collected ______ useful data on customer return preferences.",
     "options": {
       "A": "many",
-      "B": "a great deal of",
-      "C": "several",
+      "B": "several",
+      "C": "a great deal of",
       "D": "a few"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>data</code> trong ngữ cảnh TOEIC dùng như danh từ không đếm được ('dữ liệu') → chọn <strong>a great deal of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khảo sát tiếp thị đã thu thập được rất nhiều dữ liệu hữu ích về thói quen trả hàng của khách.</em>"
   },
   {
@@ -234,12 +234,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "I don't think there is ______ difference between the standard and deluxe warranty plans.",
     "options": {
-      "A": "much",
+      "A": "few",
       "B": "many",
-      "C": "few",
+      "C": "much",
       "D": "several"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>difference</code> mang nghĩa sự khác biệt nói chung (không đếm được trong <code>much difference</code>) → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi không nghĩ có nhiều khác biệt giữa gói bảo hành tiêu chuẩn và gói cao cấp.</em>"
   },
   {
@@ -266,10 +266,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "Almost",
       "B": "Most",
-      "C": "All of",
-      "D": "Mostly"
+      "C": "Mostly",
+      "D": "All of"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>the brochures</code> (có <code>the</code>) → chọn <strong>All of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả các tờ rơi phát tại triển lãm đều nhấn mạnh sáng kiến tái chế của chúng tôi.</em>"
   },
   {
@@ -281,10 +281,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "other",
       "B": "others",
-      "C": "the others",
-      "D": "another"
+      "C": "another",
+      "D": "the others"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>printer</code> → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi mua thêm một máy in khác, hãy kiểm tra xem hộp mực hiện tại có còn tương thích không.</em>"
   },
   {
@@ -294,12 +294,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "I spotted ______ colleagues waiting outside the café just before the workshop started.",
     "options": {
-      "A": "a few",
+      "A": "much",
       "B": "a little",
       "C": "little",
-      "D": "much"
+      "D": "a few"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>colleagues</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi thấy một vài đồng nghiệp đang chờ bên ngoài quán cà phê ngay trước khi hội thảo bắt đầu.</em>"
   },
   {
@@ -370,11 +370,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Because we hired additional staff, there are now ______ technicians to cover weekend shifts.",
     "options": {
       "A": "much",
-      "B": "little",
+      "B": "plenty of",
       "C": "less",
-      "D": "plenty of"
+      "D": "little"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>plenty of</code> dùng được trước danh từ đếm được số nhiều <code>technicians</code> mang nghĩa 'dồi dào/đủ nhiều' → chọn <strong>plenty of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì chúng tôi tuyển thêm nhân sự nên giờ có dồi dào kỹ thuật viên trực ca cuối tuần.</em>"
   },
   {
@@ -459,12 +459,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "How ______ paper should we order for next month's employee training seminars?",
     "options": {
-      "A": "many",
+      "A": "much",
       "B": "few",
-      "C": "much",
+      "C": "many",
       "D": "several"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>paper</code> (giấy in) là danh từ không đếm được → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta nên đặt bao nhiêu giấy cho các buổi hội thảo đào tạo nhân viên tháng tới?</em>"
   },
   {
@@ -535,11 +535,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "The firm invested ______ money in cybersecurity after last year's phishing alert.",
     "options": {
       "A": "many",
-      "B": "few",
+      "B": "a great deal of",
       "C": "several",
-      "D": "a great deal of"
+      "D": "few"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>money</code> là danh từ không đếm được → chọn <strong>a great deal of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty đã đầu tư rất nhiều tiền vào an ninh mạng sau cảnh báo lừa đảo năm ngoái.</em>"
   },
   {
@@ -580,11 +580,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "This compact model requires ______ shelf space than our previous desktop printer.",
     "options": {
       "A": "few",
-      "B": "fewer",
+      "B": "less",
       "C": "many",
-      "D": "less"
+      "D": "fewer"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>shelf space</code> không đếm được đi với <code>than</code> → chọn <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mẫu máy nhỏ gọn này chiếm ít diện tích kệ hơn máy in để bàn trước đây.</em>"
   },
   {
@@ -595,11 +595,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Few ______ hotels in the district provide complimentary airport transfers this early.",
     "options": {
       "A": "another",
-      "B": "other",
-      "C": "others",
+      "B": "others",
+      "C": "other",
       "D": "the other"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Few</code> và trước danh từ số nhiều <code>hotels</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Rất ít khách sạn khác trong quận cung cấp dịch vụ đưa đón sân bay miễn phí sớm như vậy.</em>"
   },
   {
@@ -654,12 +654,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Mr. Reyes spent a great ______ of effort preparing the keynote demonstrations.",
     "options": {
-      "A": "many",
-      "B": "deal",
+      "A": "deal",
+      "B": "many",
       "C": "number",
       "D": "few"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of + N không đếm được</code> (<code>effort</code>) → cụm <code>a great deal of</code> → chọn <strong>deal</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Reyes đã bỏ rất nhiều công sức để chuẩn bị các phần minh họa trong bài phát biểu chính.</em>"
   },
   {
@@ -669,12 +669,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "______ number of online orders has doubled since the mobile checkout update launched.",
     "options": {
-      "A": "The",
+      "A": "Many",
       "B": "A",
-      "C": "Many",
+      "C": "The",
       "D": "Few"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ chính chia số ít <code>has doubled</code> → cấu trúc <code>The number of + N số nhiều + V số ít</code> → chọn <strong>The</strong>.<br><br><strong>Dịch câu:</strong><br><em>Số lượng đơn đặt hàng trực tuyến đã tăng gấp đôi kể từ khi bản cập nhật thanh toán di động ra mắt.</em>"
   },
   {
@@ -744,12 +744,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Because of heavy rain, there wasn't ______ progress on the outdoor roofing installation.",
     "options": {
-      "A": "much",
-      "B": "many",
+      "A": "many",
+      "B": "much",
       "C": "several",
       "D": "few"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>progress</code> là danh từ không đếm được trong câu phủ định → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì mưa lớn nên không có nhiều tiến triển trong việc lắp mái ngoài trời.</em>"
   },
   {
@@ -834,12 +834,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Automated sorting machines make ______ mistakes than manual package labeling.",
     "options": {
-      "A": "fewer",
+      "A": "much",
       "B": "less",
       "C": "little",
-      "D": "much"
+      "D": "fewer"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>mistakes</code> là danh từ đếm được số nhiều đi với <code>than</code> → chọn <strong>fewer</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy phân loại tự động mắc ít lỗi hơn so với việc dán nhãn kiện hàng thủ công.</em>"
   },
   {
@@ -851,10 +851,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "most",
       "B": "mostly",
-      "C": "all",
-      "D": "almost"
+      "C": "almost",
+      "D": "all"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước từ hạn định <code>every</code> → cụm cố định <code>almost every + N ít</code> → chọn <strong>almost</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem xét gần như từng dòng của hợp đồng cấp phép cùng cố vấn bên ngoài.</em>"
   },
   {
@@ -880,11 +880,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Only ______ of the submitted logos captured the brand's modern identity.",
     "options": {
       "A": "little",
-      "B": "a few",
-      "C": "a little",
+      "B": "a little",
+      "C": "a few",
       "D": "much"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>of the submitted logos</code> (đếm được số nhiều) → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ một vài logo được gửi nắm bắt đúng tinh thần hiện đại của thương hiệu.</em>"
   },
   {
@@ -896,10 +896,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "other",
       "B": "another",
-      "C": "the others",
-      "D": "the other"
+      "C": "the other",
+      "D": "the others"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đã xác định rõ 6 trong 10 phòng → '4 phòng còn lại' không lặp lại danh từ → chọn <strong>the others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sáu trong mười phòng đã được đặt trước; những phòng còn lại vẫn trống cho khách dự hội thảo đến trực tiếp.</em>"
   },
   {
@@ -939,12 +939,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "So ______ applicants applied for the remote editor role that interviews lasted three weeks.",
     "options": {
-      "A": "much",
+      "A": "many",
       "B": "little",
-      "C": "many",
+      "C": "much",
       "D": "less"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>applicants</code> là danh từ đếm được số nhiều (<code>So many + N số nhiều</code>) → chọn <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhiều ứng viên nộp đơn cho vị trí biên tập viên từ xa đến nỗi vòng phỏng vấn kéo dài ba tuần.</em>"
   },
   {
@@ -1000,11 +1000,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "The company offers ______ training programs to help employees improve their technical skills.",
     "options": {
       "A": "another",
-      "B": "various",
+      "B": "much",
       "C": "each",
-      "D": "much"
+      "D": "various"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ số nhiều <code>training programs</code> (các chương trình đào tạo) → cần từ hạn định/tính từ bổ nghĩa cho danh từ số nhiều.<br>- Cấu trúc: <code>various + danh từ số nhiều</code> (nhiều loại khác nhau).<br>- Loại <strong class=\"hl-vocab\">another</strong> và <strong class=\"hl-vocab\">each</strong> vì chỉ đi với danh từ số ít.<br>- Loại <strong class=\"hl-vocab\">much</strong> vì đi với danh từ không đếm được.<br><br><strong>Dịch câu:</strong><br><em>Công ty cung cấp nhiều chương trình đào tạo khác nhau để giúp nhân viên nâng cao kỹ năng kỹ thuật của họ.</em>"
   },
   {
@@ -1014,12 +1014,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Of the two downtown locations, ______ offers free underground parking for visitors.",
     "options": {
-      "A": "all",
+      "A": "neither",
       "B": "both",
       "C": "many",
-      "D": "neither"
+      "D": "all"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>offers</code> đi với 2 địa điểm → chọn từ hạn định <strong>neither</strong> ('không nơi nào cung cấp').<br><br><strong>Dịch câu:</strong><br><em>Trong hai địa điểm ở trung tâm, không nơi nào có bãi đỗ xe ngầm miễn phí cho khách.</em>"
   },
   {
@@ -1044,12 +1044,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "______ total amount of overtime billed this quarter exceeded last year's record.",
     "options": {
-      "A": "A",
+      "A": "The",
       "B": "An",
       "C": "Many",
-      "D": "The"
+      "D": "A"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỉ một con số tổng đã xác định cụ thể (<code>billed this quarter</code>) → dùng mạo từ <strong>The</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tổng số giờ làm thêm được thanh toán quý này đã vượt kỷ lục năm ngoái.</em>"
   },
   {
@@ -1135,11 +1135,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Hardly ______ warning was given before the road closure rerouted morning buses.",
     "options": {
       "A": "many",
-      "B": "several",
+      "B": "any",
       "C": "few",
-      "D": "any"
+      "D": "several"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>Hardly any + N</code> (hầu như không có) với danh từ không đếm được <code>warning</code> → chọn <strong>any</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu như chẳng có cảnh báo nào được đưa ra trước khi việc đóng đường làm đổi tuyến xe buýt sáng.</em>"
   },
   {
@@ -1150,11 +1150,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Our team needs ______ ten minutes to finish uploading the quarterly presentation video.",
     "options": {
       "A": "other",
-      "B": "another",
+      "B": "the others",
       "C": "others",
-      "D": "the others"
+      "D": "another"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước khoảng thời gian bổ sung <code>ten minutes</code> mang nghĩa 'thêm 10 phút nữa' → chọn <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm chúng tôi cần thêm mười phút nữa để hoàn tất việc tải lên video thuyết trình quý.</em>"
   },
   {
@@ -1180,11 +1180,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Very ______ water leaked onto the carpet before maintenance shut the valve off.",
     "options": {
       "A": "few",
-      "B": "a few",
-      "C": "little",
+      "B": "little",
+      "C": "a few",
       "D": "fewer"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>water</code> không đếm được, mang nghĩa 'rất ít' → chọn <strong>little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ rất ít nước rò ra thảm trước khi bộ phận bảo trì khóa van lại.</em>"
   },
   {
@@ -1194,12 +1194,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "We spent three days negotiating the lease and ______ day inspecting the utility meters.",
     "options": {
-      "A": "another",
+      "A": "the others",
       "B": "other",
       "C": "others",
-      "D": "the others"
+      "D": "another"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>day</code> mang nghĩa 'thêm một ngày nữa' → chọn <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi mất ba ngày đàm phán hợp đồng thuê và thêm một ngày kiểm tra đồng hồ điện nước.</em>"
   },
   {
@@ -1420,11 +1420,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "The merger brought ______ change to day-to-day store schedules, reassuring part-time staff.",
     "options": {
       "A": "few",
-      "B": "little",
-      "C": "fewer",
+      "B": "fewer",
+      "C": "little",
       "D": "many"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>change</code> không đếm được mang nghĩa tích cực 'hầu như không thay đổi' → chọn <strong>little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vụ sáp nhập hầu như không gây thay đổi lịch làm việc hàng ngày, giúp nhân viên bán thời gian yên tâm.</em>"
   },
   {
@@ -1465,11 +1465,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "We still have ______ brochures left over, so there is no need to reorder yet.",
     "options": {
       "A": "much",
-      "B": "lots of",
+      "B": "a great deal",
       "C": "little",
-      "D": "a great deal"
+      "D": "lots of"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>brochures</code> là danh từ đếm được số nhiều → chọn <strong>lots of</strong> (có sẵn <code>of</code>).<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi vẫn còn rất nhiều tờ rơi dư nên chưa cần đặt in thêm.</em>"
   },
   {
@@ -1479,12 +1479,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "The simplified manual contains ______ technical jargon, making onboarding smoother.",
     "options": {
-      "A": "less",
+      "A": "few",
       "B": "fewer",
-      "C": "few",
+      "C": "less",
       "D": "many"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>jargon</code> (thuật ngữ chuyên ngành) là danh từ không đếm được → chọn <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sổ tay rút gọn chứa ít thuật ngữ chuyên ngành hơn, giúp việc đào tạo nhân viên mới mượt mà hơn.</em>"
   },
   {
@@ -1704,12 +1704,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "There is not ______ point in printing brochures if the conference schedule keeps changing.",
     "options": {
-      "A": "many",
+      "A": "much",
       "B": "several",
       "C": "few",
-      "D": "much"
+      "D": "many"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>not much point in V-ing</code> (không có nhiều ích lợi) vì <code>point</code> mang nghĩa không đếm được → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không có nhiều ích lợi khi in tờ rơi nếu lịch hội nghị cứ tiếp tục thay đổi.</em>"
   },
   {
@@ -1734,12 +1734,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Would you like ______ refreshments brought to the boardroom before the call begins?",
     "options": {
-      "A": "any",
+      "A": "some",
       "B": "much",
-      "C": "some",
+      "C": "any",
       "D": "little"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời mời lịch sự <code>Would you like...?</code> dùng <strong>some</strong> (không dùng <code>any</code>).<br><br><strong>Dịch câu:</strong><br><em>Quý vị có muốn mang một ít đồ ăn nhẹ vào phòng họp trước khi cuộc gọi bắt đầu không?</em>"
   },
   {
@@ -1749,12 +1749,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "There are only two entrances: the main lobby gate and ______ beside the parking garage.",
     "options": {
-      "A": "the other",
-      "B": "other",
+      "A": "other",
+      "B": "the other",
       "C": "others",
       "D": "another"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỉ có đúng 2 lối vào → lối thứ nhất đã nêu, lối còn lại là <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ có hai lối vào: cổng sảnh chính và lối còn lại bên cạnh nhà để xe.</em>"
   },
   {
@@ -1779,12 +1779,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "She brought ______ patience to the negotiation, eventually securing a favorable lease.",
     "options": {
-      "A": "many",
+      "A": "a great deal of",
       "B": "several",
-      "C": "a great deal of",
+      "C": "many",
       "D": "few"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>patience</code> (sự kiên nhẫn) là danh từ không đếm được → chọn <strong>a great deal of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cô ấy đã giữ rất nhiều sự kiên nhẫn trong buổi đàm phán và cuối cùng đạt được hợp đồng thuê thuận lợi.</em>"
   },
   {
@@ -1886,10 +1886,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "all",
       "B": "both",
-      "C": "several",
-      "D": "every"
+      "C": "every",
+      "D": "several"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Phía sau chỗ trống là danh từ đếm được số ít <code>department</code> (bộ phận) → cần từ hạn định đi với danh từ số ít.<br>- Chọn <strong class=\"hl-vocab\">every</strong> (mọi/mỗi).<br>- Loại các từ <strong class=\"hl-vocab\">all</strong>, <strong class=\"hl-vocab\">several</strong>, và <strong class=\"hl-vocab\">both</strong> vì chúng đi với danh từ đếm được số nhiều.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đảm bảo rằng mọi bộ phận đều nộp đề xuất ngân sách của mình trước thứ Sáu.</em>"
   },
   {
@@ -1990,11 +1990,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Over the last decade, ______ small cafés have opened along the waterfront promenade.",
     "options": {
       "A": "much",
-      "B": "many",
-      "C": "little",
+      "B": "little",
+      "C": "many",
       "D": "less"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>small cafés</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, rất nhiều quán cà phê nhỏ đã mở cửa dọc theo lối đi ven sông.</em>"
   },
   {
@@ -2064,12 +2064,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Almost ______ seat in the auditorium was occupied ten minutes before the keynote.",
     "options": {
-      "A": "every",
-      "B": "all",
+      "A": "all",
+      "B": "every",
       "C": "both",
       "D": "many"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Almost</code> và trước danh từ đếm được số ít <code>seat</code> → chọn <strong>every</strong>.<br><br><strong>Dịch câu:</strong><br><em>Gần như mọi ghế trong khán phòng đều đã kín chỗ mười phút trước bài phát biểu chính.</em>"
   },
   {
@@ -2079,12 +2079,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Hardly ______ of the attendees stayed after 4:00 P.M. for the optional Q&A session.",
     "options": {
-      "A": "any",
+      "A": "little",
       "B": "much",
-      "C": "little",
+      "C": "any",
       "D": "less"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Hardly any of + N số nhiều</code> (hầu như không ai trong số...) → chọn <strong>any</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu như không có ai trong số người tham dự ở lại sau 4 giờ chiều cho phần hỏi đáp tự chọn.</em>"
   },
   {
@@ -2094,12 +2094,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "With ______ luck, our courier will clear customs before the weekend cutoff.",
     "options": {
-      "A": "a little",
+      "A": "many",
       "B": "a few",
       "C": "few",
-      "D": "many"
+      "D": "a little"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>luck</code> là danh từ không đếm được → 'một chút may mắn' dùng <strong>a little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ cần một chút may mắn, đơn vị chuyển phát sẽ thông quan kịp trước hạn cuối tuần.</em>"
   },
   {
@@ -2109,12 +2109,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "With ______ more patience, the team can resolve the software bug before closing time.",
     "options": {
-      "A": "few",
+      "A": "a little",
       "B": "a few",
       "C": "many",
-      "D": "a little"
+      "D": "few"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>patience</code> là danh từ không đếm được → 'thêm một chút kiên nhẫn nữa' dùng <strong>a little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ cần thêm một chút kiên nhẫn nữa, đội ngũ có thể xử lý xong lỗi phần mềm trước giờ đóng cửa.</em>"
   },
   {
@@ -2140,11 +2140,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "The office manager ordered ______ paper for the photocopier because it was running low.",
     "options": {
       "A": "many",
-      "B": "several",
-      "C": "some",
+      "B": "some",
+      "C": "several",
       "D": "few"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Danh từ đứng sau là <code>paper</code> (giấy) - danh từ không đếm được.<br>- Chọn <strong class=\"hl-vocab\">some</strong> vì <code>some</code> đi được với danh từ không đếm được trong câu khẳng định.<br>- Loại các từ <strong class=\"hl-vocab\">many</strong>, <strong class=\"hl-vocab\">several</strong>, và <strong class=\"hl-vocab\">few</strong> vì chúng chỉ bổ nghĩa cho danh từ đếm được số nhiều.<br><br><strong>Dịch câu:</strong><br><em>Quản lý văn phòng đã đặt một ít giấy cho máy photocopy vì nó đang dần hết.</em>"
   },
   {
@@ -2276,10 +2276,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "many",
       "B": "few",
-      "C": "lots of",
-      "D": "several"
+      "C": "several",
+      "D": "lots of"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>documentation</code> là danh từ không đếm được → loại <code>many/few/several</code> → chọn <strong>lots of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kiểm toán viên đã yêu cầu nhiều tài liệu liên quan đến chi phí tư vấn từ tháng Năm.</em>"
   },
   {
@@ -2289,12 +2289,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "______ university campus near the harbor will host the autumn career expo.",
     "options": {
-      "A": "An",
+      "A": "A",
       "B": "Many",
       "C": "Few",
-      "D": "A"
+      "D": "An"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>university</code> bắt đầu bằng âm /j/ → dùng mạo từ <strong>A</strong> (không dùng <code>An</code>).<br><br><strong>Dịch câu:</strong><br><em>Một khuôn viên trường đại học gần cảng sẽ đăng cai triển lãm nghề nghiệp mùa thu.</em>"
   },
   {
@@ -2364,12 +2364,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "We avoided ______ unnecessary delays by submitting the customs paperwork three days early.",
     "options": {
-      "A": "much",
+      "A": "many",
       "B": "little",
       "C": "less",
-      "D": "many"
+      "D": "much"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>delays</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã tránh được nhiều sự chậm trễ không cần thiết nhờ nộp giấy tờ hải quan sớm ba ngày.</em>"
   },
   {
@@ -2394,12 +2394,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "______ of Ms. Rivera's clients recommend her accounting firm to colleagues.",
     "options": {
-      "A": "Most",
-      "B": "Almost",
+      "A": "Almost",
+      "B": "Most",
       "C": "Mostly",
       "D": "Every"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of Ms. Rivera's clients</code> (sở hữu cách + <code>of</code>) → chọn <strong>Most</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết khách hàng của bà Rivera đều giới thiệu công ty kế toán của bà cho đồng nghiệp.</em>"
   },
   {
@@ -2559,12 +2559,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "With ______ time remaining before the flight, we stopped briefly at the lounge.",
     "options": {
-      "A": "plenty of",
+      "A": "few",
       "B": "many",
-      "C": "few",
+      "C": "plenty of",
       "D": "several"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>time</code> là danh từ không đếm được → chọn <strong>plenty of</strong> ('dư dả thời gian').<br><br><strong>Dịch câu:</strong><br><em>Vì còn dư dả thời gian trước chuyến bay nên chúng tôi ghé qua phòng chờ một lát.</em>"
   },
   {
@@ -2621,10 +2621,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "another",
       "B": "other",
-      "C": "others",
-      "D": "the other"
+      "C": "the other",
+      "D": "others"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Không có danh từ theo sau, mang nghĩa 'những người khác' nói chung → chọn <strong>others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng tránh thảo luận ngân sách khách hàng với những người khác ngoài bộ phận kế toán.</em>"
   },
   {
@@ -2650,11 +2650,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "It takes a ______ of practice to present complex financial forecasts clearly.",
     "options": {
       "A": "many",
-      "B": "lot",
+      "B": "several",
       "C": "few",
-      "D": "several"
+      "D": "lot"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>a lot of + N không đếm được</code> (<code>practice</code>) → chọn <strong>lot</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cần rất nhiều sự luyện tập để trình bày các dự báo tài chính phức tạp một cách rõ ràng.</em>"
   },
   {
@@ -2664,12 +2664,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "Since launching the FAQ page, support reps handle ______ repetitive billing calls.",
     "options": {
-      "A": "less",
-      "B": "fewer",
+      "A": "fewer",
+      "B": "less",
       "C": "little",
       "D": "much"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>calls</code> là danh từ đếm được số nhiều → chọn <strong>fewer</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi ra mắt trang câu hỏi thường gặp, nhân viên hỗ trợ xử lý ít cuộc gọi lặp lại về hóa đơn hơn.</em>"
   },
   {
@@ -2695,11 +2695,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "If there isn't ______ seating inside, extra benches are arranged under the tent.",
     "options": {
       "A": "many",
-      "B": "enough",
-      "C": "several",
+      "B": "several",
+      "C": "enough",
       "D": "few"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>seating</code> là danh từ không đếm được → chọn <strong>enough</strong> ('đủ chỗ ngồi').<br><br><strong>Dịch câu:</strong><br><em>Nếu bên trong không đủ chỗ ngồi, các ghế dài dự phòng đã được sắp xếp dưới lều.</em>"
   },
   {
@@ -2709,12 +2709,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "The committee shortlisted ______ promising architects to present downtown plaza concepts.",
     "options": {
-      "A": "much",
+      "A": "several",
       "B": "little",
-      "C": "several",
+      "C": "much",
       "D": "every"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>promising architects</code> là danh từ đếm được số nhiều → chọn <strong>several</strong> ('một vài').<br><br><strong>Dịch câu:</strong><br><em>Ủy ban đã đưa ra danh sách rút gọn gồm một vài kiến trúc sư triển vọng trình bày ý tưởng quảng trường.</em>"
   },
   {
@@ -2724,12 +2724,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "One branch focuses exclusively on retail sales, while ______ handles corporate orders.",
     "options": {
-      "A": "the other",
-      "B": "another",
+      "A": "another",
+      "B": "the other",
       "C": "other",
       "D": "others"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đối chiếu 2 chi nhánh đã xác định ('một chi nhánh... còn chi nhánh kia...') → chọn từ hạn định <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một chi nhánh chỉ tập trung vào bán lẻ, trong khi chi nhánh còn lại phụ trách đơn hàng doanh nghiệp.</em>"
   },
   {
@@ -2740,11 +2740,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "We evaluated two CRM platforms, and ______ option fits within our annual IT budget.",
     "options": {
       "A": "both",
-      "B": "either",
-      "C": "many",
+      "B": "many",
+      "C": "either",
       "D": "several"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>fits</code> và danh từ số ít <code>option</code> trong hai lựa chọn → chọn từ hạn định <strong>either</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã đánh giá hai nền tảng CRM, và lựa chọn nào trong hai nền tảng đó cũng vừa ngân sách CNTT năm.</em>"
   },
   {
@@ -2756,10 +2756,10 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "options": {
       "A": "much",
       "B": "little",
-      "C": "many",
-      "D": "less"
+      "C": "less",
+      "D": "many"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>emails</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quá nhiều email đã bị gửi đi kèm bảng giá cũ trước khi thông báo đính chính được phát đi.</em>"
   },
   {
@@ -2769,12 +2769,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "There has been a sharp increase in ______ amount of organic waste recycled locally.",
     "options": {
-      "A": "a",
+      "A": "the",
       "B": "many",
       "C": "few",
-      "D": "the"
+      "D": "a"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>amount of organic waste</code> đã được xác định cụ thể bởi <code>recycled locally</code> → dùng <strong>the</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đã có sự gia tăng mạnh về lượng rác thải hữu cơ được tái chế tại địa phương.</em>"
   },
   {
@@ -2800,11 +2800,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "______ attendees praised the hands-on workshop sessions in the post-event survey.",
     "options": {
       "A": "Almost",
-      "B": "Mostly",
-      "C": "Most",
+      "B": "Most",
+      "C": "Mostly",
       "D": "Most of"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trực tiếp trước danh từ số nhiều không có <code>the/my/these</code> → chọn <strong>Most</strong> (không dùng <code>Almost</code> hay <code>Most of</code>).<br><br><strong>Dịch câu:</strong><br><em>Hầu hết người tham dự đều khen ngợi các buổi hội thảo thực hành trong khảo sát sau sự kiện.</em>"
   },
   {
@@ -2815,11 +2815,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Two security cameras were upgraded yesterday, and ______ three will be installed tomorrow.",
     "options": {
       "A": "another",
-      "B": "the other",
+      "B": "each",
       "C": "others",
-      "D": "each"
+      "D": "the other"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>two</code> đã nhắc tới, <code>the other three</code> chỉ đúng '3 chiếc còn lại' đã xác định → chọn <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hai camera an ninh đã được nâng cấp hôm qua, và ba chiếc còn lại sẽ được lắp đặt vào ngày mai.</em>"
   },
   {
@@ -2829,12 +2829,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "The café changes its soup selection ______ single day to use seasonal ingredients.",
     "options": {
-      "A": "both",
+      "A": "every",
       "B": "all",
       "C": "several",
-      "D": "every"
+      "D": "both"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm nhấn mạnh <code>every single day</code> (mỗi ngày một lần, không sót ngày nào) → chọn <strong>every</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quán cà phê đổi món súp mỗi ngày để dùng nguyên liệu theo mùa.</em>"
   },
   {
@@ -2935,11 +2935,11 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "question": "Did the new supplier offer ______ options for recyclable shipping boxes?",
     "options": {
       "A": "much",
-      "B": "little",
-      "C": "many",
+      "B": "many",
+      "C": "little",
       "D": "less"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>options</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhà cung cấp mới có đưa ra nhiều lựa chọn cho thùng giao hàng tái chế không?</em>"
   },
   {
@@ -2979,12 +2979,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "At present, ______ of the regional managers have signed the new safety charter.",
     "options": {
-      "A": "no",
+      "A": "none",
       "B": "every",
-      "C": "none",
+      "C": "no",
       "D": "each"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>of the + N số nhiều</code> → chọn <strong>none</strong> ('không ai trong số các quản lý khu vực').<br><br><strong>Dịch câu:</strong><br><em>Hiện tại chưa có quản lý khu vực nào ký vào hiến chương an toàn mới.</em>"
   },
   {
@@ -2994,12 +2994,12 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
     "source": "Biên soạn thêm",
     "question": "After printing the invoice, file one copy locally and email ______ to the client.",
     "options": {
-      "A": "the other",
-      "B": "other",
+      "A": "other",
+      "B": "the other",
       "C": "others",
       "D": "another"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hai bản sao xác định ('một bản... và bản còn lại...') → chọn <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau khi in hóa đơn, lưu một bản tại văn phòng và gửi email bản còn lại cho khách hàng.</em>"
   }
 ];
