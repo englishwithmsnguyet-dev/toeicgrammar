@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="css/styles.css?v=3.5">
+  <link rel="stylesheet" href="css/styles.css?v=3.6">
 </head>
 <body>
   <div class="bg-orb bg-orb-rose" aria-hidden="true"></div>
@@ -54,6 +54,11 @@
             <i class="fa-solid fa-right-from-bracket"></i>
           </button>
         </div>
+        <button type="button" class="sidebar-backup-btn" id="sidebarBackupBtn" title="Sao lưu &amp; Phục hồi tiến độ">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+          <span>Sao lưu tiến độ</span>
+          <span class="sidebar-backup-badge" id="sidebarProgressCount">0 câu</span>
+        </button>
         <a href="https://englishwithmsnguyet-dev.github.io/elearning-profile/" target="_blank" rel="noopener noreferrer" class="float-pill float-pill-dark sidebar-profile-link">
           <i class="fa-solid fa-arrow-left"></i> Hồ sơ học tập
         </a>
@@ -142,6 +147,79 @@
     </div>
   </div>
 
+  <!-- Progress Backup & Restore Modal -->
+  <div class="progress-backup-overlay" id="progressBackupOverlay" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle" style="display: none;">
+    <div class="progress-backup-modal">
+      <div class="backup-modal-head">
+        <div>
+          <h3 class="backup-modal-title" id="backupModalTitle"><i class="fa-solid fa-cloud-arrow-up"></i> SAO LƯU &amp; PHỤC HỒI TIẾN ĐỘ</h3>
+          <p class="backup-modal-sub">
+            Học viên: <strong id="backupStudentName">—</strong> • Tự động đồng bộ theo tên &amp; mã lớp • Lưu gần nhất: <span id="backupLastSaved">Chưa có</span>
+          </p>
+        </div>
+        <button type="button" class="login-close-btn backup-close-btn" id="closeBackupBtn" aria-label="Đóng">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="backup-stats-grid">
+        <div class="backup-stat-card">
+          <span class="backup-stat-label">CHỦ ĐIỂM</span>
+          <strong class="backup-stat-val" id="backupStatTopics">0/14</strong>
+        </div>
+        <div class="backup-stat-card">
+          <span class="backup-stat-label">ĐÃ LÀM</span>
+          <strong class="backup-stat-val" id="backupStatAnswered">0</strong>
+        </div>
+        <div class="backup-stat-card">
+          <span class="backup-stat-label">CHÂN MÈO</span>
+          <strong class="backup-stat-val" id="backupStatPaws">0</strong>
+        </div>
+      </div>
+
+      <div class="backup-box">
+        <div class="backup-box-title"><i class="fa-solid fa-cloud"></i> ĐỒNG BỘ TỰ ĐỘNG</div>
+        <p class="backup-box-desc">Mỗi khi làm bài, tiến độ và chuỗi ngày Jimmy tự lưu riêng theo tên &amp; mã lớp và sao lưu lên cloud để đổi máy vẫn giữ nguyên bài.</p>
+        <div class="backup-actions">
+          <button type="button" class="pb-btn pb-btn-sync" id="syncCloudNowBtn"><i class="fa-solid fa-rotate"></i> Đồng bộ cloud ngay</button>
+          <span class="backup-sync-status" id="backupSyncStatus"></span>
+        </div>
+      </div>
+
+      <div class="backup-box-grid">
+        <div class="backup-box">
+          <div class="backup-box-title"><i class="fa-solid fa-file-arrow-down"></i> XUẤT FILE / MÃ</div>
+          <p class="backup-box-desc">Lưu bản dự phòng <code>.json</code> hoặc sao chép mã sao lưu.</p>
+          <div class="backup-actions">
+            <button type="button" class="pb-btn pb-btn-primary" id="exportBackupJsonBtn"><i class="fa-solid fa-download"></i> Tải .JSON</button>
+            <button type="button" class="pb-btn" id="copyBackupCodeBtn"><i class="fa-solid fa-copy"></i> Copy mã</button>
+          </div>
+        </div>
+
+        <div class="backup-box">
+          <div class="backup-box-title"><i class="fa-solid fa-file-arrow-up"></i> PHỤC HỒI</div>
+          <p class="backup-box-desc">Chọn tệp <code>.json</code> hoặc dán mã đã lưu trước đó.</p>
+          <div class="backup-actions">
+            <input type="file" id="backupFileInput" accept=".json,application/json" style="display: none;">
+            <button type="button" class="pb-btn pb-btn-accent" id="importBackupFileBtn"><i class="fa-solid fa-folder-open"></i> Chọn .JSON</button>
+            <button type="button" class="pb-btn" id="togglePasteBackupBtn"><i class="fa-solid fa-paste"></i> Dán mã</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="backup-paste-panel" id="backupPastePanel" style="display: none;">
+        <textarea id="backupCodeTextarea" class="backup-textarea" rows="3" placeholder="Dán mã TOEIC_GRAMMAR_BACKUP::... hoặc nội dung JSON vào đây"></textarea>
+        <div class="backup-actions">
+          <button type="button" class="pb-btn pb-btn-primary" id="applyPasteBackupBtn"><i class="fa-solid fa-check"></i> Khôi phục ngay</button>
+        </div>
+      </div>
+
+      <div class="backup-footer">
+        <button type="button" class="pb-btn pb-btn-danger" id="resetProgressBtn"><i class="fa-solid fa-trash-can"></i> Đặt lại tiến độ</button>
+      </div>
+    </div>
+  </div>
+
   <script src="js/topics.js?v=14.0"></script>
   <script src="js/data/topic01_word_forms.js?v=7.1"></script>
   <script src="js/data/topic02_pronouns.js?v=7.1"></script>
@@ -157,7 +235,8 @@
   <script src="js/data/topic12_comparisons.js?v=12.0"></script>
   <script src="js/data/topic13_conditionals.js?v=13.0"></script>
   <script src="js/data/topic14_word_choice.js?v=14.0"></script>
-  <script src="js/jimmy.js?v=6.1"></script>
-  <script src="js/app.js?v=6.1"></script>
+  <script src="js/jimmy.js?v=6.2"></script>
+  <script src="js/app.js?v=6.2"></script>
+  <script src="vstep_access_tracker.js?v=20261230_grammar" data-site-id="toeicgrammar" data-site-name="PHONG LUYEN NGU PHAP TOEIC"></script>
 </body>
 </html>

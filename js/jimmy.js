@@ -412,6 +412,11 @@ window.JIMMY_ANNOUNCEMENT = {
 
       // Keep button badge/tooltip quietly fresh
       if (!isOpen) renderWidget();
+    },
+
+    refresh() {
+      currentMsg = buildGreeting();
+      renderWidget();
     }
   };
 })();

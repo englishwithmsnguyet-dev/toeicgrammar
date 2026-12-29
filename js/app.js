@@ -1,5 +1,8 @@
 (function () {
   const STORAGE_KEY = "toeic_grammar_progress_v1";
+  const JIMMY_META_KEY = "toeic_grammar_jimmy_v1";
+  const BACKUP_LAST_KEY = "toeic_grammar_last_saved_v1";
+  const BACKUP_PREFIX = "TOEIC_GRAMMAR_BACKUP::";
   const SOUND_KEY = "toeic_grammar_sound_v1";
   const mainEl = document.getElementById("mainContent");
   const brandHomeBtn = document.getElementById("brandHomeBtn");
@@ -192,6 +195,7 @@
   function saveProgress() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+      localStorage.setItem(BACKUP_LAST_KEY, new Date().toISOString());
     } catch {
       // Ignore storage quota errors in restricted browsers.
     }
@@ -374,6 +378,8 @@
     document.getElementById("statPaws").textContent = String(totalCor);
     document.getElementById("statAccuracy").textContent =
       totalAns ? Math.round((totalCor / totalAns) * 100) + "%" : "0%";
+    const sbCount = document.getElementById("sidebarProgressCount");
+    if (sbCount) sbCount.textContent = `${totalAns} câu`;
   }
 
   function goHome() {
@@ -1035,9 +1041,18 @@
     } catch {
       // Ignore storage errors.
     }
+    if (window.VstepAccessTracker && typeof window.VstepAccessTracker.syncIdentity === "function") {
+      window.VstepAccessTracker.syncIdentity();
+    }
+    state.progress = loadProgress();
     updateSidebarProfile(currentAuth);
     closeLoginModal();
-    startJimmy();
+    render();
+    if (jimmyStarted && window.JimmyAssistant && typeof window.JimmyAssistant.refresh === "function") {
+      window.JimmyAssistant.refresh();
+    } else {
+      startJimmy();
+    }
   }
 
   if (startLearningBtn) startLearningBtn.addEventListener("click", submitLogin);
@@ -1072,7 +1087,242 @@
     });
   }
 
+  // --- Progress Backup & Restore Modal ---
+  const sidebarBackupBtn = document.getElementById("sidebarBackupBtn");
+  const backupOverlay = document.getElementById("progressBackupOverlay");
+  const closeBackupBtn = document.getElementById("closeBackupBtn");
+  const syncCloudNowBtn = document.getElementById("syncCloudNowBtn");
+  const backupSyncStatus = document.getElementById("backupSyncStatus");
+  const exportBackupJsonBtn = document.getElementById("exportBackupJsonBtn");
+  const copyBackupCodeBtn = document.getElementById("copyBackupCodeBtn");
+  const backupFileInput = document.getElementById("backupFileInput");
+  const importBackupFileBtn = document.getElementById("importBackupFileBtn");
+  const togglePasteBackupBtn = document.getElementById("togglePasteBackupBtn");
+  const backupPastePanel = document.getElementById("backupPastePanel");
+  const backupCodeTextarea = document.getElementById("backupCodeTextarea");
+  const applyPasteBackupBtn = document.getElementById("applyPasteBackupBtn");
+  const resetProgressBtn = document.getElementById("resetProgressBtn");
+
+  function computeBackupSummary() {
+    let topics = 0, answered = 0, correct = 0;
+    for (const t of window.TOEIC_GRAMMAR_TOPICS) {
+      const bank = getBank(t.id);
+      if (!bank.length) continue;
+      const st = calcStats(t.id, bank);
+      if (st.answered > 0) topics++;
+      answered += st.answered;
+      correct += st.correct;
+    }
+    return { topics, answered, correct };
+  }
+
+  function buildBackupPayload() {
+    let jimmy = null;
+    try {
+      const rawJ = localStorage.getItem(JIMMY_META_KEY);
+      if (rawJ) jimmy = JSON.parse(rawJ);
+    } catch {
+      // Ignore parse errors.
+    }
+    return {
+      app: "toeic_grammar_web",
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      studentName: currentAuth ? currentAuth.name : "",
+      studentClass: currentAuth ? currentAuth.classCode : "",
+      progress: state.progress,
+      jimmy
+    };
+  }
+
+  function encodeBackupCode(payload) {
+    const json = JSON.stringify(payload);
+    return BACKUP_PREFIX + btoa(unescape(encodeURIComponent(json)));
+  }
+
+  function decodeBackupInput(raw) {
+    const text = String(raw || "").trim();
+    const jsonStr = text.startsWith(BACKUP_PREFIX)
+      ? decodeURIComponent(escape(atob(text.slice(BACKUP_PREFIX.length))))
+      : text;
+    const parsed = JSON.parse(jsonStr);
+    if (!parsed || typeof parsed !== "object") throw new Error("invalid");
+    const progress = parsed.progress && typeof parsed.progress === "object" ? parsed.progress : parsed;
+    if (!progress || typeof progress !== "object" || Array.isArray(progress)) throw new Error("invalid");
+    return { progress, jimmy: parsed.jimmy && typeof parsed.jimmy === "object" ? parsed.jimmy : null };
+  }
+
+  function applyRestoredBackup(raw) {
+    const data = decodeBackupInput(raw);
+    state.progress = data.progress;
+    saveProgress();
+    if (data.jimmy) {
+      try {
+        localStorage.setItem(JIMMY_META_KEY, JSON.stringify(data.jimmy));
+      } catch {
+        // Ignore storage errors.
+      }
+    }
+    if (window.VstepAccessTracker && typeof window.VstepAccessTracker.flushProgress === "function") {
+      window.VstepAccessTracker.flushProgress();
+    }
+    if (window.JimmyAssistant && typeof window.JimmyAssistant.refresh === "function") {
+      window.JimmyAssistant.refresh();
+    }
+    render();
+    refreshBackupModal();
+  }
+
+  function refreshBackupModal() {
+    const sum = computeBackupSummary();
+    const nameEl = document.getElementById("backupStudentName");
+    if (nameEl) nameEl.textContent = currentAuth ? `${currentAuth.name} (${currentAuth.classCode})` : "Chưa đăng nhập";
+    const topicsEl = document.getElementById("backupStatTopics");
+    if (topicsEl) topicsEl.textContent = `${sum.topics}/${window.TOEIC_GRAMMAR_TOPICS.length}`;
+    const ansEl = document.getElementById("backupStatAnswered");
+    if (ansEl) ansEl.textContent = String(sum.answered);
+    const pawEl = document.getElementById("backupStatPaws");
+    if (pawEl) pawEl.textContent = String(sum.correct);
+    const lastEl = document.getElementById("backupLastSaved");
+    if (lastEl) {
+      let label = "Chưa có";
+      try {
+        const iso = localStorage.getItem(BACKUP_LAST_KEY);
+        if (iso) label = new Date(iso).toLocaleString("vi-VN");
+      } catch {
+        // Ignore storage errors.
+      }
+      lastEl.textContent = label;
+    }
+  }
+
+  function openBackupModal() {
+    if (!backupOverlay) return;
+    if (backupSyncStatus) backupSyncStatus.textContent = "";
+    refreshBackupModal();
+    backupOverlay.style.display = "flex";
+  }
+
+  function closeBackupModal() {
+    if (backupOverlay) backupOverlay.style.display = "none";
+  }
+
+  if (sidebarBackupBtn) sidebarBackupBtn.addEventListener("click", () => { closeSidebar(); openBackupModal(); });
+  if (closeBackupBtn) closeBackupBtn.addEventListener("click", closeBackupModal);
+  if (backupOverlay) {
+    backupOverlay.addEventListener("click", (e) => {
+      if (e.target === backupOverlay) closeBackupModal();
+    });
+  }
+  if (syncCloudNowBtn) {
+    syncCloudNowBtn.addEventListener("click", () => {
+      if (window.VstepAccessTracker && typeof window.VstepAccessTracker.flushProgress === "function") {
+        window.VstepAccessTracker.flushProgress();
+        if (backupSyncStatus) backupSyncStatus.textContent = "Đã gửi đồng bộ cloud!";
+      } else if (backupSyncStatus) {
+        backupSyncStatus.textContent = "Đã lưu trên trình duyệt.";
+      }
+    });
+  }
+  if (exportBackupJsonBtn) {
+    exportBackupJsonBtn.addEventListener("click", () => {
+      const payload = buildBackupPayload();
+      const slug = currentAuth ? normalizeVietnameseName(currentAuth.name).replace(/\s+/g, "_") : "backup";
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `toeic-grammar-${slug}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+  }
+  if (copyBackupCodeBtn) {
+    copyBackupCodeBtn.addEventListener("click", async () => {
+      const code = encodeBackupCode(buildBackupPayload());
+      try {
+        await navigator.clipboard.writeText(code);
+        if (backupSyncStatus) backupSyncStatus.textContent = "Đã copy mã sao lưu!";
+      } catch {
+        if (backupPastePanel) backupPastePanel.style.display = "flex";
+        if (backupCodeTextarea) {
+          backupCodeTextarea.value = code;
+          backupCodeTextarea.select();
+        }
+        if (backupSyncStatus) backupSyncStatus.textContent = "Hãy copy mã trong ô bên dưới.";
+      }
+    });
+  }
+  if (importBackupFileBtn && backupFileInput) {
+    importBackupFileBtn.addEventListener("click", () => backupFileInput.click());
+    backupFileInput.addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          applyRestoredBackup(ev.target.result);
+          backupFileInput.value = "";
+          if (backupSyncStatus) backupSyncStatus.textContent = "Đã phục hồi từ file JSON!";
+        } catch {
+          alert("File sao lưu không hợp lệ.");
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
+  if (togglePasteBackupBtn && backupPastePanel) {
+    togglePasteBackupBtn.addEventListener("click", () => {
+      backupPastePanel.style.display = backupPastePanel.style.display === "none" ? "flex" : "none";
+    });
+  }
+  if (applyPasteBackupBtn && backupCodeTextarea) {
+    applyPasteBackupBtn.addEventListener("click", () => {
+      const raw = backupCodeTextarea.value.trim();
+      if (!raw) {
+        alert("Vui lòng dán mã sao lưu trước khi khôi phục.");
+        return;
+      }
+      try {
+        applyRestoredBackup(raw);
+        backupCodeTextarea.value = "";
+        if (backupPastePanel) backupPastePanel.style.display = "none";
+        if (backupSyncStatus) backupSyncStatus.textContent = "Đã phục hồi từ mã sao lưu!";
+      } catch {
+        alert("Mã sao lưu không hợp lệ.");
+      }
+    });
+  }
+  if (resetProgressBtn) {
+    resetProgressBtn.addEventListener("click", () => {
+      if (!confirm("Bạn có chắc muốn xóa toàn bộ tiến độ Ngữ pháp TOEIC của tài khoản hiện tại?")) return;
+      if (!confirm("Xác nhận lần 2: Toàn bộ câu đã làm và dấu chân mèo sẽ về 0. Tiếp tục?")) return;
+      state.progress = {};
+      saveProgress();
+      try {
+        localStorage.removeItem(JIMMY_META_KEY);
+      } catch {
+        // Ignore storage errors.
+      }
+      if (window.VstepAccessTracker && typeof window.VstepAccessTracker.flushProgress === "function") {
+        window.VstepAccessTracker.flushProgress();
+      }
+      if (window.JimmyAssistant && typeof window.JimmyAssistant.refresh === "function") {
+        window.JimmyAssistant.refresh();
+      }
+      render();
+      refreshBackupModal();
+      if (backupSyncStatus) backupSyncStatus.textContent = "Đã đặt lại tiến độ về 0.";
+    });
+  }
+
   document.addEventListener("keydown", (e) => {
+    if (backupOverlay && backupOverlay.style.display === "flex") {
+      if (e.key === "Escape") closeBackupModal();
+      return;
+    }
     if (nameEntryOverlay && nameEntryOverlay.style.display === "flex") {
       if (e.key === "Escape" && currentAuth) closeLoginModal();
       return;
