@@ -840,7 +840,243 @@
   });
   sidebarBackdrop.addEventListener("click", closeSidebar);
 
+  const nameEntryOverlay = document.getElementById("nameEntryOverlay");
+  const studentNameInput = document.getElementById("studentNameInput");
+  const nameInputError = document.getElementById("nameInputError");
+  const studentClassInput = document.getElementById("studentClassInput");
+  const classInputError = document.getElementById("classInputError");
+  const startLearningBtn = document.getElementById("startLearningBtn");
+  const closeLoginBtn = document.getElementById("closeLoginBtn");
+  const sidebarProfileBox = document.getElementById("sidebarProfileBox");
+  const sidebarStudentRole = document.getElementById("sidebarStudentRole");
+  const sidebarStudentName = document.getElementById("sidebarStudentName");
+  const profileAvatar = document.getElementById("profileAvatar");
+  const changeNameBtn = document.getElementById("changeNameBtn");
+
+  // Shared class & teacher validation matching toeic_reading_web and toeic_writing_web.
+  const ALLOWED_STUDENT_CLASSES = ["TOEIC", "TOEIC2026"];
+  let jimmyStarted = false;
+  let currentAuth = null;
+
+  function normalizeVietnameseName(str) {
+    if (!str) return "";
+    return str
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/đ/g, "d")
+      .replace(/Đ/g, "D")
+      .toLowerCase()
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function isTeacherAccountName(name) {
+    const norm = normalizeVietnameseName(name);
+    if (!norm) return false;
+    return norm === "ptmn" ||
+      norm === "gv" ||
+      norm === "giao vien" ||
+      norm === "teacher" ||
+      norm === "co nguyet" ||
+      norm === "miss nguyet" ||
+      norm === "ms nguyet" ||
+      norm === "nguyet pham" ||
+      norm === "pham thi minh nguyet" ||
+      norm === "pham minh nguyet" ||
+      norm === "minh nguyet" ||
+      norm === "missnguyet2026" ||
+      norm === "ptmn2026" ||
+      norm === "que anh" ||
+      norm.includes("ptmn");
+  }
+
+  function validateClassCode(name, rawClass) {
+    const cls = String(rawClass || "").replace(/\s+/g, "").trim().toUpperCase();
+    if (!cls) return { ok: false, classCode: "", isTeacher: false, error: "Vui lòng nhập mã lớp học!" };
+    const isTeacher = isTeacherAccountName(name);
+    if (isTeacher && cls === "GV") return { ok: true, classCode: "GV", isTeacher: true, error: "" };
+    if (!isTeacher && ALLOWED_STUDENT_CLASSES.includes(cls)) return { ok: true, classCode: cls, isTeacher: false, error: "" };
+    return { ok: false, classCode: cls, isTeacher: false, error: "Mã lớp không đúng! Vui lòng kiểm tra và nhập đúng mã lớp Miss Nguyệt đã cấp." };
+  }
+
+  function readStoredAuth() {
+    try {
+      const name = (localStorage.getItem("studentName") || "").trim();
+      const cls = (localStorage.getItem("studentClass") || "").trim();
+      if (name) {
+        const check = validateClassCode(name, cls);
+        if (check.ok) return { name, ...check };
+      }
+      const sso = JSON.parse(localStorage.getItem("vstep_elearning_sso_v1") || "null");
+      if (sso && sso.studentName) {
+        const ssoName = String(sso.studentName).trim();
+        const ssoCls = String(sso.isTeacher ? "GV" : (sso.classCode || "")).trim().toUpperCase();
+        const check = validateClassCode(ssoName, ssoCls);
+        if (check.ok) return { name: ssoName, ...check };
+      }
+    } catch {
+      // Ignore storage errors.
+    }
+    return null;
+  }
+
+  function updateSidebarProfile(auth) {
+    if (!sidebarProfileBox || !auth) return;
+    sidebarProfileBox.style.display = "flex";
+    if (sidebarStudentName) sidebarStudentName.textContent = auth.name;
+    if (sidebarStudentRole) {
+      sidebarStudentRole.textContent = auth.isTeacher ? "Giáo viên • GV" : `Học viên • ${auth.classCode}`;
+    }
+    if (profileAvatar) profileAvatar.textContent = auth.name.trim().charAt(0).toUpperCase() || "H";
+  }
+
+  function shakeInput(el) {
+    if (!el) return;
+    el.classList.remove("shake");
+    void el.offsetWidth;
+    el.classList.add("shake");
+    setTimeout(() => el.classList.remove("shake"), 380);
+    el.focus();
+  }
+
+  function openLoginModal(allowClose) {
+    if (!nameEntryOverlay) return;
+    if (studentNameInput) studentNameInput.value = currentAuth ? currentAuth.name : "";
+    if (studentClassInput) studentClassInput.value = currentAuth ? currentAuth.classCode : "";
+    if (nameInputError) nameInputError.style.display = "none";
+    if (classInputError) classInputError.style.display = "none";
+    if (closeLoginBtn) closeLoginBtn.style.display = allowClose ? "inline-flex" : "none";
+    nameEntryOverlay.style.display = "flex";
+    nameEntryOverlay.style.opacity = "1";
+    setTimeout(() => {
+      if (studentNameInput) studentNameInput.focus();
+    }, 30);
+  }
+
+  function closeLoginModal() {
+    if (!nameEntryOverlay) return;
+    nameEntryOverlay.style.opacity = "0";
+    setTimeout(() => {
+      nameEntryOverlay.style.display = "none";
+    }, 240);
+  }
+
+  function startJimmy() {
+    if (jimmyStarted || !window.JimmyAssistant) return;
+    jimmyStarted = true;
+    window.JimmyAssistant.init({
+      getStudentName() {
+        return currentAuth ? currentAuth.name : "";
+      },
+      getSummary() {
+        let total = 0, answered = 0, correct = 0, wrong = 0;
+        let firstUnfinished = null;
+        for (const t of window.TOEIC_GRAMMAR_TOPICS) {
+          const bank = getBank(t.id);
+          if (!bank.length) continue;
+          const st = calcStats(t.id, bank);
+          total += st.total;
+          answered += st.answered;
+          correct += st.correct;
+          wrong += st.wrong;
+          if (!firstUnfinished && st.answered < st.total) firstUnfinished = t.id;
+        }
+        return {
+          total,
+          answered,
+          correct,
+          wrong,
+          accuracy: answered ? Math.round((correct / answered) * 100) : 0,
+          firstUnfinished
+        };
+      },
+      onQuickAction(type) {
+        const readyTopics = window.TOEIC_GRAMMAR_TOPICS.filter((t) => getBank(t.id).length > 0);
+        if (!readyTopics.length) return;
+        if (type === "wrong") {
+          const withWrong = readyTopics.find((t) => calcStats(t.id, getBank(t.id)).wrong > 0);
+          if (withWrong) {
+            startPractice(withWrong.id, "wrong");
+            return;
+          }
+        }
+        const target = readyTopics.find((t) => calcStats(t.id, getBank(t.id)).answered < getBank(t.id).length) || readyTopics[0];
+        openTopic(target.id);
+      }
+    });
+  }
+
+  function submitLogin() {
+    const name = studentNameInput ? studentNameInput.value.trim() : "";
+    if (!name) {
+      if (nameInputError) nameInputError.style.display = "block";
+      shakeInput(studentNameInput);
+      return;
+    }
+    if (nameInputError) nameInputError.style.display = "none";
+
+    const check = validateClassCode(name, studentClassInput ? studentClassInput.value : "");
+    if (!check.ok) {
+      if (classInputError) {
+        classInputError.textContent = check.error;
+        classInputError.style.display = "block";
+      }
+      shakeInput(studentClassInput);
+      return;
+    }
+    if (classInputError) classInputError.style.display = "none";
+
+    currentAuth = { name, ...check };
+    try {
+      localStorage.setItem("studentName", name);
+      localStorage.setItem("studentClass", check.classCode);
+      sessionStorage.setItem("studentName", name);
+      sessionStorage.setItem("studentClass", check.classCode);
+    } catch {
+      // Ignore storage errors.
+    }
+    updateSidebarProfile(currentAuth);
+    closeLoginModal();
+    startJimmy();
+  }
+
+  if (startLearningBtn) startLearningBtn.addEventListener("click", submitLogin);
+  if (closeLoginBtn) {
+    closeLoginBtn.addEventListener("click", () => {
+      if (currentAuth) closeLoginModal();
+    });
+  }
+  if (changeNameBtn) {
+    changeNameBtn.addEventListener("click", () => {
+      closeSidebar();
+      openLoginModal(!!currentAuth);
+    });
+  }
+  if (studentNameInput) {
+    studentNameInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        if (studentClassInput && !studentClassInput.value.trim()) studentClassInput.focus();
+        else submitLogin();
+      }
+    });
+    studentNameInput.addEventListener("input", () => {
+      if (studentNameInput.value.trim() && nameInputError) nameInputError.style.display = "none";
+    });
+  }
+  if (studentClassInput) {
+    studentClassInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") submitLogin();
+    });
+    studentClassInput.addEventListener("input", () => {
+      if (classInputError) classInputError.style.display = "none";
+    });
+  }
+
   document.addEventListener("keydown", (e) => {
+    if (nameEntryOverlay && nameEntryOverlay.style.display === "flex") {
+      if (e.key === "Escape" && currentAuth) closeLoginModal();
+      return;
+    }
     if (state.view !== "practice") return;
     if (e.target && ["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
     const key = e.key.toUpperCase();
@@ -886,43 +1122,11 @@
   updateSoundBtn();
   render();
 
-  if (window.JimmyAssistant) {
-    window.JimmyAssistant.init({
-      getSummary() {
-        let total = 0, answered = 0, correct = 0, wrong = 0;
-        let firstUnfinished = null;
-        for (const t of window.TOEIC_GRAMMAR_TOPICS) {
-          const bank = getBank(t.id);
-          if (!bank.length) continue;
-          const st = calcStats(t.id, bank);
-          total += st.total;
-          answered += st.answered;
-          correct += st.correct;
-          wrong += st.wrong;
-          if (!firstUnfinished && st.answered < st.total) firstUnfinished = t.id;
-        }
-        return {
-          total,
-          answered,
-          correct,
-          wrong,
-          accuracy: answered ? Math.round((correct / answered) * 100) : 0,
-          firstUnfinished
-        };
-      },
-      onQuickAction(type) {
-        const readyTopics = window.TOEIC_GRAMMAR_TOPICS.filter((t) => getBank(t.id).length > 0);
-        if (!readyTopics.length) return;
-        if (type === "wrong") {
-          const withWrong = readyTopics.find((t) => calcStats(t.id, getBank(t.id)).wrong > 0);
-          if (withWrong) {
-            startPractice(withWrong.id, "wrong");
-            return;
-          }
-        }
-        const target = readyTopics.find((t) => calcStats(t.id, getBank(t.id)).answered < getBank(t.id).length) || readyTopics[0];
-        openTopic(target.id);
-      }
-    });
+  currentAuth = readStoredAuth();
+  if (currentAuth) {
+    updateSidebarProfile(currentAuth);
+    startJimmy();
+  } else {
+    openLoginModal(false);
   }
 })();

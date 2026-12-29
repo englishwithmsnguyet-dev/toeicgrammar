@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="css/styles.css?v=3.4">
+  <link rel="stylesheet" href="css/styles.css?v=3.5">
 </head>
 <body>
   <div class="bg-orb bg-orb-rose" aria-hidden="true"></div>
@@ -44,6 +44,16 @@
       </nav>
 
       <div class="sidebar-footer">
+        <div class="sidebar-profile-box" id="sidebarProfileBox" style="display: none;">
+          <span class="profile-avatar" id="profileAvatar">H</span>
+          <div class="profile-info">
+            <span class="profile-name" id="sidebarStudentName"></span>
+            <span class="profile-role" id="sidebarStudentRole"></span>
+          </div>
+          <button type="button" class="profile-change-btn" id="changeNameBtn" title="Đổi tên / mã lớp" aria-label="Đổi tên hoặc mã lớp">
+            <i class="fa-solid fa-right-from-bracket"></i>
+          </button>
+        </div>
         <a href="https://englishwithmsnguyet-dev.github.io/elearning-profile/" target="_blank" rel="noopener noreferrer" class="float-pill float-pill-dark sidebar-profile-link">
           <i class="fa-solid fa-arrow-left"></i> Hồ sơ học tập
         </a>
@@ -97,6 +107,41 @@
     </div>
   </div>
 
+  <!-- Login Modal (Name & Class Code) -->
+  <div class="login-overlay" id="nameEntryOverlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle" style="display: none;">
+    <div class="login-card">
+      <button type="button" class="login-close-btn" id="closeLoginBtn" aria-label="Đóng khung đăng nhập" style="display: none;">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="login-avatar">
+        <span class="avatar-ring avatar-ring-lg">
+          <img src="miss_nguyet.jpg" alt="Miss Nguyet">
+        </span>
+      </div>
+      <span class="login-pill"><i class="fa-solid fa-graduation-cap"></i> ENGLISH WITH MISS NGUYET</span>
+      <h2 class="login-title" id="loginTitle">PHÒNG LUYỆN NGỮ PHÁP TOEIC</h2>
+      <p class="login-sub">Nhập họ tên và mã lớp để bắt đầu luyện tập nhé!</p>
+
+      <div class="login-form">
+        <div class="login-field">
+          <label for="studentNameInput">Họ và tên</label>
+          <input type="text" id="studentNameInput" class="login-input" placeholder="Ví dụ: Nguyễn Minh Anh" autocomplete="name" maxlength="80">
+          <div class="login-error" id="nameInputError" role="alert">Vui lòng nhập họ và tên của bạn!</div>
+        </div>
+
+        <div class="login-field">
+          <label for="studentClassInput">Mã lớp</label>
+          <input type="text" id="studentClassInput" class="login-input login-input-upper" placeholder="Ví dụ: TOEIC2026" autocomplete="off" autocapitalize="characters" maxlength="30">
+          <div class="login-error" id="classInputError" role="alert"></div>
+        </div>
+
+        <button type="button" class="btn-primary login-submit" id="startLearningBtn">
+          VÀO LUYỆN TẬP <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
   <script src="js/topics.js?v=14.0"></script>
   <script src="js/data/topic01_word_forms.js?v=7.1"></script>
   <script src="js/data/topic02_pronouns.js?v=7.1"></script>
@@ -112,7 +157,7 @@
   <script src="js/data/topic12_comparisons.js?v=12.0"></script>
   <script src="js/data/topic13_conditionals.js?v=13.0"></script>
   <script src="js/data/topic14_word_choice.js?v=14.0"></script>
-  <script src="js/jimmy.js?v=6.0"></script>
-  <script src="js/app.js?v=6.0"></script>
+  <script src="js/jimmy.js?v=6.1"></script>
+  <script src="js/app.js?v=6.1"></script>
 </body>
 </html>

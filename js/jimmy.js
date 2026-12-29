@@ -13,6 +13,7 @@ window.JIMMY_ANNOUNCEMENT = {
 
   let deps = {
     getSummary: () => ({ answered: 0, correct: 0, wrong: 0, total: 0, accuracy: 0, firstUnfinished: null }),
+    getStudentName: () => "",
     onQuickAction: () => {}
   };
 
@@ -178,12 +179,14 @@ window.JIMMY_ANNOUNCEMENT = {
 
     // Gentle reminder
     const remain = Math.max(0, DAILY_GOAL - todayCount);
+    const studentName = String(deps.getStudentName ? deps.getStudentName() : "").trim();
+    const who = studentName || "bạn";
     const intro =
       todayCount > 0
-        ? `Hôm nay bạn đã làm ${todayCount} câu, chỉ còn ${remain} câu nữa là đủ mục tiêu ${DAILY_GOAL} câu/ngày thôi!`
+        ? `Hôm nay ${who} đã làm ${todayCount} câu, chỉ còn ${remain} câu nữa là đủ mục tiêu ${DAILY_GOAL} câu/ngày thôi!`
         : s.answered > 0
-          ? `Chào mừng quay lại! Bạn đã làm ${s.answered}/${s.total} câu (${s.correct} dấu chân mèo). Hôm nay làm ${DAILY_GOAL} câu cùng Jimmy nhé!`
-          : `Chào bạn, mình là trợ lý Jimmy! Hôm nay bắt đầu nhẹ nhàng với 1 bộ 20 câu cùng Jimmy để lấy dấu chân mèo đầu tiên nhé!`;
+          ? `Chào mừng ${who} quay lại! Bạn đã làm ${s.answered}/${s.total} câu (${s.correct} dấu chân mèo). Hôm nay làm ${DAILY_GOAL} câu cùng Jimmy nhé!`
+          : `Chào ${who}, mình là trợ lý Jimmy! Hôm nay bắt đầu nhẹ nhàng với 1 bộ 20 câu cùng Jimmy để lấy dấu chân mèo đầu tiên nhé!`;
 
     return {
       mood: "remind",
