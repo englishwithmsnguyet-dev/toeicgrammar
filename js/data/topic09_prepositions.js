@@ -9,13 +9,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T02 · P5 #102",
     "question": "______ the last ten years, Bay City's population has grown by about 27 percent.",
     "options": {
-      "A": "During",
+      "A": "Below",
       "B": "As",
       "C": "Against",
-      "D": "Below"
+      "D": "During"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi trước cụm khoảng thời gian xác định <code>the last ten years</code> (trong suốt 10 năm qua) → chọn giới từ <code>During</code>. → chọn giới từ thời gian <code>During</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>During</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>As</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Against</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Below</code><br><strong>• Dịch nghĩa:</strong> Trong suốt mười năm qua, dân số của Bay City đã tăng khoảng 27 phần trăm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi trước cụm khoảng thời gian xác định <code>the last ten years</code> (trong suốt 10 năm qua) → chọn giới từ <code>During</code>. → chọn giới từ thời gian <code>During</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Below</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>As</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Against</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>During</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trong suốt mười năm qua, dân số của Bay City đã tăng khoảng 27 phần trăm."
   },
   {
     "id": 2,
@@ -25,12 +25,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Two oversized luggage lockers are available ______ the main ticket booth.",
     "options": {
       "A": "between",
-      "B": "beside",
-      "C": "within",
+      "B": "within",
+      "C": "beside",
       "D": "across"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Ở ngay bên cạnh một đối tượng duy nhất (<code>beside the booth</code>) → chọn <code>beside</code>. → chọn giới từ nơi chốn <code>beside</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>beside</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code><br><strong>• Dịch nghĩa:</strong> Có hai tủ gửi hành lý cỡ lớn đặt ngay cạnh quầy vé chính."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Ở ngay bên cạnh một đối tượng duy nhất (<code>beside the booth</code>) → chọn <code>beside</code>. → chọn giới từ nơi chốn <code>beside</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>beside</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code><br><strong>• Dịch nghĩa:</strong> Có hai tủ gửi hành lý cỡ lớn đặt ngay cạnh quầy vé chính."
   },
   {
     "id": 3,
@@ -39,13 +39,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "The union voted overwhelmingly ______ favor of the revised overtime allowance.",
     "options": {
-      "A": "on",
+      "A": "in",
       "B": "at",
-      "C": "in",
+      "C": "on",
       "D": "for"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in favor of</code> (ủng hộ, tán thành). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Công đoàn đã bỏ phiếu áp đảo ủng hộ mức phụ cấp làm thêm giờ sửa đổi."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in favor of</code> (ủng hộ, tán thành). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Công đoàn đã bỏ phiếu áp đảo ủng hộ mức phụ cấp làm thêm giờ sửa đổi."
   },
   {
     "id": 4,
@@ -55,12 +55,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Please e-mail Human Resources if you are able to help set up the events room ______ the annual office party.",
     "options": {
       "A": "since",
-      "B": "into",
+      "B": "before",
       "C": "except",
-      "D": "before"
+      "D": "into"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chuẩn bị phòng tiệc diễn ra <em>trước</em> buổi tiệc (<code>set up... before the party</code>). → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>before</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng gửi email cho Phòng Nhân sự nếu bạn có thể giúp sắp xếp phòng sự kiện trước bữa tiệc công ty thường niên."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chuẩn bị phòng tiệc diễn ra <em>trước</em> buổi tiệc (<code>set up... before the party</code>). → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>into</code><br><strong>• Dịch nghĩa:</strong> Vui lòng gửi email cho Phòng Nhân sự nếu bạn có thể giúp sắp xếp phòng sự kiện trước bữa tiệc công ty thường niên."
   },
   {
     "id": 5,
@@ -85,12 +85,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "______ the exception of Suite 402, every office on floor four has been repainted.",
     "options": {
       "A": "By",
-      "B": "With",
-      "C": "In",
+      "B": "In",
+      "C": "With",
       "D": "On"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>With the exception of</code> (ngoại trừ). → chọn cụm giới từ <code>With</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>By</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>With</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>In</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>On</code><br><strong>• Dịch nghĩa:</strong> Ngoại trừ phòng 402, mọi văn phòng ở tầng bốn đều đã được sơn lại."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>With the exception of</code> (ngoại trừ). → chọn cụm giới từ <code>With</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>By</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>In</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>With</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>On</code><br><strong>• Dịch nghĩa:</strong> Ngoại trừ phòng 402, mọi văn phòng ở tầng bốn đều đã được sơn lại."
   },
   {
     "id": 7,
@@ -101,11 +101,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "in",
       "B": "at",
-      "C": "on",
-      "D": "during"
+      "C": "during",
+      "D": "on"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước ngày tháng cụ thể (<code>January 1</code>) luôn dùng giới từ <code>on</code>. → chọn giới từ thời gian <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code><br><strong>• Dịch nghĩa:</strong> Mức phí thanh toán cập nhật sẽ có hiệu lực vào ngày 1 tháng 1 cho mọi khách hàng doanh nghiệp."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước ngày tháng cụ thể (<code>January 1</code>) luôn dùng giới từ <code>on</code>. → chọn giới từ thời gian <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mức phí thanh toán cập nhật sẽ có hiệu lực vào ngày 1 tháng 1 cho mọi khách hàng doanh nghiệp."
   },
   {
     "id": 8,
@@ -114,13 +114,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Economy 1 · T06 · P5 #121",
     "question": "A banquet was held for researchers to be honored ______ their exceptional achievements in creative research activities.",
     "options": {
-      "A": "across",
+      "A": "for",
       "B": "over",
       "C": "at",
-      "D": "for"
+      "D": "across"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc: <code>be honored for sth</code> (được vinh danh vì thành tích gì). → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một buổi tiệc được tổ chức để vinh danh các nhà nghiên cứu vì những thành tựu xuất sắc trong nghiên cứu sáng tạo."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc: <code>be honored for sth</code> (được vinh danh vì thành tích gì). → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code><br><strong>• Dịch nghĩa:</strong> Một buổi tiệc được tổ chức để vinh danh các nhà nghiên cứu vì những thành tựu xuất sắc trong nghiên cứu sáng tạo."
   },
   {
     "id": 9,
@@ -129,13 +129,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T06 · P5 #112",
     "question": "A book of songs written by Pakistani singer Ayesha Saad was sold at auction yesterday ______ an undisclosed amount.",
     "options": {
-      "A": "for",
+      "A": "off",
       "B": "from",
       "C": "to",
-      "D": "off"
+      "D": "for"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cấu trúc mua/bán với giá tiền cụ thể: <code>sell for + [số tiền]</code>. → chọn giới từ phương thức <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>off</code><br><strong>• Dịch nghĩa:</strong> Một cuốn sách nhạc của ca sĩ Pakistan Ayesha Saad đã được bán đấu giá hôm qua với số tiền không được tiết lộ."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cấu trúc mua/bán với giá tiền cụ thể: <code>sell for + [số tiền]</code>. → chọn giới từ phương thức <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>off</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một cuốn sách nhạc của ca sĩ Pakistan Ayesha Saad đã được bán đấu giá hôm qua với số tiền không được tiết lộ."
   },
   {
     "id": 10,
@@ -159,13 +159,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Giáo trình · Ch10 #11",
     "question": "The new employee has successfully adjusted ______ the daily workflow of the company.",
     "options": {
-      "A": "on",
+      "A": "to",
       "B": "with",
-      "C": "to",
+      "C": "on",
       "D": "at"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm động từ: <code>adjust to + N</code> (thích nghi với). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Nhân viên mới đã thích nghi thành công với quy trình làm việc hàng ngày của công ty."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm động từ: <code>adjust to + N</code> (thích nghi với). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Nhân viên mới đã thích nghi thành công với quy trình làm việc hàng ngày của công ty."
   },
   {
     "id": 12,
@@ -175,12 +175,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "All cancellation requests must be submitted ______ writing at least seven days ahead.",
     "options": {
       "A": "by",
-      "B": "at",
+      "B": "in",
       "C": "on",
-      "D": "in"
+      "D": "at"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định chỉ hình thức: <code>in writing</code> (bằng văn bản). → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi yêu cầu hủy bỏ phải được gửi bằng văn bản trước ít nhất bảy ngày."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định chỉ hình thức: <code>in writing</code> (bằng văn bản). → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Mọi yêu cầu hủy bỏ phải được gửi bằng văn bản trước ít nhất bảy ngày."
   },
   {
     "id": 13,
@@ -189,13 +189,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T01 · P5 #113",
     "question": "One of Grommer Consulting's goals is to enhance the relationship ______ sales and their customers.",
     "options": {
-      "A": "between",
+      "A": "within",
       "B": "inside",
-      "C": "within",
+      "C": "between",
       "D": "around"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Cấu trúc cố định cho 2 đối tượng (<code>sales and their customers</code>): <code>between A and B</code>. → chọn giới từ nơi chốn <code>between</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>between</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>inside</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>around</code><br><strong>• Dịch nghĩa:</strong> Một trong những mục tiêu của Grommer Consulting là củng cố mối quan hệ giữa bộ phận kinh doanh và khách hàng."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Cấu trúc cố định cho 2 đối tượng (<code>sales and their customers</code>): <code>between A and B</code>. → chọn giới từ nơi chốn <code>between</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>inside</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>around</code><br><strong>• Dịch nghĩa:</strong> Một trong những mục tiêu của Grommer Consulting là củng cố mối quan hệ giữa bộ phận kinh doanh và khách hàng."
   },
   {
     "id": 14,
@@ -205,12 +205,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Strong revenue gains led to a substantial increase ______ employee profit-sharing.",
     "options": {
       "A": "of",
-      "B": "in",
+      "B": "on",
       "C": "for",
-      "D": "on"
+      "D": "in"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>an increase / a decrease</code> đi với <code>in</code> trước lĩnh vực/chỉ số tăng giảm. → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Doanh thu tăng mạnh dẫn tới mức tăng đáng kể trong khoản chia lợi nhuận cho nhân viên."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>an increase / a decrease</code> đi với <code>in</code> trước lĩnh vực/chỉ số tăng giảm. → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Doanh thu tăng mạnh dẫn tới mức tăng đáng kể trong khoản chia lợi nhuận cho nhân viên."
   },
   {
     "id": 15,
@@ -219,13 +219,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ all five regional offices, the Tokyo branch recorded the fastest revenue growth.",
     "options": {
-      "A": "Between",
+      "A": "Among",
       "B": "Along",
-      "C": "Among",
+      "C": "Between",
       "D": "Across"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> So sánh trong nhóm từ <strong>ba đối tượng trở lên</strong> (<code>all five regional offices</code>) → dùng <code>Among</code>. → chọn giới từ (among) <code>Among</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Between</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Along</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Among</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Across</code><br><strong>• Dịch nghĩa:</strong> Trong cả năm văn phòng khu vực, chi nhánh Tokyo ghi nhận tốc độ tăng doanh thu nhanh nhất."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> So sánh trong nhóm từ <strong>ba đối tượng trở lên</strong> (<code>all five regional offices</code>) → dùng <code>Among</code>. → chọn giới từ (among) <code>Among</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Among</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Along</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Between</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Across</code><br><strong>• Dịch nghĩa:</strong> Trong cả năm văn phòng khu vực, chi nhánh Tokyo ghi nhận tốc độ tăng doanh thu nhanh nhất."
   },
   {
     "id": 16,
@@ -235,12 +235,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "DG Feed Supply has shown strong growth heading ______ the end of the fiscal year.",
     "options": {
       "A": "among",
-      "B": "around",
+      "B": "into",
       "C": "between",
-      "D": "into"
+      "D": "around"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Cụm cố định: <code>head into + thời điểm/giai đoạn</code> (tiến vào giai đoạn cuối năm tài chính). → chọn giới từ chuyển động <code>into</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>around</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>into</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> DG Feed Supply cho thấy mức tăng trưởng mạnh khi bước vào cuối năm tài chính."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Cụm cố định: <code>head into + thời điểm/giai đoạn</code> (tiến vào giai đoạn cuối năm tài chính). → chọn giới từ chuyển động <code>into</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>into</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>around</code><br><strong>• Dịch nghĩa:</strong> DG Feed Supply cho thấy mức tăng trưởng mạnh khi bước vào cuối năm tài chính."
   },
   {
     "id": 17,
@@ -249,13 +249,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T03 · P5 #121",
     "question": "______ the high cost of fuel, customers are buying smaller, more efficient cars.",
     "options": {
-      "A": "Because of",
+      "A": "Instead of",
       "B": "Together with",
-      "C": "Instead of",
+      "C": "Because of",
       "D": "As well as"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Chỉ nguyên nhân đứng trước cụm danh từ <code>the high cost of fuel</code> → chọn <code>Because of</code>. → chọn cụm giới từ <code>Because of</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Because of</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Together with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Instead of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>As well as</code><br><strong>• Dịch nghĩa:</strong> Vì chi phí nhiên liệu cao, khách hàng đang chọn mua xe nhỏ và tiết kiệm nhiên liệu hơn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Chỉ nguyên nhân đứng trước cụm danh từ <code>the high cost of fuel</code> → chọn <code>Because of</code>. → chọn cụm giới từ <code>Because of</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Instead of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Together with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Because of</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>As well as</code><br><strong>• Dịch nghĩa:</strong> Vì chi phí nhiên liệu cao, khách hàng đang chọn mua xe nhỏ và tiết kiệm nhiên liệu hơn."
   },
   {
     "id": 18,
@@ -311,11 +311,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "in",
       "B": "on",
-      "C": "at",
-      "D": "by"
+      "C": "by",
+      "D": "at"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định chỉ thời điểm cuối kỳ: <code>at the end of + N</code>. → chọn giới từ thời gian <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Bà Patel dự định nghỉ hưu vào cuối năm tài chính sắp tới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định chỉ thời điểm cuối kỳ: <code>at the end of + N</code>. → chọn giới từ thời gian <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bà Patel dự định nghỉ hưu vào cuối năm tài chính sắp tới."
   },
   {
     "id": 22,
@@ -326,11 +326,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "on",
       "B": "for",
-      "C": "with",
-      "D": "in"
+      "C": "in",
+      "D": "with"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>invest in</code> (đầu tư vào lĩnh vực/dự án gì). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty dự định đầu tư vào phát triển các sản phẩm thân thiện với môi trường."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>invest in</code> (đầu tư vào lĩnh vực/dự án gì). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Công ty dự định đầu tư vào phát triển các sản phẩm thân thiện với môi trường."
   },
   {
     "id": 23,
@@ -371,11 +371,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "for",
       "B": "with",
-      "C": "to",
-      "D": "on"
+      "C": "on",
+      "D": "to"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>dedicate [time] to + V-ing/N</code> (cống hiến cho). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Bà Alvarez đã cống hiến hai mươi năm cho việc cải thiện khả năng tiếp cận giao thông công cộng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>dedicate [time] to + V-ing/N</code> (cống hiến cho). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bà Alvarez đã cống hiến hai mươi năm cho việc cải thiện khả năng tiếp cận giao thông công cộng."
   },
   {
     "id": 26,
@@ -384,13 +384,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Every employee ______ interns is invited to Friday's shareholder briefing.",
     "options": {
-      "A": "besides",
+      "A": "except",
       "B": "despite",
       "C": "within",
-      "D": "except"
+      "D": "besides"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Mang nghĩa loại trừ ('trừ thực tập sinh ra') → chọn <code>except</code> (khác với <code>besides</code>: ngoài ra còn). → chọn giới từ (except) <code>except</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>besides</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>despite</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>except</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi nhân viên ngoại trừ thực tập sinh đều được mời dự buổi họp cổ đông thứ Sáu."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Mang nghĩa loại trừ ('trừ thực tập sinh ra') → chọn <code>except</code> (khác với <code>besides</code>: ngoài ra còn). → chọn giới từ (except) <code>except</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>except</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>despite</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>besides</code><br><strong>• Dịch nghĩa:</strong> Mọi nhân viên ngoại trừ thực tập sinh đều được mời dự buổi họp cổ đông thứ Sáu."
   },
   {
     "id": 27,
@@ -399,13 +399,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T05 · P5 #116",
     "question": "After raising $45 million last year, Yamamoto Technologies is now ______ Seattle's best-funded companies.",
     "options": {
-      "A": "among",
-      "B": "into",
+      "A": "into",
+      "B": "among",
       "C": "over",
       "D": "across"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trong số nhiều công ty (<code>Seattle's best-funded companies</code>) → chọn <code>among</code>. → chọn giới từ <code>among</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code><br><strong>• Dịch nghĩa:</strong> Sau khi huy động 45 triệu đô la năm ngoái, Yamamoto Technologies nay nằm trong số các công ty được đầu tư tốt nhất ở Seattle."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trong số nhiều công ty (<code>Seattle's best-funded companies</code>) → chọn <code>among</code>. → chọn giới từ <code>among</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code><br><strong>• Dịch nghĩa:</strong> Sau khi huy động 45 triệu đô la năm ngoái, Yamamoto Technologies nay nằm trong số các công ty được đầu tư tốt nhất ở Seattle."
   },
   {
     "id": 28,
@@ -415,12 +415,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "______ higher than average ticket prices, every performance of Aiden North's new play is sold out for the next six months.",
     "options": {
       "A": "Throughout",
-      "B": "Despite",
+      "B": "Prior to",
       "C": "Except for",
-      "D": "Prior to"
+      "D": "Despite"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Hai vế đối lập (giá vé cao hơn trung bình nhưng bán hết sạch) trước cụm danh từ → chọn <code>Despite</code>. → chọn giới từ nhượng bộ <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Throughout</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Despite</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Except for</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Prior to</code><br><strong>• Dịch nghĩa:</strong> Bất chấp giá vé cao hơn trung bình, mọi suất diễn vở kịch mới của Aiden North đều bán hết trong sáu tháng tới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Hai vế đối lập (giá vé cao hơn trung bình nhưng bán hết sạch) trước cụm danh từ → chọn <code>Despite</code>. → chọn giới từ nhượng bộ <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Throughout</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Prior to</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Except for</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Despite</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bất chấp giá vé cao hơn trung bình, mọi suất diễn vở kịch mới của Aiden North đều bán hết trong sáu tháng tới."
   },
   {
     "id": 29,
@@ -444,13 +444,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "New streetlamps have been installed ______ both sides of Harbor Boulevard.",
     "options": {
-      "A": "among",
+      "A": "along",
       "B": "within",
       "C": "against",
-      "D": "along"
+      "D": "among"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chạy dọc theo tuyến đường/bờ sông (<code>along both sides</code>) → chọn <code>along</code>. → chọn giới từ nơi chốn <code>along</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>against</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>along</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đèn đường mới đã được lắp đặt dọc cả hai bên đại lộ Harbor."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chạy dọc theo tuyến đường/bờ sông (<code>along both sides</code>) → chọn <code>along</code>. → chọn giới từ nơi chốn <code>along</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>along</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>against</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>among</code><br><strong>• Dịch nghĩa:</strong> Đèn đường mới đã được lắp đặt dọc cả hai bên đại lộ Harbor."
   },
   {
     "id": 31,
@@ -459,13 +459,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "All electrical work must be completed ______ accordance with local building codes.",
     "options": {
-      "A": "in",
-      "B": "on",
+      "A": "on",
+      "B": "in",
       "C": "at",
       "D": "by"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>in accordance with</code> (phù hợp với/theo đúng). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Toàn bộ hạng mục điện phải hoàn thiện theo đúng quy chuẩn xây dựng địa phương."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>in accordance with</code> (phù hợp với/theo đúng). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Toàn bộ hạng mục điện phải hoàn thiện theo đúng quy chuẩn xây dựng địa phương."
   },
   {
     "id": 32,
@@ -474,13 +474,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T02 · P5 #118",
     "question": "______ receiving the engineering award, Ms. Kwon made a point of thanking longtime mentors.",
     "options": {
-      "A": "Onto",
-      "B": "Upon",
+      "A": "Upon",
+      "B": "Onto",
       "C": "Unlike",
       "D": "About"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm <code>Upon + V-ing</code> mang nghĩa 'ngay khi nhận được...' (trang trọng trong TOEIC). → chọn giới từ thời gian <code>Upon</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Onto</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Upon</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Unlike</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>About</code><br><strong>• Dịch nghĩa:</strong> Ngay khi nhận giải thưởng kỹ thuật, bà Kwon đã dành lời cảm ơn đặc biệt tới những người cố vấn lâu năm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm <code>Upon + V-ing</code> mang nghĩa 'ngay khi nhận được...' (trang trọng trong TOEIC). → chọn giới từ thời gian <code>Upon</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Upon</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Onto</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Unlike</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>About</code><br><strong>• Dịch nghĩa:</strong> Ngay khi nhận giải thưởng kỹ thuật, bà Kwon đã dành lời cảm ơn đặc biệt tới những người cố vấn lâu năm."
   },
   {
     "id": 33,
@@ -504,13 +504,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ regard to your recent warranty claim, a replacement unit shipped this morning.",
     "options": {
-      "A": "By",
+      "A": "With",
       "B": "At",
       "C": "On",
-      "D": "With"
+      "D": "By"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm trang trọng trong email TOEIC: <code>With regard to</code> (= về việc/liên quan đến). → chọn cụm giới từ <code>With</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>By</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>With</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Liên quan đến yêu cầu bảo hành gần đây của bạn, thiết bị thay thế đã được gửi đi sáng nay."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm trang trọng trong email TOEIC: <code>With regard to</code> (= về việc/liên quan đến). → chọn cụm giới từ <code>With</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>With</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Liên quan đến yêu cầu bảo hành gần đây của bạn, thiết bị thay thế đã được gửi đi sáng nay."
   },
   {
     "id": 35,
@@ -519,13 +519,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Economy 1 · T01 · P5 #110",
     "question": "Because the annual budget report must be submitted ______ the end of the month, employees are busy calculating figures.",
     "options": {
-      "A": "by",
+      "A": "except",
       "B": "on",
       "C": "between",
-      "D": "except"
+      "D": "by"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chỉ hạn chót hoàn thành nộp báo cáo (<code>by the end of the month</code>: muộn nhất là cuối tháng) → dùng <code>by</code>. → chọn giới từ thời gian <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>except</code><br><strong>• Dịch nghĩa:</strong> Vì báo cáo ngân sách năm phải nộp chậm nhất cuối tháng, nhân viên đang bận rộn tính toán số liệu."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chỉ hạn chót hoàn thành nộp báo cáo (<code>by the end of the month</code>: muộn nhất là cuối tháng) → dùng <code>by</code>. → chọn giới từ thời gian <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vì báo cáo ngân sách năm phải nộp chậm nhất cuối tháng, nhân viên đang bận rộn tính toán số liệu."
   },
   {
     "id": 36,
@@ -565,12 +565,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Our flagship branch in Osaka opened its doors ______ October 2018.",
     "options": {
       "A": "on",
-      "B": "at",
+      "B": "in",
       "C": "since",
-      "D": "in"
+      "D": "at"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước tháng + năm (không có ngày cụ thể: <code>October 2018</code>) dùng giới từ <code>in</code>. → chọn giới từ thời gian <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chi nhánh chính của chúng tôi tại Osaka khai trương vào tháng 10 năm 2018."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước tháng + năm (không có ngày cụ thể: <code>October 2018</code>) dùng giới từ <code>in</code>. → chọn giới từ thời gian <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Chi nhánh chính của chúng tôi tại Osaka khai trương vào tháng 10 năm 2018."
   },
   {
     "id": 39,
@@ -579,13 +579,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Economy 1 · T06 · P5 #123",
     "question": "Anyone who has questions concerning our community service can leave a message ______ my secretary or our answering service.",
     "options": {
-      "A": "with",
+      "A": "from",
       "B": "off",
-      "C": "from",
+      "C": "with",
       "D": "by"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>leave a message with sb</code> (để lại lời nhắn cho/nhờ ai chuyển). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>off</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ ai có thắc mắc về dịch vụ cộng đồng có thể để lại lời nhắn với thư ký hoặc tổng đài trả lời tự động."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>leave a message with sb</code> (để lại lời nhắn cho/nhờ ai chuyển). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>off</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ ai có thắc mắc về dịch vụ cộng đồng có thể để lại lời nhắn với thư ký hoặc tổng đài trả lời tự động."
   },
   {
     "id": 40,
@@ -595,12 +595,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Most banks now offer clients the option of receiving their statements electronically or ______ mail.",
     "options": {
       "A": "from",
-      "B": "by",
+      "B": "in",
       "C": "of",
-      "D": "in"
+      "D": "by"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ phương thức gửi/liên lạc: <code>by mail / by e-mail / by phone</code>. → chọn giới từ phương thức <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code><br><strong>• Dịch nghĩa:</strong> Hầu hết ngân hàng hiện cho khách hàng lựa chọn nhận sao kê điện tử hoặc qua đường bưu điện."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ phương thức gửi/liên lạc: <code>by mail / by e-mail / by phone</code>. → chọn giới từ phương thức <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hầu hết ngân hàng hiện cho khách hàng lựa chọn nhận sao kê điện tử hoặc qua đường bưu điện."
   },
   {
     "id": 41,
@@ -625,12 +625,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "______ case of a fire alarm, evacuate using the marked stairwells immediately.",
     "options": {
       "A": "On",
-      "B": "In",
-      "C": "At",
+      "B": "At",
+      "C": "In",
       "D": "By"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>in case of + N</code> (trong trường hợp xảy ra...). → chọn cụm giới từ <code>In</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>In</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Trong trường hợp có chuông báo cháy, hãy sơ tán ngay qua cầu thang bộ có biển chỉ dẫn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>in case of + N</code> (trong trường hợp xảy ra...). → chọn cụm giới từ <code>In</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>In</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Trong trường hợp có chuông báo cháy, hãy sơ tán ngay qua cầu thang bộ có biển chỉ dẫn."
   },
   {
     "id": 43,
@@ -641,11 +641,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "since",
       "B": "between",
-      "C": "within",
-      "D": "above"
+      "C": "above",
+      "D": "within"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi với khoảng thời gian <code>five business days</code> chỉ hạn mức tối đa ('trong vòng 5 ngày làm việc') → chọn <code>within</code>. → chọn giới từ thời gian <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>above</code><br><strong>• Dịch nghĩa:</strong> Mọi đồ nội thất mua tại Marty's Superstore trong tháng Hai sẽ được giao trong vòng năm ngày làm việc."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi với khoảng thời gian <code>five business days</code> chỉ hạn mức tối đa ('trong vòng 5 ngày làm việc') → chọn <code>within</code>. → chọn giới từ thời gian <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>above</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi đồ nội thất mua tại Marty's Superstore trong tháng Hai sẽ được giao trong vòng năm ngày làm việc."
   },
   {
     "id": 44,
@@ -655,12 +655,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Temperature sensors are mounted directly ______ the refrigeration coils.",
     "options": {
       "A": "among",
-      "B": "across",
+      "B": "below",
       "C": "via",
-      "D": "below"
+      "D": "across"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Vị trí thấp hơn ngay phía dưới (<code>below the coils</code>) → chọn <code>below</code>. → chọn giới từ nơi chốn <code>below</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>via</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>below</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cảm biến nhiệt độ được lắp đặt ngay bên dưới cuộn dây làm lạnh."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Vị trí thấp hơn ngay phía dưới (<code>below the coils</code>) → chọn <code>below</code>. → chọn giới từ nơi chốn <code>below</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>below</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>via</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code><br><strong>• Dịch nghĩa:</strong> Cảm biến nhiệt độ được lắp đặt ngay bên dưới cuộn dây làm lạnh."
   },
   {
     "id": 45,
@@ -669,13 +669,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Heavy construction forced commuters to take the bus ______ of the subway line.",
     "options": {
-      "A": "instead",
+      "A": "in front",
       "B": "because",
       "C": "regardless",
-      "D": "in front"
+      "D": "instead"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>instead of + N/V-ing</code> (thay vì). → chọn cụm giới từ <code>instead</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>instead</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>regardless</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in front</code><br><strong>• Dịch nghĩa:</strong> Việc thi công lớn buộc người đi làm phải đi xe buýt thay vì tàu điện ngầm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>instead of + N/V-ing</code> (thay vì). → chọn cụm giới từ <code>instead</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in front</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>regardless</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>instead</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Việc thi công lớn buộc người đi làm phải đi xe buýt thay vì tàu điện ngầm."
   },
   {
     "id": 46,
@@ -685,12 +685,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Information on events occurring in the theater ______ the year is available through our website.",
     "options": {
       "A": "into",
-      "B": "throughout",
+      "B": "as",
       "C": "on",
-      "D": "as"
+      "D": "throughout"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm <code>throughout the year</code> nghĩa là 'xuyên suốt cả năm'. → chọn giới từ thời gian <code>throughout</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>throughout</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>as</code><br><strong>• Dịch nghĩa:</strong> Thông tin về các sự kiện diễn ra tại nhà hát xuyên suốt năm có sẵn trên trang web của chúng tôi."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm <code>throughout the year</code> nghĩa là 'xuyên suốt cả năm'. → chọn giới từ thời gian <code>throughout</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>as</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>throughout</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Thông tin về các sự kiện diễn ra tại nhà hát xuyên suốt năm có sẵn trên trang web của chúng tôi."
   },
   {
     "id": 47,
@@ -699,13 +699,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2021 · T02 · P5 #110",
     "question": "The lead role ______ the film Sunpocket was created especially for Ms. Abebe.",
     "options": {
-      "A": "by",
+      "A": "in",
       "B": "at",
-      "C": "in",
+      "C": "by",
       "D": "as"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>a role in a film/project</code> (vai diễn trong bộ phim). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>as</code><br><strong>• Dịch nghĩa:</strong> Vai chính trong bộ phim Sunpocket được tạo ra dành riêng cho cô Abebe."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>a role in a film/project</code> (vai diễn trong bộ phim). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>as</code><br><strong>• Dịch nghĩa:</strong> Vai chính trong bộ phim Sunpocket được tạo ra dành riêng cho cô Abebe."
   },
   {
     "id": 48,
@@ -729,13 +729,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ of next Monday, all visitors must pre-register through the lobby kiosk.",
     "options": {
-      "A": "As",
+      "A": "On",
       "B": "At",
-      "C": "On",
+      "C": "As",
       "D": "By"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định trong thông báo: <code>As of [mốc thời gian]</code> (kể từ ngày thứ Hai tới). → chọn giới từ thời gian <code>As</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>As</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Kể từ thứ Hai tới, tất cả khách đến thăm đều phải đăng ký trước tại ki-ốt sảnh."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định trong thông báo: <code>As of [mốc thời gian]</code> (kể từ ngày thứ Hai tới). → chọn giới từ thời gian <code>As</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>As</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Kể từ thứ Hai tới, tất cả khách đến thăm đều phải đăng ký trước tại ki-ốt sảnh."
   },
   {
     "id": 50,
@@ -759,13 +759,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2021 · T04 · P5 #119",
     "question": "Mr. Liu's long list of awards can be attributed to his skills ______ a designer.",
     "options": {
-      "A": "on",
+      "A": "as",
       "B": "in",
-      "C": "as",
+      "C": "on",
       "D": "at"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ vai trò/nghề nghiệp (với tư cách là một nhà thiết kế): <code>as a designer</code>. → chọn giới từ vai trò <code>as</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>as</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Danh sách dài giải thưởng của ông Liu có thể nhờ vào kỹ năng của ông với tư cách là nhà thiết kế."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ vai trò/nghề nghiệp (với tư cách là một nhà thiết kế): <code>as a designer</code>. → chọn giới từ vai trò <code>as</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>as</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Danh sách dài giải thưởng của ông Liu có thể nhờ vào kỹ năng của ông với tư cách là nhà thiết kế."
   },
   {
     "id": 52,
@@ -776,11 +776,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "by",
       "B": "since",
-      "C": "within",
-      "D": "until"
+      "C": "until",
+      "D": "within"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Hành động mở cửa kéo dài liên tục tới mốc <code>midnight</code> → dùng <code>until</code>. → chọn giới từ thời gian <code>until</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Giờ mở cửa hàng được kéo dài đến nửa đêm vào các ngày thứ Sáu suốt tháng Mười Hai."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Hành động mở cửa kéo dài liên tục tới mốc <code>midnight</code> → dùng <code>until</code>. → chọn giới từ thời gian <code>until</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code><br><strong>• Dịch nghĩa:</strong> Giờ mở cửa hàng được kéo dài đến nửa đêm vào các ngày thứ Sáu suốt tháng Mười Hai."
   },
   {
     "id": 53,
@@ -789,13 +789,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Giáo trình · Ch10 #17",
     "question": "Employees who are eligible ______ the tuition reimbursement program should apply online.",
     "options": {
-      "A": "for",
-      "B": "to",
+      "A": "to",
+      "B": "for",
       "C": "with",
       "D": "of"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>be eligible for + N</code> (đủ điều kiện nhận gì). Phân biệt với <code>eligible to V</code>. → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>of</code><br><strong>• Dịch nghĩa:</strong> Nhân viên đủ điều kiện tham gia chương trình hỗ trợ học phí nên nộp đơn trực tuyến."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>be eligible for + N</code> (đủ điều kiện nhận gì). Phân biệt với <code>eligible to V</code>. → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>of</code><br><strong>• Dịch nghĩa:</strong> Nhân viên đủ điều kiện tham gia chương trình hỗ trợ học phí nên nộp đơn trực tuyến."
   },
   {
     "id": 54,
@@ -805,12 +805,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Please verify your shipping address ______ person at the customer-service counter.",
     "options": {
       "A": "by",
-      "B": "in",
-      "C": "at",
+      "B": "at",
+      "C": "in",
       "D": "on"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định: <code>in person</code> (trực tiếp, tận mặt). → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Vui lòng xác minh địa chỉ giao hàng trực tiếp tại quầy chăm sóc khách hàng."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định: <code>in person</code> (trực tiếp, tận mặt). → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Vui lòng xác minh địa chỉ giao hàng trực tiếp tại quầy chăm sóc khách hàng."
   },
   {
     "id": 55,
@@ -835,12 +835,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Heavy rain was not the primary reason ______ the canceled outdoor reception.",
     "options": {
       "A": "of",
-      "B": "to",
+      "B": "for",
       "C": "with",
-      "D": "for"
+      "D": "to"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>reason</code> đi với giới từ <code>for</code> (lý do cho việc gì). → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mưa lớn không phải là lý do chính khiến tiệc ngoài trời bị hủy."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>reason</code> đi với giới từ <code>for</code> (lý do cho việc gì). → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code><br><strong>• Dịch nghĩa:</strong> Mưa lớn không phải là lý do chính khiến tiệc ngoài trời bị hủy."
   },
   {
     "id": 57,
@@ -849,13 +849,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ English and Korean, the new receptionist speaks fluent Mandarin.",
     "options": {
-      "A": "Besides",
+      "A": "Until",
       "B": "Except",
       "C": "Despite",
-      "D": "Until"
+      "D": "Besides"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Mang nghĩa bổ sung cộng thêm ('ngoài tiếng Anh và tiếng Hàn, cô ấy còn nói tiếng Quan Thoại') → <code>Besides</code>. → chọn giới từ (besides) <code>Besides</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Besides</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Except</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Despite</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Until</code><br><strong>• Dịch nghĩa:</strong> Ngoài tiếng Anh và tiếng Hàn, nhân viên lễ tân mới còn nói thông thạo tiếng Quan Thoại."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Mang nghĩa bổ sung cộng thêm ('ngoài tiếng Anh và tiếng Hàn, cô ấy còn nói tiếng Quan Thoại') → <code>Besides</code>. → chọn giới từ (besides) <code>Besides</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Except</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Despite</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Besides</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngoài tiếng Anh và tiếng Hàn, nhân viên lễ tân mới còn nói thông thạo tiếng Quan Thoại."
   },
   {
     "id": 58,
@@ -879,13 +879,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T01 · P5 #129",
     "question": "Jansen Bus Company drivers are expected to complete regular trainings ______ maintaining their state licenses.",
     "options": {
-      "A": "according to",
+      "A": "in addition to",
       "B": "inside",
-      "C": "in addition to",
+      "C": "according to",
       "D": "within"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Mang nghĩa bổ sung 'ngoài việc duy trì bằng lái bang' → chọn cụm giới từ <code>in addition to + V-ing</code>. → chọn cụm giới từ <code>in addition to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>according to</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>inside</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in addition to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code><br><strong>• Dịch nghĩa:</strong> Tài xế Công ty Xe buýt Jansen phải hoàn thành khóa đào tạo định kỳ ngoài việc duy trì giấy phép lái xe bang."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Mang nghĩa bổ sung 'ngoài việc duy trì bằng lái bang' → chọn cụm giới từ <code>in addition to + V-ing</code>. → chọn cụm giới từ <code>in addition to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in addition to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>inside</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>according to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code><br><strong>• Dịch nghĩa:</strong> Tài xế Công ty Xe buýt Jansen phải hoàn thành khóa đào tạo định kỳ ngoài việc duy trì giấy phép lái xe bang."
   },
   {
     "id": 60,
@@ -894,13 +894,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Every parcel weighing ______ five kilograms incurs an oversized-freight surcharge.",
     "options": {
-      "A": "under",
+      "A": "over",
       "B": "among",
       "C": "beside",
-      "D": "over"
+      "D": "under"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Xét nghĩa 'phụ phí hàng quá khổ' (<code>oversized-freight surcharge</code>) → vượt quá 5 kg: <code>over</code>. → chọn giới từ (over) <code>over</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>under</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>beside</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>over</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi bưu kiện nặng trên năm kilôgam sẽ chịu phụ phí hàng cồng kềnh."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Xét nghĩa 'phụ phí hàng quá khổ' (<code>oversized-freight surcharge</code>) → vượt quá 5 kg: <code>over</code>. → chọn giới từ (over) <code>over</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>over</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>beside</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>under</code><br><strong>• Dịch nghĩa:</strong> Mọi bưu kiện nặng trên năm kilôgam sẽ chịu phụ phí hàng cồng kềnh."
   },
   {
     "id": 61,
@@ -925,12 +925,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Automakers are recovering from weak results ______ a series of complicated restructuring processes.",
     "options": {
       "A": "behind",
-      "B": "above",
+      "B": "through",
       "C": "except",
-      "D": "through"
+      "D": "above"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ phương tiện/con đường đạt được kết quả ('thông qua một loạt quy trình tái cơ cấu') → <code>through</code>. → chọn giới từ phương thức <code>through</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>behind</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>above</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>through</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các hãng ô tô đang phục hồi từ kết quả yếu kém thông qua một loạt quy trình tái cơ cấu phức tạp."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ phương tiện/con đường đạt được kết quả ('thông qua một loạt quy trình tái cơ cấu') → <code>through</code>. → chọn giới từ phương thức <code>through</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>behind</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>through</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>above</code><br><strong>• Dịch nghĩa:</strong> Các hãng ô tô đang phục hồi từ kết quả yếu kém thông qua một loạt quy trình tái cơ cấu phức tạp."
   },
   {
     "id": 63,
@@ -939,13 +939,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ the start of the seminar, attendees received printed evaluation sheets.",
     "options": {
-      "A": "Before",
+      "A": "For",
       "B": "During",
       "C": "Since",
-      "D": "For"
+      "D": "Before"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Diễn tả thời điểm phát tài liệu <em>trước</em> khi hội thảo bắt đầu → chọn <code>Before</code>. → chọn giới từ thời gian <code>Before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>During</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>For</code><br><strong>• Dịch nghĩa:</strong> Trước khi hội thảo bắt đầu, người tham dự nhận được phiếu đánh giá in sẵn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Diễn tả thời điểm phát tài liệu <em>trước</em> khi hội thảo bắt đầu → chọn <code>Before</code>. → chọn giới từ thời gian <code>Before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>For</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>During</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Before</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trước khi hội thảo bắt đầu, người tham dự nhận được phiếu đánh giá in sẵn."
   },
   {
     "id": 64,
@@ -955,12 +955,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The design of the new packaging is very similar ______ the competitor's design.",
     "options": {
       "A": "with",
-      "B": "to",
+      "B": "as",
       "C": "of",
-      "D": "as"
+      "D": "to"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be similar to</code> (tương tự với). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>as</code><br><strong>• Dịch nghĩa:</strong> Thiết kế bao bì mới rất tương đồng với thiết kế của đối thủ."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be similar to</code> (tương tự với). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>as</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Thiết kế bao bì mới rất tương đồng với thiết kế của đối thủ."
   },
   {
     "id": 65,
@@ -969,13 +969,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "The redesigned tablet is currently ______ stock at all downtown retail stores.",
     "options": {
-      "A": "at",
+      "A": "in",
       "B": "on",
-      "C": "in",
+      "C": "at",
       "D": "by"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định trong thương mại: <code>in stock</code> (còn hàng) / <code>out of stock</code> (hết hàng). → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Mẫu máy tính bảng thiết kế lại hiện còn hàng tại tất cả cửa hàng bán lẻ trung tâm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định trong thương mại: <code>in stock</code> (còn hàng) / <code>out of stock</code> (hết hàng). → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Mẫu máy tính bảng thiết kế lại hiện còn hàng tại tất cả cửa hàng bán lẻ trung tâm."
   },
   {
     "id": 66,
@@ -999,13 +999,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Analysts remain optimistic ______ consumer spending ahead of the spring quarter.",
     "options": {
-      "A": "about",
-      "B": "with",
+      "A": "with",
+      "B": "about",
       "C": "to",
       "D": "on"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be optimistic about</code> (lạc quan về). → chọn giới từ phụ thuộc <code>about</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>about</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Các chuyên viên phân tích vẫn lạc quan về chi tiêu tiêu dùng trước thềm quý xuân."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be optimistic about</code> (lạc quan về). → chọn giới từ phụ thuộc <code>about</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>about</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Các chuyên viên phân tích vẫn lạc quan về chi tiêu tiêu dùng trước thềm quý xuân."
   },
   {
     "id": 68,
@@ -1014,13 +1014,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ the sudden snowstorm, all keynote speakers arrived on time for the summit.",
     "options": {
-      "A": "Although",
-      "B": "Despite",
+      "A": "Despite",
+      "B": "Although",
       "C": "Even though",
       "D": "While"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Sau chỗ trống là cụm danh từ <code>the sudden snowstorm</code> (không có S+V) → chọn giới từ <code>Despite</code> (loại liên từ <code>Although/Even though</code>). → chọn giới từ (despite) <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Although</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Despite</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Even though</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>While</code><br><strong>• Dịch nghĩa:</strong> Mặc dù có bão tuyết bất ngờ, toàn bộ diễn giả chính vẫn đến đúng giờ dự hội nghị."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Sau chỗ trống là cụm danh từ <code>the sudden snowstorm</code> (không có S+V) → chọn giới từ <code>Despite</code> (loại liên từ <code>Although/Even though</code>). → chọn giới từ (despite) <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Despite</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Although</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Even though</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>While</code><br><strong>• Dịch nghĩa:</strong> Mặc dù có bão tuyết bất ngờ, toàn bộ diễn giả chính vẫn đến đúng giờ dự hội nghị."
   },
   {
     "id": 69,
@@ -1029,13 +1029,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T10 · P5 #104",
     "question": "Best practices in customer service are outlined ______ the training handbook.",
     "options": {
-      "A": "along",
+      "A": "throughout",
       "B": "toward",
-      "C": "throughout",
+      "C": "along",
       "D": "over"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trong toàn bộ cuốn sổ tay đào tạo (<code>throughout the training handbook</code>) → chọn <code>throughout</code>. → chọn giới từ nơi chốn <code>throughout</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>toward</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>throughout</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>over</code><br><strong>• Dịch nghĩa:</strong> Các quy chuẩn tốt nhất về chăm sóc khách hàng được nêu xuyên suốt cuốn sổ tay đào tạo."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trong toàn bộ cuốn sổ tay đào tạo (<code>throughout the training handbook</code>) → chọn <code>throughout</code>. → chọn giới từ nơi chốn <code>throughout</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>throughout</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>toward</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>over</code><br><strong>• Dịch nghĩa:</strong> Các quy chuẩn tốt nhất về chăm sóc khách hàng được nêu xuyên suốt cuốn sổ tay đào tạo."
   },
   {
     "id": 70,
@@ -1046,11 +1046,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "Far from",
       "B": "Among",
-      "C": "Instead of",
-      "D": "Despite"
+      "C": "Despite",
+      "D": "Instead of"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Hai vế tương phản (có ưu đãi cho khách mới nhưng bị nhiều người đánh giá kém) trước cụm danh từ → <code>Despite</code>. → chọn giới từ nhượng bộ <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Far from</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Instead of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Despite</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Dù có ưu đãi cho khách hàng mới, các gói cước của Teratran Phone vẫn bị nhiều người xem là kém hơn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Hai vế tương phản (có ưu đãi cho khách mới nhưng bị nhiều người đánh giá kém) trước cụm danh từ → <code>Despite</code>. → chọn giới từ nhượng bộ <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Far from</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Despite</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Instead of</code><br><strong>• Dịch nghĩa:</strong> Dù có ưu đãi cho khách hàng mới, các gói cước của Teratran Phone vẫn bị nhiều người xem là kém hơn."
   },
   {
     "id": 71,
@@ -1059,13 +1059,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Shipments weighing ______ two kilograms qualify for standard letter-rate postage.",
     "options": {
-      "A": "under",
+      "A": "among",
       "B": "over",
-      "C": "among",
+      "C": "under",
       "D": "between"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Mức phí thư thường áp dụng cho kiện hàng <em>dưới</em> 2 kg → chọn <code>under</code>. → chọn giới từ (under) <code>under</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>under</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>between</code><br><strong>• Dịch nghĩa:</strong> Lô hàng nặng dưới hai kilôgam đủ điều kiện áp dụng cước bưu phẩm tiêu chuẩn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Mức phí thư thường áp dụng cho kiện hàng <em>dưới</em> 2 kg → chọn <code>under</code>. → chọn giới từ (under) <code>under</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>under</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>between</code><br><strong>• Dịch nghĩa:</strong> Lô hàng nặng dưới hai kilôgam đủ điều kiện áp dụng cước bưu phẩm tiêu chuẩn."
   },
   {
     "id": 72,
@@ -1090,12 +1090,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The company will proceed with the launch ______ of minor delays in packaging.",
     "options": {
       "A": "instead",
-      "B": "because",
-      "C": "regardless",
+      "B": "regardless",
+      "C": "because",
       "D": "due"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>regardless of + N</code> (bất kể, không màng tới). → chọn cụm giới từ <code>regardless</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>instead</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>regardless</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>due</code><br><strong>• Dịch nghĩa:</strong> Công ty vẫn sẽ tiến hành ra mắt sản phẩm bất kể một vài chậm trễ nhỏ về bao bì."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>regardless of + N</code> (bất kể, không màng tới). → chọn cụm giới từ <code>regardless</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>instead</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>regardless</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>due</code><br><strong>• Dịch nghĩa:</strong> Công ty vẫn sẽ tiến hành ra mắt sản phẩm bất kể một vài chậm trễ nhỏ về bao bì."
   },
   {
     "id": 74,
@@ -1106,11 +1106,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "at",
       "B": "by",
-      "C": "to",
-      "D": "for"
+      "C": "for",
+      "D": "to"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi với thì hiện tại hoàn thành <code>have remained</code> và khoảng thời gian <code>the last three years</code> → chọn <code>for</code>. → chọn giới từ thời gian <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mức phí bảo hiểm của Tập đoàn AGU đã duy trì ổn định trong ba năm qua."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi với thì hiện tại hoàn thành <code>have remained</code> và khoảng thời gian <code>the last three years</code> → chọn <code>for</code>. → chọn giới từ thời gian <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code><br><strong>• Dịch nghĩa:</strong> Mức phí bảo hiểm của Tập đoàn AGU đã duy trì ổn định trong ba năm qua."
   },
   {
     "id": 75,
@@ -1134,13 +1134,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Data was transmitted securely ______ means of encrypted satellite links.",
     "options": {
-      "A": "in",
-      "B": "by",
+      "A": "by",
+      "B": "in",
       "C": "on",
       "D": "with"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>by means of</code> (bằng phương tiện/cách thức). → chọn cụm giới từ <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Dữ liệu được truyền tải an toàn thông qua đường truyền vệ tinh mã hóa."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>by means of</code> (bằng phương tiện/cách thức). → chọn cụm giới từ <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Dữ liệu được truyền tải an toàn thông qua đường truyền vệ tinh mã hóa."
   },
   {
     "id": 77,
@@ -1151,11 +1151,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "except",
       "B": "next to",
-      "C": "until",
-      "D": "onto"
+      "C": "onto",
+      "D": "until"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm thông báo cố định: <code>until further notice</code> (cho đến khi có thông báo tiếp theo). → chọn giới từ thời gian <code>until</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>next to</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>onto</code><br><strong>• Dịch nghĩa:</strong> Do cắt giảm nhân sự gần đây, chúng tôi sẽ không thể nhận dự án mới cho đến khi có thông báo mới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm thông báo cố định: <code>until further notice</code> (cho đến khi có thông báo tiếp theo). → chọn giới từ thời gian <code>until</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>next to</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>onto</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Do cắt giảm nhân sự gần đây, chúng tôi sẽ không thể nhận dự án mới cho đến khi có thông báo mới."
   },
   {
     "id": 78,
@@ -1165,12 +1165,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Markley Corporation's earnings have risen steadily despite significant fluctuations ______ the stock market.",
     "options": {
       "A": "about",
-      "B": "through",
+      "B": "in",
       "C": "onto",
-      "D": "in"
+      "D": "through"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>fluctuations in [lĩnh vực/thị trường]</code> (biến động trong thị trường chứng khoán). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>about</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>through</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>onto</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Lợi nhuận của Tập đoàn Markley tăng đều bất chấp những biến động mạnh trên thị trường chứng khoán."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>fluctuations in [lĩnh vực/thị trường]</code> (biến động trong thị trường chứng khoán). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>about</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>onto</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>through</code><br><strong>• Dịch nghĩa:</strong> Lợi nhuận của Tập đoàn Markley tăng đều bất chấp những biến động mạnh trên thị trường chứng khoán."
   },
   {
     "id": 79,
@@ -1179,13 +1179,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ terms of battery longevity, our updated laptop outperforms rival models.",
     "options": {
-      "A": "In",
+      "A": "At",
       "B": "On",
-      "C": "At",
+      "C": "In",
       "D": "By"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>In terms of</code> (xét về mặt). → chọn cụm giới từ <code>In</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>In</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Xét về tuổi thọ pin, mẫu laptop mới của chúng tôi vượt trội hơn các mẫu đối thủ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>In terms of</code> (xét về mặt). → chọn cụm giới từ <code>In</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>In</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Xét về tuổi thọ pin, mẫu laptop mới của chúng tôi vượt trội hơn các mẫu đối thủ."
   },
   {
     "id": 80,
@@ -1195,12 +1195,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Free shuttle buses run every fifteen minutes ______ peak commuting hours.",
     "options": {
       "A": "while",
-      "B": "during",
+      "B": "until",
       "C": "since",
-      "D": "until"
+      "D": "during"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước cụm danh từ chỉ khoảng thời gian/sự kiện (<code>peak commuting hours</code>) dùng <code>during</code> (không dùng liên từ <code>while</code>). → chọn giới từ thời gian <code>during</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>while</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>during</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Xe buýt trung chuyển miễn phí chạy mỗi mười lăm phút trong giờ cao điểm đi làm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước cụm danh từ chỉ khoảng thời gian/sự kiện (<code>peak commuting hours</code>) dùng <code>during</code> (không dùng liên từ <code>while</code>). → chọn giới từ thời gian <code>during</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>while</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Xe buýt trung chuyển miễn phí chạy mỗi mười lăm phút trong giờ cao điểm đi làm."
   },
   {
     "id": 81,
@@ -1209,13 +1209,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T10 · P5 #115",
     "question": "______ the addition of 300 spaces, the ferry terminal's parking area is still full by 9:00 A.M. every day.",
     "options": {
-      "A": "Despite",
+      "A": "Besides",
       "B": "Across",
-      "C": "Besides",
+      "C": "Despite",
       "D": "Inside"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Mang nghĩa nhượng bộ trước cụm danh từ <code>the addition of 300 spaces</code> → <code>Despite</code>. → chọn giới từ nhượng bộ <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Despite</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Across</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Besides</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Inside</code><br><strong>• Dịch nghĩa:</strong> Bất chấp việc bổ sung thêm 300 chỗ đỗ, bãi xe bến phà vẫn kín chỗ trước 9 giờ sáng mỗi ngày."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Mang nghĩa nhượng bộ trước cụm danh từ <code>the addition of 300 spaces</code> → <code>Despite</code>. → chọn giới từ nhượng bộ <code>Despite</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Besides</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Across</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Despite</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Inside</code><br><strong>• Dịch nghĩa:</strong> Bất chấp việc bổ sung thêm 300 chỗ đỗ, bãi xe bến phà vẫn kín chỗ trước 9 giờ sáng mỗi ngày."
   },
   {
     "id": 82,
@@ -1224,13 +1224,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "The café remains busy ______ the morning rush, calming down after eleven.",
     "options": {
-      "A": "for",
-      "B": "during",
+      "A": "during",
+      "B": "for",
       "C": "while",
       "D": "since"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Trước cụm danh từ sự kiện thời gian (<code>the morning rush</code>) → chọn <code>during</code>. → chọn giới từ (during) <code>during</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>during</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>while</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>since</code><br><strong>• Dịch nghĩa:</strong> Quán cà phê luôn đông đúc suốt giờ cao điểm buổi sáng và vắng dần sau 11 giờ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Trước cụm danh từ sự kiện thời gian (<code>the morning rush</code>) → chọn <code>during</code>. → chọn giới từ (during) <code>during</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>during</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>while</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>since</code><br><strong>• Dịch nghĩa:</strong> Quán cà phê luôn đông đúc suốt giờ cao điểm buổi sáng và vắng dần sau 11 giờ."
   },
   {
     "id": 83,
@@ -1240,12 +1240,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Customers can return defective appliances ______ any authorized retail branch.",
     "options": {
       "A": "at",
-      "B": "in",
-      "C": "to",
+      "B": "to",
+      "C": "in",
       "D": "by"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Động từ hướng đích <code>return sth to [địa điểm]</code>. → chọn giới từ chuyển động <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Khách hàng có thể trả thiết bị lỗi tới bất kỳ chi nhánh bán lẻ ủy quyền nào."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Động từ hướng đích <code>return sth to [địa điểm]</code>. → chọn giới từ chuyển động <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Khách hàng có thể trả thiết bị lỗi tới bất kỳ chi nhánh bán lẻ ủy quyền nào."
   },
   {
     "id": 84,
@@ -1254,13 +1254,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ to popular belief, digital advertising often boosts in-store foot traffic.",
     "options": {
-      "A": "According",
+      "A": "Contrary",
       "B": "Owing",
       "C": "Thanks",
-      "D": "Contrary"
+      "D": "According"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>contrary to</code> (trái ngược với quan niệm phổ biến). → chọn cụm giới từ <code>Contrary</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>According</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Owing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Thanks</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Contrary</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trái với suy nghĩ phổ biến, quảng cáo số thường thúc đẩy lượng khách ghé cửa hàng trực tiếp."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>contrary to</code> (trái ngược với quan niệm phổ biến). → chọn cụm giới từ <code>Contrary</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Contrary</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Owing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Thanks</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>According</code><br><strong>• Dịch nghĩa:</strong> Trái với suy nghĩ phổ biến, quảng cáo số thường thúc đẩy lượng khách ghé cửa hàng trực tiếp."
   },
   {
     "id": 85,
@@ -1269,13 +1269,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T02 · P5 #110",
     "question": "______ months of work to sell the Apton Building, the realtor finally succeeded last week.",
     "options": {
-      "A": "After",
+      "A": "For",
       "B": "Besides",
       "C": "Still",
-      "D": "For"
+      "D": "After"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Diễn tả trình tự thời gian ('sau nhiều tháng nỗ lực... cuối cùng đã thành công') → chọn <code>After</code>. → chọn giới từ thời gian <code>After</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>After</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Besides</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Still</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>For</code><br><strong>• Dịch nghĩa:</strong> Sau nhiều tháng nỗ lực bán tòa nhà Apton, nhà môi giới cuối cùng đã thành công vào tuần trước."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Diễn tả trình tự thời gian ('sau nhiều tháng nỗ lực... cuối cùng đã thành công') → chọn <code>After</code>. → chọn giới từ thời gian <code>After</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>For</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Besides</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Still</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>After</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sau nhiều tháng nỗ lực bán tòa nhà Apton, nhà môi giới cuối cùng đã thành công vào tuần trước."
   },
   {
     "id": 86,
@@ -1285,12 +1285,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The technician placed the spare circuit board ______ the protective foam pouch.",
     "options": {
       "A": "at",
-      "B": "into",
+      "B": "over",
       "C": "among",
-      "D": "over"
+      "D": "into"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chuyển động đưa vật vào bên trong không gian chứa (<code>place ... into</code>) → <code>into</code>. → chọn giới từ chuyển động <code>into</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>into</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>over</code><br><strong>• Dịch nghĩa:</strong> Kỹ thuật viên đặt bo mạch dự phòng vào trong túi xốp bảo vệ."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chuyển động đưa vật vào bên trong không gian chứa (<code>place ... into</code>) → <code>into</code>. → chọn giới từ chuyển động <code>into</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>into</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Kỹ thuật viên đặt bo mạch dự phòng vào trong túi xốp bảo vệ."
   },
   {
     "id": 87,
@@ -1300,12 +1300,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "All new product launches must stay ______ compliance with regional labeling laws.",
     "options": {
       "A": "on",
-      "B": "at",
-      "C": "in",
+      "B": "in",
+      "C": "at",
       "D": "to"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in compliance with</code> (tuân thủ đúng). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code><br><strong>• Dịch nghĩa:</strong> Mọi đợt ra mắt sản phẩm mới phải tuân thủ luật ghi nhãn của khu vực."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in compliance with</code> (tuân thủ đúng). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code><br><strong>• Dịch nghĩa:</strong> Mọi đợt ra mắt sản phẩm mới phải tuân thủ luật ghi nhãn của khu vực."
   },
   {
     "id": 88,
@@ -1316,11 +1316,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "Except",
       "B": "Upon",
-      "C": "At",
-      "D": "Following"
+      "C": "Following",
+      "D": "At"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> <code>Following + N</code> mang nghĩa 'sau khi/tiếp theo sau nhiều tháng đàm phán khó khăn'. → chọn giới từ thời gian <code>Following</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Except</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Upon</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Following</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sau nhiều tháng đàm phán căng thẳng, sáng nay đã có thông báo rằng một thỏa thuận cuối cùng đã đạt được."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> <code>Following + N</code> mang nghĩa 'sau khi/tiếp theo sau nhiều tháng đàm phán khó khăn'. → chọn giới từ thời gian <code>Following</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Except</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Upon</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Following</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>At</code><br><strong>• Dịch nghĩa:</strong> Sau nhiều tháng đàm phán căng thẳng, sáng nay đã có thông báo rằng một thỏa thuận cuối cùng đã đạt được."
   },
   {
     "id": 89,
@@ -1345,12 +1345,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The director requested a meeting ______ reference to last week's inspection report.",
     "options": {
       "A": "in",
-      "B": "with",
-      "C": "on",
+      "B": "on",
+      "C": "with",
       "D": "at"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>with reference to</code> (tham chiếu/liên quan đến). → chọn cụm giới từ <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Giám đốc yêu cầu tổ chức cuộc họp liên quan đến báo cáo thanh tra tuần trước."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>with reference to</code> (tham chiếu/liên quan đến). → chọn cụm giới từ <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Giám đốc yêu cầu tổ chức cuộc họp liên quan đến báo cáo thanh tra tuần trước."
   },
   {
     "id": 91,
@@ -1360,12 +1360,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The firm has expanded its overseas distribution network steadily ______ 2015.",
     "options": {
       "A": "for",
-      "B": "during",
-      "C": "since",
+      "B": "since",
+      "C": "during",
       "D": "from"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Với thì hiện tại hoàn thành <code>has expanded</code> và mốc năm bắt đầu (<code>2015</code>) → chọn <code>since</code>. → chọn giới từ thời gian <code>since</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>from</code><br><strong>• Dịch nghĩa:</strong> Công ty đã mở rộng đều đặn mạng lưới phân phối nước ngoài kể từ năm 2015."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Với thì hiện tại hoàn thành <code>has expanded</code> và mốc năm bắt đầu (<code>2015</code>) → chọn <code>since</code>. → chọn giới từ thời gian <code>since</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>from</code><br><strong>• Dịch nghĩa:</strong> Công ty đã mở rộng đều đặn mạng lưới phân phối nước ngoài kể từ năm 2015."
   },
   {
     "id": 92,
@@ -1376,11 +1376,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "for",
       "B": "by",
-      "C": "to",
-      "D": "with"
+      "C": "with",
+      "D": "to"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>comply with</code> (= abide by: tuân thủ quy định). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tất cả nhân viên phải tuân thủ các quy định an toàn mới bắt đầu từ tháng tới."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>comply with</code> (= abide by: tuân thủ quy định). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code><br><strong>• Dịch nghĩa:</strong> Tất cả nhân viên phải tuân thủ các quy định an toàn mới bắt đầu từ tháng tới."
   },
   {
     "id": 93,
@@ -1389,13 +1389,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Economy 1 · T05 · P5 #118",
     "question": "Under no circumstances may you copy or distribute any secret information ______ appropriate written permission from us.",
     "options": {
-      "A": "without",
+      "A": "until",
       "B": "upon",
-      "C": "until",
+      "C": "without",
       "D": "along"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ điều kiện phủ định ('nếu không có sự cho phép bằng văn bản') → <code>without</code>. → chọn giới từ phương thức <code>without</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>without</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upon</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>along</code><br><strong>• Dịch nghĩa:</strong> Trong mọi trường hợp bạn không được sao chép hoặc phát tán thông tin mật khi chưa có phép bằng văn bản từ chúng tôi."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ điều kiện phủ định ('nếu không có sự cho phép bằng văn bản') → <code>without</code>. → chọn giới từ phương thức <code>without</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upon</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>without</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>along</code><br><strong>• Dịch nghĩa:</strong> Trong mọi trường hợp bạn không được sao chép hoặc phát tán thông tin mật khi chưa có phép bằng văn bản từ chúng tôi."
   },
   {
     "id": 94,
@@ -1404,13 +1404,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Please arrive at the clinic fifteen minutes ______ your scheduled consultation.",
     "options": {
-      "A": "during",
-      "B": "before",
+      "A": "before",
+      "B": "during",
       "C": "until",
       "D": "since"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cần đến sớm hơn giờ hẹn 15 phút → chọn <code>before</code>. → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>since</code><br><strong>• Dịch nghĩa:</strong> Vui lòng đến phòng khám mười lăm phút trước giờ khám đã hẹn."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cần đến sớm hơn giờ hẹn 15 phút → chọn <code>before</code>. → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>since</code><br><strong>• Dịch nghĩa:</strong> Vui lòng đến phòng khám mười lăm phút trước giờ khám đã hẹn."
   },
   {
     "id": 95,
@@ -1421,11 +1421,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "for",
       "B": "with",
-      "C": "on",
-      "D": "about"
+      "C": "about",
+      "D": "on"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>congratulate sb on + V-ing/N</code> (chúc mừng ai về thành tựu gì). → chọn giới từ phụ thuộc <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>about</code><br><strong>• Dịch nghĩa:</strong> Người giám sát đã chúc mừng cả nhóm vì vượt chỉ tiêu doanh số tháng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>congratulate sb on + V-ing/N</code> (chúc mừng ai về thành tựu gì). → chọn giới từ phụ thuộc <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>about</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người giám sát đã chúc mừng cả nhóm vì vượt chỉ tiêu doanh số tháng."
   },
   {
     "id": 96,
@@ -1435,12 +1435,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Subscribers receive the monthly salary report ______ PDF format via e-mail.",
     "options": {
       "A": "by",
-      "B": "on",
+      "B": "in",
       "C": "at",
-      "D": "in"
+      "D": "on"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định chỉ định dạng tệp: <code>in PDF format</code>. → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người đăng ký nhận báo cáo lương hàng tháng ở định dạng PDF qua email."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm cố định chỉ định dạng tệp: <code>in PDF format</code>. → chọn giới từ phương thức <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Người đăng ký nhận báo cáo lương hàng tháng ở định dạng PDF qua email."
   },
   {
     "id": 97,
@@ -1449,13 +1449,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T07 · P5 #119",
     "question": "Videos of Korean pop music have become very popular ______ adolescents worldwide.",
     "options": {
-      "A": "among",
-      "B": "including",
+      "A": "including",
+      "B": "among",
       "C": "whereas",
       "D": "within"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Dùng <code>among</code> trước nhóm số nhiều từ 3 đối tượng trở lên (<code>adolescents worldwide</code>: trong giới thanh thiếu niên). → chọn giới từ <code>among</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>including</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whereas</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code><br><strong>• Dịch nghĩa:</strong> Các video nhạc pop Hàn Quốc đã trở nên rất phổ biến trong giới thanh thiếu niên toàn cầu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Dùng <code>among</code> trước nhóm số nhiều từ 3 đối tượng trở lên (<code>adolescents worldwide</code>: trong giới thanh thiếu niên). → chọn giới từ <code>among</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>including</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whereas</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code><br><strong>• Dịch nghĩa:</strong> Các video nhạc pop Hàn Quốc đã trở nên rất phổ biến trong giới thanh thiếu niên toàn cầu."
   },
   {
     "id": 98,
@@ -1464,13 +1464,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Please refrain ______ using personal USB drives on networked office computers.",
     "options": {
-      "A": "with",
-      "B": "from",
+      "A": "from",
+      "B": "with",
       "C": "to",
       "D": "of"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm động từ cố định: <code>refrain from + V-ing</code> (tránh/kiềm chế làm gì). → chọn giới từ phụ thuộc <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>from</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>of</code><br><strong>• Dịch nghĩa:</strong> Vui lòng tránh sử dụng USB cá nhân trên các máy tính kết nối mạng văn phòng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm động từ cố định: <code>refrain from + V-ing</code> (tránh/kiềm chế làm gì). → chọn giới từ phụ thuộc <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>from</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>of</code><br><strong>• Dịch nghĩa:</strong> Vui lòng tránh sử dụng USB cá nhân trên các máy tính kết nối mạng văn phòng."
   },
   {
     "id": 99,
@@ -1481,11 +1481,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "because",
       "B": "since",
-      "C": "because of",
-      "D": "although"
+      "C": "although",
+      "D": "because of"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Sau chỗ trống là cụm danh từ <code>an unexpected water-main break</code> → dùng <code>because of</code> (không dùng liên từ <code>because</code>). → chọn cụm giới từ (because of) <code>because of</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>because of</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>although</code><br><strong>• Dịch nghĩa:</strong> Kho hàng trung tâm phải đóng cửa sớm do sự cố vỡ đường ống nước chính đột xuất."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Sau chỗ trống là cụm danh từ <code>an unexpected water-main break</code> → dùng <code>because of</code> (không dùng liên từ <code>because</code>). → chọn cụm giới từ (because of) <code>because of</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>although</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>because of</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Kho hàng trung tâm phải đóng cửa sớm do sự cố vỡ đường ống nước chính đột xuất."
   },
   {
     "id": 100,
@@ -1510,12 +1510,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Candidates must submit certified transcripts ______ lieu of unofficial grade printouts.",
     "options": {
       "A": "on",
-      "B": "at",
-      "C": "in",
+      "B": "in",
+      "C": "at",
       "D": "by"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm trang trọng: <code>in lieu of</code> (= instead of: thay cho). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Ứng viên phải nộp bảng điểm có chứng thực thay cho bản in điểm không chính thức."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm trang trọng: <code>in lieu of</code> (= instead of: thay cho). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Ứng viên phải nộp bảng điểm có chứng thực thay cho bản in điểm không chính thức."
   },
   {
     "id": 102,
@@ -1524,13 +1524,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "All renovation work on the west wing must be completed ______ noon this Friday.",
     "options": {
-      "A": "until",
+      "A": "by",
       "B": "for",
       "C": "in",
-      "D": "by"
+      "D": "until"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chỉ hạn chót hoàn tất hành động (<code>be completed by noon</code>: xong muộn nhất là buổi trưa) → <code>by</code>. → chọn giới từ thời gian <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi công việc cải tạo ở cánh tây phải hoàn tất chậm nhất trưa thứ Sáu này."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chỉ hạn chót hoàn tất hành động (<code>be completed by noon</code>: xong muộn nhất là buổi trưa) → <code>by</code>. → chọn giới từ thời gian <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Mọi công việc cải tạo ở cánh tây phải hoàn tất chậm nhất trưa thứ Sáu này."
   },
   {
     "id": 103,
@@ -1539,13 +1539,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Giáo trình · Ch10 #3",
     "question": "The director is responsible ______ approving all marketing budget requests.",
     "options": {
-      "A": "for",
+      "A": "of",
       "B": "with",
       "C": "to",
-      "D": "of"
+      "D": "for"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be responsible for + V-ing/N</code> (chịu trách nhiệm về). → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>of</code><br><strong>• Dịch nghĩa:</strong> Giám đốc chịu trách nhiệm phê duyệt mọi yêu cầu ngân sách tiếp thị."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be responsible for + V-ing/N</code> (chịu trách nhiệm về). → chọn giới từ phụ thuộc <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Giám đốc chịu trách nhiệm phê duyệt mọi yêu cầu ngân sách tiếp thị."
   },
   {
     "id": 104,
@@ -1554,13 +1554,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T07 · P5 #125",
     "question": "______ the additional funding, Central City Medical School expects to double the size of its research team.",
     "options": {
-      "A": "Over",
-      "B": "With",
+      "A": "With",
+      "B": "Over",
       "C": "On",
       "D": "At"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ công cụ/yếu tố giúp làm được việc gì ('nhờ có/với nguồn vốn bổ sung') → <code>With</code>. → chọn giới từ phương thức <code>With</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Over</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>With</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>At</code><br><strong>• Dịch nghĩa:</strong> Nhờ có nguồn tài trợ bổ sung, Trường Y Central City dự kiến tăng gấp đôi quy mô đội ngũ nghiên cứu."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Chỉ công cụ/yếu tố giúp làm được việc gì ('nhờ có/với nguồn vốn bổ sung') → <code>With</code>. → chọn giới từ phương thức <code>With</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>With</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>At</code><br><strong>• Dịch nghĩa:</strong> Nhờ có nguồn tài trợ bổ sung, Trường Y Central City dự kiến tăng gấp đôi quy mô đội ngũ nghiên cứu."
   },
   {
     "id": 105,
@@ -1599,13 +1599,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ three consecutive quarters, our overseas division exceeded profit expectations.",
     "options": {
-      "A": "For",
+      "A": "Since",
       "B": "During",
-      "C": "Since",
+      "C": "For",
       "D": "While"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> <code>For</code> + khoảng thời gian đếm được (<code>three consecutive quarters</code>); không dùng <code>During</code> với con số thời lượng trực tiếp, và <code>While</code> cần mệnh đề S+V. → chọn giới từ (for) <code>For</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>For</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>During</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>While</code><br><strong>• Dịch nghĩa:</strong> Trong ba quý liên tiếp, chi nhánh nước ngoài của chúng tôi đã vượt kỳ vọng lợi nhuận."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> <code>For</code> + khoảng thời gian đếm được (<code>three consecutive quarters</code>); không dùng <code>During</code> với con số thời lượng trực tiếp, và <code>While</code> cần mệnh đề S+V. → chọn giới từ (for) <code>For</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>During</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>For</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>While</code><br><strong>• Dịch nghĩa:</strong> Trong ba quý liên tiếp, chi nhánh nước ngoài của chúng tôi đã vượt kỳ vọng lợi nhuận."
   },
   {
     "id": 108,
@@ -1614,13 +1614,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T08 · P5 #104",
     "question": "Franklin Bookstore will be moving next month ______ a larger location on Queen Street.",
     "options": {
-      "A": "at",
-      "B": "to",
+      "A": "to",
+      "B": "at",
       "C": "out",
       "D": "over"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Động từ di chuyển đến địa điểm đích: <code>move to + địa điểm</code>. → chọn giới từ chuyển động <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>out</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>over</code><br><strong>• Dịch nghĩa:</strong> Hiệu sách Franklin sẽ chuyển đến một địa điểm lớn hơn trên phố Queen vào tháng tới."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Động từ di chuyển đến địa điểm đích: <code>move to + địa điểm</code>. → chọn giới từ chuyển động <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>out</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>over</code><br><strong>• Dịch nghĩa:</strong> Hiệu sách Franklin sẽ chuyển đến một địa điểm lớn hơn trên phố Queen vào tháng tới."
   },
   {
     "id": 109,
@@ -1631,11 +1631,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "for",
       "B": "with",
-      "C": "to",
-      "D": "at"
+      "C": "at",
+      "D": "to"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>respond to</code> (phản hồi lại). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Chuyên viên hỗ trợ của chúng tôi sẽ phản hồi các yêu cầu thanh toán khẩn cấp trong vòng hai giờ."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>respond to</code> (phản hồi lại). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chuyên viên hỗ trợ của chúng tôi sẽ phản hồi các yêu cầu thanh toán khẩn cấp trong vòng hai giờ."
   },
   {
     "id": 110,
@@ -1646,11 +1646,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "in",
       "B": "by",
-      "C": "until",
-      "D": "within"
+      "C": "within",
+      "D": "until"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Nhấn mạnh phạm vi hạn mức tối đa ('trong vòng 10 ngày lịch') → chọn <code>within</code>. → chọn giới từ (within) <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bạn phải hoàn tất khóa ôn tập an toàn trong vòng mười ngày kể từ ngày nhận việc."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Nhấn mạnh phạm vi hạn mức tối đa ('trong vòng 10 ngày lịch') → chọn <code>within</code>. → chọn giới từ (within) <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Bạn phải hoàn tất khóa ôn tập an toàn trong vòng mười ngày kể từ ngày nhận việc."
   },
   {
     "id": 111,
@@ -1691,11 +1691,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "until",
       "B": "for",
-      "C": "by",
-      "D": "since"
+      "C": "since",
+      "D": "by"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Cụm <code>at the latest</code> (muộn nhất là) luôn báo hiệu hạn chót → chọn <code>by</code>. → chọn giới từ (by) <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>since</code><br><strong>• Dịch nghĩa:</strong> Nhà cung cấp hứa hoàn thiện bản in thử chậm nhất là chiều thứ Tư."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Cụm <code>at the latest</code> (muộn nhất là) luôn báo hiệu hạn chót → chọn <code>by</code>. → chọn giới từ (by) <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà cung cấp hứa hoàn thiện bản in thử chậm nhất là chiều thứ Tư."
   },
   {
     "id": 114,
@@ -1705,12 +1705,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The shipping container ship sailed slowly ______ the newly dredged canal.",
     "options": {
       "A": "among",
-      "B": "at",
+      "B": "through",
       "C": "on",
-      "D": "through"
+      "D": "at"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Di chuyển đi xuyên qua kênh đào → chọn <code>through</code>. → chọn giới từ chuyển động <code>through</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>through</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tàu chở container di chuyển chậm qua con kênh mới được nạo vét."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Di chuyển đi xuyên qua kênh đào → chọn <code>through</code>. → chọn giới từ chuyển động <code>through</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>through</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Tàu chở container di chuyển chậm qua con kênh mới được nạo vét."
   },
   {
     "id": 115,
@@ -1719,13 +1719,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ to Ms. Sato's careful negotiations, our supplier lowered unit pricing by ten percent.",
     "options": {
-      "A": "Thanks",
+      "A": "Next",
       "B": "Prior",
-      "C": "Next",
+      "C": "Thanks",
       "D": "Close"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ chỉ nguyên nhân tích cực: <code>Thanks to</code> (nhờ có). → chọn cụm giới từ <code>Thanks</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Thanks</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Prior</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Next</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Close</code><br><strong>• Dịch nghĩa:</strong> Nhờ sự đàm phán khéo léo của bà Sato, nhà cung cấp đã giảm 10% đơn giá."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ chỉ nguyên nhân tích cực: <code>Thanks to</code> (nhờ có). → chọn cụm giới từ <code>Thanks</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Next</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Prior</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Thanks</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Close</code><br><strong>• Dịch nghĩa:</strong> Nhờ sự đàm phán khéo léo của bà Sato, nhà cung cấp đã giảm 10% đơn giá."
   },
   {
     "id": 116,
@@ -1735,12 +1735,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "On Tuesday, Mr. Molina will visit the Seoul office for the first time ______ becoming vice-president of operations.",
     "options": {
       "A": "under",
-      "B": "since",
-      "C": "past",
+      "B": "past",
+      "C": "since",
       "D": "until"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Sau cụm <code>for the first time</code> chỉ mốc kể từ khi nhậm chức (<code>becoming...</code>) → chọn <code>since</code>. → chọn giới từ thời gian <code>since</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>under</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>past</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Vào thứ Ba, ông Molina sẽ thăm văn phòng Seoul lần đầu tiên kể từ khi trở thành phó chủ tịch vận hành."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Sau cụm <code>for the first time</code> chỉ mốc kể từ khi nhậm chức (<code>becoming...</code>) → chọn <code>since</code>. → chọn giới từ thời gian <code>since</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>under</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>past</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Vào thứ Ba, ông Molina sẽ thăm văn phòng Seoul lần đầu tiên kể từ khi trở thành phó chủ tịch vận hành."
   },
   {
     "id": 117,
@@ -1751,11 +1751,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "across",
       "B": "upon",
-      "C": "about",
-      "D": "except"
+      "C": "except",
+      "D": "about"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>Information</code> đi với giới từ <code>about</code> / <code>on</code> (thông tin về điều gì). → chọn giới từ phụ thuộc <code>about</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upon</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>about</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>except</code><br><strong>• Dịch nghĩa:</strong> Thông tin về tác phẩm nghệ thuật ở sảnh có sẵn tại quầy lễ tân."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>Information</code> đi với giới từ <code>about</code> / <code>on</code> (thông tin về điều gì). → chọn giới từ phụ thuộc <code>about</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upon</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>except</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>about</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Thông tin về tác phẩm nghệ thuật ở sảnh có sẵn tại quầy lễ tân."
   },
   {
     "id": 118,
@@ -1765,12 +1765,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "______ spite of the tight budget, the team delivered an impressive trade-show booth.",
     "options": {
       "A": "On",
-      "B": "At",
+      "B": "In",
       "C": "By",
-      "D": "In"
+      "D": "At"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm nhượng bộ cố định: <code>In spite of + N</code> (= despite: mặc dù). → chọn cụm giới từ <code>In</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>By</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>In</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mặc dù ngân sách hạn hẹp, cả nhóm vẫn dựng được gian hàng triển lãm rất ấn tượng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm nhượng bộ cố định: <code>In spite of + N</code> (= despite: mặc dù). → chọn cụm giới từ <code>In</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>On</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>In</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>By</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>At</code><br><strong>• Dịch nghĩa:</strong> Mặc dù ngân sách hạn hẹp, cả nhóm vẫn dựng được gian hàng triển lãm rất ấn tượng."
   },
   {
     "id": 119,
@@ -1825,12 +1825,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The corporate headquarters is located ______ the bank and the post office.",
     "options": {
       "A": "among",
-      "B": "between",
+      "B": "behind",
       "C": "next to",
-      "D": "behind"
+      "D": "between"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Có 2 địa điểm nối bằng <code>and</code> (<code>the bank and the post office</code>) → dùng <code>between</code>. → chọn giới từ nơi chốn <code>between</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>between</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>next to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>behind</code><br><strong>• Dịch nghĩa:</strong> Trụ sở chính của công ty nằm giữa ngân hàng và bưu điện."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Có 2 địa điểm nối bằng <code>and</code> (<code>the bank and the post office</code>) → dùng <code>between</code>. → chọn giới từ nơi chốn <code>between</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>behind</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>next to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>between</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trụ sở chính của công ty nằm giữa ngân hàng và bưu điện."
   },
   {
     "id": 123,
@@ -1841,11 +1841,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "In addition to",
       "B": "In charge of",
-      "C": "According to",
-      "D": "Because of"
+      "C": "Because of",
+      "D": "According to"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ trích dẫn nguồn: <code>According to + N</code> (theo như báo cáo thời tiết). → chọn cụm giới từ <code>According to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>In addition to</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>In charge of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>According to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Because of</code><br><strong>• Dịch nghĩa:</strong> Theo như bản tin dự báo thời tiết, một cơn bão lớn dự kiến sẽ ập đến tối nay."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ trích dẫn nguồn: <code>According to + N</code> (theo như báo cáo thời tiết). → chọn cụm giới từ <code>According to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>In addition to</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>In charge of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Because of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>According to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Theo như bản tin dự báo thời tiết, một cơn bão lớn dự kiến sẽ ập đến tối nay."
   },
   {
     "id": 124,
@@ -1854,13 +1854,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Construction crews worked smoothly ______ the summer months without major injuries.",
     "options": {
-      "A": "until",
+      "A": "throughout",
       "B": "by",
       "C": "since",
-      "D": "throughout"
+      "D": "until"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Nhấn mạnh xuyên suốt cả khoảng thời gian (<code>the summer months</code>) → chọn <code>throughout</code>. → chọn giới từ (throughout) <code>throughout</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>throughout</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đội thi công làm việc thuận lợi suốt các tháng mùa hè mà không gặp chấn thương lớn nào."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Nhấn mạnh xuyên suốt cả khoảng thời gian (<code>the summer months</code>) → chọn <code>throughout</code>. → chọn giới từ (throughout) <code>throughout</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>throughout</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Đội thi công làm việc thuận lợi suốt các tháng mùa hè mà không gặp chấn thương lớn nào."
   },
   {
     "id": 125,
@@ -1885,12 +1885,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "______ to heavy fog at Heathrow, several inbound flights were diverted to Manchester.",
     "options": {
       "A": "According",
-      "B": "Owing",
+      "B": "Next",
       "C": "Prior",
-      "D": "Next"
+      "D": "Owing"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ chỉ nguyên nhân: <code>Owing to</code> (= due to: do, bởi vì). → chọn cụm giới từ <code>Owing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>According</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Owing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Prior</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Next</code><br><strong>• Dịch nghĩa:</strong> Do sương mù dày đặc tại Heathrow, một số chuyến bay đến đã phải chuyển hướng sang Manchester."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm giới từ chỉ nguyên nhân: <code>Owing to</code> (= due to: do, bởi vì). → chọn cụm giới từ <code>Owing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>According</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Next</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Prior</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Owing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Do sương mù dày đặc tại Heathrow, một số chuyến bay đến đã phải chuyển hướng sang Manchester."
   },
   {
     "id": 127,
@@ -1901,11 +1901,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "outside of",
       "B": "in front of",
-      "C": "prior to",
-      "D": "according to"
+      "C": "according to",
+      "D": "prior to"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm giới từ thời gian <code>prior to + V-ing/N</code> (= before: trước khi ứng tuyển). → chọn giới từ thời gian <code>prior to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>outside of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in front of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prior to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>according to</code><br><strong>• Dịch nghĩa:</strong> Người tìm việc nên chuẩn bị danh sách người giới thiệu chuyên môn trước khi nộp đơn ứng tuyển."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm giới từ thời gian <code>prior to + V-ing/N</code> (= before: trước khi ứng tuyển). → chọn giới từ thời gian <code>prior to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>outside of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in front of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>according to</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>prior to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người tìm việc nên chuẩn bị danh sách người giới thiệu chuyên môn trước khi nộp đơn ứng tuyển."
   },
   {
     "id": 128,
@@ -1915,12 +1915,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "To receive an electronic reminder when payment is due, set up an online account ______ Albright Bank.",
     "options": {
       "A": "of",
-      "B": "about",
+      "B": "with",
       "C": "over",
-      "D": "with"
+      "D": "about"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>open/set up an account with [ngân hàng]</code>. → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>about</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Để nhận lời nhắc điện tử khi đến hạn thanh toán, hãy mở tài khoản trực tuyến tại Ngân hàng Albright."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>open/set up an account with [ngân hàng]</code>. → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>about</code><br><strong>• Dịch nghĩa:</strong> Để nhận lời nhắc điện tử khi đến hạn thanh toán, hãy mở tài khoản trực tuyến tại Ngân hàng Albright."
   },
   {
     "id": 129,
@@ -1929,13 +1929,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "All visitors must sign the security register ______ place of the old paper log.",
     "options": {
-      "A": "in",
+      "A": "at",
       "B": "on",
-      "C": "at",
+      "C": "in",
       "D": "for"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in place of</code> (thay thế cho). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Tất cả khách tham quan phải ký sổ an ninh điện tử thay cho sổ giấy cũ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in place of</code> (thay thế cho). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Tất cả khách tham quan phải ký sổ an ninh điện tử thay cho sổ giấy cũ."
   },
   {
     "id": 130,
@@ -1945,12 +1945,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Employees must get approval from their supervisors ______ deleting data even if the data seem unused.",
     "options": {
       "A": "until",
-      "B": "before",
-      "C": "from",
+      "B": "from",
+      "C": "before",
       "D": "during"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Phải xin phép <em>trước khi</em> xóa dữ liệu → chọn <code>before</code> (+ V-ing). → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code><br><strong>• Dịch nghĩa:</strong> Nhân viên phải được cấp trên phê duyệt trước khi xóa dữ liệu ngay cả khi dữ liệu có vẻ không dùng nữa."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Phải xin phép <em>trước khi</em> xóa dữ liệu → chọn <code>before</code> (+ V-ing). → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code><br><strong>• Dịch nghĩa:</strong> Nhân viên phải được cấp trên phê duyệt trước khi xóa dữ liệu ngay cả khi dữ liệu có vẻ không dùng nữa."
   },
   {
     "id": 131,
@@ -1960,12 +1960,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "They are required to inform the human resources department when resigning due ______ a disagreement over company policy.",
     "options": {
       "A": "by",
-      "B": "on",
-      "C": "to",
+      "B": "to",
+      "C": "on",
       "D": "for"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>due to + N</code> (do, bởi vì). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Họ được yêu cầu thông báo phòng nhân sự khi nghỉ việc do bất đồng về chính sách công ty."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>due to + N</code> (do, bởi vì). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Họ được yêu cầu thông báo phòng nhân sự khi nghỉ việc do bất đồng về chính sách công ty."
   },
   {
     "id": 132,
@@ -1976,11 +1976,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "on",
       "B": "at",
-      "C": "by",
-      "D": "in"
+      "C": "in",
+      "D": "by"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm chỉ vị trí cố định: <code>in front of</code> (ở ngay phía trước). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chi nhánh trung tâm nằm ngay phía trước bưu điện trung tâm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm chỉ vị trí cố định: <code>in front of</code> (ở ngay phía trước). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Chi nhánh trung tâm nằm ngay phía trước bưu điện trung tâm."
   },
   {
     "id": 133,
@@ -2005,12 +2005,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Candidates who are interested ______ the job opening must submit their resumes by Monday.",
     "options": {
       "A": "on",
-      "B": "in",
+      "B": "with",
       "C": "at",
-      "D": "with"
+      "D": "in"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>be interested in</code> (quan tâm đến). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Ứng viên quan tâm đến vị trí tuyển dụng phải nộp hồ sơ trước thứ Hai."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>be interested in</code> (quan tâm đến). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ứng viên quan tâm đến vị trí tuyển dụng phải nộp hồ sơ trước thứ Hai."
   },
   {
     "id": 135,
@@ -2019,13 +2019,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T02 · P5 #128",
     "question": "Please inform Ms. Erwin of any complaints ______ those already discussed in today's meeting.",
     "options": {
-      "A": "between",
+      "A": "beyond",
       "B": "during",
-      "C": "beyond",
+      "C": "between",
       "D": "against"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Mang nghĩa 'ngoài những cái đã nêu' (<code>beyond those already discussed</code>) → chọn <code>beyond</code>. → chọn giới từ <code>beyond</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>beyond</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>against</code><br><strong>• Dịch nghĩa:</strong> Vui lòng thông báo cho bà Erwin mọi khiếu nại ngoài những vấn đề đã bàn trong cuộc họp hôm nay."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Mang nghĩa 'ngoài những cái đã nêu' (<code>beyond those already discussed</code>) → chọn <code>beyond</code>. → chọn giới từ <code>beyond</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>beyond</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>against</code><br><strong>• Dịch nghĩa:</strong> Vui lòng thông báo cho bà Erwin mọi khiếu nại ngoài những vấn đề đã bàn trong cuộc họp hôm nay."
   },
   {
     "id": 136,
@@ -2035,12 +2035,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The warranty remains valid ______ three years from the original purchase date.",
     "options": {
       "A": "since",
-      "B": "during",
+      "B": "for",
       "C": "by",
-      "D": "for"
+      "D": "during"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi với khoảng thời gian đếm được <code>three years</code> (thời lượng) → chọn <code>for</code>. → chọn giới từ thời gian <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chế độ bảo hành còn hiệu lực trong vòng ba năm kể từ ngày mua ban đầu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Đi với khoảng thời gian đếm được <code>three years</code> (thời lượng) → chọn <code>for</code>. → chọn giới từ thời gian <code>for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code><br><strong>• Dịch nghĩa:</strong> Chế độ bảo hành còn hiệu lực trong vòng ba năm kể từ ngày mua ban đầu."
   },
   {
     "id": 137,
@@ -2049,13 +2049,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "New interns should become familiar ______ our document-naming conventions.",
     "options": {
-      "A": "with",
+      "A": "on",
       "B": "for",
-      "C": "on",
+      "C": "with",
       "D": "at"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>be familiar with + sth</code> (nắm rõ, quen thuộc với). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Thực tập sinh mới nên làm quen với quy tắc đặt tên tài liệu của chúng tôi."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>be familiar with + sth</code> (nắm rõ, quen thuộc với). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Thực tập sinh mới nên làm quen với quy tắc đặt tên tài liệu của chúng tôi."
   },
   {
     "id": 138,
@@ -2095,12 +2095,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The committee showed strong commitment ______ lowering carbon emissions company-wide.",
     "options": {
       "A": "for",
-      "B": "with",
+      "B": "to",
       "C": "on",
-      "D": "to"
+      "D": "with"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>commitment</code> đi với giới từ <code>to</code> (cam kết đối với). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ủy ban thể hiện cam kết mạnh mẽ trong việc giảm phát thải carbon toàn công ty."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>commitment</code> đi với giới từ <code>to</code> (cam kết đối với). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Ủy ban thể hiện cam kết mạnh mẽ trong việc giảm phát thải carbon toàn công ty."
   },
   {
     "id": 141,
@@ -2109,13 +2109,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Economy 1 · T08 · P5 #107",
     "question": "According to a new study by Single Click, online shoppers search the Internet at least one week prior ______ actually purchasing their products.",
     "options": {
-      "A": "after",
+      "A": "to",
       "B": "of",
-      "C": "to",
+      "C": "after",
       "D": "about"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định: <code>prior to + V-ing/N</code> (trước khi làm gì). → chọn giới từ thời gian <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>after</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>about</code><br><strong>• Dịch nghĩa:</strong> Theo nghiên cứu mới của Single Click, người mua sắm trực tuyến tìm kiếm thông tin trên mạng ít nhất một tuần trước khi thực sự mua hàng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định: <code>prior to + V-ing/N</code> (trước khi làm gì). → chọn giới từ thời gian <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>after</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>about</code><br><strong>• Dịch nghĩa:</strong> Theo nghiên cứu mới của Single Click, người mua sắm trực tuyến tìm kiếm thông tin trên mạng ít nhất một tuần trước khi thực sự mua hàng."
   },
   {
     "id": 142,
@@ -2126,11 +2126,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "over",
       "B": "behind",
-      "C": "out of",
-      "D": "from"
+      "C": "from",
+      "D": "out of"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc: <code>obtain sth from [nguồn]</code> (thu thập thông tin từ nguồn khác). → chọn giới từ phụ thuộc <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>behind</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>out of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>from</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Thông báo này hướng dẫn chung về cách tìm thông tin tốt nhất từ các nguồn khác."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cấu trúc: <code>obtain sth from [nguồn]</code> (thu thập thông tin từ nguồn khác). → chọn giới từ phụ thuộc <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>behind</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>from</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>out of</code><br><strong>• Dịch nghĩa:</strong> Thông báo này hướng dẫn chung về cách tìm thông tin tốt nhất từ các nguồn khác."
   },
   {
     "id": 143,
@@ -2139,13 +2139,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ behalf of our entire staff, welcome to our annual innovation summit.",
     "options": {
-      "A": "On",
+      "A": "At",
       "B": "In",
-      "C": "At",
+      "C": "On",
       "D": "By"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>On behalf of</code> (thay mặt cho). → chọn cụm giới từ <code>On</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>On</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>In</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Thay mặt toàn thể nhân viên, chào mừng quý vị tới hội nghị đổi mới thường niên."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>On behalf of</code> (thay mặt cho). → chọn cụm giới từ <code>On</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>At</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>In</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>On</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>By</code><br><strong>• Dịch nghĩa:</strong> Thay mặt toàn thể nhân viên, chào mừng quý vị tới hội nghị đổi mới thường niên."
   },
   {
     "id": 144,
@@ -2171,11 +2171,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "with",
       "B": "for",
-      "C": "to",
-      "D": "from"
+      "C": "from",
+      "D": "to"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>access</code> luôn đi với giới từ <code>to</code> (quyền truy cập vào). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>from</code><br><strong>• Dịch nghĩa:</strong> Công ty giới hạn quyền truy cập vào các hồ sơ mật cho các quản lý cấp cao."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>access</code> luôn đi với giới từ <code>to</code> (quyền truy cập vào). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty giới hạn quyền truy cập vào các hồ sơ mật cho các quản lý cấp cao."
   },
   {
     "id": 146,
@@ -2215,12 +2215,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The legal advisor emphasized adherence ______ international privacy standards.",
     "options": {
       "A": "with",
-      "B": "to",
-      "C": "for",
+      "B": "for",
+      "C": "to",
       "D": "in"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>adherence</code> (sự tuân thủ) luôn đi với giới từ <code>to</code>. → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code><br><strong>• Dịch nghĩa:</strong> Cố vấn pháp lý nhấn mạnh việc tuân thủ các tiêu chuẩn bảo mật quốc tế."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>adherence</code> (sự tuân thủ) luôn đi với giới từ <code>to</code>. → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code><br><strong>• Dịch nghĩa:</strong> Cố vấn pháp lý nhấn mạnh việc tuân thủ các tiêu chuẩn bảo mật quốc tế."
   },
   {
     "id": 149,
@@ -2230,12 +2230,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "All final expense sheets must reach accounting ______ 4:00 P.M. sharp on Thursday.",
     "options": {
       "A": "until",
-      "B": "for",
-      "C": "by",
+      "B": "by",
+      "C": "for",
       "D": "since"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Hành động hoàn tất tại một thời điểm (hạn chót) → chọn <code>by</code> (không dùng <code>until</code>). → chọn giới từ (by) <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>since</code><br><strong>• Dịch nghĩa:</strong> Toàn bộ bảng kê chi phí cuối cùng phải gửi tới phòng kế toán chậm nhất đúng 4 giờ chiều thứ Năm."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Hành động hoàn tất tại một thời điểm (hạn chót) → chọn <code>by</code> (không dùng <code>until</code>). → chọn giới từ (by) <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>since</code><br><strong>• Dịch nghĩa:</strong> Toàn bộ bảng kê chi phí cuối cùng phải gửi tới phòng kế toán chậm nhất đúng 4 giờ chiều thứ Năm."
   },
   {
     "id": 150,
@@ -2244,13 +2244,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T09 · P5 #109",
     "question": "The factory will be situated away ______ the city's residential area to reduce complaints about noise and emissions.",
     "options": {
-      "A": "about",
+      "A": "from",
       "B": "with",
       "C": "out",
-      "D": "from"
+      "D": "about"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>away from</code> (cách xa khỏi khu vực nào). → chọn giới từ nơi chốn <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>about</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>out</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>from</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà máy sẽ được đặt cách xa khu dân cư của thành phố để giảm khiếu nại về tiếng ồn và khí thải."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Cụm giới từ cố định: <code>away from</code> (cách xa khỏi khu vực nào). → chọn giới từ nơi chốn <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>from</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>out</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>about</code><br><strong>• Dịch nghĩa:</strong> Nhà máy sẽ được đặt cách xa khu dân cư của thành phố để giảm khiếu nại về tiếng ồn và khí thải."
   },
   {
     "id": 151,
@@ -2259,13 +2259,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Residents protested ______ the proposed expansion of the industrial landfill.",
     "options": {
-      "A": "against",
-      "B": "to",
+      "A": "to",
+      "B": "against",
       "C": "with",
       "D": "for"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>protest against</code> (phản đối việc gì). → chọn giới từ phụ thuộc <code>against</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>against</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Cư dân đã phản đối đề xuất mở rộng bãi rác công nghiệp."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>protest against</code> (phản đối việc gì). → chọn giới từ phụ thuộc <code>against</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>against</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Cư dân đã phản đối đề xuất mở rộng bãi rác công nghiệp."
   },
   {
     "id": 152,
@@ -2291,11 +2291,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "into",
       "B": "across",
-      "C": "at",
-      "D": "among"
+      "C": "among",
+      "D": "at"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Tại một quầy/điểm cụ thể (<code>the concierge desk</code>) dùng giới từ <code>at</code>. → chọn giới từ nơi chốn <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>among</code><br><strong>• Dịch nghĩa:</strong> Du khách có thể nhận bản đồ thành phố miễn phí tại quầy hỗ trợ khách."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Tại một quầy/điểm cụ thể (<code>the concierge desk</code>) dùng giới từ <code>at</code>. → chọn giới từ nơi chốn <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Du khách có thể nhận bản đồ thành phố miễn phí tại quầy hỗ trợ khách."
   },
   {
     "id": 154,
@@ -2306,11 +2306,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "although",
       "B": "because",
-      "C": "instead of",
-      "D": "due to"
+      "C": "due to",
+      "D": "instead of"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Phía sau là cụm danh từ <code>a scheduling conflict</code> (không phải mệnh đề S+V) → loại liên từ <code>although/because</code>, chọn <code>due to</code>. → chọn cụm giới từ <code>due to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>although</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>instead of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>due to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cuộc họp bị hoãn do xung đột lịch trình giữa các thành viên hội đồng quản trị."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Phía sau là cụm danh từ <code>a scheduling conflict</code> (không phải mệnh đề S+V) → loại liên từ <code>although/because</code>, chọn <code>due to</code>. → chọn cụm giới từ <code>due to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>although</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>due to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>instead of</code><br><strong>• Dịch nghĩa:</strong> Cuộc họp bị hoãn do xung đột lịch trình giữa các thành viên hội đồng quản trị."
   },
   {
     "id": 155,
@@ -2335,12 +2335,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Ms. Kim walked briskly ______ the main conference hall after her call.",
     "options": {
       "A": "among",
-      "B": "toward",
-      "C": "between",
+      "B": "between",
+      "C": "toward",
       "D": "beside"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chỉ hướng di chuyển về phía nào (<code>toward the hall</code>) → chọn <code>toward</code>. → chọn giới từ chuyển động <code>toward</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>toward</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>beside</code><br><strong>• Dịch nghĩa:</strong> Cô Kim bước nhanh về phía hội trường chính sau cuộc gọi."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chỉ hướng di chuyển về phía nào (<code>toward the hall</code>) → chọn <code>toward</code>. → chọn giới từ chuyển động <code>toward</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>toward</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>beside</code><br><strong>• Dịch nghĩa:</strong> Cô Kim bước nhanh về phía hội trường chính sau cuộc gọi."
   },
   {
     "id": 157,
@@ -2349,13 +2349,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Ms. Park is currently ______ charge of coordinating all overseas vendor audits.",
     "options": {
-      "A": "on",
+      "A": "in",
       "B": "at",
-      "C": "in",
+      "C": "on",
       "D": "by"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in charge of</code> (phụ trách, chịu trách nhiệm về). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Cô Park hiện phụ trách điều phối mọi đợt kiểm toán nhà cung cấp nước ngoài."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in charge of</code> (phụ trách, chịu trách nhiệm về). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Cô Park hiện phụ trách điều phối mọi đợt kiểm toán nhà cung cấp nước ngoài."
   },
   {
     "id": 158,
@@ -2379,13 +2379,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T04 · P5 #114",
     "question": "Ms. Al-Omani will rely ______ team leaders to develop employee incentive programs.",
     "options": {
-      "A": "upon",
+      "A": "within",
       "B": "onto",
       "C": "into",
-      "D": "within"
+      "D": "upon"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>rely</code> đi với <code>on</code> hoặc <code>upon</code> (dựa vào, tin cậy vào). → chọn giới từ phụ thuộc <code>upon</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>upon</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>onto</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code><br><strong>• Dịch nghĩa:</strong> Bà Al-Omani sẽ dựa vào các trưởng nhóm để xây dựng chương trình khuyến khích nhân viên."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>rely</code> đi với <code>on</code> hoặc <code>upon</code> (dựa vào, tin cậy vào). → chọn giới từ phụ thuộc <code>upon</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>onto</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>upon</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bà Al-Omani sẽ dựa vào các trưởng nhóm để xây dựng chương trình khuyến khích nhân viên."
   },
   {
     "id": 160,
@@ -2439,13 +2439,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Operating profits fell ______ analysts' lowest projections for the third quarter.",
     "options": {
-      "A": "across",
+      "A": "below",
       "B": "among",
-      "C": "below",
+      "C": "across",
       "D": "beside"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Thấp hơn một ngưỡng/mức dự báo (<code>below projections</code>) → chọn <code>below</code>. → chọn giới từ (below) <code>below</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>below</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>beside</code><br><strong>• Dịch nghĩa:</strong> Lợi nhuận hoạt động rơi xuống dưới mức dự báo thấp nhất của các chuyên gia cho quý ba."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Thấp hơn một ngưỡng/mức dự báo (<code>below projections</code>) → chọn <code>below</code>. → chọn giới từ (below) <code>below</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>below</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>beside</code><br><strong>• Dịch nghĩa:</strong> Lợi nhuận hoạt động rơi xuống dưới mức dự báo thấp nhất của các chuyên gia cho quý ba."
   },
   {
     "id": 164,
@@ -2456,11 +2456,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "at",
       "B": "in",
-      "C": "over",
-      "D": "on"
+      "C": "on",
+      "D": "over"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trước số tầng tòa nhà (<code>the third floor</code>) luôn dùng giới từ <code>on</code>. → chọn giới từ nơi chốn <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà ăn mới nằm trên tầng ba ngay cạnh sân hiên."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trước số tầng tòa nhà (<code>the third floor</code>) luôn dùng giới từ <code>on</code>. → chọn giới từ nơi chốn <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>over</code><br><strong>• Dịch nghĩa:</strong> Nhà ăn mới nằm trên tầng ba ngay cạnh sân hiên."
   },
   {
     "id": 165,
@@ -2469,13 +2469,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Giáo trình · Ch10 #8",
     "question": "Mr. Patel attended the international conference ______ behalf of the entire sales team.",
     "options": {
-      "A": "on",
+      "A": "for",
       "B": "at",
       "C": "in",
-      "D": "for"
+      "D": "on"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>on behalf of</code> (thay mặt cho ai/tổ chức nào). → chọn cụm giới từ <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Ông Patel tham dự hội nghị quốc tế thay mặt cho toàn bộ đội ngũ kinh doanh."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>on behalf of</code> (thay mặt cho ai/tổ chức nào). → chọn cụm giới từ <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Patel tham dự hội nghị quốc tế thay mặt cho toàn bộ đội ngũ kinh doanh."
   },
   {
     "id": 166,
@@ -2485,12 +2485,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "______ from reducing waste, the new recycling program lowered disposal fees.",
     "options": {
       "A": "Except",
-      "B": "Aside",
-      "C": "Despite",
+      "B": "Despite",
+      "C": "Aside",
       "D": "Because"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Cụm cố định bổ sung ý: <code>Aside from</code> (= ngoài việc giảm rác thải, chương trình còn...). → chọn giới từ (aside from) <code>Aside</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Except</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Aside</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Despite</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Because</code><br><strong>• Dịch nghĩa:</strong> Ngoài việc giảm thiểu rác thải, chương trình tái chế mới còn cắt giảm phí xử lý rác."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Cụm cố định bổ sung ý: <code>Aside from</code> (= ngoài việc giảm rác thải, chương trình còn...). → chọn giới từ (aside from) <code>Aside</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Except</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Despite</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Aside</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Because</code><br><strong>• Dịch nghĩa:</strong> Ngoài việc giảm thiểu rác thải, chương trình tái chế mới còn cắt giảm phí xử lý rác."
   },
   {
     "id": 167,
@@ -2500,12 +2500,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The new courier depot is conveniently located ______ the airport highway.",
     "options": {
       "A": "between",
-      "B": "into",
-      "C": "near",
+      "B": "near",
+      "C": "into",
       "D": "among"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chỉ khoảng cách gần (<code>near the highway</code>) → chọn <code>near</code>. → chọn giới từ nơi chốn <code>near</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>near</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>among</code><br><strong>• Dịch nghĩa:</strong> Kho chuyển phát mới nằm ở vị trí thuận tiện gần đường cao tốc ra sân bay."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Chỉ khoảng cách gần (<code>near the highway</code>) → chọn <code>near</code>. → chọn giới từ nơi chốn <code>near</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>near</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>among</code><br><strong>• Dịch nghĩa:</strong> Kho chuyển phát mới nằm ở vị trí thuận tiện gần đường cao tốc ra sân bay."
   },
   {
     "id": 168,
@@ -2514,13 +2514,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "______ from the main lobby renovation, all hotel facilities remain fully open.",
     "options": {
-      "A": "Instead",
+      "A": "Apart",
       "B": "Because",
       "C": "Due",
-      "D": "Apart"
+      "D": "Instead"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>apart from</code> (= ngoại trừ / ngoài... ra). → chọn cụm giới từ <code>Apart</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Instead</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Due</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Apart</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngoại trừ sảnh chính đang cải tạo, mọi tiện ích khác của khách sạn vẫn mở cửa bình thường."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>apart from</code> (= ngoại trừ / ngoài... ra). → chọn cụm giới từ <code>Apart</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Apart</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Due</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Instead</code><br><strong>• Dịch nghĩa:</strong> Ngoại trừ sảnh chính đang cải tạo, mọi tiện ích khác của khách sạn vẫn mở cửa bình thường."
   },
   {
     "id": 169,
@@ -2529,13 +2529,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2020 · T09 · P5 #116",
     "question": "Ms. Amari has scanned the grant applications, and they will be submitted ______ the deadline.",
     "options": {
-      "A": "before",
-      "B": "along",
+      "A": "along",
+      "B": "before",
       "C": "over",
       "D": "during"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Mốc thời điểm <code>the deadline</code> (hạn chót) → phải nộp trước hạn chót: <code>before</code>. → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code><br><strong>• Dịch nghĩa:</strong> Cô Amari đã quét các đơn xin tài trợ và chúng sẽ được nộp trước hạn chót."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Mốc thời điểm <code>the deadline</code> (hạn chót) → phải nộp trước hạn chót: <code>before</code>. → chọn giới từ thời gian <code>before</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>before</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code><br><strong>• Dịch nghĩa:</strong> Cô Amari đã quét các đơn xin tài trợ và chúng sẽ được nộp trước hạn chót."
   },
   {
     "id": 170,
@@ -2545,12 +2545,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Cabinetmaker Finley Orcheta uses the finest woodworking machines imported ______ Denmark.",
     "options": {
       "A": "against",
-      "B": "from",
+      "B": "before",
       "C": "about",
-      "D": "before"
+      "D": "from"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>imported from + quốc gia</code> (nhập khẩu từ). → chọn giới từ phụ thuộc <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>against</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>from</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>about</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>before</code><br><strong>• Dịch nghĩa:</strong> Thợ đóng tủ Finley Orcheta sử dụng những máy làm gỗ tốt nhất nhập khẩu từ Đan Mạch."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm cố định: <code>imported from + quốc gia</code> (nhập khẩu từ). → chọn giới từ phụ thuộc <code>from</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>against</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>before</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>about</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>from</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Thợ đóng tủ Finley Orcheta sử dụng những máy làm gỗ tốt nhất nhập khẩu từ Đan Mạch."
   },
   {
     "id": 171,
@@ -2560,12 +2560,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The firm replaced outdated desks ______ conjunction with the carpet upgrade.",
     "options": {
       "A": "on",
-      "B": "at",
-      "C": "in",
+      "B": "in",
+      "C": "at",
       "D": "with"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in conjunction with</code> (kết hợp cùng với). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Công ty thay bàn làm việc cũ kết hợp cùng đợt nâng cấp thảm trải sàn."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>in conjunction with</code> (kết hợp cùng với). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Công ty thay bàn làm việc cũ kết hợp cùng đợt nâng cấp thảm trải sàn."
   },
   {
     "id": 172,
@@ -2574,13 +2574,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Economy 1 · T03 · P5 #123",
     "question": "Many branch offices were established in the suburbs 10 years ago, ______ which time the volume of traffic was also steadily increasing.",
     "options": {
-      "A": "at",
+      "A": "during",
       "B": "over",
       "C": "across",
-      "D": "during"
+      "D": "at"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định chỉ khoảng thời gian xảy ra đồng thời: <code>during which time</code> (trong khoảng thời gian đó). → chọn giới từ thời gian <code>during</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>during</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhiều chi nhánh được mở ở ngoại ô cách đây 10 năm, và trong suốt khoảng thời gian đó lưu lượng giao thông cũng tăng đều."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định chỉ khoảng thời gian xảy ra đồng thời: <code>during which time</code> (trong khoảng thời gian đó). → chọn giới từ thời gian <code>during</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>during</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>over</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Nhiều chi nhánh được mở ở ngoại ô cách đây 10 năm, và trong suốt khoảng thời gian đó lưu lượng giao thông cũng tăng đều."
   },
   {
     "id": 173,
@@ -2589,13 +2589,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Economy 1 · T04 · P5 #102",
     "question": "Some managers are supposed to meet each other at the end of the month to talk ______ their monthly performance reviews.",
     "options": {
-      "A": "about",
-      "B": "under",
+      "A": "under",
+      "B": "about",
       "C": "along",
       "D": "into"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>talk about sth</code> (trao đổi/bàn về vấn đề gì). → chọn giới từ phụ thuộc <code>about</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>about</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>under</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>into</code><br><strong>• Dịch nghĩa:</strong> Một số quản lý dự kiến gặp nhau cuối tháng để trao đổi về đánh giá hiệu suất hàng tháng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>talk about sth</code> (trao đổi/bàn về vấn đề gì). → chọn giới từ phụ thuộc <code>about</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>under</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>about</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>into</code><br><strong>• Dịch nghĩa:</strong> Một số quản lý dự kiến gặp nhau cuối tháng để trao đổi về đánh giá hiệu suất hàng tháng."
   },
   {
     "id": 174,
@@ -2604,13 +2604,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "The plant reduced packaging waste ______ half over the past twelve months.",
     "options": {
-      "A": "by",
-      "B": "in",
+      "A": "in",
+      "B": "by",
       "C": "on",
       "D": "at"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định diễn tả mức cắt giảm 50%: <code>reduce/cut ... in half</code> (giảm một nửa). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Nhà máy đã giảm một nửa lượng rác thải bao bì trong mười hai tháng qua."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định diễn tả mức cắt giảm 50%: <code>reduce/cut ... in half</code> (giảm một nửa). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Nhà máy đã giảm một nửa lượng rác thải bao bì trong mười hai tháng qua."
   },
   {
     "id": 175,
@@ -2621,11 +2621,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "since",
       "B": "by",
-      "C": "within",
-      "D": "at"
+      "C": "at",
+      "D": "within"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước khoảng thời gian giới hạn tối đa (<code>two working days</code>) → chọn <code>within</code>. → chọn giới từ thời gian <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi mong nhà cung cấp gửi lại phụ lục đã ký trong vòng hai ngày làm việc."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước khoảng thời gian giới hạn tối đa (<code>two working days</code>) → chọn <code>within</code>. → chọn giới từ thời gian <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi mong nhà cung cấp gửi lại phụ lục đã ký trong vòng hai ngày làm việc."
   },
   {
     "id": 176,
@@ -2649,13 +2649,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "ETS 2019 · T07 · P5 #116",
     "question": "Mr. Nigam was ______ retirement when his boss asked him to be the head of security at the new facility.",
     "options": {
-      "A": "close to",
+      "A": "ahead of",
       "B": "under",
-      "C": "ahead of",
+      "C": "close to",
       "D": "nearby"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm <code>close to + N</code> diễn tả sắp đến gần giai đoạn nào (<code>close to retirement</code>: sắp nghỉ hưu). → chọn giới từ <code>close to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>close to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>under</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ahead of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>nearby</code><br><strong>• Dịch nghĩa:</strong> Ông Nigam đã sắp nghỉ hưu khi sếp đề nghị ông làm trưởng ban an ninh tại cơ sở mới."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm <code>close to + N</code> diễn tả sắp đến gần giai đoạn nào (<code>close to retirement</code>: sắp nghỉ hưu). → chọn giới từ <code>close to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>ahead of</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>under</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>close to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>nearby</code><br><strong>• Dịch nghĩa:</strong> Ông Nigam đã sắp nghỉ hưu khi sếp đề nghị ông làm trưởng ban an ninh tại cơ sở mới."
   },
   {
     "id": 178,
@@ -2665,12 +2665,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "______ completing the safety quiz, staff can immediately download their certificates.",
     "options": {
       "A": "During",
-      "B": "After",
-      "C": "Until",
+      "B": "Until",
+      "C": "After",
       "D": "For"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chỉ thứ tự hành động nối tiếp (<code>After + V-ing</code>: sau khi hoàn tất bài kiểm tra). → chọn giới từ thời gian <code>After</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>During</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>After</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Until</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>For</code><br><strong>• Dịch nghĩa:</strong> Sau khi hoàn tất bài kiểm tra an toàn, nhân viên có thể tải ngay chứng chỉ của mình."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Chỉ thứ tự hành động nối tiếp (<code>After + V-ing</code>: sau khi hoàn tất bài kiểm tra). → chọn giới từ thời gian <code>After</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>During</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Until</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>After</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>For</code><br><strong>• Dịch nghĩa:</strong> Sau khi hoàn tất bài kiểm tra an toàn, nhân viên có thể tải ngay chứng chỉ của mình."
   },
   {
     "id": 179,
@@ -2681,11 +2681,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "to",
       "B": "for",
-      "C": "with",
-      "D": "by"
+      "C": "by",
+      "D": "with"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be compatible with</code> (tương thích với). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Mẫu điện thoại mới nhất của chúng tôi hoàn toàn tương thích với các bộ sạc không dây đời cũ."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm tính từ cố định: <code>be compatible with</code> (tương thích với). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mẫu điện thoại mới nhất của chúng tôi hoàn toàn tương thích với các bộ sạc không dây đời cũ."
   },
   {
     "id": 180,
@@ -2696,11 +2696,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "by",
       "B": "since",
-      "C": "within",
-      "D": "until"
+      "C": "until",
+      "D": "within"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Hành động/quyền sử dụng kéo dài liên tục tới mốc <code>10:00 P.M.</code> → chọn <code>until</code>. → chọn giới từ (until) <code>until</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Khách lưu trú có thể sử dụng hồ bơi khu VIP cho đến 10 giờ tối mỗi ngày."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Hành động/quyền sử dụng kéo dài liên tục tới mốc <code>10:00 P.M.</code> → chọn <code>until</code>. → chọn giới từ (until) <code>until</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code><br><strong>• Dịch nghĩa:</strong> Khách lưu trú có thể sử dụng hồ bơi khu VIP cho đến 10 giờ tối mỗi ngày."
   },
   {
     "id": 181,
@@ -2711,11 +2711,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "up",
       "B": "of",
-      "C": "on",
-      "D": "in"
+      "C": "in",
+      "D": "on"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>press</code> đi với giới từ <code>on</code> (nhấn lên bàn đạp). → chọn giới từ phụ thuộc <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>up</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code><br><strong>• Dịch nghĩa:</strong> Nhấn nhẹ lên bàn đạp bằng chân trái để nhả phanh tay của xe."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Động từ <code>press</code> đi với giới từ <code>on</code> (nhấn lên bàn đạp). → chọn giới từ phụ thuộc <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>up</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhấn nhẹ lên bàn đạp bằng chân trái để nhả phanh tay của xe."
   },
   {
     "id": 182,
@@ -2725,12 +2725,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "The conference room is available on a first-come, first-served basis ______ of booking size.",
     "options": {
       "A": "instead",
-      "B": "because",
+      "B": "irrespective",
       "C": "ahead",
-      "D": "irrespective"
+      "D": "because"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>irrespective of</code> (= regardless of: không phân biệt). → chọn cụm giới từ <code>irrespective</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>instead</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>because</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ahead</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>irrespective</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Phòng họp phục vụ theo thứ tự đến trước được trước, không phân biệt quy mô đặt chỗ."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>irrespective of</code> (= regardless of: không phân biệt). → chọn cụm giới từ <code>irrespective</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>instead</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>irrespective</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ahead</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>because</code><br><strong>• Dịch nghĩa:</strong> Phòng họp phục vụ theo thứ tự đến trước được trước, không phân biệt quy mô đặt chỗ."
   },
   {
     "id": 183,
@@ -2739,13 +2739,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "The quarterly board meeting begins promptly ______ 9:30 A.M. on the third floor.",
     "options": {
-      "A": "at",
+      "A": "in",
       "B": "on",
-      "C": "in",
+      "C": "at",
       "D": "by"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước giờ giấc chính xác (<code>9:30 A.M.</code>) luôn dùng giới từ <code>at</code>. → chọn giới từ thời gian <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Cuộc họp hội đồng quản trị hàng quý bắt đầu đúng 9:30 sáng trên tầng ba."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước giờ giấc chính xác (<code>9:30 A.M.</code>) luôn dùng giới từ <code>at</code>. → chọn giới từ thời gian <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Cuộc họp hội đồng quản trị hàng quý bắt đầu đúng 9:30 sáng trên tầng ba."
   },
   {
     "id": 184,
@@ -2769,13 +2769,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "All policy revisions take effect immediately ______ respect to regional sales teams.",
     "options": {
-      "A": "in",
+      "A": "with",
       "B": "on",
-      "C": "with",
+      "C": "in",
       "D": "at"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>with respect to</code> (đối với/liên quan đến). → chọn cụm giới từ <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Mọi điều chỉnh chính sách có hiệu lực ngay đối với các đội kinh doanh khu vực."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm cố định: <code>with respect to</code> (đối với/liên quan đến). → chọn cụm giới từ <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Mọi điều chỉnh chính sách có hiệu lực ngay đối với các đội kinh doanh khu vực."
   },
   {
     "id": 186,
@@ -2786,11 +2786,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "on",
       "B": "at",
-      "C": "until",
-      "D": "in"
+      "C": "in",
+      "D": "until"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước tên tháng đứng một mình (<code>August</code>) luôn dùng giới từ <code>in</code>. → chọn giới từ thời gian <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>until</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Thực tập sinh theo mùa thường hoàn tất dự án tổng kết cuối kỳ vào tháng Tám."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Trước tên tháng đứng một mình (<code>August</code>) luôn dùng giới từ <code>in</code>. → chọn giới từ thời gian <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Thực tập sinh theo mùa thường hoàn tất dự án tổng kết cuối kỳ vào tháng Tám."
   },
   {
     "id": 187,
@@ -2799,13 +2799,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Giáo trình · Ch10 #10",
     "question": "The marketing department is looking for an effective solution ______ the drop in sales.",
     "options": {
-      "A": "to",
+      "A": "for",
       "B": "of",
       "C": "with",
-      "D": "for"
+      "D": "to"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>solution</code> đi với giới từ <code>to</code> (giải pháp cho vấn đề). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Bộ phận tiếp thị đang tìm kiếm giải pháp hiệu quả cho tình trạng sụt giảm doanh số."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>solution</code> đi với giới từ <code>to</code> (giải pháp cho vấn đề). → chọn giới từ phụ thuộc <code>to</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bộ phận tiếp thị đang tìm kiếm giải pháp hiệu quả cho tình trạng sụt giảm doanh số."
   },
   {
     "id": 188,
@@ -2814,13 +2814,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "Customers can settle outstanding balances by credit card or ______ check.",
     "options": {
-      "A": "in",
-      "B": "by",
+      "A": "by",
+      "B": "in",
       "C": "at",
       "D": "on"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm phương thức thanh toán: <code>by check / by credit card</code> (không dùng mạo từ). → chọn giới từ phương thức <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Khách hàng có thể thanh toán số dư bằng thẻ tín dụng hoặc séc."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Phương thức, vai trò & mục đích<br><strong>• Phân tích:</strong> Cụm phương thức thanh toán: <code>by check / by credit card</code> (không dùng mạo từ). → chọn giới từ phương thức <code>by</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>by</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code><br><strong>• Dịch nghĩa:</strong> Khách hàng có thể thanh toán số dư bằng thẻ tín dụng hoặc séc."
   },
   {
     "id": 189,
@@ -2829,13 +2829,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "The software patch will deploy automatically ______ night while traffic is lowest.",
     "options": {
-      "A": "on",
+      "A": "at",
       "B": "in",
-      "C": "at",
+      "C": "on",
       "D": "by"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định: <code>at night</code> (vào ban đêm). → chọn giới từ thời gian <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Bản vá phần mềm sẽ tự động triển khai vào ban đêm khi lưu lượng truy cập thấp nhất."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Cụm cố định: <code>at night</code> (vào ban đêm). → chọn giới từ thời gian <code>at</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>by</code><br><strong>• Dịch nghĩa:</strong> Bản vá phần mềm sẽ tự động triển khai vào ban đêm khi lưu lượng truy cập thấp nhất."
   },
   {
     "id": 190,
@@ -2846,11 +2846,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "for",
       "B": "at",
-      "C": "of",
-      "D": "with"
+      "C": "with",
+      "D": "of"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>satisfaction</code> đi với giới từ <code>with</code> (hài lòng với). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>of</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Khách hàng bày tỏ sự hài lòng với tốc độ dịch vụ đổi trả bảo hành của chúng tôi."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Danh từ <code>satisfaction</code> đi với giới từ <code>with</code> (hài lòng với). → chọn giới từ phụ thuộc <code>with</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>for</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>with</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>of</code><br><strong>• Dịch nghĩa:</strong> Khách hàng bày tỏ sự hài lòng với tốc độ dịch vụ đổi trả bảo hành của chúng tôi."
   },
   {
     "id": 191,
@@ -2875,12 +2875,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Buses leaving the city terminal were delayed due to icy conditions ______ the roads.",
     "options": {
       "A": "out",
-      "B": "on",
-      "C": "from",
+      "B": "from",
+      "C": "on",
       "D": "until"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trên bề mặt đường (<code>on the roads</code>) → chọn <code>on</code>. → chọn giới từ nơi chốn <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>out</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Các chuyến xe buýt rời bến trung tâm bị trễ do mặt đường đóng băng trơn trượt."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Trên bề mặt đường (<code>on the roads</code>) → chọn <code>on</code>. → chọn giới từ nơi chốn <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>out</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>from</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>until</code><br><strong>• Dịch nghĩa:</strong> Các chuyến xe buýt rời bến trung tâm bị trễ do mặt đường đóng băng trơn trượt."
   },
   {
     "id": 193,
@@ -2890,12 +2890,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Mr. Cho specializes ______ negotiating long-term freight contracts with European ports.",
     "options": {
       "A": "at",
-      "B": "on",
-      "C": "in",
+      "B": "in",
+      "C": "on",
       "D": "for"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm động từ cố định: <code>specialize in + V-ing/N</code> (chuyên về lĩnh vực gì). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Ông Cho chuyên đàm phán hợp đồng vận tải dài hạn với các cảng châu Âu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ phụ thuộc (Collocation)<br><strong>• Phân tích:</strong> Cụm động từ cố định: <code>specialize in + V-ing/N</code> (chuyên về lĩnh vực gì). → chọn giới từ phụ thuộc <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>for</code><br><strong>• Dịch nghĩa:</strong> Ông Cho chuyên đàm phán hợp đồng vận tải dài hạn với các cảng châu Âu."
   },
   {
     "id": 194,
@@ -2904,13 +2904,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "A pedestrian footbridge stretches ______ the river connecting both office parks.",
     "options": {
-      "A": "between",
+      "A": "across",
       "B": "through",
       "C": "during",
-      "D": "across"
+      "D": "between"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Bắc ngang qua một bề mặt/con sông từ bờ này sang bờ kia (<code>across the river</code>) → chọn <code>across</code>. → chọn giới từ (across) <code>across</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>between</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>through</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một cây cầu đi bộ bắc ngang qua sông kết nối cả hai khu văn phòng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Bắc ngang qua một bề mặt/con sông từ bờ này sang bờ kia (<code>across the river</code>) → chọn <code>across</code>. → chọn giới từ (across) <code>across</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>across</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>through</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>between</code><br><strong>• Dịch nghĩa:</strong> Một cây cầu đi bộ bắc ngang qua sông kết nối cả hai khu văn phòng."
   },
   {
     "id": 195,
@@ -2919,13 +2919,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "All emergency exit signs hang visibly ______ the stairwell doorways.",
     "options": {
-      "A": "above",
+      "A": "within",
       "B": "among",
-      "C": "within",
+      "C": "above",
       "D": "along"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Vị trí cao hơn nhưng không chạm bề mặt (treo phía trên cửa) → chọn <code>above</code>. → chọn giới từ nơi chốn <code>above</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>above</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>along</code><br><strong>• Dịch nghĩa:</strong> Tất cả biển chỉ dẫn lối thoát hiểm được treo dễ thấy phía trên cửa cầu thang."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Vị trí cao hơn nhưng không chạm bề mặt (treo phía trên cửa) → chọn <code>above</code>. → chọn giới từ nơi chốn <code>above</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>within</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>above</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>along</code><br><strong>• Dịch nghĩa:</strong> Tất cả biển chỉ dẫn lối thoát hiểm được treo dễ thấy phía trên cửa cầu thang."
   },
   {
     "id": 196,
@@ -2951,11 +2951,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "options": {
       "A": "among",
       "B": "along",
-      "C": "between",
-      "D": "across"
+      "C": "across",
+      "D": "between"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Chỉ có đúng <strong>hai</strong> người (<code>The two regional managers</code>) → dùng <code>between</code>. → chọn giới từ (between) <code>between</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>between</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>across</code><br><strong>• Dịch nghĩa:</strong> Hai quản lý khu vực đã chia nhau phụ trách giám sát dự án."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cặp giới từ dễ nhầm<br><strong>• Phân tích:</strong> Chỉ có đúng <strong>hai</strong> người (<code>The two regional managers</code>) → dùng <code>between</code>. → chọn giới từ (between) <code>between</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>among</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>along</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>across</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>between</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hai quản lý khu vực đã chia nhau phụ trách giám sát dự án."
   },
   {
     "id": 198,
@@ -2965,12 +2965,12 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Please sign your initials ______ the bottom line of every printed page.",
     "options": {
       "A": "in",
-      "B": "at",
+      "B": "on",
       "C": "into",
-      "D": "on"
+      "D": "at"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Viết trên một dòng kẻ/bề mặt giấy (<code>on the bottom line</code>) → chọn <code>on</code>. → chọn giới từ nơi chốn <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>on</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng ký tắt ở dòng cuối cùng trên mỗi trang in."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ nơi chốn & chuyển động<br><strong>• Phân tích:</strong> Viết trên một dòng kẻ/bề mặt giấy (<code>on the bottom line</code>) → chọn <code>on</code>. → chọn giới từ nơi chốn <code>on</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>into</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>at</code><br><strong>• Dịch nghĩa:</strong> Vui lòng ký tắt ở dòng cuối cùng trên mỗi trang in."
   },
   {
     "id": 199,
@@ -2979,13 +2979,13 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "source": "Biên soạn thêm",
     "question": "We are writing ______ response to your inquiry about bulk pricing discounts.",
     "options": {
-      "A": "in",
+      "A": "with",
       "B": "on",
       "C": "at",
-      "D": "with"
+      "D": "in"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm mở đầu thư tín quen thuộc: <code>in response to</code> (để phản hồi lại). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>in</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>with</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi viết thư này để phản hồi thắc mắc của bạn về chiết khấu mua số lượng lớn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Cụm giới từ cố định<br><strong>• Phân tích:</strong> Cụm mở đầu thư tín quen thuộc: <code>in response to</code> (để phản hồi lại). → chọn cụm giới từ <code>in</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>with</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>on</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>at</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>in</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi viết thư này để phản hồi thắc mắc của bạn về chiết khấu mua số lượng lớn."
   },
   {
     "id": 200,
@@ -2995,11 +2995,11 @@ window.TOEIC_GRAMMAR_BANKS[9] = [
     "question": "Once the returned item is received, a refund will appear on your credit-card statement ______ five business days.",
     "options": {
       "A": "during",
-      "B": "within",
+      "B": "when",
       "C": "since",
-      "D": "when"
+      "D": "within"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Khoảng thời gian hoàn tiền <code>five business days</code> → chọn <code>within</code> (trong vòng). → chọn giới từ thời gian <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>within</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Ngay khi nhận được hàng hoàn trả, khoản hoàn tiền sẽ xuất hiện trên sao kê thẻ tín dụng của bạn trong vòng năm ngày làm việc."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Giới từ / Giới từ thời gian<br><strong>• Phân tích:</strong> Khoảng thời gian hoàn tiền <code>five business days</code> → chọn <code>within</code> (trong vòng). → chọn giới từ thời gian <code>within</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>since</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>within</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngay khi nhận được hàng hoàn trả, khoản hoàn tiền sẽ xuất hiện trên sao kê thẻ tín dụng của bạn trong vòng năm ngày làm việc."
   }
 ];

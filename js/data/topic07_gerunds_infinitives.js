@@ -39,13 +39,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "ETS 2020 · T06 · P5 #107",
     "question": "Hikers are invited ______ the information center for trail maps of Far Valley Park.",
     "options": {
-      "A": "visiting",
+      "A": "to visit",
       "B": "visits",
-      "C": "to visit",
+      "C": "visiting",
       "D": "having visited"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động của <code>invite + O + to V</code> là <code>be invited + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to visit</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>visiting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>visits</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to visit</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>having visited</code><br><strong>• Dịch nghĩa:</strong> Người đi bộ đường dài được mời ghé trung tâm thông tin để lấy bản đồ đường mòn Công viên Far Valley."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động của <code>invite + O + to V</code> là <code>be invited + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to visit</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to visit</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>visits</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>visiting</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>having visited</code><br><strong>• Dịch nghĩa:</strong> Người đi bộ đường dài được mời ghé trung tâm thông tin để lấy bản đồ đường mòn Công viên Far Valley."
   },
   {
     "id": 4,
@@ -56,11 +56,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to upload",
       "B": "upload",
-      "C": "uploaded",
-      "D": "uploading"
+      "C": "uploading",
+      "D": "uploaded"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>admitted</code> (thừa nhận) ta dùng danh động từ: <code>admit + V-ing</code>. → chọn danh động từ (V-ing) <code>uploading</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to upload</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upload</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>uploaded</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>uploading</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Kỹ sư phần mềm thừa nhận đã tải nhầm tệp cấu hình lên máy chủ vận hành chính thức."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>admitted</code> (thừa nhận) ta dùng danh động từ: <code>admit + V-ing</code>. → chọn danh động từ (V-ing) <code>uploading</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to upload</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upload</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>uploading</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>uploaded</code><br><strong>• Dịch nghĩa:</strong> Kỹ sư phần mềm thừa nhận đã tải nhầm tệp cấu hình lên máy chủ vận hành chính thức."
   },
   {
     "id": 5,
@@ -69,13 +69,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Giáo trình · Ch08 #1",
     "question": "The senior management team is firmly committed to ______ full transparency across all financial operations.",
     "options": {
-      "A": "maintaining",
+      "A": "to maintain",
       "B": "maintain",
       "C": "maintenance",
-      "D": "to maintain"
+      "D": "maintaining"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Trong cụm <code>be committed to</code>, từ <code>to</code> là giới từ (không phải dấu hiệu của động từ nguyên mẫu), nên bắt buộc theo sau bởi <code>V-ing</code>. → chọn danh động từ (V-ing) <code>maintaining</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>maintaining</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>maintain</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>maintenance</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to maintain</code><br><strong>• Dịch nghĩa:</strong> Ban lãnh đạo cấp cao kiên quyết cam kết duy trì tính minh bạch hoàn toàn trong mọi hoạt động tài chính."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Trong cụm <code>be committed to</code>, từ <code>to</code> là giới từ (không phải dấu hiệu của động từ nguyên mẫu), nên bắt buộc theo sau bởi <code>V-ing</code>. → chọn danh động từ (V-ing) <code>maintaining</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to maintain</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>maintain</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>maintenance</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>maintaining</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ban lãnh đạo cấp cao kiên quyết cam kết duy trì tính minh bạch hoàn toàn trong mọi hoạt động tài chính."
   },
   {
     "id": 6,
@@ -85,12 +85,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The annual technology conference provides junior engineers with a valuable opportunity ______ from industry leaders.",
     "options": {
       "A": "learn",
-      "B": "to learn",
+      "B": "learning",
       "C": "learned",
-      "D": "learning"
+      "D": "to learn"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Danh từ <code>opportunity</code> (cơ hội) luôn đi kèm động từ nguyên mẫu có <code>to</code>: <code>opportunity + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to learn</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>learn</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to learn</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>learned</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>learning</code><br><strong>• Dịch nghĩa:</strong> Hội nghị công nghệ thường niên mang đến cho các kỹ sư trẻ cơ hội quý giá để học hỏi từ các nhà lãnh đạo ngành."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Danh từ <code>opportunity</code> (cơ hội) luôn đi kèm động từ nguyên mẫu có <code>to</code>: <code>opportunity + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to learn</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>learn</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>learning</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>learned</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to learn</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hội nghị công nghệ thường niên mang đến cho các kỹ sư trẻ cơ hội quý giá để học hỏi từ các nhà lãnh đạo ngành."
   },
   {
     "id": 7,
@@ -100,12 +100,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "During the briefing, Mr. Ortiz mentioned ______ two senior designers for the rebranding task.",
     "options": {
       "A": "to hire",
-      "B": "hire",
-      "C": "hiring",
+      "B": "hiring",
+      "C": "hire",
       "D": "hired"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>mentioned</code> (đề cập) ta dùng danh động từ: <code>mention + V-ing</code>. → chọn danh động từ (V-ing) <code>hiring</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to hire</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hire</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hiring</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>hired</code><br><strong>• Dịch nghĩa:</strong> Trong buổi họp nhanh, ông Ortiz có đề cập đến việc tuyển hai nhà thiết kế cao cấp cho nhiệm vụ tái định vị thương hiệu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>mentioned</code> (đề cập) ta dùng danh động từ: <code>mention + V-ing</code>. → chọn danh động từ (V-ing) <code>hiring</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to hire</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hiring</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hire</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>hired</code><br><strong>• Dịch nghĩa:</strong> Trong buổi họp nhanh, ông Ortiz có đề cập đến việc tuyển hai nhà thiết kế cao cấp cho nhiệm vụ tái định vị thương hiệu."
   },
   {
     "id": 8,
@@ -129,13 +129,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "ETS 2019 · T05 · P5 #125",
     "question": "As the rental agreement with the Smith Group is set ______ soon, the available office space can be advertised.",
     "options": {
-      "A": "to expire",
+      "A": "expiring",
       "B": "expired",
       "C": "will have expired",
-      "D": "expiring"
+      "D": "to expire"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>be set + to V</code> (sắp sửa, được ấn định sẽ làm gì). → chọn động từ nguyên mẫu (to V) <code>to expire</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to expire</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>expired</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will have expired</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>expiring</code><br><strong>• Dịch nghĩa:</strong> Vì hợp đồng thuê với Smith Group sắp hết hạn, mặt bằng văn phòng trống có thể bắt đầu được quảng cáo."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>be set + to V</code> (sắp sửa, được ấn định sẽ làm gì). → chọn động từ nguyên mẫu (to V) <code>to expire</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>expiring</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>expired</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will have expired</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to expire</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vì hợp đồng thuê với Smith Group sắp hết hạn, mặt bằng văn phòng trống có thể bắt đầu được quảng cáo."
   },
   {
     "id": 10,
@@ -160,12 +160,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Without ______ a valid parking permit, visitors may be charged the full daily garage rate.",
     "options": {
       "A": "display",
-      "B": "displayed",
-      "C": "displaying",
+      "B": "displaying",
+      "C": "displayed",
       "D": "to display"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>Without</code> (mà không) bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>displaying</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>display</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>displayed</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>displaying</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to display</code><br><strong>• Dịch nghĩa:</strong> Nếu không xuất trình giấy phép đỗ xe hợp lệ, khách đến thăm có thể bị tính mức phí giữ xe cả ngày."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>Without</code> (mà không) bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>displaying</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>display</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>displaying</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>displayed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to display</code><br><strong>• Dịch nghĩa:</strong> Nếu không xuất trình giấy phép đỗ xe hợp lệ, khách đến thăm có thể bị tính mức phí giữ xe cả ngày."
   },
   {
     "id": 12,
@@ -176,11 +176,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "stimulate",
       "B": "will stimulate",
-      "C": "are stimulating",
-      "D": "to stimulate"
+      "C": "to stimulate",
+      "D": "are stimulating"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Dùng động từ nguyên mẫu chỉ mục đích <code>to V</code> ('để kích thích năng suất'). → chọn động từ nguyên mẫu (to V) <code>to stimulate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>stimulate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>will stimulate</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>are stimulating</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to stimulate</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ban quản lý tại Tập đoàn Otto đưa ra các khoản khuyến khích nhằm nâng cao năng suất của nhân viên."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Dùng động từ nguyên mẫu chỉ mục đích <code>to V</code> ('để kích thích năng suất'). → chọn động từ nguyên mẫu (to V) <code>to stimulate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>stimulate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>will stimulate</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to stimulate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>are stimulating</code><br><strong>• Dịch nghĩa:</strong> Ban quản lý tại Tập đoàn Otto đưa ra các khoản khuyến khích nhằm nâng cao năng suất của nhân viên."
   },
   {
     "id": 13,
@@ -204,13 +204,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Staff members excelled at ______ calm during the unexpected power outage yesterday.",
     "options": {
-      "A": "remain",
-      "B": "remaining",
+      "A": "remaining",
+      "B": "remain",
       "C": "remained",
       "D": "to remain"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau cụm <code>excel at</code> (xuất sắc trong việc gì) là giới từ <code>at</code> nên dùng <code>V-ing</code>. → chọn danh động từ (V-ing) <code>remaining</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>remain</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>remaining</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>remained</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to remain</code><br><strong>• Dịch nghĩa:</strong> Các nhân viên đã rất xuất sắc khi giữ được bình tĩnh trong sự cố mất điện bất ngờ hôm qua."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau cụm <code>excel at</code> (xuất sắc trong việc gì) là giới từ <code>at</code> nên dùng <code>V-ing</code>. → chọn danh động từ (V-ing) <code>remaining</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>remaining</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>remain</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>remained</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to remain</code><br><strong>• Dịch nghĩa:</strong> Các nhân viên đã rất xuất sắc khi giữ được bình tĩnh trong sự cố mất điện bất ngờ hôm qua."
   },
   {
     "id": 15,
@@ -236,11 +236,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "restoration",
       "B": "restored",
-      "C": "had restored",
-      "D": "to restore"
+      "C": "to restore",
+      "D": "had restored"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>works</code> diễn tả mục đích ('nỗ lực để khôi phục') → dùng <code>to V</code> (<code>to restore</code>). → chọn động từ nguyên mẫu (to V) <code>to restore</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>restoration</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>restored</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>had restored</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to restore</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng kiên nhẫn trong khi bộ phận CNTT đang nỗ lực khôi phục dịch vụ cho ứng dụng doanh nghiệp của bạn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>works</code> diễn tả mục đích ('nỗ lực để khôi phục') → dùng <code>to V</code> (<code>to restore</code>). → chọn động từ nguyên mẫu (to V) <code>to restore</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>restoration</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>restored</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to restore</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>had restored</code><br><strong>• Dịch nghĩa:</strong> Vui lòng kiên nhẫn trong khi bộ phận CNTT đang nỗ lực khôi phục dịch vụ cho ứng dụng doanh nghiệp của bạn."
   },
   {
     "id": 17,
@@ -249,13 +249,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The updated software allows technicians ______ diagnostic reports remotely from tablets.",
     "options": {
-      "A": "to generate",
-      "B": "generating",
+      "A": "generating",
+      "B": "to generate",
       "C": "generate",
       "D": "generated"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>allow + O + to V</code> (cho phép ai làm gì). Lưu ý khi không có tân ngữ mới dùng <code>allow + V-ing</code>. → chọn động từ nguyên mẫu (to V) <code>to generate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to generate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>generating</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>generate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>generated</code><br><strong>• Dịch nghĩa:</strong> Phần mềm cập nhật cho phép kỹ thuật viên xuất báo cáo chẩn đoán từ xa bằng máy tính bảng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>allow + O + to V</code> (cho phép ai làm gì). Lưu ý khi không có tân ngữ mới dùng <code>allow + V-ing</code>. → chọn động từ nguyên mẫu (to V) <code>to generate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>generating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to generate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>generate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>generated</code><br><strong>• Dịch nghĩa:</strong> Phần mềm cập nhật cho phép kỹ thuật viên xuất báo cáo chẩn đoán từ xa bằng máy tính bảng."
   },
   {
     "id": 18,
@@ -265,12 +265,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "I meant ______ the updated floor plan yesterday, but the server crashed at noon.",
     "options": {
       "A": "attaching",
-      "B": "to attach",
+      "B": "attached",
       "C": "attach",
-      "D": "attached"
+      "D": "to attach"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>mean + to V</code> = có ý định làm gì (nhưng có thể chưa kịp làm). → chọn động từ nguyên mẫu (to V) <code>to attach</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>attaching</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to attach</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>attach</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>attached</code><br><strong>• Dịch nghĩa:</strong> Tôi đã định đính kèm bản mặt bằng cập nhật hôm qua, nhưng máy chủ bị sập vào buổi trưa."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>mean + to V</code> = có ý định làm gì (nhưng có thể chưa kịp làm). → chọn động từ nguyên mẫu (to V) <code>to attach</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>attaching</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>attached</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>attach</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to attach</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tôi đã định đính kèm bản mặt bằng cập nhật hôm qua, nhưng máy chủ bị sập vào buổi trưa."
   },
   {
     "id": 19,
@@ -279,13 +279,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Both departments strive ______ all customer inquiries within twenty-four business hours.",
     "options": {
-      "A": "answering",
+      "A": "to answer",
       "B": "answer",
-      "C": "to answer",
+      "C": "answering",
       "D": "answered"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>strive</code> (phấn đấu, nỗ lực) luôn dùng <code>to V</code>: <code>strive + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to answer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>answering</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>answer</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to answer</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>answered</code><br><strong>• Dịch nghĩa:</strong> Cả hai bộ phận đều phấn đấu giải đáp mọi thắc mắc của khách hàng trong vòng hai mươi tư giờ làm việc."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>strive</code> (phấn đấu, nỗ lực) luôn dùng <code>to V</code>: <code>strive + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to answer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to answer</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>answer</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>answering</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>answered</code><br><strong>• Dịch nghĩa:</strong> Cả hai bộ phận đều phấn đấu giải đáp mọi thắc mắc của khách hàng trong vòng hai mươi tư giờ làm việc."
   },
   {
     "id": 20,
@@ -296,11 +296,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "enabling",
       "B": "enable",
-      "C": "enabled",
-      "D": "to enable"
+      "C": "to enable",
+      "D": "enabled"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>instruct + O + to V</code> (chỉ dẫn/yêu cầu ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to enable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>enabling</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>enable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>enabled</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to enable</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Giám đốc CNTT chỉ dẫn nhân viên bật xác thực hai yếu tố trước sáng thứ Hai."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>instruct + O + to V</code> (chỉ dẫn/yêu cầu ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to enable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>enabling</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>enable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to enable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>enabled</code><br><strong>• Dịch nghĩa:</strong> Giám đốc CNTT chỉ dẫn nhân viên bật xác thực hai yếu tố trước sáng thứ Hai."
   },
   {
     "id": 21,
@@ -311,11 +311,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to install",
       "B": "install",
-      "C": "installing",
-      "D": "installed"
+      "C": "installed",
+      "D": "installing"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>suggested</code> luôn dùng danh động từ (<code>suggest + V-ing</code>). → chọn danh động từ (V-ing) <code>installing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to install</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>install</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>installing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>installed</code><br><strong>• Dịch nghĩa:</strong> Cư dân đã đề xuất lắp đặt thêm giá để xe đạp cạnh lối vào chính của ga tàu điện ngầm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>suggested</code> luôn dùng danh động từ (<code>suggest + V-ing</code>). → chọn danh động từ (V-ing) <code>installing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to install</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>install</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>installed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>installing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cư dân đã đề xuất lắp đặt thêm giá để xe đạp cạnh lối vào chính của ga tàu điện ngầm."
   },
   {
     "id": 22,
@@ -324,13 +324,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "After ______ the quarterly sales figures, the board raised its full-year revenue forecast.",
     "options": {
-      "A": "evaluate",
+      "A": "evaluating",
       "B": "evaluated",
       "C": "to evaluate",
-      "D": "evaluating"
+      "D": "evaluate"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>After</code> (khi rút gọn chủ ngữ) và trước tân ngữ <code>figures</code> ta dùng <code>V-ing</code>. → chọn danh động từ (V-ing) <code>evaluating</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>evaluate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>evaluated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to evaluate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>evaluating</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sau khi đánh giá số liệu doanh số hàng quý, hội đồng đã nâng dự báo doanh thu cả năm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>After</code> (khi rút gọn chủ ngữ) và trước tân ngữ <code>figures</code> ta dùng <code>V-ing</code>. → chọn danh động từ (V-ing) <code>evaluating</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>evaluating</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>evaluated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to evaluate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>evaluate</code><br><strong>• Dịch nghĩa:</strong> Sau khi đánh giá số liệu doanh số hàng quý, hội đồng đã nâng dự báo doanh thu cả năm."
   },
   {
     "id": 23,
@@ -339,13 +339,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "ETS 2020 · T03 · P5 #112",
     "question": "Many businesses promote carpooling ______ traffic congestion.",
     "options": {
-      "A": "to prevent",
-      "B": "is prevented",
+      "A": "is prevented",
+      "B": "to prevent",
       "C": "prevent",
       "D": "prevented"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Dùng <code>to V</code> chỉ mục đích ở cuối mệnh đề hoàn chỉnh ('để ngăn ngừa ùn tắc giao thông'). → chọn động từ nguyên mẫu (to V) <code>to prevent</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to prevent</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is prevented</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prevent</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>prevented</code><br><strong>• Dịch nghĩa:</strong> Nhiều doanh nghiệp khuyến khích đi chung xe để giảm ùn tắc giao thông."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Dùng <code>to V</code> chỉ mục đích ở cuối mệnh đề hoàn chỉnh ('để ngăn ngừa ùn tắc giao thông'). → chọn động từ nguyên mẫu (to V) <code>to prevent</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>is prevented</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to prevent</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prevent</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>prevented</code><br><strong>• Dịch nghĩa:</strong> Nhiều doanh nghiệp khuyến khích đi chung xe để giảm ùn tắc giao thông."
   },
   {
     "id": 24,
@@ -355,12 +355,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The proposed merger is expected ______ significant cost savings across supply chain operations within two years.",
     "options": {
       "A": "generating",
-      "B": "to generate",
+      "B": "generate",
       "C": "generation",
-      "D": "generate"
+      "D": "to generate"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Cấu trúc bị động <code>be expected + to V</code> (được kỳ vọng làm gì). → chọn động từ nguyên mẫu (to V) <code>to generate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>generating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to generate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>generation</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>generate</code><br><strong>• Dịch nghĩa:</strong> Vụ sáp nhập được đề xuất kỳ vọng sẽ tạo ra khoản tiết kiệm chi phí đáng kể trong vận hành chuỗi cung ứng trong vòng hai năm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Cấu trúc bị động <code>be expected + to V</code> (được kỳ vọng làm gì). → chọn động từ nguyên mẫu (to V) <code>to generate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>generating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>generate</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>generation</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to generate</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vụ sáp nhập được đề xuất kỳ vọng sẽ tạo ra khoản tiết kiệm chi phí đáng kể trong vận hành chuỗi cung ứng trong vòng hai năm."
   },
   {
     "id": 25,
@@ -369,13 +369,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Despite ______ higher freight rates, the exporter maintained competitive retail pricing.",
     "options": {
-      "A": "face",
+      "A": "facing",
       "B": "faced",
-      "C": "facing",
+      "C": "face",
       "D": "to face"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>Despite</code> luôn đi với danh từ hoặc danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>facing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>face</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>faced</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>facing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to face</code><br><strong>• Dịch nghĩa:</strong> Dù đối mặt với cước vận chuyển cao hơn, nhà xuất khẩu vẫn duy trì giá bán lẻ cạnh tranh."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>Despite</code> luôn đi với danh từ hoặc danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>facing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>facing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>faced</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>face</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to face</code><br><strong>• Dịch nghĩa:</strong> Dù đối mặt với cước vận chuyển cao hơn, nhà xuất khẩu vẫn duy trì giá bán lẻ cạnh tranh."
   },
   {
     "id": 26,
@@ -384,13 +384,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Giáo trình · Ch08 #7",
     "question": "Mr. Evans distinctly regrets ______ confidential proprietary data to a competitor before signing the NDA.",
     "options": {
-      "A": "to disclose",
+      "A": "disclosing",
       "B": "disclose",
       "C": "disclosure",
-      "D": "disclosing"
+      "D": "to disclose"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>regret + V-ing</code> = hối hận vì đã làm việc gì trong quá khứ (đã tiết lộ rồi); khác với <code>regret + to V</code> (lấy làm tiếc khi phải thông báo). → chọn danh động từ (V-ing) <code>disclosing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to disclose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>disclose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>disclosure</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>disclosing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Evans thực sự hối hận vì đã tiết lộ dữ liệu độc quyền bảo mật cho đối thủ trước khi ký thỏa thuận bảo mật."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>regret + V-ing</code> = hối hận vì đã làm việc gì trong quá khứ (đã tiết lộ rồi); khác với <code>regret + to V</code> (lấy làm tiếc khi phải thông báo). → chọn danh động từ (V-ing) <code>disclosing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>disclosing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>disclose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>disclosure</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to disclose</code><br><strong>• Dịch nghĩa:</strong> Ông Evans thực sự hối hận vì đã tiết lộ dữ liệu độc quyền bảo mật cho đối thủ trước khi ký thỏa thuận bảo mật."
   },
   {
     "id": 27,
@@ -399,13 +399,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Smaller startups can rarely afford ______ full-time legal counsel during their first year.",
     "options": {
-      "A": "to retain",
-      "B": "retaining",
+      "A": "retaining",
+      "B": "to retain",
       "C": "retain",
       "D": "retained"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau cấu trúc <code>can afford</code> (đủ khả năng chi trả) luôn dùng <code>to V</code>: <code>afford + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to retain</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to retain</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>retaining</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>retain</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>retained</code><br><strong>• Dịch nghĩa:</strong> Các công ty khởi nghiệp nhỏ hiếm khi đủ khả năng thuê cố vấn pháp lý toàn thời gian trong năm đầu tiên."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau cấu trúc <code>can afford</code> (đủ khả năng chi trả) luôn dùng <code>to V</code>: <code>afford + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to retain</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>retaining</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to retain</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>retain</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>retained</code><br><strong>• Dịch nghĩa:</strong> Các công ty khởi nghiệp nhỏ hiếm khi đủ khả năng thuê cố vấn pháp lý toàn thời gian trong năm đầu tiên."
   },
   {
     "id": 28,
@@ -414,13 +414,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Building management permits tenants ______ bicycles in the underground storage bay.",
     "options": {
-      "A": "parking",
-      "B": "to park",
+      "A": "to park",
+      "B": "parking",
       "C": "park",
       "D": "parked"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>permit + O + to V</code> (cho phép ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to park</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>parking</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to park</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>park</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>parked</code><br><strong>• Dịch nghĩa:</strong> Ban quản lý tòa nhà cho phép người thuê để xe đạp tại khu lưu trữ dưới tầng hầm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>permit + O + to V</code> (cho phép ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to park</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to park</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>parking</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>park</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>parked</code><br><strong>• Dịch nghĩa:</strong> Ban quản lý tòa nhà cho phép người thuê để xe đạp tại khu lưu trữ dưới tầng hầm."
   },
   {
     "id": 29,
@@ -429,13 +429,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "After wrapping up the financial overview, the CFO went on ______ the regional expansion plan.",
     "options": {
-      "A": "outlining",
+      "A": "to outline",
       "B": "outline",
-      "C": "to outline",
+      "C": "outlining",
       "D": "outlined"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>go on + to V</code> = chuyển sang làm việc tiếp theo sau khi đã xong việc trước đó. → chọn động từ nguyên mẫu (to V) <code>to outline</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>outlining</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>outline</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to outline</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>outlined</code><br><strong>• Dịch nghĩa:</strong> Sau khi khép lại phần tổng quan tài chính, giám đốc tài chính chuyển sang phác thảo kế hoạch mở rộng khu vực."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>go on + to V</code> = chuyển sang làm việc tiếp theo sau khi đã xong việc trước đó. → chọn động từ nguyên mẫu (to V) <code>to outline</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to outline</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>outline</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>outlining</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>outlined</code><br><strong>• Dịch nghĩa:</strong> Sau khi khép lại phần tổng quan tài chính, giám đốc tài chính chuyển sang phác thảo kế hoạch mở rộng khu vực."
   },
   {
     "id": 30,
@@ -446,11 +446,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "providing",
       "B": "provide",
-      "C": "provided",
-      "D": "to provide"
+      "C": "to provide",
+      "D": "provided"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>consented</code> (chấp thuận) luôn dùng <code>to V</code>: <code>consent + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to provide</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>providing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>provide</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>provided</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to provide</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà cung cấp đã chấp thuận cung cấp gói bảo hành mở rộng mà không tính thêm phí cho người mua."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>consented</code> (chấp thuận) luôn dùng <code>to V</code>: <code>consent + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to provide</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>providing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>provide</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to provide</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>provided</code><br><strong>• Dịch nghĩa:</strong> Nhà cung cấp đã chấp thuận cung cấp gói bảo hành mở rộng mà không tính thêm phí cho người mua."
   },
   {
     "id": 31,
@@ -459,13 +459,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "HR expects all incoming interns ______ the safety orientation quiz in week one.",
     "options": {
-      "A": "to pass",
+      "A": "passed",
       "B": "passing",
       "C": "pass",
-      "D": "passed"
+      "D": "to pass"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>expect + O + to V</code> (kỳ vọng ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to pass</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to pass</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>passing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>pass</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>passed</code><br><strong>• Dịch nghĩa:</strong> Phòng nhân sự kỳ vọng tất cả thực tập sinh mới vượt qua bài kiểm tra định hướng an toàn trong tuần đầu tiên."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>expect + O + to V</code> (kỳ vọng ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to pass</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>passed</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>passing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>pass</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to pass</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Phòng nhân sự kỳ vọng tất cả thực tập sinh mới vượt qua bài kiểm tra định hướng an toàn trong tuần đầu tiên."
   },
   {
     "id": 32,
@@ -506,11 +506,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "completing",
       "B": "complete",
-      "C": "completed",
-      "D": "to complete"
+      "C": "to complete",
+      "D": "completed"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Chú ý cấu trúc sai khiến của <code>get</code>: <code>get + sb + to V</code> (khác với <code>have/make/let + sb + V₀</code>). → chọn động từ nguyên mẫu (to V) <code>to complete</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>completing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>complete</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>completed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to complete</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người hướng dẫn buổi tập huấn đã khuyến khích mọi học viên hoàn thành một tình huống đóng vai đàm phán thực tế."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Chú ý cấu trúc sai khiến của <code>get</code>: <code>get + sb + to V</code> (khác với <code>have/make/let + sb + V₀</code>). → chọn động từ nguyên mẫu (to V) <code>to complete</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>completing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>complete</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to complete</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>completed</code><br><strong>• Dịch nghĩa:</strong> Người hướng dẫn buổi tập huấn đã khuyến khích mọi học viên hoàn thành một tình huống đóng vai đàm phán thực tế."
   },
   {
     "id": 35,
@@ -519,13 +519,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The former treasurer denied ______ any unauthorized withdrawals from the reserve account.",
     "options": {
-      "A": "making",
+      "A": "made",
       "B": "to make",
       "C": "make",
-      "D": "made"
+      "D": "making"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>denied</code> (phủ nhận) luôn dùng danh động từ: <code>deny + V-ing</code>. → chọn danh động từ (V-ing) <code>making</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>making</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to make</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>make</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>made</code><br><strong>• Dịch nghĩa:</strong> Cựu thủ quỹ phủ nhận đã thực hiện bất kỳ khoản rút tiền trái phép nào từ tài khoản dự phòng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>denied</code> (phủ nhận) luôn dùng danh động từ: <code>deny + V-ing</code>. → chọn danh động từ (V-ing) <code>making</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>made</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to make</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>make</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>making</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cựu thủ quỹ phủ nhận đã thực hiện bất kỳ khoản rút tiền trái phép nào từ tài khoản dự phòng."
   },
   {
     "id": 36,
@@ -565,12 +565,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "I do not recall ______ any follow-up quotation from the catering company this week.",
     "options": {
       "A": "to get",
-      "B": "get",
+      "B": "getting",
       "C": "gotten",
-      "D": "getting"
+      "D": "get"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>recall</code> (nhớ lại) luôn dùng danh động từ: <code>recall + V-ing</code>. → chọn danh động từ (V-ing) <code>getting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to get</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>get</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>gotten</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>getting</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tôi không nhớ đã nhận được bất kỳ báo giá bổ sung nào từ công ty cung cấp tiệc trong tuần này."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>recall</code> (nhớ lại) luôn dùng danh động từ: <code>recall + V-ing</code>. → chọn danh động từ (V-ing) <code>getting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to get</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>getting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>gotten</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>get</code><br><strong>• Dịch nghĩa:</strong> Tôi không nhớ đã nhận được bất kỳ báo giá bổ sung nào từ công ty cung cấp tiệc trong tuần này."
   },
   {
     "id": 39,
@@ -579,13 +579,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Our engineers are devoted to ______ reliable software that minimizes unplanned downtime.",
     "options": {
-      "A": "building",
+      "A": "to build",
       "B": "build",
       "C": "built",
-      "D": "to build"
+      "D": "building"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be devoted to + V-ing</code> (tận tâm với việc gì); <code>to</code> là giới từ. → chọn danh động từ (V-ing) <code>building</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>building</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>build</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>built</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to build</code><br><strong>• Dịch nghĩa:</strong> Các kỹ sư của chúng tôi tận tâm xây dựng phần mềm đáng tin cậy nhằm giảm thiểu thời gian ngừng hoạt động ngoài ý muốn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be devoted to + V-ing</code> (tận tâm với việc gì); <code>to</code> là giới từ. → chọn danh động từ (V-ing) <code>building</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to build</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>build</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>built</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>building</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các kỹ sư của chúng tôi tận tâm xây dựng phần mềm đáng tin cậy nhằm giảm thiểu thời gian ngừng hoạt động ngoài ý muốn."
   },
   {
     "id": 40,
@@ -595,12 +595,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Ms. Watanabe is always willing ______ overtime whenever product launch deadlines tighten.",
     "options": {
       "A": "staying",
-      "B": "to stay",
-      "C": "stay",
+      "B": "stay",
+      "C": "to stay",
       "D": "stayed"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm tính từ <code>be willing + to V</code> (sẵn lòng làm gì). → chọn động từ nguyên mẫu (to V) <code>to stay</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>staying</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to stay</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>stay</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>stayed</code><br><strong>• Dịch nghĩa:</strong> Bà Watanabe luôn sẵn lòng ở lại làm thêm giờ bất cứ khi nào hạn chót ra mắt sản phẩm trở nên gấp gáp."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm tính từ <code>be willing + to V</code> (sẵn lòng làm gì). → chọn động từ nguyên mẫu (to V) <code>to stay</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>staying</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>stay</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to stay</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>stayed</code><br><strong>• Dịch nghĩa:</strong> Bà Watanabe luôn sẵn lòng ở lại làm thêm giờ bất cứ khi nào hạn chót ra mắt sản phẩm trở nên gấp gáp."
   },
   {
     "id": 41,
@@ -609,13 +609,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Auditors requested clarification when the expense form claimed ______ three separate flights.",
     "options": {
-      "A": "to cover",
-      "B": "covering",
+      "A": "covering",
+      "B": "to cover",
       "C": "cover",
       "D": "covered"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>claimed</code> (khẳng định, nêu rằng) dùng <code>to V</code>: <code>claim + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to cover</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to cover</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>covering</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cover</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>covered</code><br><strong>• Dịch nghĩa:</strong> Kiểm toán viên yêu cầu giải trình khi biểu mẫu chi phí ghi là thanh toán cho ba chuyến bay riêng biệt."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>claimed</code> (khẳng định, nêu rằng) dùng <code>to V</code>: <code>claim + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to cover</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>covering</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to cover</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cover</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>covered</code><br><strong>• Dịch nghĩa:</strong> Kiểm toán viên yêu cầu giải trình khi biểu mẫu chi phí ghi là thanh toán cho ba chuyến bay riêng biệt."
   },
   {
     "id": 42,
@@ -624,13 +624,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The team leader had the new analyst ______ the survey responses by department.",
     "options": {
-      "A": "to categorize",
-      "B": "categorize",
+      "A": "categorize",
+      "B": "to categorize",
       "C": "categorizing",
       "D": "categorized"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến chủ động: <code>have + sb + V₀</code> (nhờ/yêu cầu ai làm gì, không dùng <code>to</code>). → chọn động từ nguyên mẫu (V₀) <code>categorize</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to categorize</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>categorize</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>categorizing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>categorized</code><br><strong>• Dịch nghĩa:</strong> Trưởng nhóm nhờ chuyên viên phân tích mới phân loại các phản hồi khảo sát theo từng phòng ban."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến chủ động: <code>have + sb + V₀</code> (nhờ/yêu cầu ai làm gì, không dùng <code>to</code>). → chọn động từ nguyên mẫu (V₀) <code>categorize</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>categorize</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to categorize</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>categorizing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>categorized</code><br><strong>• Dịch nghĩa:</strong> Trưởng nhóm nhờ chuyên viên phân tích mới phân loại các phản hồi khảo sát theo từng phòng ban."
   },
   {
     "id": 43,
@@ -641,11 +641,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to conduct",
       "B": "conduct",
-      "C": "conducting",
-      "D": "conducted"
+      "C": "conducted",
+      "D": "conducting"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Động từ <code>suggested</code> (đề xuất) không đi trực tiếp với <code>to V</code> mà đi với danh động từ (<code>suggest + V-ing</code>). → chọn danh động từ (V-ing) <code>conducting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to conduct</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>conduct</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>conducting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>conducted</code><br><strong>• Dịch nghĩa:</strong> Giám đốc điều hành đã đề xuất tiến hành một cuộc kiểm toán độc lập để đảm bảo tính minh bạch tài chính."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Động từ <code>suggested</code> (đề xuất) không đi trực tiếp với <code>to V</code> mà đi với danh động từ (<code>suggest + V-ing</code>). → chọn danh động từ (V-ing) <code>conducting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to conduct</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>conduct</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>conducted</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>conducting</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Giám đốc điều hành đã đề xuất tiến hành một cuộc kiểm toán độc lập để đảm bảo tính minh bạch tài chính."
   },
   {
     "id": 44,
@@ -685,12 +685,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Our customer desk keeps ______ inquiries about the delayed autumn catalog launch.",
     "options": {
       "A": "to receive",
-      "B": "receiving",
-      "C": "receive",
+      "B": "receive",
+      "C": "receiving",
       "D": "received"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>keep + V-ing</code> diễn tả hành động diễn ra liên tục ('cứ tiếp tục làm gì'). → chọn danh động từ (V-ing) <code>receiving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to receive</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>receiving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>receive</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>received</code><br><strong>• Dịch nghĩa:</strong> Bộ phận chăm sóc khách hàng của chúng tôi liên tục nhận được thắc mắc về việc chậm ra mắt danh mục mùa thu."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>keep + V-ing</code> diễn tả hành động diễn ra liên tục ('cứ tiếp tục làm gì'). → chọn danh động từ (V-ing) <code>receiving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to receive</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>receive</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>receiving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>received</code><br><strong>• Dịch nghĩa:</strong> Bộ phận chăm sóc khách hàng của chúng tôi liên tục nhận được thắc mắc về việc chậm ra mắt danh mục mùa thu."
   },
   {
     "id": 47,
@@ -700,12 +700,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Instead of ______ resources into outdated legacy infrastructure, the executive board decided to migrate to cloud servers.",
     "options": {
       "A": "to pour",
-      "B": "pour",
-      "C": "pouring",
+      "B": "pouring",
+      "C": "pour",
       "D": "poured"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau cụm giới từ <code>Instead of</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>pouring</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to pour</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>pour</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>pouring</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>poured</code><br><strong>• Dịch nghĩa:</strong> Thay vì đổ nguồn lực vào hạ tầng cũ lỗi thời, ban điều hành đã quyết định chuyển sang máy chủ đám mây."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau cụm giới từ <code>Instead of</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>pouring</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to pour</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>pouring</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>pour</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>poured</code><br><strong>• Dịch nghĩa:</strong> Thay vì đổ nguồn lực vào hạ tầng cũ lỗi thời, ban điều hành đã quyết định chuyển sang máy chủ đám mây."
   },
   {
     "id": 48,
@@ -716,11 +716,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "interpreting",
       "B": "for interpreting",
-      "C": "interpreted",
-      "D": "to interpret"
+      "C": "to interpret",
+      "D": "interpreted"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ <code>difficult</code> diễn tả mức độ dễ/khó ta dùng <code>to V</code>: <code>be + adj + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to interpret</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>interpreting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for interpreting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>interpreted</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to interpret</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mô hình tài chính phức tạp do công ty tư vấn phát triển rất khó diễn giải nếu không được đào tạo chuyên sâu."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ <code>difficult</code> diễn tả mức độ dễ/khó ta dùng <code>to V</code>: <code>be + adj + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to interpret</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>interpreting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>for interpreting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to interpret</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>interpreted</code><br><strong>• Dịch nghĩa:</strong> Mô hình tài chính phức tạp do công ty tư vấn phát triển rất khó diễn giải nếu không được đào tạo chuyên sâu."
   },
   {
     "id": 49,
@@ -729,13 +729,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The role involves ______ quarterly sales forecasts for directors across four countries.",
     "options": {
-      "A": "preparing",
+      "A": "prepared",
       "B": "to prepare",
       "C": "prepare",
-      "D": "prepared"
+      "D": "preparing"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>involves</code> (bao gồm, đòi hỏi việc gì) luôn dùng danh động từ: <code>involve + V-ing</code>. → chọn danh động từ (V-ing) <code>preparing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>preparing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to prepare</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prepare</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>prepared</code><br><strong>• Dịch nghĩa:</strong> Vị trí này bao gồm việc chuẩn bị các dự báo doanh số hàng quý cho giám đốc ở bốn quốc gia."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>involves</code> (bao gồm, đòi hỏi việc gì) luôn dùng danh động từ: <code>involve + V-ing</code>. → chọn danh động từ (V-ing) <code>preparing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>prepared</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to prepare</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prepare</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>preparing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vị trí này bao gồm việc chuẩn bị các dự báo doanh số hàng quý cho giám đốc ở bốn quốc gia."
   },
   {
     "id": 50,
@@ -759,13 +759,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Severe winter weather is likely ______ regional freight shipments until Thursday.",
     "options": {
-      "A": "slowing",
+      "A": "to slow",
       "B": "slow",
-      "C": "to slow",
+      "C": "slowing",
       "D": "slowed"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc dự đoán phổ biến: <code>be likely + to V</code> (có khả năng làm gì). → chọn động từ nguyên mẫu (to V) <code>to slow</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>slowing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>slow</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to slow</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>slowed</code><br><strong>• Dịch nghĩa:</strong> Thời tiết mùa đông khắc nghiệt có khả năng làm chậm các chuyến hàng trong khu vực cho đến thứ Năm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc dự đoán phổ biến: <code>be likely + to V</code> (có khả năng làm gì). → chọn động từ nguyên mẫu (to V) <code>to slow</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to slow</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>slow</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>slowing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>slowed</code><br><strong>• Dịch nghĩa:</strong> Thời tiết mùa đông khắc nghiệt có khả năng làm chậm các chuyến hàng trong khu vực cho đến thứ Năm."
   },
   {
     "id": 52,
@@ -789,13 +789,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The coordinator is responsible for ______ catering vendors for the annual summit.",
     "options": {
-      "A": "selecting",
+      "A": "selected",
       "B": "select",
-      "C": "selected",
+      "C": "selecting",
       "D": "to select"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm tính từ + giới từ: <code>be responsible for + V-ing</code> (chịu trách nhiệm làm gì). → chọn danh động từ (V-ing) <code>selecting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>selecting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>select</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>selected</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to select</code><br><strong>• Dịch nghĩa:</strong> Điều phối viên chịu trách nhiệm lựa chọn nhà cung cấp tiệc cho hội nghị thượng đỉnh thường niên."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm tính từ + giới từ: <code>be responsible for + V-ing</code> (chịu trách nhiệm làm gì). → chọn danh động từ (V-ing) <code>selecting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>selected</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>select</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>selecting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to select</code><br><strong>• Dịch nghĩa:</strong> Điều phối viên chịu trách nhiệm lựa chọn nhà cung cấp tiệc cho hội nghị thượng đỉnh thường niên."
   },
   {
     "id": 54,
@@ -894,13 +894,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The revised training handbook is well worth ______ before Monday's certification exam.",
     "options": {
-      "A": "to read",
+      "A": "reading",
       "B": "read",
       "C": "be read",
-      "D": "reading"
+      "D": "to read"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>be worth + V-ing</code> (đáng để làm gì). → chọn danh động từ (V-ing) <code>reading</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to read</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>read</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>be read</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reading</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sổ tay đào tạo sửa đổi rất đáng để đọc kỹ trước kỳ thi chứng chỉ ngày thứ Hai."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>be worth + V-ing</code> (đáng để làm gì). → chọn danh động từ (V-ing) <code>reading</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reading</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>read</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>be read</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to read</code><br><strong>• Dịch nghĩa:</strong> Sổ tay đào tạo sửa đổi rất đáng để đọc kỹ trước kỳ thi chứng chỉ ngày thứ Hai."
   },
   {
     "id": 61,
@@ -909,13 +909,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "After years in retail, Ms. Tan is used to ______ tight holiday inventory schedules.",
     "options": {
-      "A": "handle",
+      "A": "handling",
       "B": "handled",
-      "C": "handling",
+      "C": "handle",
       "D": "to handle"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>be used to + V-ing</code> (quen với việc gì); phân biệt với <code>used to + V₀</code> (đã từng làm gì). → chọn danh động từ (V-ing) <code>handling</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>handle</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>handled</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>handling</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to handle</code><br><strong>• Dịch nghĩa:</strong> Sau nhiều năm làm trong ngành bán lẻ, cô Tan đã quen với việc xử lý lịch nhập hàng mùa lễ gấp rút."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>be used to + V-ing</code> (quen với việc gì); phân biệt với <code>used to + V₀</code> (đã từng làm gì). → chọn danh động từ (V-ing) <code>handling</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>handling</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>handled</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>handle</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to handle</code><br><strong>• Dịch nghĩa:</strong> Sau nhiều năm làm trong ngành bán lẻ, cô Tan đã quen với việc xử lý lịch nhập hàng mùa lễ gấp rút."
   },
   {
     "id": 62,
@@ -939,13 +939,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The courier company avoided ______ the downtown bridge while roadwork was under way.",
     "options": {
-      "A": "crossing",
+      "A": "cross",
       "B": "to cross",
-      "C": "cross",
+      "C": "crossing",
       "D": "crossed"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>avoided</code> (tránh) luôn dùng danh động từ: <code>avoid + V-ing</code>. → chọn danh động từ (V-ing) <code>crossing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>crossing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to cross</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cross</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>crossed</code><br><strong>• Dịch nghĩa:</strong> Công ty chuyển phát tránh đi qua cây cầu trung tâm trong lúc công trình sửa đường đang thi công."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>avoided</code> (tránh) luôn dùng danh động từ: <code>avoid + V-ing</code>. → chọn danh động từ (V-ing) <code>crossing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>cross</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to cross</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>crossing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>crossed</code><br><strong>• Dịch nghĩa:</strong> Công ty chuyển phát tránh đi qua cây cầu trung tâm trong lúc công trình sửa đường đang thi công."
   },
   {
     "id": 64,
@@ -954,13 +954,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Our latest server cluster is capable of ______ twice as many concurrent transactions.",
     "options": {
-      "A": "process",
-      "B": "processing",
+      "A": "processing",
+      "B": "process",
       "C": "processed",
       "D": "to process"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be capable of + V-ing</code> (có khả năng làm gì). → chọn danh động từ (V-ing) <code>processing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>process</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>processing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>processed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to process</code><br><strong>• Dịch nghĩa:</strong> Cụm máy chủ mới nhất của chúng tôi có khả năng xử lý số giao dịch đồng thời gấp đôi."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be capable of + V-ing</code> (có khả năng làm gì). → chọn danh động từ (V-ing) <code>processing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>processing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>process</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>processed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to process</code><br><strong>• Dịch nghĩa:</strong> Cụm máy chủ mới nhất của chúng tôi có khả năng xử lý số giao dịch đồng thời gấp đôi."
   },
   {
     "id": 65,
@@ -985,12 +985,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The board unanimously decided ______ the distribution center closer to the port.",
     "options": {
       "A": "relocating",
-      "B": "relocate",
+      "B": "to relocate",
       "C": "relocated",
-      "D": "to relocate"
+      "D": "relocate"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>decided</code> (quyết định) bắt buộc dùng <code>to V</code>: <code>decide + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to relocate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relocating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>relocate</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>relocated</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to relocate</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hội đồng quản trị nhất trí quyết định di dời trung tâm phân phối lại gần cảng hơn."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>decided</code> (quyết định) bắt buộc dùng <code>to V</code>: <code>decide + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to relocate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relocating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to relocate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>relocated</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>relocate</code><br><strong>• Dịch nghĩa:</strong> Hội đồng quản trị nhất trí quyết định di dời trung tâm phân phối lại gần cảng hơn."
   },
   {
     "id": 67,
@@ -1014,13 +1014,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Giáo trình · Ch08 #17",
     "question": "The operations supervisor stopped ______ personal calls on company time after receiving a formal warning from HR.",
     "options": {
-      "A": "to make",
-      "B": "making",
+      "A": "making",
+      "B": "to make",
       "C": "make",
       "D": "made"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>stop + V-ing</code> = chấm dứt hẳn việc đang làm; khác với <code>stop + to V</code> (dừng lại để làm việc khác). → chọn danh động từ (V-ing) <code>making</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to make</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>making</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>make</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>made</code><br><strong>• Dịch nghĩa:</strong> Người giám sát vận hành đã ngừng gọi điện thoại cá nhân trong giờ làm việc sau khi nhận cảnh cáo chính thức từ phòng nhân sự."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>stop + V-ing</code> = chấm dứt hẳn việc đang làm; khác với <code>stop + to V</code> (dừng lại để làm việc khác). → chọn danh động từ (V-ing) <code>making</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>making</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to make</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>make</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>made</code><br><strong>• Dịch nghĩa:</strong> Người giám sát vận hành đã ngừng gọi điện thoại cá nhân trong giờ làm việc sau khi nhận cảnh cáo chính thức từ phòng nhân sự."
   },
   {
     "id": 69,
@@ -1031,11 +1031,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "cutting",
       "B": "cut",
-      "C": "to cut",
-      "D": "cuts"
+      "C": "cuts",
+      "D": "to cut"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>aims</code> (nhằm mục đích) luôn dùng <code>to V</code>: <code>aim + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to cut</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>cutting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>cut</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to cut</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>cuts</code><br><strong>• Dịch nghĩa:</strong> Sáng kiến bao bì sinh thái mới nhằm mục tiêu cắt giảm 40% nhựa dùng một lần vào năm tới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>aims</code> (nhằm mục đích) luôn dùng <code>to V</code>: <code>aim + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to cut</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>cutting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>cut</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cuts</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to cut</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sáng kiến bao bì sinh thái mới nhằm mục tiêu cắt giảm 40% nhựa dùng một lần vào năm tới."
   },
   {
     "id": 70,
@@ -1045,12 +1045,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Please remind your team members ______ their expense receipts by Friday at 4:00 P.M.",
     "options": {
       "A": "uploading",
-      "B": "upload",
+      "B": "to upload",
       "C": "uploaded",
-      "D": "to upload"
+      "D": "upload"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>remind + O + to V</code> (nhắc nhở ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to upload</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>uploading</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upload</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>uploaded</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to upload</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng nhắc các thành viên trong nhóm tải lên hóa đơn chi phí trước 4 giờ chiều thứ Sáu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>remind + O + to V</code> (nhắc nhở ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to upload</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>uploading</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to upload</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>uploaded</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>upload</code><br><strong>• Dịch nghĩa:</strong> Vui lòng nhắc các thành viên trong nhóm tải lên hóa đơn chi phí trước 4 giờ chiều thứ Sáu."
   },
   {
     "id": 71,
@@ -1059,13 +1059,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Accounting clerks spent three hours ______ discrepancies across last year's receipts.",
     "options": {
-      "A": "reconciling",
+      "A": "reconcile",
       "B": "to reconcile",
-      "C": "reconcile",
+      "C": "reconciling",
       "D": "reconciled"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>spend + time/money + V-ing</code> (dành thời gian/tiền làm gì). → chọn danh động từ (V-ing) <code>reconciling</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reconciling</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to reconcile</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reconcile</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reconciled</code><br><strong>• Dịch nghĩa:</strong> Nhân viên kế toán đã dành ba giờ để đối soát các chênh lệch trong hóa đơn năm ngoái."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>spend + time/money + V-ing</code> (dành thời gian/tiền làm gì). → chọn danh động từ (V-ing) <code>reconciling</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reconcile</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to reconcile</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reconciling</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reconciled</code><br><strong>• Dịch nghĩa:</strong> Nhân viên kế toán đã dành ba giờ để đối soát các chênh lệch trong hóa đơn năm ngoái."
   },
   {
     "id": 72,
@@ -1091,11 +1091,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to leave",
       "B": "leaving",
-      "C": "leave",
-      "D": "left"
+      "C": "left",
+      "D": "leave"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến: <code>let + sb + V₀</code> (cho phép ai làm gì, không dùng <code>to</code>). → chọn động từ nguyên mẫu (V₀) <code>leave</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to leave</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>leaving</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>leave</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>left</code><br><strong>• Dịch nghĩa:</strong> Lễ tân của chúng tôi sẽ cho phép khách gửi hành lý phía sau quầy an ninh."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến: <code>let + sb + V₀</code> (cho phép ai làm gì, không dùng <code>to</code>). → chọn động từ nguyên mẫu (V₀) <code>leave</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to leave</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>leaving</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>left</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>leave</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Lễ tân của chúng tôi sẽ cho phép khách gửi hành lý phía sau quầy an ninh."
   },
   {
     "id": 74,
@@ -1104,13 +1104,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Economy 1 · T08 · P5 #128",
     "question": "Although revised reports are better than they were last week, Mr. Dan Gum, the program director, suggested ______ them.",
     "options": {
-      "A": "to rewrite",
+      "A": "rewriting",
       "B": "rewritten",
       "C": "should rewrite",
-      "D": "rewriting"
+      "D": "to rewrite"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc chuẩn: <code>suggest + V-ing</code> (không dùng <code>suggest + to V</code> hay <code>should + V</code> trực tiếp không có <code>that S</code>). → chọn danh động từ (V-ing) <code>rewriting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to rewrite</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>rewritten</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>should rewrite</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>rewriting</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Dù các báo cáo đã chỉnh sửa tốt hơn tuần trước, ông Dan Gum, giám đốc chương trình, vẫn đề nghị viết lại chúng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc chuẩn: <code>suggest + V-ing</code> (không dùng <code>suggest + to V</code> hay <code>should + V</code> trực tiếp không có <code>that S</code>). → chọn danh động từ (V-ing) <code>rewriting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>rewriting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>rewritten</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>should rewrite</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to rewrite</code><br><strong>• Dịch nghĩa:</strong> Dù các báo cáo đã chỉnh sửa tốt hơn tuần trước, ông Dan Gum, giám đốc chương trình, vẫn đề nghị viết lại chúng."
   },
   {
     "id": 75,
@@ -1119,13 +1119,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The startup hopes ______ enough seed funding to launch its mobile app this autumn.",
     "options": {
-      "A": "to raise",
-      "B": "raising",
+      "A": "raising",
+      "B": "to raise",
       "C": "raise",
       "D": "raised"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>hopes</code> (hy vọng) luôn dùng <code>to V</code>: <code>hope + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to raise</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to raise</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>raising</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>raise</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>raised</code><br><strong>• Dịch nghĩa:</strong> Công ty khởi nghiệp hy vọng huy động đủ vốn hạt giống để ra mắt ứng dụng di động vào mùa thu này."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>hopes</code> (hy vọng) luôn dùng <code>to V</code>: <code>hope + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to raise</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>raising</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to raise</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>raise</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>raised</code><br><strong>• Dịch nghĩa:</strong> Công ty khởi nghiệp hy vọng huy động đủ vốn hạt giống để ra mắt ứng dụng di động vào mùa thu này."
   },
   {
     "id": 76,
@@ -1135,12 +1135,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The client urged us ______ delivery of the custom display stands ahead of the expo.",
     "options": {
       "A": "accelerating",
-      "B": "to accelerate",
-      "C": "accelerate",
+      "B": "accelerate",
+      "C": "to accelerate",
       "D": "accelerated"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>urge + O + to V</code> (thúc giục ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to accelerate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>accelerating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to accelerate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>accelerate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>accelerated</code><br><strong>• Dịch nghĩa:</strong> Khách hàng hối thúc chúng tôi đẩy nhanh việc giao các kệ trưng bày đặt riêng trước triển lãm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>urge + O + to V</code> (thúc giục ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to accelerate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>accelerating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>accelerate</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to accelerate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>accelerated</code><br><strong>• Dịch nghĩa:</strong> Khách hàng hối thúc chúng tôi đẩy nhanh việc giao các kệ trưng bày đặt riêng trước triển lãm."
   },
   {
     "id": 77,
@@ -1150,12 +1150,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "New sales associates should practice ______ the product demo until every feature feels natural.",
     "options": {
       "A": "to deliver",
-      "B": "deliver",
-      "C": "delivering",
+      "B": "delivering",
+      "C": "deliver",
       "D": "delivered"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>practice</code> (luyện tập) luôn đi với danh động từ: <code>practice + V-ing</code>. → chọn danh động từ (V-ing) <code>delivering</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to deliver</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>deliver</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>delivering</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>delivered</code><br><strong>• Dịch nghĩa:</strong> Nhân viên bán hàng mới nên luyện tập trình bày phần giới thiệu sản phẩm cho đến khi thành thạo mọi tính năng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>practice</code> (luyện tập) luôn đi với danh động từ: <code>practice + V-ing</code>. → chọn danh động từ (V-ing) <code>delivering</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to deliver</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>delivering</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>deliver</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>delivered</code><br><strong>• Dịch nghĩa:</strong> Nhân viên bán hàng mới nên luyện tập trình bày phần giới thiệu sản phẩm cho đến khi thành thạo mọi tính năng."
   },
   {
     "id": 78,
@@ -1179,13 +1179,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Economy 1 · T02 · P5 #128",
     "question": "Many researchers are doing research on how to reduce the time it takes ______ and forget an accident.",
     "options": {
-      "A": "to overcome",
+      "A": "has overcome",
       "B": "will overcome",
       "C": "be overcome",
-      "D": "has overcome"
+      "D": "to overcome"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc cố định chỉ thời gian: <code>It takes + (time) + to V</code> (mất bao lâu để làm gì). → chọn động từ nguyên mẫu (to V) <code>to overcome</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to overcome</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>will overcome</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>be overcome</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>has overcome</code><br><strong>• Dịch nghĩa:</strong> Nhiều nhà nghiên cứu đang tìm hiểu cách rút ngắn khoảng thời gian cần thiết để vượt qua và quên đi một tai nạn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc cố định chỉ thời gian: <code>It takes + (time) + to V</code> (mất bao lâu để làm gì). → chọn động từ nguyên mẫu (to V) <code>to overcome</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>has overcome</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>will overcome</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>be overcome</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to overcome</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhiều nhà nghiên cứu đang tìm hiểu cách rút ngắn khoảng thời gian cần thiết để vượt qua và quên đi một tai nạn."
   },
   {
     "id": 80,
@@ -1195,12 +1195,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Management will not tolerate ______ safety checklists incomplete on the factory floor.",
     "options": {
       "A": "to leave",
-      "B": "leaving",
-      "C": "leave",
+      "B": "leave",
+      "C": "leaving",
       "D": "left"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>tolerate</code> (chấp nhận, dung thứ) luôn đi với danh động từ: <code>tolerate + V-ing</code>. → chọn danh động từ (V-ing) <code>leaving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to leave</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>leaving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>leave</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>left</code><br><strong>• Dịch nghĩa:</strong> Ban quản lý sẽ không chấp nhận việc bỏ sót bảng kiểm an toàn tại xưởng sản xuất."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>tolerate</code> (chấp nhận, dung thứ) luôn đi với danh động từ: <code>tolerate + V-ing</code>. → chọn danh động từ (V-ing) <code>leaving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to leave</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>leave</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>leaving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>left</code><br><strong>• Dịch nghĩa:</strong> Ban quản lý sẽ không chấp nhận việc bỏ sót bảng kiểm an toàn tại xưởng sản xuất."
   },
   {
     "id": 81,
@@ -1209,13 +1209,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "We cordially invite regional partners ______ our flagship showroom opening next week.",
     "options": {
-      "A": "to attend",
+      "A": "attended",
       "B": "attending",
       "C": "attend",
-      "D": "attended"
+      "D": "to attend"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>invite + O + to V</code> (mời ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to attend</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to attend</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>attending</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>attend</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>attended</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi trân trọng mời các đối tác khu vực tham dự lễ khai trương showroom chính vào tuần tới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>invite + O + to V</code> (mời ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to attend</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>attended</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>attending</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>attend</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to attend</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi trân trọng mời các đối tác khu vực tham dự lễ khai trương showroom chính vào tuần tới."
   },
   {
     "id": 82,
@@ -1239,13 +1239,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Our research division expects ______ pilot testing results by the end of the quarter.",
     "options": {
-      "A": "sharing",
+      "A": "to share",
       "B": "share",
-      "C": "to share",
+      "C": "sharing",
       "D": "shared"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>expects</code> (kỳ vọng) không có tân ngữ người ta dùng <code>to V</code>: <code>expect + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to share</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>sharing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>share</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to share</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>shared</code><br><strong>• Dịch nghĩa:</strong> Bộ phận nghiên cứu của chúng tôi dự kiến sẽ chia sẻ kết quả thử nghiệm vào cuối quý."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>expects</code> (kỳ vọng) không có tân ngữ người ta dùng <code>to V</code>: <code>expect + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to share</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to share</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>share</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>sharing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>shared</code><br><strong>• Dịch nghĩa:</strong> Bộ phận nghiên cứu của chúng tôi dự kiến sẽ chia sẻ kết quả thử nghiệm vào cuối quý."
   },
   {
     "id": 84,
@@ -1256,11 +1256,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to commit",
       "B": "committing",
-      "C": "committed",
-      "D": "commit"
+      "C": "commit",
+      "D": "committed"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến chủ động: <code>make + O + V₀</code> (khiến/làm cho ai làm gì). → chọn động từ nguyên mẫu (V₀) <code>commit</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to commit</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>committing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>committed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>commit</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bảng kiểm mới giúp nhân viên mới mắc ít lỗi lập hóa đơn hơn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến chủ động: <code>make + O + V₀</code> (khiến/làm cho ai làm gì). → chọn động từ nguyên mẫu (V₀) <code>commit</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to commit</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>committing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>commit</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>committed</code><br><strong>• Dịch nghĩa:</strong> Bảng kiểm mới giúp nhân viên mới mắc ít lỗi lập hóa đơn hơn."
   },
   {
     "id": 85,
@@ -1284,13 +1284,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The branch manager wishes ______ the annual safety certification before July.",
     "options": {
-      "A": "renewing",
-      "B": "to renew",
+      "A": "to renew",
+      "B": "renewing",
       "C": "renew",
       "D": "renewed"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>wishes</code> (mong muốn) luôn dùng <code>to V</code>: <code>wish + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to renew</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>renewing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to renew</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>renew</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>renewed</code><br><strong>• Dịch nghĩa:</strong> Trưởng chi nhánh mong muốn gia hạn chứng nhận an toàn hàng năm trước tháng Bảy."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>wishes</code> (mong muốn) luôn dùng <code>to V</code>: <code>wish + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to renew</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to renew</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>renewing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>renew</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>renewed</code><br><strong>• Dịch nghĩa:</strong> Trưởng chi nhánh mong muốn gia hạn chứng nhận an toàn hàng năm trước tháng Bảy."
   },
   {
     "id": 87,
@@ -1301,11 +1301,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "voicing",
       "B": "voice",
-      "C": "to voice",
-      "D": "voiced"
+      "C": "voiced",
+      "D": "to voice"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>encourage + O + to V</code> (khuyến khích ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to voice</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>voicing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>voice</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to voice</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>voiced</code><br><strong>• Dịch nghĩa:</strong> Người giám sát nên khuyến khích nhân viên lên tiếng sớm về các vướng mắc thay vì đợi sau khi trễ hạn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>encourage + O + to V</code> (khuyến khích ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to voice</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>voicing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>voice</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>voiced</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to voice</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người giám sát nên khuyến khích nhân viên lên tiếng sớm về các vướng mắc thay vì đợi sau khi trễ hạn."
   },
   {
     "id": 88,
@@ -1316,11 +1316,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to share",
       "B": "share",
-      "C": "shared",
-      "D": "sharing"
+      "C": "sharing",
+      "D": "shared"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Động từ <code>miss</code> (nhớ, tiếc) luôn đi kèm danh động từ (<code>miss + V-ing</code>). → chọn danh động từ (V-ing) <code>sharing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to share</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>share</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>shared</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>sharing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một số nhân viên nghỉ hưu cho biết họ nhớ những bữa trưa hàng ngày cùng đồng nghiệp tại căng tin trung tâm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Động từ <code>miss</code> (nhớ, tiếc) luôn đi kèm danh động từ (<code>miss + V-ing</code>). → chọn danh động từ (V-ing) <code>sharing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to share</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>share</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>sharing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>shared</code><br><strong>• Dịch nghĩa:</strong> Một số nhân viên nghỉ hưu cho biết họ nhớ những bữa trưa hàng ngày cùng đồng nghiệp tại căng tin trung tâm."
   },
   {
     "id": 89,
@@ -1329,13 +1329,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Giáo trình · Ch08 #19",
     "question": "Before ______ the confidential agreement, please review all terms and conditions with your legal counsel.",
     "options": {
-      "A": "signing",
-      "B": "sign",
+      "A": "sign",
+      "B": "signing",
       "C": "signature",
       "D": "to sign"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>Before</code> khi lược bỏ chủ ngữ ta dùng <code>V-ing</code> (cần <code>V-ing</code> vì phía sau có tân ngữ <code>the confidential agreement</code>). → chọn danh động từ (V-ing) <code>signing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>signing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>sign</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>signature</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to sign</code><br><strong>• Dịch nghĩa:</strong> Trước khi ký thỏa thuận bảo mật, vui lòng xem lại toàn bộ điều khoản và điều kiện cùng luật sư của bạn."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>Before</code> khi lược bỏ chủ ngữ ta dùng <code>V-ing</code> (cần <code>V-ing</code> vì phía sau có tân ngữ <code>the confidential agreement</code>). → chọn danh động từ (V-ing) <code>signing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>sign</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>signing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>signature</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to sign</code><br><strong>• Dịch nghĩa:</strong> Trước khi ký thỏa thuận bảo mật, vui lòng xem lại toàn bộ điều khoản và điều kiện cùng luật sư của bạn."
   },
   {
     "id": 90,
@@ -1344,13 +1344,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Economy 1 · T02 · P5 #130",
     "question": "Speakers should be prepared ______ their findings to the audience and be able to answer questions.",
     "options": {
-      "A": "has presented",
-      "B": "to present",
+      "A": "to present",
+      "B": "has presented",
       "C": "presenting",
       "D": "present"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ <code>be prepared</code> (sẵn sàng) luôn dùng <code>to V</code>: <code>be prepared + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to present</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>has presented</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to present</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>presenting</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>present</code><br><strong>• Dịch nghĩa:</strong> Các diễn giả nên chuẩn bị sẵn sàng trình bày kết quả trước khán giả và trả lời các câu hỏi."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ <code>be prepared</code> (sẵn sàng) luôn dùng <code>to V</code>: <code>be prepared + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to present</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to present</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>has presented</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>presenting</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>present</code><br><strong>• Dịch nghĩa:</strong> Các diễn giả nên chuẩn bị sẵn sàng trình bày kết quả trước khán giả và trả lời các câu hỏi."
   },
   {
     "id": 91,
@@ -1360,12 +1360,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Do you fancy ______ the prototype showroom right after our lunch meeting?",
     "options": {
       "A": "to visit",
-      "B": "visit",
-      "C": "visiting",
+      "B": "visiting",
+      "C": "visit",
       "D": "visited"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>fancy</code> (thích, muốn) luôn dùng danh động từ (<code>fancy + V-ing</code>). → chọn danh động từ (V-ing) <code>visiting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to visit</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>visit</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>visiting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>visited</code><br><strong>• Dịch nghĩa:</strong> Bạn có muốn ghé thăm phòng trưng bày mẫu thử ngay sau bữa trưa họp mặt không?"
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>fancy</code> (thích, muốn) luôn dùng danh động từ (<code>fancy + V-ing</code>). → chọn danh động từ (V-ing) <code>visiting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to visit</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>visiting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>visit</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>visited</code><br><strong>• Dịch nghĩa:</strong> Bạn có muốn ghé thăm phòng trưng bày mẫu thử ngay sau bữa trưa họp mặt không?"
   },
   {
     "id": 92,
@@ -1376,11 +1376,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "experience",
       "B": "experienced",
-      "C": "to experience",
-      "D": "experiencing"
+      "C": "experiencing",
+      "D": "to experience"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Trong cụm <code>lead to</code> (dẫn đến), <code>to</code> là giới từ nên đi kèm danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>experiencing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>experience</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>experienced</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to experience</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>experiencing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Việc thi công lớn ở trung tâm có thể dẫn đến tình trạng xe buýt đi làm bị trễ vào thứ Hai tới."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Trong cụm <code>lead to</code> (dẫn đến), <code>to</code> là giới từ nên đi kèm danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>experiencing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>experience</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>experienced</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>experiencing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to experience</code><br><strong>• Dịch nghĩa:</strong> Việc thi công lớn ở trung tâm có thể dẫn đến tình trạng xe buýt đi làm bị trễ vào thứ Hai tới."
   },
   {
     "id": 93,
@@ -1389,13 +1389,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Employees should submit requests early so as ______ delays during peak vacation season.",
     "options": {
-      "A": "to avoid",
+      "A": "avoided",
       "B": "avoiding",
       "C": "avoid",
-      "D": "avoided"
+      "D": "to avoid"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm chỉ mục đích trang trọng: <code>so as + to V</code> (để làm gì). → chọn động từ nguyên mẫu (to V) <code>to avoid</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to avoid</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>avoiding</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>avoid</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>avoided</code><br><strong>• Dịch nghĩa:</strong> Nhân viên nên gửi yêu cầu sớm để tránh chậm trễ trong mùa nghỉ lễ cao điểm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm chỉ mục đích trang trọng: <code>so as + to V</code> (để làm gì). → chọn động từ nguyên mẫu (to V) <code>to avoid</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>avoided</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>avoiding</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>avoid</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to avoid</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhân viên nên gửi yêu cầu sớm để tránh chậm trễ trong mùa nghỉ lễ cao điểm."
   },
   {
     "id": 94,
@@ -1434,13 +1434,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "We are delighted ______ your team at the grand opening reception this Friday evening.",
     "options": {
-      "A": "welcoming",
+      "A": "to welcome",
       "B": "welcome",
       "C": "welcomed",
-      "D": "to welcome"
+      "D": "welcoming"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ cảm xúc <code>be delighted</code> (rất hân hạnh/vui mừng) luôn dùng <code>to V</code>. → chọn động từ nguyên mẫu (to V) <code>to welcome</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>welcoming</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>welcome</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>welcomed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to welcome</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi rất hân hạnh được chào đón đội ngũ của bạn tại tiệc khai trương tối thứ Sáu này."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ cảm xúc <code>be delighted</code> (rất hân hạnh/vui mừng) luôn dùng <code>to V</code>. → chọn động từ nguyên mẫu (to V) <code>to welcome</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to welcome</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>welcome</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>welcomed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>welcoming</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi rất hân hạnh được chào đón đội ngũ của bạn tại tiệc khai trương tối thứ Sáu này."
   },
   {
     "id": 97,
@@ -1449,13 +1449,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Both landlords agreed ______ the lease terms for an additional thirty-six months.",
     "options": {
-      "A": "to extend",
+      "A": "extend",
       "B": "extending",
-      "C": "extend",
+      "C": "to extend",
       "D": "extended"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>agreed</code> (đồng ý) dùng <code>to V</code>: <code>agree + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to extend</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to extend</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>extending</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>extend</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>extended</code><br><strong>• Dịch nghĩa:</strong> Cả hai chủ nhà đều đồng ý gia hạn các điều khoản thuê thêm ba mươi sáu tháng nữa."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>agreed</code> (đồng ý) dùng <code>to V</code>: <code>agree + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to extend</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>extend</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>extending</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to extend</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>extended</code><br><strong>• Dịch nghĩa:</strong> Cả hai chủ nhà đều đồng ý gia hạn các điều khoản thuê thêm ba mươi sáu tháng nữa."
   },
   {
     "id": 98,
@@ -1465,12 +1465,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The marketing lead insists on ______ every press release before it goes live.",
     "options": {
       "A": "proofread",
-      "B": "proofreading",
+      "B": "proofreads",
       "C": "to proofread",
-      "D": "proofreads"
+      "D": "proofreading"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định: <code>insist on + V-ing</code> (khăng khăng làm gì). → chọn danh động từ (V-ing) <code>proofreading</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>proofread</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>proofreading</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to proofread</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>proofreads</code><br><strong>• Dịch nghĩa:</strong> Trưởng bộ phận tiếp thị yêu cầu phải đọc soát mọi thông cáo báo chí trước khi đăng tải."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định: <code>insist on + V-ing</code> (khăng khăng làm gì). → chọn danh động từ (V-ing) <code>proofreading</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>proofread</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>proofreads</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to proofread</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>proofreading</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trưởng bộ phận tiếp thị yêu cầu phải đọc soát mọi thông cáo báo chí trước khi đăng tải."
   },
   {
     "id": 99,
@@ -1480,12 +1480,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "We regret ______ you that your flight to Frankfurt has been delayed by two hours.",
     "options": {
       "A": "informing",
-      "B": "inform",
-      "C": "to inform",
+      "B": "to inform",
+      "C": "inform",
       "D": "informed"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>regret + to V</code> dùng khi lấy làm tiếc phải thông báo tin xấu (khác với <code>regret + V-ing</code>: hối hận việc đã làm). → chọn động từ nguyên mẫu (to V) <code>to inform</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>informing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>inform</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to inform</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>informed</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi lấy làm tiếc phải thông báo rằng chuyến bay đến Frankfurt của bạn đã bị hoãn hai giờ."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>regret + to V</code> dùng khi lấy làm tiếc phải thông báo tin xấu (khác với <code>regret + V-ing</code>: hối hận việc đã làm). → chọn động từ nguyên mẫu (to V) <code>to inform</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>informing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to inform</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>inform</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>informed</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi lấy làm tiếc phải thông báo rằng chuyến bay đến Frankfurt của bạn đã bị hoãn hai giờ."
   },
   {
     "id": 100,
@@ -1511,11 +1511,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "treating",
       "B": "has treated",
-      "C": "to treat",
-      "D": "treated"
+      "C": "treated",
+      "D": "to treat"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm danh từ cố định chỉ mục đích: <code>in an effort + to V</code> (trong nỗ lực làm gì). → chọn động từ nguyên mẫu (to V) <code>to treat</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>treating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>has treated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to treat</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>treated</code><br><strong>• Dịch nghĩa:</strong> Trong nỗ lực đối xử tôn trọng với khách hàng, chúng tôi đã điều chỉnh giờ làm việc để đáp ứng nhu cầu khách hàng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm danh từ cố định chỉ mục đích: <code>in an effort + to V</code> (trong nỗ lực làm gì). → chọn động từ nguyên mẫu (to V) <code>to treat</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>treating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>has treated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>treated</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to treat</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trong nỗ lực đối xử tôn trọng với khách hàng, chúng tôi đã điều chỉnh giờ làm việc để đáp ứng nhu cầu khách hàng."
   },
   {
     "id": 102,
@@ -1525,12 +1525,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The legal team resisted ______ the exclusivity clause without a guaranteed minimum order.",
     "options": {
       "A": "to accept",
-      "B": "accept",
+      "B": "accepting",
       "C": "accepted",
-      "D": "accepting"
+      "D": "accept"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>resisted</code> (phản đối, từ chối) dùng danh động từ: <code>resist + V-ing</code>. → chọn danh động từ (V-ing) <code>accepting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to accept</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>accept</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>accepted</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>accepting</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đội pháp chế phản đối chấp nhận điều khoản độc quyền nếu không có mức đặt hàng tối thiểu đảm bảo."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>resisted</code> (phản đối, từ chối) dùng danh động từ: <code>resist + V-ing</code>. → chọn danh động từ (V-ing) <code>accepting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to accept</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>accepting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>accepted</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>accept</code><br><strong>• Dịch nghĩa:</strong> Đội pháp chế phản đối chấp nhận điều khoản độc quyền nếu không có mức đặt hàng tối thiểu đảm bảo."
   },
   {
     "id": 103,
@@ -1539,13 +1539,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Several department heads were opposed to ______ the remote-work allowance this year.",
     "options": {
-      "A": "cutting",
+      "A": "be cut",
       "B": "cut",
       "C": "to cut",
-      "D": "be cut"
+      "D": "cutting"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be opposed to + V-ing</code> (phản đối việc gì); <code>to</code> là giới từ. → chọn danh động từ (V-ing) <code>cutting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>cutting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>cut</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to cut</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>be cut</code><br><strong>• Dịch nghĩa:</strong> Một số trưởng bộ phận phản đối việc cắt giảm phụ cấp làm việc từ xa trong năm nay."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be opposed to + V-ing</code> (phản đối việc gì); <code>to</code> là giới từ. → chọn danh động từ (V-ing) <code>cutting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>be cut</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>cut</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to cut</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>cutting</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một số trưởng bộ phận phản đối việc cắt giảm phụ cấp làm việc từ xa trong năm nay."
   },
   {
     "id": 104,
@@ -1555,12 +1555,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The conference handbook is concise enough ______ inside any standard laptop sleeve.",
     "options": {
       "A": "fitting",
-      "B": "to fit",
-      "C": "fit",
+      "B": "fit",
+      "C": "to fit",
       "D": "fitted"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc <code>adj + enough + to V</code> (đủ ... để làm gì). → chọn động từ nguyên mẫu (to V) <code>to fit</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>fitting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to fit</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>fit</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>fitted</code><br><strong>• Dịch nghĩa:</strong> Sổ tay hội nghị đủ nhỏ gọn để bỏ vừa vào bất kỳ túi đựng máy tính xách tay tiêu chuẩn nào."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc <code>adj + enough + to V</code> (đủ ... để làm gì). → chọn động từ nguyên mẫu (to V) <code>to fit</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>fitting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>fit</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to fit</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>fitted</code><br><strong>• Dịch nghĩa:</strong> Sổ tay hội nghị đủ nhỏ gọn để bỏ vừa vào bất kỳ túi đựng máy tính xách tay tiêu chuẩn nào."
   },
   {
     "id": 105,
@@ -1569,13 +1569,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The technician finished ______ all twelve conference room microphones ahead of noon.",
     "options": {
-      "A": "to test",
+      "A": "testing",
       "B": "test",
-      "C": "testing",
+      "C": "to test",
       "D": "tested"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>finished</code> (hoàn tất) luôn dùng danh động từ (<code>finish + V-ing</code>). → chọn danh động từ (V-ing) <code>testing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to test</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>test</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>testing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>tested</code><br><strong>• Dịch nghĩa:</strong> Kỹ thuật viên đã kiểm tra xong toàn bộ mười hai micro phòng họp trước buổi trưa."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>finished</code> (hoàn tất) luôn dùng danh động từ (<code>finish + V-ing</code>). → chọn danh động từ (V-ing) <code>testing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>testing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>test</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to test</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>tested</code><br><strong>• Dịch nghĩa:</strong> Kỹ thuật viên đã kiểm tra xong toàn bộ mười hai micro phòng họp trước buổi trưa."
   },
   {
     "id": 106,
@@ -1584,13 +1584,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "All regional managers are interested in ______ the leadership retreat in October.",
     "options": {
-      "A": "attend",
+      "A": "attending",
       "B": "attended",
       "C": "to attend",
-      "D": "attending"
+      "D": "attend"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be interested in + V-ing</code> (quan tâm đến việc gì). → chọn danh động từ (V-ing) <code>attending</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>attend</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>attended</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to attend</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>attending</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tất cả quản lý khu vực đều quan tâm đến việc tham dự buổi tập huấn lãnh đạo vào tháng Mười."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm <code>be interested in + V-ing</code> (quan tâm đến việc gì). → chọn danh động từ (V-ing) <code>attending</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>attending</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>attended</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to attend</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>attend</code><br><strong>• Dịch nghĩa:</strong> Tất cả quản lý khu vực đều quan tâm đến việc tham dự buổi tập huấn lãnh đạo vào tháng Mười."
   },
   {
     "id": 107,
@@ -1599,13 +1599,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "It is important ______ all laboratory samples clearly before placing them in cold storage.",
     "options": {
-      "A": "to label",
+      "A": "label",
       "B": "labeling",
-      "C": "label",
+      "C": "to label",
       "D": "labeled"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc chủ ngữ giả: <code>It is + important + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to label</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to label</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>labeling</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>label</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>labeled</code><br><strong>• Dịch nghĩa:</strong> Điều quan trọng là phải dán nhãn rõ ràng mọi mẫu thí nghiệm trước khi đưa vào kho lạnh."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc chủ ngữ giả: <code>It is + important + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to label</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>label</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>labeling</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to label</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>labeled</code><br><strong>• Dịch nghĩa:</strong> Điều quan trọng là phải dán nhãn rõ ràng mọi mẫu thí nghiệm trước khi đưa vào kho lạnh."
   },
   {
     "id": 108,
@@ -1631,11 +1631,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to begin",
       "B": "beginning",
-      "C": "begin",
-      "D": "began"
+      "C": "began",
+      "D": "begin"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Động từ sai khiến <code>let</code> đi theo cấu trúc <code>let + O + V₀</code> (động từ nguyên mẫu không <code>to</code>). → chọn động từ nguyên mẫu (V₀) <code>begin</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to begin</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>beginning</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>begin</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>began</code><br><strong>• Dịch nghĩa:</strong> Người giám sát tòa nhà đã cho phép các nhà thầu bên ngoài bắt đầu công việc cải tạo vào dịp cuối tuần."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Động từ sai khiến <code>let</code> đi theo cấu trúc <code>let + O + V₀</code> (động từ nguyên mẫu không <code>to</code>). → chọn động từ nguyên mẫu (V₀) <code>begin</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to begin</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>beginning</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>began</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>begin</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người giám sát tòa nhà đã cho phép các nhà thầu bên ngoài bắt đầu công việc cải tạo vào dịp cuối tuần."
   },
   {
     "id": 110,
@@ -1659,13 +1659,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The automated billing portal appears ______ slower than usual during end-of-month processing.",
     "options": {
-      "A": "to run",
+      "A": "run",
       "B": "running",
-      "C": "run",
+      "C": "to run",
       "D": "ran"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>appears</code> (có vẻ như) luôn dùng <code>to V</code>: <code>appear + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to run</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to run</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>running</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>run</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>ran</code><br><strong>• Dịch nghĩa:</strong> Cổng thanh toán tự động có vẻ chạy chậm hơn bình thường trong đợt xử lý cuối tháng."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>appears</code> (có vẻ như) luôn dùng <code>to V</code>: <code>appear + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to run</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>run</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>running</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to run</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>ran</code><br><strong>• Dịch nghĩa:</strong> Cổng thanh toán tự động có vẻ chạy chậm hơn bình thường trong đợt xử lý cuối tháng."
   },
   {
     "id": 112,
@@ -1689,13 +1689,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "______ accurate inventory records helps prevent costly shipping delays during holidays.",
     "options": {
-      "A": "Maintain",
+      "A": "Maintaining",
       "B": "Maintained",
-      "C": "Maintaining",
+      "C": "Maintain",
       "D": "To maintained"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Danh động từ (<code>V-ing</code>) đứng đầu câu làm chủ ngữ cho động từ số ít <code>helps</code>. → chọn danh động từ (V-ing) <code>Maintaining</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Maintain</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Maintained</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Maintaining</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>To maintained</code><br><strong>• Dịch nghĩa:</strong> Việc duy trì hồ sơ tồn kho chính xác giúp ngăn ngừa những chậm trễ giao hàng tốn kém vào dịp lễ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Danh động từ (<code>V-ing</code>) đứng đầu câu làm chủ ngữ cho động từ số ít <code>helps</code>. → chọn danh động từ (V-ing) <code>Maintaining</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Maintaining</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Maintained</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Maintain</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>To maintained</code><br><strong>• Dịch nghĩa:</strong> Việc duy trì hồ sơ tồn kho chính xác giúp ngăn ngừa những chậm trễ giao hàng tốn kém vào dịp lễ."
   },
   {
     "id": 114,
@@ -1706,11 +1706,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "attaching",
       "B": "attach",
-      "C": "attached",
-      "D": "to attach"
+      "C": "to attach",
+      "D": "attached"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>failed</code> (không làm được/quên làm) luôn dùng <code>to V</code>. → chọn động từ nguyên mẫu (to V) <code>to attach</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>attaching</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>attach</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>attached</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to attach</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một số ứng viên đã không đính kèm thư giới thiệu có chữ ký trước thời hạn."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>failed</code> (không làm được/quên làm) luôn dùng <code>to V</code>. → chọn động từ nguyên mẫu (to V) <code>to attach</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>attaching</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>attach</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to attach</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>attached</code><br><strong>• Dịch nghĩa:</strong> Một số ứng viên đã không đính kèm thư giới thiệu có chữ ký trước thời hạn."
   },
   {
     "id": 115,
@@ -1719,13 +1719,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Employees had better ______ their travel documents at least twenty-four hours prior to departure.",
     "options": {
-      "A": "confirm",
-      "B": "to confirm",
+      "A": "to confirm",
+      "B": "confirm",
       "C": "confirming",
       "D": "confirmed"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Sau cụm khuyết thiếu <code>had better</code> (tốt hơn hết là nên) bắt buộc dùng động từ nguyên thể <code>V₀</code>. → chọn động từ nguyên mẫu (V₀) <code>confirm</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>confirm</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to confirm</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>confirming</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>confirmed</code><br><strong>• Dịch nghĩa:</strong> Nhân viên tốt hơn hết nên xác nhận giấy tờ công tác ít nhất hai mươi tư giờ trước khi khởi hành."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Sau cụm khuyết thiếu <code>had better</code> (tốt hơn hết là nên) bắt buộc dùng động từ nguyên thể <code>V₀</code>. → chọn động từ nguyên mẫu (V₀) <code>confirm</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to confirm</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>confirm</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>confirming</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>confirmed</code><br><strong>• Dịch nghĩa:</strong> Nhân viên tốt hơn hết nên xác nhận giấy tờ công tác ít nhất hai mươi tư giờ trước khi khởi hành."
   },
   {
     "id": 116,
@@ -1735,12 +1735,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "To prevent data breaches, employees should avoid ______ sensitive spreadsheets on personal flash drives.",
     "options": {
       "A": "to save",
-      "B": "saving",
-      "C": "save",
+      "B": "save",
+      "C": "saving",
       "D": "saved"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Động từ <code>avoid</code> (tránh) luôn theo sau bởi danh động từ (<code>avoid + V-ing</code>). → chọn danh động từ (V-ing) <code>saving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to save</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>saving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>save</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>saved</code><br><strong>• Dịch nghĩa:</strong> Để ngăn ngừa rò rỉ dữ liệu, nhân viên nên tránh lưu các bảng tính nhạy cảm trên ổ đĩa USB cá nhân."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Động từ <code>avoid</code> (tránh) luôn theo sau bởi danh động từ (<code>avoid + V-ing</code>). → chọn danh động từ (V-ing) <code>saving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to save</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>save</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>saving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>saved</code><br><strong>• Dịch nghĩa:</strong> Để ngăn ngừa rò rỉ dữ liệu, nhân viên nên tránh lưu các bảng tính nhạy cảm trên ổ đĩa USB cá nhân."
   },
   {
     "id": 117,
@@ -1751,11 +1751,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "partnering",
       "B": "partner",
-      "C": "to partner",
-      "D": "partnered"
+      "C": "partnered",
+      "D": "to partner"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>opted</code> (lựa chọn) luôn dùng <code>to V</code>: <code>opt + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to partner</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>partnering</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>partner</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to partner</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>partnered</code><br><strong>• Dịch nghĩa:</strong> Sau khi xem xét cả hai hồ sơ thầu, ủy ban đã chọn hợp tác với công ty bao bì địa phương."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>opted</code> (lựa chọn) luôn dùng <code>to V</code>: <code>opt + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to partner</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>partnering</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>partner</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>partnered</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to partner</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sau khi xem xét cả hai hồ sơ thầu, ủy ban đã chọn hợp tác với công ty bao bì địa phương."
   },
   {
     "id": 118,
@@ -1764,13 +1764,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Strong security protocols warn employees not ______ unverified links in external e-mails.",
     "options": {
-      "A": "clicking",
+      "A": "to click",
       "B": "click",
       "C": "clicked",
-      "D": "to click"
+      "D": "clicking"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc phủ định: <code>warn + O + not to V</code> (cảnh báo ai không được làm gì). → chọn động từ nguyên mẫu (to V) <code>to click</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>clicking</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>click</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>clicked</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to click</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các quy trình bảo mật chặt chẽ cảnh báo nhân viên không nhấp vào liên kết chưa xác thực trong email bên ngoài."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc phủ định: <code>warn + O + not to V</code> (cảnh báo ai không được làm gì). → chọn động từ nguyên mẫu (to V) <code>to click</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to click</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>click</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>clicked</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>clicking</code><br><strong>• Dịch nghĩa:</strong> Các quy trình bảo mật chặt chẽ cảnh báo nhân viên không nhấp vào liên kết chưa xác thực trong email bên ngoài."
   },
   {
     "id": 119,
@@ -1779,13 +1779,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The pharmacy chain quit ______ paper receipts by default to cut down on waste.",
     "options": {
-      "A": "printing",
-      "B": "to print",
+      "A": "to print",
+      "B": "printing",
       "C": "print",
       "D": "printed"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>quit</code> (ngừng, bỏ hẳn) bắt buộc dùng danh động từ: <code>quit + V-ing</code>. → chọn danh động từ (V-ing) <code>printing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>printing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to print</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>print</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>printed</code><br><strong>• Dịch nghĩa:</strong> Chuỗi nhà thuốc đã ngừng mặc định in hóa đơn giấy để giảm thiểu rác thải."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>quit</code> (ngừng, bỏ hẳn) bắt buộc dùng danh động từ: <code>quit + V-ing</code>. → chọn danh động từ (V-ing) <code>printing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to print</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>printing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>print</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>printed</code><br><strong>• Dịch nghĩa:</strong> Chuỗi nhà thuốc đã ngừng mặc định in hóa đơn giấy để giảm thiểu rác thải."
   },
   {
     "id": 120,
@@ -1794,13 +1794,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Economy 1 · T03 · P5 #106",
     "question": "People are aware of the importance of ______ physical activities which have a significant impact on reducing childhood obesity and chronic disease.",
     "options": {
-      "A": "promotes",
-      "B": "promoting",
+      "A": "promoting",
+      "B": "promotes",
       "C": "promote",
       "D": "promoted"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>of</code> và trước tân ngữ <code>physical activities</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>promoting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>promotes</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>promoting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>promote</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>promoted</code><br><strong>• Dịch nghĩa:</strong> Mọi người đều nhận thức được tầm quan trọng của việc thúc đẩy các hoạt động thể chất giúp giảm béo phì ở trẻ em và bệnh mãn tính."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>of</code> và trước tân ngữ <code>physical activities</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>promoting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>promoting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>promotes</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>promote</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>promoted</code><br><strong>• Dịch nghĩa:</strong> Mọi người đều nhận thức được tầm quan trọng của việc thúc đẩy các hoạt động thể chất giúp giảm béo phì ở trẻ em và bệnh mãn tính."
   },
   {
     "id": 121,
@@ -1809,13 +1809,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Do not forget ______ your parking ticket validated at the main lobby desk before leaving.",
     "options": {
-      "A": "to get",
+      "A": "gotten",
       "B": "getting",
       "C": "get",
-      "D": "gotten"
+      "D": "to get"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>forget + to V</code> = quên phải làm việc gì (nhắc nhở trong tương lai). → chọn động từ nguyên mẫu (to V) <code>to get</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to get</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>getting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>get</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>gotten</code><br><strong>• Dịch nghĩa:</strong> Đừng quên đóng dấu xác nhận vé đỗ xe tại quầy sảnh chính trước khi ra về."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>forget + to V</code> = quên phải làm việc gì (nhắc nhở trong tương lai). → chọn động từ nguyên mẫu (to V) <code>to get</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>gotten</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>getting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>get</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to get</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đừng quên đóng dấu xác nhận vé đỗ xe tại quầy sảnh chính trước khi ra về."
   },
   {
     "id": 122,
@@ -1855,12 +1855,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The aging warehouse roof needs ______ before the autumn rainy season arrives.",
     "options": {
       "A": "to repair",
-      "B": "repair",
+      "B": "repairing",
       "C": "repaired",
-      "D": "repairing"
+      "D": "repair"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc bị động đặc biệt với vật: <code>need + V-ing</code> = <code>need to be V₃</code> (cần được làm gì). → chọn danh động từ (V-ing) <code>repairing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to repair</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>repair</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>repaired</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>repairing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mái nhà kho xuống cấp cần được sửa chữa trước khi mùa mưa thu đến."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc bị động đặc biệt với vật: <code>need + V-ing</code> = <code>need to be V₃</code> (cần được làm gì). → chọn danh động từ (V-ing) <code>repairing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to repair</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>repairing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>repaired</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>repair</code><br><strong>• Dịch nghĩa:</strong> Mái nhà kho xuống cấp cần được sửa chữa trước khi mùa mưa thu đến."
   },
   {
     "id": 125,
@@ -1869,13 +1869,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Ms. Halvorsen agreed ______ the design brief during Tuesday's executive meeting.",
     "options": {
-      "A": "to present",
+      "A": "present",
       "B": "presenting",
-      "C": "present",
+      "C": "to present",
       "D": "presented"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>agreed</code> (đồng ý) luôn dùng <code>to V</code>: <code>agree + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to present</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to present</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>presenting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>present</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>presented</code><br><strong>• Dịch nghĩa:</strong> Bà Halvorsen đã đồng ý trình bày bản tóm tắt thiết kế trong cuộc họp điều hành ngày thứ Ba."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>agreed</code> (đồng ý) luôn dùng <code>to V</code>: <code>agree + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to present</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>present</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>presenting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to present</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>presented</code><br><strong>• Dịch nghĩa:</strong> Bà Halvorsen đã đồng ý trình bày bản tóm tắt thiết kế trong cuộc họp điều hành ngày thứ Ba."
   },
   {
     "id": 126,
@@ -1884,13 +1884,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Most remote engineers would rather ______ morning meetings via video call than phone.",
     "options": {
-      "A": "to join",
-      "B": "join",
+      "A": "join",
+      "B": "to join",
       "C": "joining",
       "D": "joined"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Sau <code>would rather</code> (thích làm gì hơn) bắt buộc dùng động từ nguyên thể <code>V₀</code>. → chọn động từ nguyên mẫu (V₀) <code>join</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to join</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>join</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>joining</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>joined</code><br><strong>• Dịch nghĩa:</strong> Hầu hết kỹ sư làm việc từ xa thích tham gia họp sáng qua gọi video hơn là điện thoại."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Sau <code>would rather</code> (thích làm gì hơn) bắt buộc dùng động từ nguyên thể <code>V₀</code>. → chọn động từ nguyên mẫu (V₀) <code>join</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>join</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to join</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>joining</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>joined</code><br><strong>• Dịch nghĩa:</strong> Hầu hết kỹ sư làm việc từ xa thích tham gia họp sáng qua gọi video hơn là điện thoại."
   },
   {
     "id": 127,
@@ -1900,12 +1900,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Due to severe storms, the airline postponed ______ several regional flights until Tuesday morning.",
     "options": {
       "A": "to depart",
-      "B": "depart",
-      "C": "departing",
+      "B": "departing",
+      "C": "depart",
       "D": "departed"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>postponed</code> (trì hoãn) luôn dùng danh động từ: <code>postpone + V-ing</code>. → chọn danh động từ (V-ing) <code>departing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to depart</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>depart</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>departing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>departed</code><br><strong>• Dịch nghĩa:</strong> Do bão lớn, hãng hàng không đã hoãn giờ khởi hành một số chuyến bay khu vực cho đến sáng thứ Ba."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>postponed</code> (trì hoãn) luôn dùng danh động từ: <code>postpone + V-ing</code>. → chọn danh động từ (V-ing) <code>departing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to depart</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>departing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>depart</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>departed</code><br><strong>• Dịch nghĩa:</strong> Do bão lớn, hãng hàng không đã hoãn giờ khởi hành một số chuyến bay khu vực cho đến sáng thứ Ba."
   },
   {
     "id": 128,
@@ -1929,13 +1929,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The event host hired a photographer ______ all keynote sessions at the convention.",
     "options": {
-      "A": "to document",
+      "A": "documented",
       "B": "documenting",
       "C": "document",
-      "D": "documented"
+      "D": "to document"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>hire + O + to V</code> (thuê ai để làm gì). → chọn động từ nguyên mẫu (to V) <code>to document</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to document</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>documenting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>document</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>documented</code><br><strong>• Dịch nghĩa:</strong> Ban tổ chức đã thuê một nhiếp ảnh gia ghi lại toàn bộ các phiên diễn thuyết chính tại hội nghị."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>hire + O + to V</code> (thuê ai để làm gì). → chọn động từ nguyên mẫu (to V) <code>to document</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>documented</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>documenting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>document</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to document</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ban tổ chức đã thuê một nhiếp ảnh gia ghi lại toàn bộ các phiên diễn thuyết chính tại hội nghị."
   },
   {
     "id": 130,
@@ -1944,13 +1944,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Suppliers who miss the inspection window risk ______ their preferred-vendor status.",
     "options": {
-      "A": "to lose",
-      "B": "losing",
+      "A": "losing",
+      "B": "to lose",
       "C": "lose",
       "D": "lost"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>risk</code> (có nguy cơ) luôn dùng danh động từ: <code>risk + V-ing</code>. → chọn danh động từ (V-ing) <code>losing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to lose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>losing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>lose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>lost</code><br><strong>• Dịch nghĩa:</strong> Những nhà cung cấp bỏ lỡ thời hạn kiểm tra có nguy cơ mất tư cách nhà cung cấp ưu tiên."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>risk</code> (có nguy cơ) luôn dùng danh động từ: <code>risk + V-ing</code>. → chọn danh động từ (V-ing) <code>losing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>losing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to lose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>lose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>lost</code><br><strong>• Dịch nghĩa:</strong> Những nhà cung cấp bỏ lỡ thời hạn kiểm tra có nguy cơ mất tư cách nhà cung cấp ưu tiên."
   },
   {
     "id": 131,
@@ -2034,13 +2034,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Would you consider ______ the seminar to a weekday afternoon instead of Saturday?",
     "options": {
-      "A": "to move",
+      "A": "moving",
       "B": "move",
       "C": "moved",
-      "D": "moving"
+      "D": "to move"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>consider</code> (cân nhắc) luôn dùng danh động từ (<code>consider + V-ing</code>). → chọn danh động từ (V-ing) <code>moving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to move</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>move</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>moved</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>moving</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bạn có cân nhắc chuyển buổi hội thảo sang chiều ngày trong tuần thay vì thứ Bảy không?"
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>consider</code> (cân nhắc) luôn dùng danh động từ (<code>consider + V-ing</code>). → chọn danh động từ (V-ing) <code>moving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>moving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>move</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>moved</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to move</code><br><strong>• Dịch nghĩa:</strong> Bạn có cân nhắc chuyển buổi hội thảo sang chiều ngày trong tuần thay vì thứ Bảy không?"
   },
   {
     "id": 137,
@@ -2049,13 +2049,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The manual warns employees against ______ passwords on sticky notes near monitors.",
     "options": {
-      "A": "writing",
+      "A": "to write",
       "B": "write",
       "C": "written",
-      "D": "to write"
+      "D": "writing"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>warn sb against + V-ing</code> (cảnh báo ai không nên làm gì). → chọn danh động từ (V-ing) <code>writing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>writing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>write</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>written</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to write</code><br><strong>• Dịch nghĩa:</strong> Sổ tay cảnh báo nhân viên không nên ghi mật khẩu lên giấy nhớ gần màn hình máy tính."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>warn sb against + V-ing</code> (cảnh báo ai không nên làm gì). → chọn danh động từ (V-ing) <code>writing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to write</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>write</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>written</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>writing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sổ tay cảnh báo nhân viên không nên ghi mật khẩu lên giấy nhớ gần màn hình máy tính."
   },
   {
     "id": 138,
@@ -2094,13 +2094,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Giáo trình · Ch08 #11",
     "question": "All international conference attendees are kindly requested ______ in the lobby at least thirty minutes prior to departure.",
     "options": {
-      "A": "gathering",
+      "A": "to gather",
       "B": "gather",
       "C": "for gathering",
-      "D": "to gather"
+      "D": "gathering"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động của <code>request + O + to V</code> là <code>be requested + to V</code> (được yêu cầu làm gì). → chọn động từ nguyên mẫu (to V) <code>to gather</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>gathering</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>gather</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>for gathering</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to gather</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tất cả người tham dự hội nghị quốc tế vui lòng tập trung tại sảnh ít nhất ba mươi phút trước giờ khởi hành."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động của <code>request + O + to V</code> là <code>be requested + to V</code> (được yêu cầu làm gì). → chọn động từ nguyên mẫu (to V) <code>to gather</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to gather</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>gather</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>for gathering</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>gathering</code><br><strong>• Dịch nghĩa:</strong> Tất cả người tham dự hội nghị quốc tế vui lòng tập trung tại sảnh ít nhất ba mươi phút trước giờ khởi hành."
   },
   {
     "id": 141,
@@ -2111,11 +2111,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to receive",
       "B": "receive",
-      "C": "receiving",
-      "D": "received"
+      "C": "received",
+      "D": "receiving"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>appreciate</code> (đánh giá cao, trân trọng) luôn dùng danh động từ (<code>appreciate + V-ing</code>). → chọn danh động từ (V-ing) <code>receiving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to receive</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>receive</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>receiving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>received</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi chân thành cảm kích khi nhận được những góp ý mang tính xây dựng của bạn cho bản nháp sổ tay nhân viên mới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>appreciate</code> (đánh giá cao, trân trọng) luôn dùng danh động từ (<code>appreciate + V-ing</code>). → chọn danh động từ (V-ing) <code>receiving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to receive</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>receive</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>received</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>receiving</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi chân thành cảm kích khi nhận được những góp ý mang tính xây dựng của bạn cho bản nháp sổ tay nhân viên mới."
   },
   {
     "id": 142,
@@ -2124,13 +2124,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Economy 1 · T06 · P5 #116",
     "question": "During the sessions, speakers will discuss the process of ______ a global service by opening doors to economic opportunities.",
     "options": {
-      "A": "establish",
+      "A": "establishing",
       "B": "establishes",
       "C": "established",
-      "D": "establishing"
+      "D": "establish"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>of</code> và trước cụm danh từ <code>a global service</code> cần dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>establishing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>establish</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>establishes</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>established</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>establishing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trong các phiên họp, diễn giả sẽ thảo luận quy trình thiết lập một dịch vụ toàn cầu thông qua mở rộng cơ hội kinh tế."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>of</code> và trước cụm danh từ <code>a global service</code> cần dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>establishing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>establishing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>establishes</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>established</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>establish</code><br><strong>• Dịch nghĩa:</strong> Trong các phiên họp, diễn giả sẽ thảo luận quy trình thiết lập một dịch vụ toàn cầu thông qua mở rộng cơ hội kinh tế."
   },
   {
     "id": 143,
@@ -2139,13 +2139,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Our support specialists are eager ______ clients migrate smoothly to the new platform.",
     "options": {
-      "A": "to assist",
+      "A": "assist",
       "B": "assisting",
-      "C": "assist",
+      "C": "to assist",
       "D": "assisted"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ <code>eager</code> (háo hức, sẵn lòng) luôn dùng <code>to V</code>: <code>be eager + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to assist</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to assist</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assisting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>assist</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>assisted</code><br><strong>• Dịch nghĩa:</strong> Các chuyên viên hỗ trợ của chúng tôi rất háo hức giúp khách hàng chuyển đổi mượt mà sang nền tảng mới."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Sau tính từ <code>eager</code> (háo hức, sẵn lòng) luôn dùng <code>to V</code>: <code>be eager + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to assist</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>assist</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assisting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to assist</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>assisted</code><br><strong>• Dịch nghĩa:</strong> Các chuyên viên hỗ trợ của chúng tôi rất háo hức giúp khách hàng chuyển đổi mượt mà sang nền tảng mới."
   },
   {
     "id": 144,
@@ -2171,11 +2171,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "forge",
       "B": "forged",
-      "C": "forging",
-      "D": "to forge"
+      "C": "to forge",
+      "D": "forging"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định: <code>with a view to + V-ing</code> (với mục đích/tầm nhìn làm gì). → chọn danh động từ (V-ing) <code>forging</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>forge</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>forged</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>forging</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to forge</code><br><strong>• Dịch nghĩa:</strong> Công ty đã mở văn phòng tại Seoul nhằm thiết lập mối quan hệ bền chặt hơn với khách hàng Hàn Quốc."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định: <code>with a view to + V-ing</code> (với mục đích/tầm nhìn làm gì). → chọn danh động từ (V-ing) <code>forging</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>forge</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>forged</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to forge</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>forging</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty đã mở văn phòng tại Seoul nhằm thiết lập mối quan hệ bền chặt hơn với khách hàng Hàn Quốc."
   },
   {
     "id": 146,
@@ -2186,11 +2186,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "explaining",
       "B": "explain",
-      "C": "explained",
-      "D": "to explain"
+      "C": "to explain",
+      "D": "explained"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Danh từ <code>ability</code> (khả năng) luôn đi kèm <code>to V</code>: <code>ability + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to explain</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>explaining</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>explain</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>explained</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to explain</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty đánh giá cao khả năng giải thích rõ ràng các ngân sách phức tạp của cô Park cho nhóm không chuyên tài chính."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Danh từ <code>ability</code> (khả năng) luôn đi kèm <code>to V</code>: <code>ability + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to explain</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>explaining</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>explain</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to explain</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>explained</code><br><strong>• Dịch nghĩa:</strong> Công ty đánh giá cao khả năng giải thích rõ ràng các ngân sách phức tạp của cô Park cho nhóm không chuyên tài chính."
   },
   {
     "id": 147,
@@ -2199,13 +2199,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Our agency prioritizes ______ long-term partnerships with regional manufacturers.",
     "options": {
-      "A": "building",
+      "A": "build",
       "B": "to build",
-      "C": "build",
+      "C": "building",
       "D": "built"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>prioritizes</code> (ưu tiên việc gì) dùng danh động từ: <code>prioritize + V-ing</code>. → chọn danh động từ (V-ing) <code>building</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>building</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to build</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>build</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>built</code><br><strong>• Dịch nghĩa:</strong> Công ty chúng tôi ưu tiên xây dựng quan hệ đối tác lâu dài với các nhà sản xuất trong khu vực."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>prioritizes</code> (ưu tiên việc gì) dùng danh động từ: <code>prioritize + V-ing</code>. → chọn danh động từ (V-ing) <code>building</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>build</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to build</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>building</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>built</code><br><strong>• Dịch nghĩa:</strong> Công ty chúng tôi ưu tiên xây dựng quan hệ đối tác lâu dài với các nhà sản xuất trong khu vực."
   },
   {
     "id": 148,
@@ -2214,13 +2214,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Instead of ______ outside consultants, the firm promoted two internal analysts.",
     "options": {
-      "A": "hire",
-      "B": "hiring",
+      "A": "hiring",
+      "B": "hire",
       "C": "hired",
       "D": "to hire"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau cụm giới từ <code>Instead of</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>hiring</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>hire</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hiring</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hired</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to hire</code><br><strong>• Dịch nghĩa:</strong> Thay vì thuê tư vấn bên ngoài, công ty đã thăng chức cho hai chuyên viên phân tích nội bộ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau cụm giới từ <code>Instead of</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>hiring</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>hiring</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hire</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hired</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to hire</code><br><strong>• Dịch nghĩa:</strong> Thay vì thuê tư vấn bên ngoài, công ty đã thăng chức cho hai chuyên viên phân tích nội bộ."
   },
   {
     "id": 149,
@@ -2290,12 +2290,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Mr. Lindqvist volunteered ______ the quarterly budget workshop for newly hired managers.",
     "options": {
       "A": "leading",
-      "B": "lead",
-      "C": "to lead",
+      "B": "to lead",
+      "C": "lead",
       "D": "led"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>volunteered</code> (tình nguyện) luôn dùng <code>to V</code>: <code>volunteer + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to lead</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>leading</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>lead</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to lead</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>led</code><br><strong>• Dịch nghĩa:</strong> Ông Lindqvist đã tình nguyện phụ trách buổi hội thảo ngân sách hàng quý cho các quản lý mới."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>volunteered</code> (tình nguyện) luôn dùng <code>to V</code>: <code>volunteer + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to lead</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>leading</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to lead</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>lead</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>led</code><br><strong>• Dịch nghĩa:</strong> Ông Lindqvist đã tình nguyện phụ trách buổi hội thảo ngân sách hàng quý cho các quản lý mới."
   },
   {
     "id": 154,
@@ -2306,11 +2306,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "hiring",
       "B": "hire",
-      "C": "hired",
-      "D": "to hire"
+      "C": "to hire",
+      "D": "hired"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>force + O + to V</code> (buộc ai phải làm gì). → chọn động từ nguyên mẫu (to V) <code>to hire</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>hiring</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hire</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hired</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to hire</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sự chậm trễ ở hải quan buộc nhà phân phối phải thuê đơn vị vận tải hàng không thay thế."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>force + O + to V</code> (buộc ai phải làm gì). → chọn động từ nguyên mẫu (to V) <code>to hire</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>hiring</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hire</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to hire</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>hired</code><br><strong>• Dịch nghĩa:</strong> Sự chậm trễ ở hải quan buộc nhà phân phối phải thuê đơn vị vận tải hàng không thay thế."
   },
   {
     "id": 155,
@@ -2319,13 +2319,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "It is no use ______ over a missed deadline when we can reschedule the launch smoothly.",
     "options": {
-      "A": "arguing",
-      "B": "to argue",
+      "A": "to argue",
+      "B": "arguing",
       "C": "argue",
       "D": "argued"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>It is no use/good + V-ing</code> (thật vô ích khi làm gì). → chọn danh động từ (V-ing) <code>arguing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>arguing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to argue</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>argue</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>argued</code><br><strong>• Dịch nghĩa:</strong> Thật vô ích khi tranh cãi về hạn chót đã lỡ trong khi ta có thể dời lịch ra mắt một cách suôn sẻ."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>It is no use/good + V-ing</code> (thật vô ích khi làm gì). → chọn danh động từ (V-ing) <code>arguing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to argue</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>arguing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>argue</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>argued</code><br><strong>• Dịch nghĩa:</strong> Thật vô ích khi tranh cãi về hạn chót đã lỡ trong khi ta có thể dời lịch ra mắt một cách suôn sẻ."
   },
   {
     "id": 156,
@@ -2334,13 +2334,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "New franchisees must pledge ______ consistent quality standards across every store.",
     "options": {
-      "A": "upholding",
-      "B": "to uphold",
+      "A": "to uphold",
+      "B": "upholding",
       "C": "uphold",
       "D": "upheld"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>pledge</code> (cam kết) luôn dùng <code>to V</code>: <code>pledge + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to uphold</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>upholding</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to uphold</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>uphold</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>upheld</code><br><strong>• Dịch nghĩa:</strong> Các bên nhận quyền mới phải cam kết duy trì tiêu chuẩn chất lượng đồng nhất trên mọi cửa hàng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>pledge</code> (cam kết) luôn dùng <code>to V</code>: <code>pledge + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to uphold</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to uphold</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>upholding</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>uphold</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>upheld</code><br><strong>• Dịch nghĩa:</strong> Các bên nhận quyền mới phải cam kết duy trì tiêu chuẩn chất lượng đồng nhất trên mọi cửa hàng."
   },
   {
     "id": 157,
@@ -2351,11 +2351,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "selling",
       "B": "sold",
-      "C": "sell",
-      "D": "to sell"
+      "C": "to sell",
+      "D": "sell"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>used to + V₀</code> diễn tả thói quen trong quá khứ (đã từng làm gì). → chọn động từ nguyên mẫu (V₀) <code>sell</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>selling</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>sold</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>sell</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to sell</code><br><strong>• Dịch nghĩa:</strong> Trước khi mở cửa hàng trực tuyến, nhà sáng lập từng chỉ bán hàng tại các chợ cuối tuần."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>used to + V₀</code> diễn tả thói quen trong quá khứ (đã từng làm gì). → chọn động từ nguyên mẫu (V₀) <code>sell</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>selling</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>sold</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to sell</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>sell</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trước khi mở cửa hàng trực tuyến, nhà sáng lập từng chỉ bán hàng tại các chợ cuối tuần."
   },
   {
     "id": 158,
@@ -2365,12 +2365,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The construction contractor delayed ______ the roof inspection because of heavy rain.",
     "options": {
       "A": "to schedule",
-      "B": "schedule",
+      "B": "scheduling",
       "C": "scheduled",
-      "D": "scheduling"
+      "D": "schedule"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>delayed</code> (trì hoãn) bắt buộc đi với danh động từ (<code>delay + V-ing</code>). → chọn danh động từ (V-ing) <code>scheduling</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to schedule</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>schedule</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>scheduled</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>scheduling</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà thầu xây dựng đã trì hoãn việc lên lịch kiểm tra mái nhà vì trời mưa lớn."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>delayed</code> (trì hoãn) bắt buộc đi với danh động từ (<code>delay + V-ing</code>). → chọn danh động từ (V-ing) <code>scheduling</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to schedule</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>scheduling</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>scheduled</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>schedule</code><br><strong>• Dịch nghĩa:</strong> Nhà thầu xây dựng đã trì hoãn việc lên lịch kiểm tra mái nhà vì trời mưa lớn."
   },
   {
     "id": 159,
@@ -2379,13 +2379,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Several regional buyers have requested ______ the revised wholesale catalog prior to ordering.",
     "options": {
-      "A": "to preview",
+      "A": "previewed",
       "B": "previewing",
       "C": "preview",
-      "D": "previewed"
+      "D": "to preview"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Khi không có tân ngữ người, <code>request + to V</code> diễn tả yêu cầu được tự làm gì. → chọn động từ nguyên mẫu (to V) <code>to preview</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to preview</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>previewing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>preview</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>previewed</code><br><strong>• Dịch nghĩa:</strong> Một số người mua khu vực đã yêu cầu được xem trước danh mục bán buôn cập nhật trước khi đặt hàng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Khi không có tân ngữ người, <code>request + to V</code> diễn tả yêu cầu được tự làm gì. → chọn động từ nguyên mẫu (to V) <code>to preview</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>previewed</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>previewing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>preview</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to preview</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một số người mua khu vực đã yêu cầu được xem trước danh mục bán buôn cập nhật trước khi đặt hàng."
   },
   {
     "id": 160,
@@ -2394,13 +2394,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Please have the maintenance crew ______ the hallway lighting before tonight's gala.",
     "options": {
-      "A": "to check",
-      "B": "check",
+      "A": "check",
+      "B": "to check",
       "C": "checking",
       "D": "checked"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến chủ động: <code>have + sb + V₀</code> (nhờ/bảo ai làm gì). → chọn động từ nguyên mẫu (V₀) <code>check</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to check</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>check</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>checking</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>checked</code><br><strong>• Dịch nghĩa:</strong> Vui lòng nhờ đội bảo trì kiểm tra đèn hành lang trước đêm tiệc tối nay."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc sai khiến chủ động: <code>have + sb + V₀</code> (nhờ/bảo ai làm gì). → chọn động từ nguyên mẫu (V₀) <code>check</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>check</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to check</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>checking</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>checked</code><br><strong>• Dịch nghĩa:</strong> Vui lòng nhờ đội bảo trì kiểm tra đèn hành lang trước đêm tiệc tối nay."
   },
   {
     "id": 161,
@@ -2409,13 +2409,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Harborview Hotel plans ______ its rooftop banquet hall before the summer wedding season.",
     "options": {
-      "A": "to renovate",
-      "B": "renovating",
+      "A": "renovating",
+      "B": "to renovate",
       "C": "renovate",
       "D": "renovated"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>plans</code> (lên kế hoạch) luôn dùng <code>to V</code>: <code>plan + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to renovate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to renovate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>renovating</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>renovate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>renovated</code><br><strong>• Dịch nghĩa:</strong> Khách sạn Harborview dự định cải tạo phòng tiệc tầng thượng trước mùa cưới mùa hè."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>plans</code> (lên kế hoạch) luôn dùng <code>to V</code>: <code>plan + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to renovate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>renovating</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to renovate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>renovate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>renovated</code><br><strong>• Dịch nghĩa:</strong> Khách sạn Harborview dự định cải tạo phòng tiệc tầng thượng trước mùa cưới mùa hè."
   },
   {
     "id": 162,
@@ -2441,11 +2441,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "dispatching",
       "B": "dispatch",
-      "C": "to dispatch",
-      "D": "dispatched"
+      "C": "dispatched",
+      "D": "to dispatch"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>try + to V</code> = cố gắng, nỗ lực thực hiện việc gì khó hoặc quan trọng. → chọn động từ nguyên mẫu (to V) <code>to dispatch</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>dispatching</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>dispatch</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to dispatch</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>dispatched</code><br><strong>• Dịch nghĩa:</strong> Đội ngũ hậu cần của chúng tôi sẽ cố gắng xuất mọi lô hàng khẩn cấp trước hạn chót kỳ nghỉ."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Nghĩa thay đổi & Đặc biệt<br><strong>• Phân tích:</strong> <code>try + to V</code> = cố gắng, nỗ lực thực hiện việc gì khó hoặc quan trọng. → chọn động từ nguyên mẫu (to V) <code>to dispatch</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>dispatching</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>dispatch</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>dispatched</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to dispatch</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đội ngũ hậu cần của chúng tôi sẽ cố gắng xuất mọi lô hàng khẩn cấp trước hạn chót kỳ nghỉ."
   },
   {
     "id": 164,
@@ -2454,13 +2454,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The committee arranged ______ all finalists in person at the headquarters on Friday.",
     "options": {
-      "A": "interviewing",
+      "A": "to interview",
       "B": "interview",
       "C": "interviewed",
-      "D": "to interview"
+      "D": "interviewing"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>arranged</code> (sắp xếp) luôn dùng <code>to V</code>: <code>arrange + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to interview</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>interviewing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>interview</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>interviewed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to interview</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ủy ban đã sắp xếp phỏng vấn trực tiếp tất cả các ứng viên lọt vào vòng chung kết tại trụ sở vào thứ Sáu."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>arranged</code> (sắp xếp) luôn dùng <code>to V</code>: <code>arrange + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to interview</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to interview</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>interview</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>interviewed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>interviewing</code><br><strong>• Dịch nghĩa:</strong> Ủy ban đã sắp xếp phỏng vấn trực tiếp tất cả các ứng viên lọt vào vòng chung kết tại trụ sở vào thứ Sáu."
   },
   {
     "id": 165,
@@ -2469,13 +2469,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Fire marshals urged all office occupants ______ the stairwell during the drill.",
     "options": {
-      "A": "to use",
+      "A": "used",
       "B": "using",
       "C": "use",
-      "D": "used"
+      "D": "to use"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>urge + O + to V</code> (thúc giục, khuyến cáo ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to use</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to use</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>using</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>use</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>used</code><br><strong>• Dịch nghĩa:</strong> Cán bộ phòng cháy chữa cháy khuyến cáo toàn bộ người trong văn phòng sử dụng cầu thang bộ khi diễn tập."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>urge + O + to V</code> (thúc giục, khuyến cáo ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to use</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>used</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>using</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>use</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to use</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cán bộ phòng cháy chữa cháy khuyến cáo toàn bộ người trong văn phòng sử dụng cầu thang bộ khi diễn tập."
   },
   {
     "id": 166,
@@ -2516,11 +2516,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "supplying",
       "B": "supply",
-      "C": "supplied",
-      "D": "to supply"
+      "C": "to supply",
+      "D": "supplied"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động của <code>require + O + to V</code> là <code>be required + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to supply</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>supplying</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>supply</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>supplied</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to supply</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ứng viên được yêu cầu cung cấp hai người giới thiệu chuyên môn cùng với hồ sơ xin việc."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động của <code>require + O + to V</code> là <code>be required + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to supply</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>supplying</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>supply</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to supply</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>supplied</code><br><strong>• Dịch nghĩa:</strong> Ứng viên được yêu cầu cung cấp hai người giới thiệu chuyên môn cùng với hồ sơ xin việc."
   },
   {
     "id": 169,
@@ -2545,12 +2545,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The facility team swore ______ all stairwell lighting upgrades before the fire inspection.",
     "options": {
       "A": "finishing",
-      "B": "to finish",
-      "C": "finish",
+      "B": "finish",
+      "C": "to finish",
       "D": "finished"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>swore</code> (cam đoan, hứa chắc) dùng <code>to V</code>: <code>swear + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to finish</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>finishing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to finish</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>finish</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>finished</code><br><strong>• Dịch nghĩa:</strong> Đội ngũ cơ sở vật chất cam đoan hoàn tất mọi nâng cấp đèn cầu thang trước đợt kiểm tra phòng cháy."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>swore</code> (cam đoan, hứa chắc) dùng <code>to V</code>: <code>swear + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to finish</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>finishing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>finish</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to finish</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>finished</code><br><strong>• Dịch nghĩa:</strong> Đội ngũ cơ sở vật chất cam đoan hoàn tất mọi nâng cấp đèn cầu thang trước đợt kiểm tra phòng cháy."
   },
   {
     "id": 171,
@@ -2559,13 +2559,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The firm allows sales staff ______ remotely on Fridays with manager confirmation.",
     "options": {
-      "A": "working",
+      "A": "to work",
       "B": "work",
-      "C": "to work",
+      "C": "working",
       "D": "worked"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>allow + O + to V</code> (cho phép ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to work</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>working</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>work</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to work</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>worked</code><br><strong>• Dịch nghĩa:</strong> Công ty cho phép nhân viên kinh doanh làm việc từ xa vào thứ Sáu khi có xác nhận của quản lý."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>allow + O + to V</code> (cho phép ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to work</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to work</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>work</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>working</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>worked</code><br><strong>• Dịch nghĩa:</strong> Công ty cho phép nhân viên kinh doanh làm việc từ xa vào thứ Sáu khi có xác nhận của quản lý."
   },
   {
     "id": 172,
@@ -2589,13 +2589,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Economy 1 · T10 · P5 #113",
     "question": "If you need further information or have any questions about ______ your merchandise, please send an e-mail to the sales department or contact us.",
     "options": {
-      "A": "returning",
-      "B": "return",
+      "A": "return",
+      "B": "returning",
       "C": "returns",
       "D": "returned"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>about</code> và trước tân ngữ <code>your merchandise</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>returning</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>returning</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>return</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>returns</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>returned</code><br><strong>• Dịch nghĩa:</strong> Nếu bạn cần thêm thông tin hoặc có thắc mắc về việc đổi trả hàng, vui lòng gửi email cho phòng kinh doanh hoặc liên hệ với chúng tôi."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Sau giới từ <code>about</code> và trước tân ngữ <code>your merchandise</code> bắt buộc dùng danh động từ (<code>V-ing</code>). → chọn danh động từ (V-ing) <code>returning</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>return</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>returning</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>returns</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>returned</code><br><strong>• Dịch nghĩa:</strong> Nếu bạn cần thêm thông tin hoặc có thắc mắc về việc đổi trả hàng, vui lòng gửi email cho phòng kinh doanh hoặc liên hệ với chúng tôi."
   },
   {
     "id": 174,
@@ -2605,12 +2605,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Only full-time staff with one year of tenure are eligible ______ for tuition assistance.",
     "options": {
       "A": "applying",
-      "B": "to apply",
-      "C": "apply",
+      "B": "apply",
+      "C": "to apply",
       "D": "applied"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc <code>be eligible + to V</code> (đủ điều kiện làm gì). → chọn động từ nguyên mẫu (to V) <code>to apply</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>applying</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to apply</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>apply</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>applied</code><br><strong>• Dịch nghĩa:</strong> Chỉ nhân viên toàn thời gian có một năm thâm niên mới đủ điều kiện nộp đơn xin hỗ trợ học phí."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cấu trúc <code>be eligible + to V</code> (đủ điều kiện làm gì). → chọn động từ nguyên mẫu (to V) <code>to apply</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>applying</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>apply</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to apply</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>applied</code><br><strong>• Dịch nghĩa:</strong> Chỉ nhân viên toàn thời gian có một năm thâm niên mới đủ điều kiện nộp đơn xin hỗ trợ học phí."
   },
   {
     "id": 175,
@@ -2619,13 +2619,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "After reviewing the figures, the panel suspended ______ grants for non-essential travel.",
     "options": {
-      "A": "to approve",
+      "A": "approving",
       "B": "approve",
-      "C": "approving",
+      "C": "to approve",
       "D": "approved"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>suspended</code> (tạm ngừng) trong cấu trúc này dùng danh động từ: <code>suspend + V-ing</code>. → chọn danh động từ (V-ing) <code>approving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to approve</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>approve</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>approving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>approved</code><br><strong>• Dịch nghĩa:</strong> Sau khi xem xét số liệu, hội đồng đã tạm ngừng phê duyệt trợ cấp cho các chuyến công tác không thiết yếu."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>suspended</code> (tạm ngừng) trong cấu trúc này dùng danh động từ: <code>suspend + V-ing</code>. → chọn danh động từ (V-ing) <code>approving</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>approving</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>approve</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to approve</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>approved</code><br><strong>• Dịch nghĩa:</strong> Sau khi xem xét số liệu, hội đồng đã tạm ngừng phê duyệt trợ cấp cho các chuyến công tác không thiết yếu."
   },
   {
     "id": 176,
@@ -2635,12 +2635,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Improved packaging contributed to ______ shipping damages by more than thirty percent.",
     "options": {
       "A": "lower",
-      "B": "lowered",
+      "B": "lowering",
       "C": "to lower",
-      "D": "lowering"
+      "D": "lowered"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Trong cụm <code>contribute to</code> (góp phần vào), <code>to</code> là giới từ nên đi với <code>V-ing</code>. → chọn danh động từ (V-ing) <code>lowering</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>lower</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>lowered</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to lower</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>lowering</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bao bì cải tiến đã góp phần giảm hơn ba mươi phần trăm hư hại khi vận chuyển."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Trong cụm <code>contribute to</code> (góp phần vào), <code>to</code> là giới từ nên đi với <code>V-ing</code>. → chọn danh động từ (V-ing) <code>lowering</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>lower</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>lowering</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to lower</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>lowered</code><br><strong>• Dịch nghĩa:</strong> Bao bì cải tiến đã góp phần giảm hơn ba mươi phần trăm hư hại khi vận chuyển."
   },
   {
     "id": 177,
@@ -2665,12 +2665,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The clinic resumed ______ walk-in vaccinations as soon as new supplies arrived.",
     "options": {
       "A": "to offer",
-      "B": "offering",
-      "C": "offer",
+      "B": "offer",
+      "C": "offering",
       "D": "offered"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>resumed</code> (tiếp tục lại) luôn dùng danh động từ: <code>resume + V-ing</code>. → chọn danh động từ (V-ing) <code>offering</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to offer</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>offering</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>offer</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>offered</code><br><strong>• Dịch nghĩa:</strong> Phòng khám đã mở lại dịch vụ tiêm chủng không cần hẹn trước ngay khi nguồn cung mới về."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>resumed</code> (tiếp tục lại) luôn dùng danh động từ: <code>resume + V-ing</code>. → chọn danh động từ (V-ing) <code>offering</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to offer</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>offer</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>offering</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>offered</code><br><strong>• Dịch nghĩa:</strong> Phòng khám đã mở lại dịch vụ tiêm chủng không cần hẹn trước ngay khi nguồn cung mới về."
   },
   {
     "id": 179,
@@ -2681,11 +2681,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "delay",
       "B": "delayed",
-      "C": "delaying",
-      "D": "to delay"
+      "C": "to delay",
+      "D": "delaying"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>apologize for + V-ing</code> (xin lỗi vì đã làm gì). → chọn danh động từ (V-ing) <code>delaying</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>delay</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>delayed</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>delaying</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to delay</code><br><strong>• Dịch nghĩa:</strong> Công đoàn đã xin lỗi vì làm chậm giờ bắt đầu buổi họp báo sáng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc <code>apologize for + V-ing</code> (xin lỗi vì đã làm gì). → chọn danh động từ (V-ing) <code>delaying</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>delay</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>delayed</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to delay</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>delaying</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công đoàn đã xin lỗi vì làm chậm giờ bắt đầu buổi họp báo sáng."
   },
   {
     "id": 180,
@@ -2709,13 +2709,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "New interns quickly learn ______ vendor invoices using the automated accounting dashboard.",
     "options": {
-      "A": "verifying",
+      "A": "to verify",
       "B": "verify",
-      "C": "to verify",
+      "C": "verifying",
       "D": "verified"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>learn</code> (học cách làm gì) luôn dùng <code>to V</code>: <code>learn + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to verify</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>verifying</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>verify</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to verify</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>verified</code><br><strong>• Dịch nghĩa:</strong> Thực tập sinh mới nhanh chóng học cách đối chiếu hóa đơn nhà cung cấp bằng bảng điều khiển kế toán tự động."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>learn</code> (học cách làm gì) luôn dùng <code>to V</code>: <code>learn + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to verify</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to verify</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>verify</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>verifying</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>verified</code><br><strong>• Dịch nghĩa:</strong> Thực tập sinh mới nhanh chóng học cách đối chiếu hóa đơn nhà cung cấp bằng bảng điều khiển kế toán tự động."
   },
   {
     "id": 182,
@@ -2755,12 +2755,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "We look forward to ______ with your creative agency on next season's advertising campaign.",
     "options": {
       "A": "collaborate",
-      "B": "collaborating",
-      "C": "collaborated",
+      "B": "collaborated",
+      "C": "collaborating",
       "D": "to collaborate"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định kinh điển trong email TOEIC: <code>look forward to + V-ing</code> (mong chờ làm gì, <code>to</code> là giới từ). → chọn danh động từ (V-ing) <code>collaborating</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>collaborate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>collaborating</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>collaborated</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to collaborate</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi mong được hợp tác với công ty sáng tạo của bạn trong chiến dịch quảng cáo mùa tới."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định kinh điển trong email TOEIC: <code>look forward to + V-ing</code> (mong chờ làm gì, <code>to</code> là giới từ). → chọn danh động từ (V-ing) <code>collaborating</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>collaborate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>collaborated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>collaborating</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to collaborate</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi mong được hợp tác với công ty sáng tạo của bạn trong chiến dịch quảng cáo mùa tới."
   },
   {
     "id": 185,
@@ -2785,12 +2785,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Please refrain from ______ flash photography while the exhibition curator is speaking.",
     "options": {
       "A": "to use",
-      "B": "use",
+      "B": "using",
       "C": "used",
-      "D": "using"
+      "D": "use"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định <code>refrain from + V-ing</code> (kiềm chế/tránh làm gì). → chọn danh động từ (V-ing) <code>using</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to use</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>use</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>used</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>using</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng tránh chụp ảnh có đèn flash trong khi người phụ trách triển lãm đang phát biểu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Cụm cố định <code>refrain from + V-ing</code> (kiềm chế/tránh làm gì). → chọn danh động từ (V-ing) <code>using</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to use</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>using</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>used</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>use</code><br><strong>• Dịch nghĩa:</strong> Vui lòng tránh chụp ảnh có đèn flash trong khi người phụ trách triển lãm đang phát biểu."
   },
   {
     "id": 187,
@@ -2815,12 +2815,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "All guests retain the right ______ their seminar seats up to forty-eight hours in advance.",
     "options": {
       "A": "transferring",
-      "B": "to transfer",
-      "C": "transfer",
+      "B": "transfer",
+      "C": "to transfer",
       "D": "transferred"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm danh từ <code>the right + to V</code> (quyền làm gì). → chọn động từ nguyên mẫu (to V) <code>to transfer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>transferring</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to transfer</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>transfer</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>transferred</code><br><strong>• Dịch nghĩa:</strong> Tất cả khách mời đều giữ quyền chuyển nhượng chỗ ngồi hội thảo trước tối đa bốn mươi tám giờ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Cụm danh từ <code>the right + to V</code> (quyền làm gì). → chọn động từ nguyên mẫu (to V) <code>to transfer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>transferring</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>transfer</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to transfer</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>transferred</code><br><strong>• Dịch nghĩa:</strong> Tất cả khách mời đều giữ quyền chuyển nhượng chỗ ngồi hội thảo trước tối đa bốn mươi tám giờ."
   },
   {
     "id": 189,
@@ -2831,11 +2831,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "options": {
       "A": "to host",
       "B": "host",
-      "C": "hosting",
-      "D": "hosted"
+      "C": "hosted",
+      "D": "hosting"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>imagine</code> (tưởng tượng) luôn dùng danh động từ: <code>imagine + V-ing</code>. → chọn danh động từ (V-ing) <code>hosting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to host</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>host</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hosting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>hosted</code><br><strong>• Dịch nghĩa:</strong> Ủy ban không thể tưởng tượng nổi việc tổ chức đêm tiệc từ thiện mà thiếu cô Brooks phụ trách hậu cần."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>imagine</code> (tưởng tượng) luôn dùng danh động từ: <code>imagine + V-ing</code>. → chọn danh động từ (V-ing) <code>hosting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to host</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>host</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hosted</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>hosting</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ủy ban không thể tưởng tượng nổi việc tổ chức đêm tiệc từ thiện mà thiếu cô Brooks phụ trách hậu cần."
   },
   {
     "id": 190,
@@ -2844,13 +2844,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Our support portal prevents users from ______ duplicate refund claims accidentally.",
     "options": {
-      "A": "submit",
+      "A": "submitting",
       "B": "submitted",
       "C": "to submit",
-      "D": "submitting"
+      "D": "submit"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>prevent sb from + V-ing</code> (ngăn ai làm gì). → chọn danh động từ (V-ing) <code>submitting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>submit</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>submitted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to submit</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>submitting</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cổng hỗ trợ của chúng tôi ngăn người dùng vô tình gửi trùng yêu cầu hoàn tiền."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Giới từ + V-ing<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>prevent sb from + V-ing</code> (ngăn ai làm gì). → chọn danh động từ (V-ing) <code>submitting</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>submitting</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>submitted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to submit</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>submit</code><br><strong>• Dịch nghĩa:</strong> Cổng hỗ trợ của chúng tôi ngăn người dùng vô tình gửi trùng yêu cầu hoàn tiền."
   },
   {
     "id": 191,
@@ -2859,13 +2859,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The firm gave interns a rare chance ______ directly with senior patent attorneys.",
     "options": {
-      "A": "to shadow",
-      "B": "shadowing",
+      "A": "shadowing",
+      "B": "to shadow",
       "C": "shadow",
       "D": "shadowed"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Danh từ <code>chance</code> (cơ hội) luôn đi kèm <code>to V</code>: <code>chance + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to shadow</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to shadow</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>shadowing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>shadow</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>shadowed</code><br><strong>• Dịch nghĩa:</strong> Công ty trao cho thực tập sinh cơ hội hiếm có để trực tiếp quan sát công việc của các luật sư sáng chế cấp cao."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Tính từ / Danh từ + to V<br><strong>• Phân tích:</strong> Danh từ <code>chance</code> (cơ hội) luôn đi kèm <code>to V</code>: <code>chance + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to shadow</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>shadowing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to shadow</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>shadow</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>shadowed</code><br><strong>• Dịch nghĩa:</strong> Công ty trao cho thực tập sinh cơ hội hiếm có để trực tiếp quan sát công việc của các luật sư sáng chế cấp cao."
   },
   {
     "id": 192,
@@ -2875,12 +2875,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "We hope ______ our preliminary environmental impact findings before the town hall meeting.",
     "options": {
       "A": "publishing",
-      "B": "to publish",
+      "B": "published",
       "C": "publish",
-      "D": "published"
+      "D": "to publish"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>hope</code> (hy vọng) luôn dùng <code>to V</code>: <code>hope + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to publish</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>publishing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to publish</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>publish</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>published</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi hy vọng công bố kết quả đánh giá tác động môi trường sơ bộ trước cuộc họp thị trấn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>hope</code> (hy vọng) luôn dùng <code>to V</code>: <code>hope + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to publish</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>publishing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>published</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>publish</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to publish</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi hy vọng công bố kết quả đánh giá tác động môi trường sơ bộ trước cuộc họp thị trấn."
   },
   {
     "id": 193,
@@ -2890,12 +2890,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "In recent years, most companies have been favoring rigid criteria systems that require employees to ______ discretion.",
     "options": {
       "A": "exercises",
-      "B": "exercising",
-      "C": "exercise",
+      "B": "exercise",
+      "C": "exercising",
       "D": "exercised"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Sau cấu trúc <code>require employees to</code> là dấu hiệu <code>to</code> của nguyên mẫu, nên bắt buộc điền động từ nguyên thể <code>V₀</code>. → chọn động từ nguyên mẫu (V₀) <code>exercise</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>exercises</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>exercising</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>exercise</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>exercised</code><br><strong>• Dịch nghĩa:</strong> Những năm gần đây, hầu hết các công ty ưa chuộng hệ thống tiêu chí chặt chẽ yêu cầu nhân viên phải thận trọng khi xét duyệt."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Sau cấu trúc <code>require employees to</code> là dấu hiệu <code>to</code> của nguyên mẫu, nên bắt buộc điền động từ nguyên thể <code>V₀</code>. → chọn động từ nguyên mẫu (V₀) <code>exercise</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>exercises</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>exercise</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>exercising</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>exercised</code><br><strong>• Dịch nghĩa:</strong> Những năm gần đây, hầu hết các công ty ưa chuộng hệ thống tiêu chí chặt chẽ yêu cầu nhân viên phải thận trọng khi xét duyệt."
   },
   {
     "id": 194,
@@ -2919,13 +2919,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Consumers increasingly seem ______ brands that disclose their sourcing practices clearly.",
     "options": {
-      "A": "to favor",
-      "B": "favoring",
+      "A": "favoring",
+      "B": "to favor",
       "C": "favor",
       "D": "favored"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>seem</code> (dường như) luôn dùng <code>to V</code>: <code>seem + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to favor</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to favor</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>favoring</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>favor</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>favored</code><br><strong>• Dịch nghĩa:</strong> Người tiêu dùng ngày càng dường như ưu tiên các thương hiệu công khai rõ ràng quy trình thu mua nguyên liệu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>seem</code> (dường như) luôn dùng <code>to V</code>: <code>seem + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to favor</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>favoring</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to favor</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>favor</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>favored</code><br><strong>• Dịch nghĩa:</strong> Người tiêu dùng ngày càng dường như ưu tiên các thương hiệu công khai rõ ràng quy trình thu mua nguyên liệu."
   },
   {
     "id": 196,
@@ -2935,12 +2935,12 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "The finance manager authorized Ms. Kim ______ purchase orders under five thousand dollars.",
     "options": {
       "A": "signing",
-      "B": "to sign",
-      "C": "sign",
+      "B": "sign",
+      "C": "to sign",
       "D": "signed"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>authorize + O + to V</code> (ủy quyền cho ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to sign</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>signing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to sign</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>sign</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>signed</code><br><strong>• Dịch nghĩa:</strong> Giám đốc tài chính đã ủy quyền cho cô Kim ký các đơn đặt hàng dưới năm nghìn đô la."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Cấu trúc <code>authorize + O + to V</code> (ủy quyền cho ai làm gì). → chọn động từ nguyên mẫu (to V) <code>to sign</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>signing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>sign</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to sign</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>signed</code><br><strong>• Dịch nghĩa:</strong> Giám đốc tài chính đã ủy quyền cho cô Kim ký các đơn đặt hàng dưới năm nghìn đô la."
   },
   {
     "id": 197,
@@ -2964,13 +2964,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "The architect offered ______ the floor plan revisions with the tenant next Monday.",
     "options": {
-      "A": "reviewing",
+      "A": "to review",
       "B": "review",
       "C": "reviewed",
-      "D": "to review"
+      "D": "reviewing"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>offered</code> (đề nghị làm) luôn dùng <code>to V</code>: <code>offer + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to review</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reviewing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>review</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reviewed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to review</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Kiến trúc sư đề nghị cùng người thuê nhà xem xét các điều chỉnh mặt bằng vào thứ Hai tới."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + to V<br><strong>• Phân tích:</strong> Sau động từ <code>offered</code> (đề nghị làm) luôn dùng <code>to V</code>: <code>offer + to V</code>. → chọn động từ nguyên mẫu (to V) <code>to review</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to review</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>review</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reviewed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reviewing</code><br><strong>• Dịch nghĩa:</strong> Kiến trúc sư đề nghị cùng người thuê nhà xem xét các điều chỉnh mặt bằng vào thứ Hai tới."
   },
   {
     "id": 199,
@@ -2979,13 +2979,13 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "source": "Biên soạn thêm",
     "question": "Passengers are reminded ______ all personal belongings before exiting the shuttle.",
     "options": {
-      "A": "to take",
-      "B": "taking",
+      "A": "taking",
+      "B": "to take",
       "C": "take",
       "D": "taken"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động <code>be reminded + to V</code> (được nhắc nhở làm gì). → chọn động từ nguyên mẫu (to V) <code>to take</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to take</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>taking</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>take</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>taken</code><br><strong>• Dịch nghĩa:</strong> Hành khách được nhắc nhở mang theo toàn bộ đồ dùng cá nhân trước khi xuống xe trung chuyển."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / V + O + to V / V₀<br><strong>• Phân tích:</strong> Dạng bị động <code>be reminded + to V</code> (được nhắc nhở làm gì). → chọn động từ nguyên mẫu (to V) <code>to take</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>taking</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to take</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>take</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>taken</code><br><strong>• Dịch nghĩa:</strong> Hành khách được nhắc nhở mang theo toàn bộ đồ dùng cá nhân trước khi xuống xe trung chuyển."
   },
   {
     "id": 200,
@@ -2995,11 +2995,11 @@ window.TOEIC_GRAMMAR_BANKS[7] = [
     "question": "Once Ms. Patel finishes ______ the vendor contracts, she will forward copies to finance.",
     "options": {
       "A": "to review",
-      "B": "reviewing",
+      "B": "reviewed",
       "C": "review",
-      "D": "reviewed"
+      "D": "reviewing"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>finishes</code> (hoàn thành) luôn dùng danh động từ: <code>finish + V-ing</code>. → chọn danh động từ (V-ing) <code>reviewing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to review</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reviewing</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>review</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reviewed</code><br><strong>• Dịch nghĩa:</strong> Ngay khi cô Patel xem xét xong hợp đồng nhà cung cấp, cô sẽ chuyển bản sao cho bộ phận tài chính."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Danh động từ &amp; Động từ nguyên mẫu / Động từ + V-ing<br><strong>• Phân tích:</strong> Sau động từ <code>finishes</code> (hoàn thành) luôn dùng danh động từ: <code>finish + V-ing</code>. → chọn danh động từ (V-ing) <code>reviewing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to review</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reviewed</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>review</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reviewing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngay khi cô Patel xem xét xong hợp đồng nhà cung cấp, cô sẽ chuyển bản sao cho bộ phận tài chính."
   }
 ];

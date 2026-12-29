@@ -9,13 +9,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2019 · T01 · P5 #107",
     "question": "The Physical Therapy Association is committed to keeping costs ______ for its certification programs.",
     "options": {
-      "A": "affordable",
+      "A": "cutting",
       "B": "permitted",
-      "C": "cutting",
+      "C": "affordable",
       "D": "necessary"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm <code>keeping costs + adj</code>: giữ chi phí ở mức <code>affordable</code> (phải chăng, hợp túi tiền). → chọn tính từ <code>affordable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>affordable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>permitted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cutting</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>necessary</code><br><strong>• Dịch nghĩa:</strong> Hiệp hội Vật lý trị liệu cam kết giữ chi phí phải chăng cho các chương trình chứng chỉ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm <code>keeping costs + adj</code>: giữ chi phí ở mức <code>affordable</code> (phải chăng, hợp túi tiền). → chọn tính từ <code>affordable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>cutting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>permitted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>affordable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>necessary</code><br><strong>• Dịch nghĩa:</strong> Hiệp hội Vật lý trị liệu cam kết giữ chi phí phải chăng cho các chương trình chứng chỉ."
   },
   {
     "id": 2,
@@ -25,11 +25,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "______ the closure of Verdigold Transport Services, we are looking for a new shipping company.",
     "options": {
       "A": "In spite of",
-      "B": "In light of",
-      "C": "Just as",
+      "B": "Just as",
+      "C": "In light of",
       "D": "According to"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng trước cụm danh từ <code>the closure of Verdigold Transport Services</code> (việc đóng cửa của dịch vụ vận tải Verdigold), là nguyên nhân dẫn đến vế sau <code>we are looking for a new shipping company</code> (chúng tôi đang tìm công ty vận chuyển mới).<br>• <strong>Lý do chọn:</strong> <strong>In light of</strong> (xét đến, vì) dùng trước cụm danh từ để nêu lý do hợp logic nhất.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>In spite of</strong> (mặc dù — chỉ sự nhượng bộ trái ngược)<br>&nbsp;&nbsp;– <strong>Just as</strong> (ngay khi, cũng giống như — liên từ nối mệnh đề)<br>&nbsp;&nbsp;– <strong>According to</strong> (theo như — thường chỉ nguồn thông tin hoặc quy định)<br><strong>Dịch câu:</strong> <em>Xét đến việc Verdigold Transport Services đóng cửa, chúng tôi đang tìm kiếm một công ty vận chuyển mới.</em>"
   },
   {
@@ -40,11 +40,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Requests for additional days off are ______ by Ms. Chung in Human Resources.",
     "options": {
       "A": "dropped",
-      "B": "reached",
-      "C": "approved",
+      "B": "approved",
+      "C": "reached",
       "D": "reminded"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chủ ngữ là <em>Requests for additional days off</em> (các yêu cầu xin nghỉ phép thêm), theo sau là cấu trúc bị động <em>are ______ by Ms. Chung in Human Resources</em>.<br>• <strong>Lý do chọn:</strong> Động từ <em>approve</em> (phê duyệt) ở dạng V3/ed (<em>approved</em>) phù hợp nhất về nghĩa: đơn xin nghỉ phép được phê duyệt bởi cô Chung ở phòng Nhân sự.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>dropped</strong> (bị đánh rơi, bị hủy bỏ/giảm xuống, không tự nhiên với thủ tục phê duyệt của nhân sự)<br>&nbsp;&nbsp;– <strong>reached</strong> (được tiếp cận/đạt tới, sai nghĩa)<br>&nbsp;&nbsp;– <strong>reminded</strong> (được nhắc nhở, sai nghĩa vì yêu cầu không thể được nhắc nhở).<br><strong>Dịch câu:</strong> <em>Các yêu cầu xin nghỉ thêm ngày được phê duyệt bởi cô Chung ở phòng Nhân sự.</em>"
   },
   {
@@ -55,12 +55,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Mr. Singh was ______ about sales of the fragrance after the first round of customer focus groups.",
     "options": {
       "A": "extensive",
-      "B": "distinct",
+      "B": "optimistic",
       "C": "superior",
-      "D": "optimistic"
+      "D": "distinct"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm tính từ + giới từ cố định: <code>be optimistic about</code> (lạc quan về). → chọn tính từ <code>optimistic</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>extensive</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>distinct</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>superior</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>optimistic</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Singh lạc quan về doanh số dòng nước hoa sau vòng khảo sát khách hàng đầu tiên."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm tính từ + giới từ cố định: <code>be optimistic about</code> (lạc quan về). → chọn tính từ <code>optimistic</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>extensive</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>optimistic</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>superior</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>distinct</code><br><strong>• Dịch nghĩa:</strong> Ông Singh lạc quan về doanh số dòng nước hoa sau vòng khảo sát khách hàng đầu tiên."
   },
   {
     "id": 5,
@@ -69,13 +69,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2019 · T01 · P5 #130",
     "question": "The timeline for the pathway lighting project was extended to ______ input from the environmental commission.",
     "options": {
-      "A": "allow for",
+      "A": "make into",
       "B": "use up",
       "C": "believe in",
-      "D": "make into"
+      "D": "allow for"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm động từ <code>allow for + N</code> (tính đến/dành thời gian tiếp nhận ý kiến đóng góp). → chọn cụm động từ <code>allow for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>allow for</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>use up</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>believe in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>make into</code><br><strong>• Dịch nghĩa:</strong> Tiến độ dự án chiếu sáng lối đi được gia hạn để tiếp nhận ý kiến từ ủy ban môi trường."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm động từ <code>allow for + N</code> (tính đến/dành thời gian tiếp nhận ý kiến đóng góp). → chọn cụm động từ <code>allow for</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>make into</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>use up</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>believe in</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>allow for</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tiến độ dự án chiếu sáng lối đi được gia hạn để tiếp nhận ý kiến từ ủy ban môi trường."
   },
   {
     "id": 6,
@@ -85,11 +85,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The CEO wants a greater portion of next year's budget ______ to research and development.",
     "options": {
       "A": "imprinted",
-      "B": "allocated",
+      "B": "rationalized",
       "C": "economized",
-      "D": "rationalized"
+      "D": "allocated"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Cấu trúc <em>want + tân ngữ (a greater portion of next year's budget) + V3/ed</em> mang nghĩa bị động (muốn phần ngân sách được phân bổ cho bộ phận nghiên cứu và phát triển), kết hợp với giới từ <em>to</em>.<br>• <strong>Lý do chọn:</strong> Động từ <em>allocate</em> (phân bổ) thường dùng trong cụm <em>allocate budget/funds to something</em> (phân bổ ngân sách cho việc gì). Dạng V3/ed <em>allocated</em> vừa đúng ngữ pháp bị động vừa chuẩn ngữ nghĩa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>imprinted</strong> (in dấu, khắc ghi, sai nghĩa)<br>&nbsp;&nbsp;– <strong>economized</strong> (tiết kiệm, không dùng theo cấu trúc phân bổ ngân sách tới bộ phận nào đó)<br>&nbsp;&nbsp;– <strong>rationalized</strong> (hợp lý hóa, biện minh, sai ngữ cảnh phân bổ ngân sách).<br><strong>Dịch câu:</strong> <em>Giám đốc điều hành muốn một phần lớn hơn trong ngân sách năm tới được phân bổ cho hoạt động nghiên cứu và phát triển.</em>"
   },
   {
@@ -99,13 +99,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Economy 1 · T01 · P5 #128",
     "question": "Mr. Lee takes care of several ______ tasks, such as sorting papers and filing documents in the cabinet.",
     "options": {
-      "A": "favorable",
+      "A": "routine",
       "B": "sincere",
-      "C": "routine",
+      "C": "favorable",
       "D": "recent"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Các việc lặp đi lặp lại hàng ngày (phân loại giấy, lưu hồ sơ) → <code>routine tasks</code>. → chọn tính từ <code>routine</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>favorable</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>sincere</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>routine</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>recent</code><br><strong>• Dịch nghĩa:</strong> Ông Lee đảm nhận nhiều công việc thường nhật như phân loại giấy tờ và lưu trữ hồ sơ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Các việc lặp đi lặp lại hàng ngày (phân loại giấy, lưu hồ sơ) → <code>routine tasks</code>. → chọn tính từ <code>routine</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>routine</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>sincere</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>favorable</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>recent</code><br><strong>• Dịch nghĩa:</strong> Ông Lee đảm nhận nhiều công việc thường nhật như phân loại giấy tờ và lưu trữ hồ sơ."
   },
   {
     "id": 8,
@@ -129,13 +129,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2021 · T01 · P5 #119",
     "question": "______, items sold at the Scottville Craft Fair are unique and of very high quality.",
     "options": {
-      "A": "Typically",
+      "A": "Simply",
       "B": "Fairly",
-      "C": "Simply",
+      "C": "Typically",
       "D": "Entirely"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Đứng đầu câu mô tả đặc điểm thường thấy → <code>Typically</code> (thông thường/điển hình là). → chọn trạng từ <code>Typically</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Typically</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Fairly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Simply</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Entirely</code><br><strong>• Dịch nghĩa:</strong> Thông thường, các mặt hàng bán tại Hội chợ Thủ công Scottville rất độc đáo và chất lượng cao."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Đứng đầu câu mô tả đặc điểm thường thấy → <code>Typically</code> (thông thường/điển hình là). → chọn trạng từ <code>Typically</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Simply</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Fairly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Typically</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Entirely</code><br><strong>• Dịch nghĩa:</strong> Thông thường, các mặt hàng bán tại Hội chợ Thủ công Scottville rất độc đáo và chất lượng cao."
   },
   {
     "id": 10,
@@ -145,11 +145,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Patrons will be able to access Westside Library's ______ acquired collection of books on Tuesday.",
     "options": {
       "A": "instantly",
-      "B": "newly",
+      "B": "naturally",
       "C": "early",
-      "D": "naturally"
+      "D": "newly"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng trước phân từ tính từ <code>acquired</code> (được mua lại, bổ sung) bổ nghĩa cho cụm danh từ <code>collection of books</code> (bộ sưu tập sách).<br>• <strong>Lý do chọn:</strong> <strong>newly</strong> (mới) kết hợp tạo thành cụm <code>newly acquired</code> (mới được bổ sung/sưu tầm gần đây).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>instantly</strong> (ngay lập tức)<br>&nbsp;&nbsp;– <strong>early</strong> (sớm)<br>&nbsp;&nbsp;– <strong>naturally</strong> (một cách tự nhiên)<br><strong>Dịch câu:</strong> <em>Bạn đọc sẽ có thể tiếp cận bộ sưu tập sách mới được bổ sung của Thư viện Westside vào thứ Ba.</em>"
   },
   {
@@ -160,12 +160,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The recruitment advertising meeting that was scheduled for tomorrow has been ______ until next week.",
     "options": {
       "A": "abbreviated",
-      "B": "terminated",
-      "C": "postponed",
+      "B": "postponed",
+      "C": "terminated",
       "D": "scheduled"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Dời sang tuần sau (<code>until next week</code>) → <code>postponed</code> (bị hoãn lại). → chọn động từ <code>postponed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>abbreviated</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>terminated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>postponed</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>scheduled</code><br><strong>• Dịch nghĩa:</strong> Cuộc họp quảng cáo tuyển dụng dự kiến vào ngày mai đã bị hoãn sang tuần tới."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Dời sang tuần sau (<code>until next week</code>) → <code>postponed</code> (bị hoãn lại). → chọn động từ <code>postponed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>abbreviated</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>postponed</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>terminated</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>scheduled</code><br><strong>• Dịch nghĩa:</strong> Cuộc họp quảng cáo tuyển dụng dự kiến vào ngày mai đã bị hoãn sang tuần tới."
   },
   {
     "id": 12,
@@ -176,11 +176,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "relatively",
       "B": "slightly",
-      "C": "vaguely",
-      "D": "usually"
+      "C": "usually",
+      "D": "vaguely"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ chỉ tần suất trước phân từ <code>retained</code> → <code>usually</code> (thường được cất giữ). → chọn trạng từ <code>usually</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relatively</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>slightly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>vaguely</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>usually</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tài liệu mật thường được cất giữ trong két an toàn của mỗi giám đốc."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ chỉ tần suất trước phân từ <code>retained</code> → <code>usually</code> (thường được cất giữ). → chọn trạng từ <code>usually</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relatively</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>slightly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>usually</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>vaguely</code><br><strong>• Dịch nghĩa:</strong> Tài liệu mật thường được cất giữ trong két an toàn của mỗi giám đốc."
   },
   {
     "id": 13,
@@ -189,12 +189,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T07",
     "question": "The team found Ms. Dietrich's advice on managing office staff to be especially ______.",
     "options": {
-      "A": "helpful",
-      "B": "thankful",
+      "A": "thankful",
+      "B": "helpful",
       "C": "regular",
       "D": "extra"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau <code>to be especially</code>, cần một tính từ mô tả giá trị của <code>Ms. Dietrich's advice</code> (lời khuyên của cô Dietrich).<br>• <strong>Lý do chọn:</strong> Về nghĩa, lời khuyên về quản lý nhân viên được đánh giá là đặc biệt hữu ích → chọn <strong>helpful</strong> (hữu ích).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>thankful</strong> (biết ơn — chỉ cảm xúc của người, không dùng cho lời khuyên)<br>&nbsp;&nbsp;– <strong>regular</strong> (thường xuyên, đều đặn — không hợp nghĩa)<br>&nbsp;&nbsp;– <strong>extra</strong> (thêm, phụ trội — không hợp ngữ cảnh).<br><strong>Dịch câu:</strong> <em>Cả nhóm thấy lời khuyên của cô Dietrich về việc quản lý nhân viên văn phòng đặc biệt hữu ích.</em>"
   },
   {
@@ -204,12 +204,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Giáo trình · Ch13 Từ vựng",
     "question": "The quality control inspector will check all products to ______ that they meet safety standards.",
     "options": {
-      "A": "assure",
-      "B": "ensure",
+      "A": "ensure",
+      "B": "assure",
       "C": "insure",
       "D": "sure"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước mệnh đề liên kết với từ nối <code>that they meet...</code> → cần một động từ nguyên mẫu.<br>- Phân biệt ba động từ dễ nhầm lẫn: <strong class=\"hl-vocab\">ensure</strong> (bảo đảm điều gì xảy ra - đi trực tiếp với mệnh đề that), <strong class=\"hl-vocab\">assure</strong> (quả quyết, trấn an ai đó - bắt buộc có tân ngữ chỉ người đi sau: assure someone that...), và <strong class=\"hl-vocab\">insure</strong> (mua bảo hiểm cho người/vật).<br>- Chọn động từ <strong class=\"hl-vocab\">ensure</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thanh tra kiểm soát chất lượng sẽ kiểm tra tất cả sản phẩm để bảo đảm rằng chúng đáp ứng các chuẩn mực an toàn.</em>"
   },
   {
@@ -225,7 +225,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "competitively"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau tính từ sở hữu <code>Our</code> và tính từ bổ nghĩa <code>main</code> (chính) → cần điền một danh từ làm chủ ngữ chính của câu.<br>- Chọn danh từ chỉ người/đơn vị đối thủ <strong class=\"hl-vocab\">competitor</strong> (đối thủ cạnh tranh).<br>- Loại A vì là động từ, loại C vì là tính từ, loại D vì là trạng từ.<br><br><strong>Dịch câu:</strong><br><em>Đối thủ cạnh tranh chính của chúng tôi gần đây đã khởi động một chiến dịch quảng cáo mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau tính từ sở hữu <code>Our</code> và tính từ bổ nghĩa <code>main</code> (chính) → cần điền một danh từ làm chủ ngữ chính của câu.<br>- Chọn danh từ chỉ người/đơn vị đối thủ <strong class=\"hl-vocab\">competitor</strong> (đối thủ cạnh tranh).<br>- Loại <code>compete</code> vì là động từ, loại <code>competitive</code> vì là tính từ, loại <code>competitively</code> vì là trạng từ.<br><br><strong>Dịch câu:</strong><br><em>Đối thủ cạnh tranh chính của chúng tôi gần đây đã khởi động một chiến dịch quảng cáo mới.</em>"
   },
   {
     "id": 16,
@@ -264,12 +264,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T05",
     "question": "Though she lacks political experience, Ms. Diaz has been ______ impressive in her first term as mayor.",
     "options": {
-      "A": "soon",
-      "B": "quite",
+      "A": "quite",
+      "B": "soon",
       "C": "ever",
       "D": "next"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng ngay trước tính từ <em>impressive</em> (ấn tượng) để bổ nghĩa cho mức độ của tính từ này.<br>• <strong>Lý do chọn:</strong> Trạng từ chỉ mức độ <em>quite</em> (khá, rất) đứng trước tính từ <em>impressive</em> (<em>quite impressive</em>: khá ấn tượng), khớp với ngữ cảnh khen ngợi nhiệm kỳ đầu của bà Diaz.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>soon</strong> (sớm, trạng từ chỉ thời gian, không bổ nghĩa cho tính từ <em>impressive</em>)<br>&nbsp;&nbsp;– <strong>ever</strong> (từng, không dùng đứng trước tính từ trong câu khẳng định thông thường)<br>&nbsp;&nbsp;– <strong>next</strong> (tiếp theo, sai nghĩa và từ loại).<br><strong>Dịch câu:</strong> <em>Mặc dù thiếu kinh nghiệm chính trị, bà Diaz đã thể hiện khá ấn tượng trong nhiệm kỳ đầu tiên trên cương vị thị trưởng.</em>"
   },
   {
@@ -280,12 +280,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "If a client leaves a voice message, we will return the ______ promptly within one business day.",
     "options": {
       "A": "extra",
-      "B": "effort",
-      "C": "call",
+      "B": "call",
+      "C": "effort",
       "D": "signal"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Collocation điện thoại: <code>return the call</code> (gọi lại cho khách). → chọn danh từ <code>call</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>extra</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>effort</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>call</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>signal</code><br><strong>• Dịch nghĩa:</strong> Nếu khách để lại tin nhắn thoại, chúng tôi sẽ gọi lại ngay trong vòng một ngày làm việc."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Collocation điện thoại: <code>return the call</code> (gọi lại cho khách). → chọn danh từ <code>call</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>extra</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>call</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>effort</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>signal</code><br><strong>• Dịch nghĩa:</strong> Nếu khách để lại tin nhắn thoại, chúng tôi sẽ gọi lại ngay trong vòng một ngày làm việc."
   },
   {
     "id": 20,
@@ -294,12 +294,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "Dorn Department Store decided to ______ its already large selection of housewares.",
     "options": {
-      "A": "create",
+      "A": "expand",
       "B": "enforce",
       "C": "apply",
-      "D": "expand"
+      "D": "create"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Cấu trúc \"decided to + V0\", tân ngữ phía sau là \"its already large selection of housewares\" (danh mục đồ gia dụng vốn đã phong phú của mình).<br>• <strong>Lý do chọn:</strong> \"Expand\" (mở rộng) kết hợp chính xác với \"selection\" và hợp logic với cụm \"already large\" (vốn đã lớn nay mở rộng thêm).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>create</strong> (tạo ra, mâu thuẫn với \"already large\" vì danh mục đã tồn tại sẵn)<br>&nbsp;&nbsp;– <strong>enforce</strong> (thực thi, thường đi với luật lệ hoặc quy định)<br>&nbsp;&nbsp;– <strong>apply</strong> (áp dụng / nộp đơn, không hợp nghĩa với danh mục sản phẩm).<br><strong>Dịch câu:</strong> <em>Cửa hàng Bách hóa Dorn đã quyết định mở rộng danh mục đồ gia dụng vốn đã phong phú của mình.</em>"
   },
   {
@@ -309,12 +309,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "ABC Truck Supplies has the ______ selection of mufflers in the state.",
     "options": {
-      "A": "natural",
+      "A": "widest",
       "B": "overall",
-      "C": "widest",
+      "C": "natural",
       "D": "positive"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Có mạo từ \"the\" trước chỗ trống, theo sau là danh từ \"selection\" (sự lựa chọn/bộ sưu tập) và cụm giới từ chỉ phạm vi \"in the state\" (trong bang).<br>• <strong>Lý do chọn:</strong> Mạo từ \"the\" + tính từ so sánh nhất + danh từ + \"in the state\" chỉ mức độ nhất trong phạm vi. \"Widest\" (đa dạng nhất, rộng lớn nhất) kết hợp tự nhiên với \"selection\".<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>natural</strong> (tính từ: tự nhiên, không phù hợp nghĩa với bộ sưu tập ống giảm thanh)<br>&nbsp;&nbsp;– <strong>overall</strong> (tính từ: tổng thể, không phải dạng so sánh nhất và không hợp nghĩa)<br>&nbsp;&nbsp;– <strong>positive</strong> (tính từ: tích cực, không kết hợp hợp lý với \"selection of mufflers\").<br><strong>Dịch câu:</strong> <em>ABC Truck Supplies có bộ sưu tập ống giảm thanh đa dạng nhất trong bang.</em>"
   },
   {
@@ -325,12 +325,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Attempts to ______ congestion during peak hours are being made across the metropolitan area.",
     "options": {
       "A": "demonstrate",
-      "B": "decline",
+      "B": "ease",
       "C": "face",
-      "D": "ease"
+      "D": "decline"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation giao thông: <code>ease congestion</code> (giảm bớt/làm dịu tình trạng tắc nghẽn). → chọn động từ <code>ease</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>demonstrate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>decline</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>face</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>ease</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các nỗ lực giảm bớt ùn tắc giờ cao điểm đang được triển khai trên toàn đô thị."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation giao thông: <code>ease congestion</code> (giảm bớt/làm dịu tình trạng tắc nghẽn). → chọn động từ <code>ease</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>demonstrate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>ease</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>face</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>decline</code><br><strong>• Dịch nghĩa:</strong> Các nỗ lực giảm bớt ùn tắc giờ cao điểm đang được triển khai trên toàn đô thị."
   },
   {
     "id": 23,
@@ -339,13 +339,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Economy 1 · T02 · P5 #112",
     "question": "During the one-week promotional period, we offer all customers ten dollars worth of kitchen appliances ______ free of charge.",
     "options": {
-      "A": "completely",
-      "B": "extremely",
+      "A": "extremely",
+      "B": "completely",
       "C": "continually",
       "D": "exclusively"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>completely free of charge</code> (hoàn toàn miễn phí). → chọn trạng từ <code>completely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>completely</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>extremely</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>continually</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>exclusively</code><br><strong>• Dịch nghĩa:</strong> Trong tuần lễ khuyến mãi, chúng tôi tặng khách hàng đồ gia dụng trị giá mười đô la hoàn toàn miễn phí."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>completely free of charge</code> (hoàn toàn miễn phí). → chọn trạng từ <code>completely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>extremely</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>completely</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>continually</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>exclusively</code><br><strong>• Dịch nghĩa:</strong> Trong tuần lễ khuyến mãi, chúng tôi tặng khách hàng đồ gia dụng trị giá mười đô la hoàn toàn miễn phí."
   },
   {
     "id": 24,
@@ -355,11 +355,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Dabby's Restaurant broadened its customer base by making ______ changes to its menu.",
     "options": {
       "A": "precious",
-      "B": "extensive",
+      "B": "accurate",
       "C": "commercial",
-      "D": "accurate"
+      "D": "extensive"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Nhà hàng mở rộng tệp khách hàng bằng cách thực hiện những thay đổi ______ đối với thực đơn.<br>• <strong>Lý do chọn:</strong> Cụm từ cố định: <code>make extensive changes</code> (thực hiện những thay đổi sâu rộng / toàn diện) → chọn <strong>extensive</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>precious</strong> (quý giá — không đi với <code>changes</code>)<br>&nbsp;&nbsp;– <strong>commercial</strong> (thuộc thương mại — không hợp nghĩa)<br>&nbsp;&nbsp;– <strong>accurate</strong> (chính xác — không đi với <code>changes to its menu</code>).<br><strong>Dịch câu:</strong> <em>Nhà hàng Dabby's đã mở rộng tệp khách hàng của mình bằng cách thực hiện những thay đổi sâu rộng đối với thực đơn.</em>"
   },
   {
@@ -371,10 +371,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "except",
       "B": "ahead",
-      "C": "prior to",
-      "D": "inside"
+      "C": "inside",
+      "D": "prior to"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cần một giới từ đi kèm với dạng V-ing <code>entering</code> phía sau.<br>- Cấu trúc: <code>prior to + V-ing / Noun</code> = <code>before</code> (trước khi).<br>- Do đó chọn cụm giới từ <strong class=\"hl-vocab\">prior to</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tall cả khách tham quan phải nhận thẻ khách tại quầy lễ tân trước khi vào cơ sở.</em>"
   },
   {
@@ -385,11 +385,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The northbound lane on Davis Street will be ______ closed because of the city's bridge reinforcement project.",
     "options": {
       "A": "competitively",
-      "B": "recently",
+      "B": "temporarily",
       "C": "collectively",
-      "D": "temporarily"
+      "D": "recently"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu dùng thì tương lai bị động <code>will be ______ closed</code> (sẽ bị đóng ...) do dự án gia cố cầu của thành phố → cần trạng từ hợp nghĩa với việc đóng đường trong thời gian thi công.<br>• <strong>Lý do chọn:</strong> <strong>temporarily</strong> (tạm thời) phù hợp nhất về ngữ nghĩa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>competitively</strong> (một cách cạnh tranh)<br>&nbsp;&nbsp;– <strong>recently</strong> (gần đây — không hợp với thì tương lai <code>will be</code>)<br>&nbsp;&nbsp;– <strong>collectively</strong> (một cách tập thể, chung)<br><strong>Dịch câu:</strong> <em>Làn đường hướng bắc trên phố Davis sẽ tạm thời bị đóng do dự án gia cố cầu của thành phố.</em>"
   },
   {
@@ -399,13 +399,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2020 · T01 · P5 #127",
     "question": "Complaints about its new line of kitchen appliances led Loxevo, Inc., to adopt higher ______ for assessing quality.",
     "options": {
-      "A": "standards",
+      "A": "institutions",
       "B": "features",
       "C": "risks",
-      "D": "institutions"
+      "D": "standards"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Collocation: <code>adopt higher standards</code> (áp dụng tiêu chuẩn cao hơn để đánh giá chất lượng). → chọn danh từ <code>standards</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>standards</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>features</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>risks</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>institutions</code><br><strong>• Dịch nghĩa:</strong> Các phàn nàn về dòng thiết bị bếp mới khiến Loxevo áp dụng tiêu chuẩn đánh giá chất lượng cao hơn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Collocation: <code>adopt higher standards</code> (áp dụng tiêu chuẩn cao hơn để đánh giá chất lượng). → chọn danh từ <code>standards</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>institutions</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>features</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>risks</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>standards</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các phàn nàn về dòng thiết bị bếp mới khiến Loxevo áp dụng tiêu chuẩn đánh giá chất lượng cao hơn."
   },
   {
     "id": 28,
@@ -415,11 +415,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "We cannot send the store's coupon booklet to the printers until it ______ by Ms. Jeon.",
     "options": {
       "A": "is approving",
-      "B": "has been approved",
-      "C": "approves",
+      "B": "approves",
+      "C": "has been approved",
       "D": "will be approved"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Sau liên từ thời gian <code>until</code> (cho đến khi), chủ ngữ <code>it</code> thay cho <code>the store's coupon booklet</code> (cuốn phiếu giảm giá) và phía sau có <code>by Ms. Jeon</code> → cần thể bị động và KHÔNG dùng thì tương lai trong mệnh đề thời gian.<br>• <strong>Lý do chọn:</strong> <strong>has been approved</strong> (đã được phê duyệt — bị động thì hiện tại hoàn thành) diễn tả đúng hành động cần hoàn tất trước khi gửi đi in.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>is approving</strong> (thể chủ động)<br>&nbsp;&nbsp;– <strong>approves</strong> (thể chủ động)<br>&nbsp;&nbsp;– <strong>will be approved</strong> (sai thì vì mệnh đề chỉ thời gian bắt đầu bằng <code>until</code> không dùng <code>will</code>)<br><strong>Dịch câu:</strong> <em>Chúng tôi chưa thể gửi cuốn phiếu giảm giá của cửa hàng đến nhà in cho đến khi nó được cô Jeon phê duyệt.</em>"
   },
   {
@@ -444,13 +444,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2022 · T02 · P5 #116",
     "question": "At each performance, dancer Clay Hastings displays a remarkable ______ to connect with his audience.",
     "options": {
-      "A": "degree",
+      "A": "ability",
       "B": "function",
       "C": "totality",
-      "D": "ability"
+      "D": "degree"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>ability to V</code> (khả năng làm gì). → chọn danh từ <code>ability</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>degree</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>function</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>totality</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>ability</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trong mỗi buổi diễn, vũ công Clay Hastings thể hiện khả năng kết nối tuyệt vời với khán giả."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>ability to V</code> (khả năng làm gì). → chọn danh từ <code>ability</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>ability</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>function</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>totality</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>degree</code><br><strong>• Dịch nghĩa:</strong> Trong mỗi buổi diễn, vũ công Clay Hastings thể hiện khả năng kết nối tuyệt vời với khán giả."
   },
   {
     "id": 31,
@@ -459,12 +459,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "Maihama vehicles include an extended ______ to cover engine repairs.",
     "options": {
-      "A": "warranty",
+      "A": "operation",
       "B": "record",
-      "C": "operation",
+      "C": "warranty",
       "D": "budget"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Trước chỗ trống có \"an extended\" (được gia hạn/mở rộng), phía sau có mục đích \"to cover engine repairs\" (để chi trả cho việc sửa chữa động cơ).<br>• <strong>Lý do chọn:</strong> \"Warranty\" (bảo hành) tạo thành cụm quen thuộc \"extended warranty\" (bảo hành mở rộng), hoàn toàn khớp với ngữ cảnh xe cộ và sửa chữa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>record</strong> (hồ sơ/kỷ lục, không dùng để chi trả sửa chữa động cơ)<br>&nbsp;&nbsp;– <strong>operation</strong> (hoạt động/ca phẫu thuật, không hợp cụm \"extended operation\")<br>&nbsp;&nbsp;– <strong>budget</strong> (ngân sách, không đi kèm với xe bán ra để bao gồm chi phí sửa chữa).<br><strong>Dịch câu:</strong> <em>Xe của hãng Maihama đi kèm gói bảo hành mở rộng để chi trả cho việc sửa chữa động cơ.</em>"
   },
   {
@@ -489,12 +489,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T01",
     "question": "The ______ information provided by Uniss Bank's brochure helps applicants understand the terms of their loans.",
     "options": {
-      "A": "arbitrary",
+      "A": "supplemental",
       "B": "superfluous",
-      "C": "supplemental",
+      "C": "arbitrary",
       "D": "potential"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống bổ nghĩa cho danh từ <code>information</code> (thông tin) trong tài liệu giới thiệu giúp người đăng ký hiểu rõ điều khoản vay.<br>• <strong>Lý do chọn:</strong> <strong>supplemental</strong> (bổ sung, phụ thêm) hợp nghĩa nhất: thông tin bổ sung trong tờ rơi giúp hiểu rõ các điều khoản.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>arbitrary</strong> (tùy tiện, độc đoán)<br>&nbsp;&nbsp;– <strong>superfluous</strong> (dư thừa, không cần thiết)<br>&nbsp;&nbsp;– <strong>potential</strong> (tiềm năng — thường đi với danh từ như <code>customers</code>, <code>risks</code>, không hợp với thông tin đã được cung cấp sẵn)<br><strong>Dịch câu:</strong> <em>Thông tin bổ sung được cung cấp trong tờ giới thiệu của Ngân hàng Uniss giúp người nộp đơn hiểu rõ các điều khoản khoản vay của họ.</em>"
   },
   {
@@ -504,12 +504,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T05",
     "question": "Using various innovative techniques, Boyd Industries has improved the ______ of its tiles.",
     "options": {
-      "A": "closure",
+      "A": "quality",
       "B": "product",
       "C": "method",
-      "D": "quality"
+      "D": "closure"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phía trước có động từ <em>has improved</em> (đã cải thiện) và mạo từ <em>the</em>, phía sau là <em>of its tiles</em> (của gạch lát do hãng sản xuất).<br>• <strong>Lý do chọn:</strong> Danh từ <em>quality</em> (chất lượng) hợp nghĩa nhất: nhờ áp dụng nhiều kỹ thuật đổi mới, công ty đã cải thiện chất lượng gạch lát của mình.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>closure</strong> (sự đóng cửa, sai nghĩa)<br>&nbsp;&nbsp;– <strong>product</strong> (sản phẩm — không nói \"sản phẩm của gạch lát\")<br>&nbsp;&nbsp;– <strong>method</strong> (phương pháp — đã có <em>techniques</em> ở vế đầu, không hợp ghép <em>method of its tiles</em>).<br><strong>Dịch câu:</strong> <em>Nhờ sử dụng nhiều kỹ thuật đổi mới khác nhau, Boyd Industries đã cải thiện chất lượng gạch lát của mình.</em>"
   },
   {
@@ -519,13 +519,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2021 · T01 · P5 #126",
     "question": "Every year Arrow Mill, Inc., processes a ______ amount of grain.",
     "options": {
-      "A": "substantial",
+      "A": "resolute",
       "B": "durable",
       "C": "direct",
-      "D": "resolute"
+      "D": "substantial"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation quen thuộc: <code>a substantial amount of</code> (một lượng đáng kể). → chọn tính từ <code>substantial</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>substantial</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>durable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>direct</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>resolute</code><br><strong>• Dịch nghĩa:</strong> Mỗi năm, Arrow Mill, Inc. chế biến một lượng ngũ cốc đáng kể."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation quen thuộc: <code>a substantial amount of</code> (một lượng đáng kể). → chọn tính từ <code>substantial</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>resolute</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>durable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>direct</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>substantial</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mỗi năm, Arrow Mill, Inc. chế biến một lượng ngũ cốc đáng kể."
   },
   {
     "id": 36,
@@ -535,12 +535,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Mr. Tang is a successful recruiter because he can quickly ______ talented sales agents from the rest.",
     "options": {
       "A": "persuade",
-      "B": "distinguish",
+      "B": "assist",
       "C": "alter",
-      "D": "assist"
+      "D": "distinguish"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cấu trúc <code>distinguish A from B</code> (phân biệt/nhận ra A khác biệt với B). → chọn động từ <code>distinguish</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>persuade</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>distinguish</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>alter</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>assist</code><br><strong>• Dịch nghĩa:</strong> Ông Tang là nhà tuyển dụng thành công vì nhanh chóng nhận ra các nhân viên kinh doanh tài năng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cấu trúc <code>distinguish A from B</code> (phân biệt/nhận ra A khác biệt với B). → chọn động từ <code>distinguish</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>persuade</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assist</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>alter</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>distinguish</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Tang là nhà tuyển dụng thành công vì nhanh chóng nhận ra các nhân viên kinh doanh tài năng."
   },
   {
     "id": 37,
@@ -565,12 +565,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Despite ______ efforts and partial success over the last few years, the unemployment rate is still on the rise.",
     "options": {
       "A": "proficient",
-      "B": "secondary",
+      "B": "considerable",
       "C": "present",
-      "D": "considerable"
+      "D": "secondary"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Nỗ lực đáng kể (<code>considerable efforts</code>) nhưng tỷ lệ thất nghiệp vẫn tăng. → chọn tính từ <code>considerable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>proficient</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>secondary</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>present</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>considerable</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bất chấp nhiều nỗ lực đáng kể và vài thành công trong vài năm qua, tỷ lệ thất nghiệp vẫn tăng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Nỗ lực đáng kể (<code>considerable efforts</code>) nhưng tỷ lệ thất nghiệp vẫn tăng. → chọn tính từ <code>considerable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>proficient</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>considerable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>present</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>secondary</code><br><strong>• Dịch nghĩa:</strong> Bất chấp nhiều nỗ lực đáng kể và vài thành công trong vài năm qua, tỷ lệ thất nghiệp vẫn tăng."
   },
   {
     "id": 39,
@@ -595,12 +595,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Although Mr. Yanamura's theory is ______ controversial, it does help explain the latest changes in the market.",
     "options": {
       "A": "neatly",
-      "B": "certainly",
-      "C": "urgently",
+      "B": "urgently",
+      "C": "certainly",
       "D": "gracefully"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ khẳng định đi trước tính từ <code>controversial</code> → <code>certainly</code> (chắc chắn là). → chọn trạng từ <code>certainly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>neatly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>certainly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>urgently</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>gracefully</code><br><strong>• Dịch nghĩa:</strong> Dù lý thuyết của ông Yanamura chắc chắn gây tranh cãi, nó giúp giải thích các thay đổi thị trường gần đây."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ khẳng định đi trước tính từ <code>controversial</code> → <code>certainly</code> (chắc chắn là). → chọn trạng từ <code>certainly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>neatly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>urgently</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>certainly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>gracefully</code><br><strong>• Dịch nghĩa:</strong> Dù lý thuyết của ông Yanamura chắc chắn gây tranh cãi, nó giúp giải thích các thay đổi thị trường gần đây."
   },
   {
     "id": 41,
@@ -609,13 +609,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T01 · P5 #112",
     "question": "Sheefon Bank clients always receive an e-mail or text ______ following any change to their account password.",
     "options": {
-      "A": "alert",
+      "A": "claim",
       "B": "issue",
-      "C": "claim",
+      "C": "alert",
       "D": "member"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm công nghệ/ngân hàng: <code>text alert</code> (tin nhắn cảnh báo/thông báo). → chọn danh từ <code>alert</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>alert</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>issue</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>claim</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>member</code><br><strong>• Dịch nghĩa:</strong> Khách hàng Ngân hàng Sheefon luôn nhận email hoặc tin nhắn cảnh báo sau mỗi lần đổi mật khẩu."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm công nghệ/ngân hàng: <code>text alert</code> (tin nhắn cảnh báo/thông báo). → chọn danh từ <code>alert</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>claim</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>issue</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>alert</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>member</code><br><strong>• Dịch nghĩa:</strong> Khách hàng Ngân hàng Sheefon luôn nhận email hoặc tin nhắn cảnh báo sau mỗi lần đổi mật khẩu."
   },
   {
     "id": 42,
@@ -624,12 +624,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "The new hires ______ for an orientation on May 10 at 9:00 a.m.",
     "options": {
-      "A": "to be gathering",
-      "B": "will gather",
+      "A": "will gather",
+      "B": "to be gathering",
       "C": "gathering",
       "D": "to gather"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu có chủ ngữ \"The new hires\" (các nhân viên mới) nhưng chưa có động từ chính chia thì, cuối câu có mốc thời gian \"on May 10 at 9:00 a.m.\".<br>• <strong>Lý do chọn:</strong> Cần một động từ chính chia thì cho câu. \"Will gather\" (thì tương lai đơn: sẽ tập trung) phù hợp cả ngữ pháp lẫn ngữ cảnh lịch trình.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>to be gathering</strong> (động từ nguyên mẫu có \"to\", không làm động từ chính)<br>&nbsp;&nbsp;– <strong>gathering</strong> (dạng V-ing thiếu trợ động từ, không làm động từ chính)<br>&nbsp;&nbsp;– <strong>to gather</strong> (động từ nguyên mẫu có \"to\", không chia thì cho chủ ngữ).<br><strong>Dịch câu:</strong> <em>Các nhân viên mới sẽ tập trung tham dự buổi định hướng vào ngày 10 tháng 5 lúc 9 giờ sáng.</em>"
   },
   {
@@ -640,12 +640,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "______ events this year caused profits in the second and third quarters to differ significantly from original projections.",
     "options": {
       "A": "Total",
-      "B": "Marginal",
-      "C": "Unforeseen",
+      "B": "Unforeseen",
+      "C": "Marginal",
       "D": "Representative"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Khiến lợi nhuận khác xa dự kiến ban đầu → những sự kiện <code>Unforeseen</code> (không lường trước được). → chọn tính từ <code>Unforeseen</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Total</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Marginal</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Unforeseen</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Representative</code><br><strong>• Dịch nghĩa:</strong> Những sự kiện ngoài dự kiến năm nay khiến lợi nhuận quý hai và ba khác biệt đáng kể so với dự báo ban đầu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Khiến lợi nhuận khác xa dự kiến ban đầu → những sự kiện <code>Unforeseen</code> (không lường trước được). → chọn tính từ <code>Unforeseen</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Total</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Unforeseen</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Marginal</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Representative</code><br><strong>• Dịch nghĩa:</strong> Những sự kiện ngoài dự kiến năm nay khiến lợi nhuận quý hai và ba khác biệt đáng kể so với dự báo ban đầu."
   },
   {
     "id": 44,
@@ -669,12 +669,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T05",
     "question": "Please note that file names should not ______ capital letters or spaces.",
     "options": {
-      "A": "contain",
+      "A": "match",
       "B": "differ",
-      "C": "match",
+      "C": "contain",
       "D": "pick"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Sau động từ khiếm khuyết phủ định <em>should not</em> cần một động từ nguyên mẫu V0 tác động lên tân ngữ <em>capital letters or spaces</em> (chữ viết hoa hoặc khoảng trắng).<br>• <strong>Lý do chọn:</strong> Động từ <em>contain</em> (chứa, bao gồm) hợp nghĩa nhất: tên tệp không nên chứa chữ in hoa hoặc khoảng trắng.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>differ</strong> (khác biệt — là nội động từ, không đi trực tiếp với tân ngữ)<br>&nbsp;&nbsp;– <strong>match</strong> (khớp với, phù hợp với, sai nghĩa)<br>&nbsp;&nbsp;– <strong>pick</strong> (chọn, nhặt, sai nghĩa).<br><strong>Dịch câu:</strong> <em>Xin lưu ý rằng tên tệp không nên chứa chữ cái viết hoa hoặc dấu cách.</em>"
   },
   {
@@ -684,13 +684,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2021 · T02 · P5 #112",
     "question": "XAG Motors recommends checking your vehicle's oil at ______ intervals.",
     "options": {
-      "A": "heavy",
-      "B": "regular",
+      "A": "regular",
+      "B": "heavy",
       "C": "genuine",
       "D": "immediate"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation cố định: <code>at regular intervals</code> (theo định kỳ đều đặn). → chọn tính từ <code>regular</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>heavy</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>regular</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>genuine</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>immediate</code><br><strong>• Dịch nghĩa:</strong> XAG Motors khuyến nghị kiểm tra dầu xe theo định kỳ đều đặn."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation cố định: <code>at regular intervals</code> (theo định kỳ đều đặn). → chọn tính từ <code>regular</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>regular</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>heavy</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>genuine</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>immediate</code><br><strong>• Dịch nghĩa:</strong> XAG Motors khuyến nghị kiểm tra dầu xe theo định kỳ đều đặn."
   },
   {
     "id": 47,
@@ -701,11 +701,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "informed",
       "B": "advised",
-      "C": "requested",
-      "D": "asked"
+      "C": "asked",
+      "D": "requested"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Sau động từ là tân ngữ chỉ vật <code>additional images</code> → dùng <code>requested</code> (yêu cầu thêm hình ảnh). → chọn động từ <code>requested</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>informed</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>advised</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>requested</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>asked</code><br><strong>• Dịch nghĩa:</strong> Ông Hardin đã yêu cầu gửi thêm hình ảnh của tòa nhà văn phòng ông quan tâm thuê."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Sau động từ là tân ngữ chỉ vật <code>additional images</code> → dùng <code>requested</code> (yêu cầu thêm hình ảnh). → chọn động từ <code>requested</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>informed</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>advised</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>asked</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>requested</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Hardin đã yêu cầu gửi thêm hình ảnh của tòa nhà văn phòng ông quan tâm thuê."
   },
   {
     "id": 48,
@@ -715,11 +715,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Ultitemp, an application that allows users to ______ room temperature remotely, is currently available only in Asia.",
     "options": {
       "A": "impose",
-      "B": "announce",
+      "B": "control",
       "C": "encourage",
-      "D": "control"
+      "D": "announce"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống là động từ nguyên mẫu sau <code>allows users to</code>, tác động lên tân ngữ <code>room temperature remotely</code> (nhiệt độ phòng từ xa).<br>• <strong>Lý do chọn:</strong> Cụm từ hợp nghĩa nhất: <code>control room temperature</code> (điều chỉnh / kiểm soát nhiệt độ phòng) → chọn <strong>control</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>impose</strong> (áp đặt — thường đi với thuế, quy định)<br>&nbsp;&nbsp;– <strong>announce</strong> (thông báo — không phù hợp với ứng dụng điều khiển nhiệt độ)<br>&nbsp;&nbsp;– <strong>encourage</strong> (khuyến khích — không đi với nhiệt độ phòng).<br><strong>Dịch câu:</strong> <em>Ultitemp, một ứng dụng cho phép người dùng điều chỉnh nhiệt độ phòng từ xa, hiện mới chỉ có mặt tại châu Á.</em>"
   },
   {
@@ -760,12 +760,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Mr. Yi's calendar is ______ open for interviews from 3:00 p.m. to 5:00 p.m. on Tuesdays.",
     "options": {
       "A": "during",
-      "B": "several",
-      "C": "usually",
+      "B": "usually",
+      "C": "several",
       "D": "longer"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa <code>is</code> và tính từ <code>open</code> chỉ tần suất → <code>usually</code> (thường). → chọn trạng từ <code>usually</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>several</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>usually</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>longer</code><br><strong>• Dịch nghĩa:</strong> Lịch của ông Yi thường trống để phỏng vấn từ 3 đến 5 giờ chiều các ngày thứ Ba."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa <code>is</code> và tính từ <code>open</code> chỉ tần suất → <code>usually</code> (thường). → chọn trạng từ <code>usually</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>during</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>usually</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>several</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>longer</code><br><strong>• Dịch nghĩa:</strong> Lịch của ông Yi thường trống để phỏng vấn từ 3 đến 5 giờ chiều các ngày thứ Ba."
   },
   {
     "id": 52,
@@ -774,12 +774,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "The hotel's new Web site features an ______ collection of high-quality images.",
     "options": {
-      "A": "absolute",
+      "A": "impressive",
       "B": "efficient",
       "C": "undefeated",
-      "D": "impressive"
+      "D": "absolute"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Cần một tính từ đứng sau mạo từ \"an\" để bổ nghĩa cho danh từ \"collection of high-quality images\" (bộ sưu tập hình ảnh chất lượng cao).<br>• <strong>Lý do chọn:</strong> \"Impressive\" (ấn tượng) miêu tả tự nhiên một bộ sưu tập hình ảnh chất lượng cao trên trang web.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>absolute</strong> (tuyệt đối, không dùng để khen bộ sưu tập ảnh)<br>&nbsp;&nbsp;– <strong>efficient</strong> (hiệu quả, thường miêu tả quy trình, máy móc hoặc con người)<br>&nbsp;&nbsp;– <strong>undefeated</strong> (bất bại, dùng trong thể thao hoặc thi đấu).<br><strong>Dịch câu:</strong> <em>Trang web mới của khách sạn có một bộ sưu tập ấn tượng gồm các hình ảnh chất lượng cao.</em>"
   },
   {
@@ -789,13 +789,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Economy 1 · T09 · P5 #103",
     "question": "In order to ______ a wide variety of dining pleasures, we have hired extra kitchen help.",
     "options": {
-      "A": "offer",
+      "A": "cater",
       "B": "give",
       "C": "select",
-      "D": "cater"
+      "D": "offer"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation dịch vụ: <code>offer a wide variety of</code> (mang đến đa dạng lựa chọn). → chọn động từ <code>offer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>offer</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>give</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>select</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>cater</code><br><strong>• Dịch nghĩa:</strong> Để mang lại nhiều trải nghiệm ẩm thực phong phú, chúng tôi đã tuyển thêm phụ bếp."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation dịch vụ: <code>offer a wide variety of</code> (mang đến đa dạng lựa chọn). → chọn động từ <code>offer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>cater</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>give</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>select</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>offer</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Để mang lại nhiều trải nghiệm ẩm thực phong phú, chúng tôi đã tuyển thêm phụ bếp."
   },
   {
     "id": 54,
@@ -805,12 +805,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "You can ______ rebuild your credit by taking steps to repair your rating as soon as possible.",
     "options": {
       "A": "easy",
-      "B": "easily",
+      "B": "easiness",
       "C": "easier",
-      "D": "easiness"
+      "D": "easily"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Bổ nghĩa cho cụm động từ <code>can ______ rebuild</code> → trạng từ <code>easily</code> (dễ dàng). → chọn trạng từ <code>easily</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>easy</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>easily</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>easier</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>easiness</code><br><strong>• Dịch nghĩa:</strong> Bạn có thể dễ dàng khôi phục điểm tín dụng bằng cách cải thiện xếp hạng sớm nhất có thể."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Bổ nghĩa cho cụm động từ <code>can ______ rebuild</code> → trạng từ <code>easily</code> (dễ dàng). → chọn trạng từ <code>easily</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>easy</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>easiness</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>easier</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>easily</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bạn có thể dễ dàng khôi phục điểm tín dụng bằng cách cải thiện xếp hạng sớm nhất có thể."
   },
   {
     "id": 55,
@@ -819,12 +819,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T07",
     "question": "Bay City Zoo members get ______ access to members-only activities, such as after-hours guided tours.",
     "options": {
-      "A": "unknown",
+      "A": "exclusive",
       "B": "creative",
-      "C": "exclusive",
+      "C": "unknown",
       "D": "previous"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu nói về quyền lợi của hội viên đối với <code>members-only activities</code> (các hoạt động chỉ dành riêng cho hội viên).<br>• <strong>Lý do chọn:</strong> Cụm từ cố định: <code>exclusive access</code> (quyền tiếp cận độc quyền / dành riêng) → chọn <strong>exclusive</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>unknown</strong> (chưa được biết đến — sai nghĩa)<br>&nbsp;&nbsp;– <strong>creative</strong> (sáng tạo — không đi với <code>access</code>)<br>&nbsp;&nbsp;– <strong>previous</strong> (trước đó — không khớp ngữ cảnh ưu đãi hội viên).<br><strong>Dịch câu:</strong> <em>Hội viên của Sở thú Bay City được hưởng quyền tham gia độc quyền vào các hoạt động chỉ dành cho hội viên, chẳng hạn như các chuyến tham quan có hướng dẫn ngoài giờ.</em>"
   },
   {
@@ -836,10 +836,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "besides",
       "B": "except",
-      "C": "inside",
-      "D": "without"
+      "C": "without",
+      "D": "inside"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cần một giới từ phù hợp ngữ cảnh đi cùng danh động từ <code>compromising</code>.<br>- Ý nghĩa: giảm chi phí vận hành mà <strong>không làm ảnh hưởng/thỏa hiệp</strong> đến chất lượng sản phẩm → chọn giới từ <strong class=\"hl-vocab\">without</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chính sách mới nhằm mục đích giảm chi phí vận hành mà không làm ảnh hưởng đến chất lượng sản phẩm.</em>"
   },
   {
@@ -849,12 +849,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T02",
     "question": "Chester's Tiles ______ expanded to a second location in Turnington.",
     "options": {
-      "A": "recently",
-      "B": "severely",
+      "A": "severely",
+      "B": "recently",
       "C": "usually",
       "D": "exactly"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Động từ chính của câu ở thì quá khứ đơn <code>expanded</code> (đã mở rộng sang cơ sở thứ hai) → cần một trạng từ thời gian phù hợp với sự việc đã xảy ra.<br>• <strong>Lý do chọn:</strong> <strong>recently</strong> (gần đây) thường đi với thì quá khứ đơn để chỉ việc mới diễn ra.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>severely</strong> (nghiêm trọng, khắc nghiệt)<br>&nbsp;&nbsp;– <strong>usually</strong> (thường xuyên — chỉ thói quen lặp lại, không hợp với việc mở chi nhánh thứ hai)<br>&nbsp;&nbsp;– <strong>exactly</strong> (chính xác)<br><strong>Dịch câu:</strong> <em>Chester's Tiles gần đây đã mở rộng sang một địa điểm thứ hai tại Turnington.</em>"
   },
   {
@@ -865,12 +865,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The upcoming ______ of Tantino Airport will ease congestion and modernize guest accommodations.",
     "options": {
       "A": "performance",
-      "B": "renovation",
+      "B": "deadline",
       "C": "supplement",
-      "D": "deadline"
+      "D": "renovation"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Giúp giảm tắc nghẽn và hiện đại hóa cơ sở vật chất → đợt cải tạo (<code>renovation</code>). → chọn danh từ <code>renovation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>performance</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>renovation</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>supplement</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>deadline</code><br><strong>• Dịch nghĩa:</strong> Đợt cải tạo sắp tới của Sân bay Tantino sẽ giảm ùn tắc và hiện đại hóa tiện ích cho khách."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Giúp giảm tắc nghẽn và hiện đại hóa cơ sở vật chất → đợt cải tạo (<code>renovation</code>). → chọn danh từ <code>renovation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>performance</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>deadline</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>supplement</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>renovation</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đợt cải tạo sắp tới của Sân bay Tantino sẽ giảm ùn tắc và hiện đại hóa tiện ích cho khách."
   },
   {
     "id": 59,
@@ -896,10 +896,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "apart",
       "B": "even",
-      "C": "only",
-      "D": "over"
+      "C": "over",
+      "D": "only"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Động từ <em>slowed</em> (chậm lại) theo sau bởi khoảng thời gian <em>the summer months</em> (những tháng mùa hè).<br>• <strong>Lý do chọn:</strong> Giới từ <em>over</em> khi đi với khoảng thời gian mang nghĩa \"trong suốt, trong khoảng thời gian\" (<em>over the summer months</em>), hoàn toàn phù hợp cả về ngữ pháp và nghĩa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>apart</strong> (tách rời, không làm giới từ chỉ thời gian trước <em>the summer months</em>)<br>&nbsp;&nbsp;– <strong>even</strong> (thậm chí, trạng từ nhấn mạnh, câu thiếu giới từ nối thời gian)<br>&nbsp;&nbsp;– <strong>only</strong> (chỉ, không phải giới từ chỉ khoảng thời gian).<br><strong>Dịch câu:</strong> <em>Mặc dù thị trường nhà ở chậm lại trong suốt những tháng mùa hè, doanh số đã bắt đầu tăng trở lại vào mùa thu.</em>"
   },
   {
@@ -909,13 +909,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T01 · P5 #116",
     "question": "The personnel department will ______ only those applicants who have five or more years of experience for the position.",
     "options": {
-      "A": "participate",
+      "A": "consider",
       "B": "grant",
-      "C": "consider",
+      "C": "participate",
       "D": "make"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm tuyển dụng: <code>consider applicants for a position</code> (xem xét ứng viên cho vị trí). → chọn động từ <code>consider</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>participate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>grant</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>consider</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>make</code><br><strong>• Dịch nghĩa:</strong> Phòng nhân sự chỉ xem xét các ứng viên có từ năm năm kinh nghiệm trở lên cho vị trí này."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm tuyển dụng: <code>consider applicants for a position</code> (xem xét ứng viên cho vị trí). → chọn động từ <code>consider</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>consider</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>grant</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>participate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>make</code><br><strong>• Dịch nghĩa:</strong> Phòng nhân sự chỉ xem xét các ứng viên có từ năm năm kinh nghiệm trở lên cho vị trí này."
   },
   {
     "id": 62,
@@ -924,13 +924,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2022 · T01 · P5 #106",
     "question": "The factory is ______ located near the train station.",
     "options": {
-      "A": "regularly",
+      "A": "conveniently",
       "B": "brightly",
       "C": "collectively",
-      "D": "conveniently"
+      "D": "regularly"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Collocation bất động sản TOEIC: <code>conveniently located near</code> (nằm ở vị trí thuận tiện gần). → chọn trạng từ <code>conveniently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>regularly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>brightly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>collectively</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>conveniently</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà máy tọa lạc ở vị trí thuận tiện ngay gần nhà ga xe lửa."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Collocation bất động sản TOEIC: <code>conveniently located near</code> (nằm ở vị trí thuận tiện gần). → chọn trạng từ <code>conveniently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>conveniently</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>brightly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>collectively</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>regularly</code><br><strong>• Dịch nghĩa:</strong> Nhà máy tọa lạc ở vị trí thuận tiện ngay gần nhà ga xe lửa."
   },
   {
     "id": 63,
@@ -939,12 +939,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T04",
     "question": "Travel funds are available to student presenters coming to the conference from a significant ______.",
     "options": {
-      "A": "distance",
+      "A": "amount",
       "B": "location",
-      "C": "amount",
+      "C": "distance",
       "D": "reason"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Nói về \"Travel funds\" (kinh phí đi lại) dành cho những người thuyết trình đến hội nghị \"from a significant ______\".<br>• <strong>Lý do chọn:</strong> Danh từ \"distance\" (khoảng cách) kết hợp tự nhiên thành \"from a significant distance\" (từ một khoảng cách xa / đáng kể).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>location</strong> (địa điểm, không kết hợp tự nhiên với tính từ \"significant\" theo nghĩa ở xa)<br>&nbsp;&nbsp;– <strong>amount</strong> (số lượng, không dùng với giới từ \"from\" chỉ nơi xuất phát)<br>&nbsp;&nbsp;– <strong>reason</strong> (lý do, không đi với \"coming ... from a significant reason\").<br><strong>Dịch câu:</strong> <em>Kinh phí đi lại luôn sẵn có cho các sinh viên thuyết trình đến dự hội nghị từ một khoảng cách khá xa.</em>"
   },
   {
@@ -969,13 +969,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Economy 1 · T07 · P5 #105",
     "question": "Road and street signs must be ______ visible even in the distance so drivers know where they are heading.",
     "options": {
-      "A": "clearness",
+      "A": "clearly",
       "B": "clear",
-      "C": "clearly",
+      "C": "clearness",
       "D": "clearest"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ <code>clearly</code> đứng trước tính từ <code>visible</code> (<code>clearly visible</code>: nhìn rõ). → chọn trạng từ <code>clearly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>clearness</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>clear</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>clearly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>clearest</code><br><strong>• Dịch nghĩa:</strong> Biển báo đường phố phải nhìn rõ ngay cả từ xa để tài xế biết hướng đi."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ <code>clearly</code> đứng trước tính từ <code>visible</code> (<code>clearly visible</code>: nhìn rõ). → chọn trạng từ <code>clearly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>clearly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>clear</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>clearness</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>clearest</code><br><strong>• Dịch nghĩa:</strong> Biển báo đường phố phải nhìn rõ ngay cả từ xa để tài xế biết hướng đi."
   },
   {
     "id": 66,
@@ -986,10 +986,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "regular",
       "B": "convenient",
-      "C": "completed",
-      "D": "available"
+      "C": "available",
+      "D": "completed"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Câu thông báo lịch phát hành cuốn tiểu thuyết mới tại các hiệu sách trên toàn quốc vào ngày 9/7.<br>• <strong>Lý do chọn:</strong> Cụm từ chuẩn: <code>be available in bookstores</code> (có bán / có mặt tại các hiệu sách) → chọn <strong>available</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>regular</strong> (thường xuyên, đều đặn — sai nghĩa)<br>&nbsp;&nbsp;– <strong>convenient</strong> (thuận tiện — không dùng mô tả sách lên kệ)<br>&nbsp;&nbsp;– <strong>completed</strong> (được hoàn thành — không khớp với <code>in bookstores nationwide</code>).<br><strong>Dịch câu:</strong> <em>Cuốn tiểu thuyết mới của nhà văn trinh thám Meredith Delgado sẽ có mặt tại các hiệu sách trên toàn quốc vào ngày 9 tháng 7.</em>"
   },
   {
@@ -999,12 +999,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Ôn tập Part 5 · Đề 04",
     "question": "We must ______ new regulations to comply with environmental standards.",
     "options": {
-      "A": "adopt",
+      "A": "addict",
       "B": "adapt",
       "C": "adept",
-      "D": "addict"
+      "D": "adopt"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chọn động từ nguyên mẫu phù hợp ngữ cảnh thông qua/áp dụng các quy định mới → chọn động từ phù hợp nghĩa.<br>- Chọn động từ <strong class=\"hl-vocab\">adopt</strong> (thông qua/áp dụng/nhận làm).<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải áp dụng các quy định mới để tuân thủ các tiêu chuẩn môi trường.</em>"
   },
   {
@@ -1015,11 +1015,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "On behalf of everyone at Uniontown Bank, we ______ thank you for your continued patronage.",
     "options": {
       "A": "deservedly",
-      "B": "sincerely",
-      "C": "commonly",
+      "B": "commonly",
+      "C": "sincerely",
       "D": "perfectly"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng giữa chủ ngữ \"we\" và động từ \"thank you\" trong câu bày tỏ lòng biết ơn khách hàng.<br>• <strong>Lý do chọn:</strong> Trạng từ \"sincerely\" (một cách chân thành) kết hợp thành cụm tự nhiên \"sincerely thank you\" (chân thành cảm ơn bạn).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>deservedly</strong> (một cách xứng đáng, không hợp nghĩa với hành động cảm ơn)<br>&nbsp;&nbsp;– <strong>commonly</strong> (thông thường/phổ biến, không phù hợp sắc thái tri ân)<br>&nbsp;&nbsp;– <strong>perfectly</strong> (một cách hoàn hảo, không kết hợp tự nhiên với động từ \"thank\").<br><strong>Dịch câu:</strong> <em>Thay mặt cho mọi người tại Ngân hàng Uniontown, chúng tôi chân thành cảm ơn sự ủng hộ liên tục của quý khách.</em>"
   },
   {
@@ -1045,11 +1045,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "______ she travels, Jacintha Flores collects samples of local fabrics and patterns.",
     "options": {
       "A": "In addition to",
-      "B": "Either",
+      "B": "Wherever",
       "C": "In contrast to",
-      "D": "Wherever"
+      "D": "Either"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng đầu mệnh đề phụ <code>______ she travels</code> (cô ấy đi đâu) có đủ chủ ngữ và động từ → cần một liên từ nối mệnh đề chỉ nơi chốn.<br>• <strong>Lý do chọn:</strong> <strong>Wherever</strong> (bất cứ nơi nào) vừa đúng ngữ pháp nối hai mệnh đề vừa hợp nghĩa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>In addition to</strong> (ngoài ra — cụm giới từ đi với danh từ/<code>V-ing</code>)<br>&nbsp;&nbsp;– <strong>Either</strong> (hoặc — đi với <code>or</code>)<br>&nbsp;&nbsp;– <strong>In contrast to</strong> (trái ngược với — cụm giới từ đi với danh từ/<code>V-ing</code>)<br><strong>Dịch câu:</strong> <em>Bất cứ nơi nào cô ấy đi qua, Jacintha Flores đều sưu tầm mẫu vải và hoa văn địa phương.</em>"
   },
   {
@@ -1075,12 +1075,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Newcamp Services managers will meet to discuss the proposed ______ of three smaller branches into one large branch.",
     "options": {
       "A": "security",
-      "B": "merger",
+      "B": "connector",
       "C": "bracket",
-      "D": "connector"
+      "D": "merger"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Sáp nhập ba chi nhánh nhỏ thành một chi nhánh lớn → <code>merger</code> (sự sáp nhập). → chọn danh từ <code>merger</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>security</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>merger</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>bracket</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>connector</code><br><strong>• Dịch nghĩa:</strong> Các quản lý Newcamp Services sẽ họp bàn đề xuất sáp nhập ba chi nhánh nhỏ thành một chi nhánh lớn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Sáp nhập ba chi nhánh nhỏ thành một chi nhánh lớn → <code>merger</code> (sự sáp nhập). → chọn danh từ <code>merger</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>security</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>connector</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>bracket</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>merger</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các quản lý Newcamp Services sẽ họp bàn đề xuất sáp nhập ba chi nhánh nhỏ thành một chi nhánh lớn."
   },
   {
     "id": 73,
@@ -1090,11 +1090,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "All associates are ______ to follow the standard operating procedures outlined in the handbook.",
     "options": {
       "A": "concerned",
-      "B": "tended",
-      "C": "expected",
+      "B": "expected",
+      "C": "tended",
       "D": "maintained"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Cấu trúc bị động \"are ______ to follow...\" nói về quy định đối với nhân viên.<br>• <strong>Lý do chọn:</strong> Cụm cấu trúc \"be expected to + V0\" (được kỳ vọng / được yêu cầu phải làm gì) phù hợp cả ngữ pháp lẫn ngữ cảnh nội quy công ty.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>concerned</strong> (thường đi với \"about/with\", không dùng dạng bị động \"be concerned to follow\")<br>&nbsp;&nbsp;– <strong>tended</strong> (\"tend to + V0\" dùng ở dạng chủ động: có xu hướng, không dùng bị động \"are tended to\")<br>&nbsp;&nbsp;– <strong>maintained</strong> (duy trì, không đi với cấu trúc \"be maintained to follow\").<br><strong>Dịch câu:</strong> <em>Tất cả nhân viên đều được yêu cầu tuân thủ các quy trình vận hành tiêu chuẩn được nêu trong sổ tay.</em>"
   },
   {
@@ -1105,12 +1105,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "I have attached my résumé detailing my ______ experience in the hotel industry.",
     "options": {
       "A": "punctual",
-      "B": "prospective",
+      "B": "extensive",
       "C": "accepted",
-      "D": "extensive"
+      "D": "prospective"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation kinh điển TOEIC: <code>extensive experience</code> (kinh nghiệm dày dạn/phong phú). → chọn tính từ <code>extensive</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>punctual</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>prospective</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>accepted</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>extensive</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tôi đã đính kèm sơ yếu lý lịch nêu chi tiết kinh nghiệm phong phú trong ngành khách sạn."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation kinh điển TOEIC: <code>extensive experience</code> (kinh nghiệm dày dạn/phong phú). → chọn tính từ <code>extensive</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>punctual</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>extensive</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>accepted</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>prospective</code><br><strong>• Dịch nghĩa:</strong> Tôi đã đính kèm sơ yếu lý lịch nêu chi tiết kinh nghiệm phong phú trong ngành khách sạn."
   },
   {
     "id": 75,
@@ -1119,12 +1119,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "Tickets are valid for one-time access and do not allow for ______ into the venue.",
     "options": {
-      "A": "reentry",
+      "A": "turnover",
       "B": "duplication",
       "C": "permission",
-      "D": "turnover"
+      "D": "reentry"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Vé chỉ có giá trị \"one-time access\" (vào cửa một lần) và theo sau là giới từ \"into the venue\" (vào địa điểm tổ chức).<br>• <strong>Lý do chọn:</strong> Danh từ \"reentry\" (sự vào lại) khớp logic với vé một lần và kết hợp tự nhiên với giới từ \"into\".<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>duplication</strong> (sự sao chép/nhân bản, không đi với \"into the venue\")<br>&nbsp;&nbsp;– <strong>permission</strong> (sự cho phép, không hợp với cấu trúc \"allow for permission into\")<br>&nbsp;&nbsp;– <strong>turnover</strong> (doanh thu / tỷ lệ thay nhân sự, sai nghĩa hoàn toàn).<br><strong>Dịch câu:</strong> <em>Vé chỉ có hiệu lực cho một lần vào cửa và không cho phép vào lại địa điểm tổ chức.</em>"
   },
   {
@@ -1135,11 +1135,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Monmouth Enterprises will be ______ prefabricated houses online starting on April 1.",
     "options": {
       "A": "predicting",
-      "B": "marketing",
+      "B": "retaining",
       "C": "passing",
-      "D": "retaining"
+      "D": "marketing"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Thì tương lai tiếp diễn <em>will be + V-ing</em>, tân ngữ là <em>prefabricated houses online</em> (nhà lắp ghép trực tuyến).<br>• <strong>Lý do chọn:</strong> Động từ <em>market</em> (tiếp thị, rao bán) ở dạng V-ing <em>marketing</em> hợp nghĩa nhất: doanh nghiệp sẽ bắt đầu tiếp thị/bán nhà lắp ghép trực tuyến từ ngày 1 tháng 4.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>predicting</strong> (dự đoán, sai nghĩa)<br>&nbsp;&nbsp;– <strong>passing</strong> (vượt qua, thông qua, sai nghĩa)<br>&nbsp;&nbsp;– <strong>retaining</strong> (giữ lại, duy trì, sai ngữ cảnh bán hàng trực tuyến).<br><strong>Dịch câu:</strong> <em>Monmouth Enterprises sẽ tiếp thị các ngôi nhà lắp ghép trực tuyến bắt đầu từ ngày 1 tháng 4.</em>"
   },
   {
@@ -1150,12 +1150,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Greenfiddle Water Treatment hires engineers who have ______ mathematics skills.",
     "options": {
       "A": "adjusted",
-      "B": "eager",
-      "C": "advanced",
+      "B": "advanced",
+      "C": "eager",
       "D": "faithful"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation năng lực: <code>advanced mathematics skills</code> (kỹ năng toán học nâng cao). → chọn tính từ <code>advanced</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>adjusted</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>eager</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>advanced</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>faithful</code><br><strong>• Dịch nghĩa:</strong> Greenfiddle Water Treatment tuyển các kỹ sư có kỹ năng toán học nâng cao."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation năng lực: <code>advanced mathematics skills</code> (kỹ năng toán học nâng cao). → chọn tính từ <code>advanced</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>adjusted</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>advanced</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>eager</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>faithful</code><br><strong>• Dịch nghĩa:</strong> Greenfiddle Water Treatment tuyển các kỹ sư có kỹ năng toán học nâng cao."
   },
   {
     "id": 78,
@@ -1195,11 +1195,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Mr. Kim has dedicated his entire thirty-year ______ to developing environmental technologies.",
     "options": {
       "A": "job",
-      "B": "career",
-      "C": "occupation",
+      "B": "occupation",
+      "C": "career",
       "D": "work"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cần một danh từ hợp ngữ cảnh đứng sau cụm tính từ chỉ thời gian <code>entire thirty-year</code> (toàn bộ ba mươi năm).<br>- Phân biệt ý nghĩa các danh từ: <strong class=\"hl-vocab\">career</strong> (sự nghiệp - cả quá trình làm việc lâu dài), <strong class=\"hl-vocab\">job</strong> (công việc, vị trí cụ thể), <strong class=\"hl-vocab\">work</strong> (công việc nói chung, danh từ không đếm được), và <strong class=\"hl-vocab\">occupation</strong> (nghề nghiệp hành chính).<br>- Hợp ngữ cảnh nói về hành trình cống hiến 30 năm → chọn danh từ <strong class=\"hl-vocab\">career</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Kim đã cống hiến toàn bộ sự nghiệp ba mươi năm của mình để phát triển các công nghệ môi trường.</em>"
   },
   {
@@ -1224,12 +1224,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T07",
     "question": "The company's policy allows business travel by ______ train and airplane.",
     "options": {
-      "A": "either",
-      "B": "both",
+      "A": "both",
+      "B": "either",
       "C": "further",
       "D": "hardly"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phía sau chỗ trống có cặp danh từ nối với nhau bằng liên từ <code>and</code>: <code>train and airplane</code>.<br>• <strong>Lý do chọn:</strong> Cấu trúc liên từ tương quan chuẩn: <code>both A and B</code> (cả A lẫn B) → chọn <strong>both</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>either</strong> (đi với <code>or</code>, không đi với <code>and</code>)<br>&nbsp;&nbsp;– <strong>further</strong> (thêm nữa, xa hơn — không tạo cặp với <code>and</code>)<br>&nbsp;&nbsp;– <strong>hardly</strong> (hầu như không — trạng từ phủ định, sai cấu trúc).<br><strong>Dịch câu:</strong> <em>Chính sách của công ty cho phép đi công tác bằng cả tàu hỏa lẫn máy bay.</em>"
   },
   {
@@ -1240,12 +1240,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The featured panel at the NHJ Medical Conference will discuss recent ______ in online health-care services.",
     "options": {
       "A": "memories",
-      "B": "varieties",
-      "C": "trends",
+      "B": "trends",
+      "C": "varieties",
       "D": "rehearsals"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>recent trends in</code> (các xu hướng gần đây trong lĩnh vực gì). → chọn danh từ <code>trends</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>memories</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>varieties</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>trends</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>rehearsals</code><br><strong>• Dịch nghĩa:</strong> Phiên tọa đàm nổi bật tại Hội nghị Y khoa NHJ sẽ bàn về các xu hướng dịch vụ y tế trực tuyến gần đây."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>recent trends in</code> (các xu hướng gần đây trong lĩnh vực gì). → chọn danh từ <code>trends</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>memories</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>trends</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>varieties</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>rehearsals</code><br><strong>• Dịch nghĩa:</strong> Phiên tọa đàm nổi bật tại Hội nghị Y khoa NHJ sẽ bàn về các xu hướng dịch vụ y tế trực tuyến gần đây."
   },
   {
     "id": 84,
@@ -1256,10 +1256,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "taking",
       "B": "buying",
-      "C": "working",
-      "D": "serving"
+      "C": "serving",
+      "D": "working"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chủ ngữ là \"The staff cafeteria\" (căng tin nhân viên), tân ngữ phía sau là \"lunch\" (bữa trưa).<br>• <strong>Lý do chọn:</strong> Động từ \"serving\" (phục vụ) kết hợp chính xác với căng tin và bữa trưa (\"stop + V-ing\": ngừng làm việc gì).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>taking</strong> (lấy/nhận, không dùng \"cafeteria takes lunch\" với nghĩa cung cấp bữa ăn)<br>&nbsp;&nbsp;– <strong>buying</strong> (mua, căng tin là nơi bán/phục vụ chứ không phải người mua bữa trưa)<br>&nbsp;&nbsp;– <strong>working</strong> (làm việc, không đi trực tiếp với tân ngữ \"lunch\").<br><strong>Dịch câu:</strong> <em>Căng tin nhân viên ngừng phục vụ bữa trưa vào lúc 2 giờ chiều.</em>"
   },
   {
@@ -1269,13 +1269,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2019 · T02 · P5 #119",
     "question": "Please read the list of ______ qualifications to ensure that you have the necessary education and experience for the position.",
     "options": {
-      "A": "essential",
+      "A": "equal",
       "B": "slight",
-      "C": "equal",
+      "C": "essential",
       "D": "obliged"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Phù hợp với <code>the necessary education and experience</code> → <code>essential qualifications</code> (tiêu chuẩn thiết yếu). → chọn tính từ <code>essential</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>essential</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>slight</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>equal</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>obliged</code><br><strong>• Dịch nghĩa:</strong> Vui lòng đọc danh sách tiêu chuẩn thiết yếu để đảm bảo bạn có đủ học vấn và kinh nghiệm cho vị trí."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Phù hợp với <code>the necessary education and experience</code> → <code>essential qualifications</code> (tiêu chuẩn thiết yếu). → chọn tính từ <code>essential</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>equal</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>slight</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>essential</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>obliged</code><br><strong>• Dịch nghĩa:</strong> Vui lòng đọc danh sách tiêu chuẩn thiết yếu để đảm bảo bạn có đủ học vấn và kinh nghiệm cho vị trí."
   },
   {
     "id": 86,
@@ -1301,10 +1301,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "record",
       "B": "share",
-      "C": "reception",
-      "D": "place"
+      "C": "place",
+      "D": "reception"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phía trước có cụm <em>will be holding a ______</em> (sẽ tổ chức một...) và phía sau chỉ mục đích <em>to honor the 30-year engineering career</em> (để tôn vinh sự nghiệp kỹ thuật 30 năm).<br>• <strong>Lý do chọn:</strong> Danh từ <em>reception</em> (buổi tiệc chiêu đãi/lễ đón tiếp) đi với động từ <em>hold</em> (tổ chức) hoàn toàn phù hợp để tôn vinh sự nghiệp của ông Kuan.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>record</strong> (hồ sơ, kỷ lục, không đi với động từ <em>hold</em> theo nghĩa tổ chức sự kiện)<br>&nbsp;&nbsp;– <strong>share</strong> (phần chia, cổ phần, sai nghĩa)<br>&nbsp;&nbsp;– <strong>place</strong> (địa điểm, không dùng \"hold a place\" để tôn vinh ai đó).<br><strong>Dịch câu:</strong> <em>Chúng tôi sẽ tổ chức một buổi tiệc chiêu đãi vào thứ Sáu để tôn vinh sự nghiệp kỹ thuật 30 năm của ông Kuan.</em>"
   },
   {
@@ -1314,13 +1314,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2022 · T01 · P5 #118",
     "question": "Donations to the Natusi Wildlife Reserve rise when consumers feel ______ about the economy.",
     "options": {
-      "A": "careful",
+      "A": "confident",
       "B": "helpful",
       "C": "durable",
-      "D": "confident"
+      "D": "careful"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm tính từ + giới từ: <code>feel confident about</code> (cảm thấy tự tin/lạc quan về). → chọn tính từ <code>confident</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>careful</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>helpful</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>durable</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>confident</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Quyên góp cho Khu bảo tồn Natusi tăng khi người tiêu dùng lạc quan về nền kinh tế."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm tính từ + giới từ: <code>feel confident about</code> (cảm thấy tự tin/lạc quan về). → chọn tính từ <code>confident</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>confident</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>helpful</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>durable</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>careful</code><br><strong>• Dịch nghĩa:</strong> Quyên góp cho Khu bảo tồn Natusi tăng khi người tiêu dùng lạc quan về nền kinh tế."
   },
   {
     "id": 89,
@@ -1329,13 +1329,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2020 · T06 · P5 #114",
     "question": "Taste tests suggest that most people ______ Dairysmooth's red-bean-flavored ice cream very appetizing.",
     "options": {
-      "A": "find",
+      "A": "like",
       "B": "feel",
       "C": "take",
-      "D": "like"
+      "D": "find"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>find + O + adj</code> (nhận thấy cái gì như thế nào). → chọn động từ <code>find</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>find</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>feel</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>take</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>like</code><br><strong>• Dịch nghĩa:</strong> Các buổi nếm thử cho thấy hầu hết mọi người thấy kem vị đậu đỏ Dairysmooth rất ngon miệng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cấu trúc cố định: <code>find + O + adj</code> (nhận thấy cái gì như thế nào). → chọn động từ <code>find</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>like</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>feel</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>take</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>find</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các buổi nếm thử cho thấy hầu hết mọi người thấy kem vị đậu đỏ Dairysmooth rất ngon miệng."
   },
   {
     "id": 90,
@@ -1389,13 +1389,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2022 · T01 · P5 #124",
     "question": "An upgrade in software would ______ increase the productivity of our administrative staff.",
     "options": {
-      "A": "significantly",
-      "B": "persuasively",
+      "A": "persuasively",
+      "B": "significantly",
       "C": "proficiently",
       "D": "gladly"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Collocation phổ biến: <code>significantly increase</code> (tăng đáng kể). → chọn trạng từ <code>significantly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>significantly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>persuasively</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>proficiently</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>gladly</code><br><strong>• Dịch nghĩa:</strong> Nâng cấp phần mềm sẽ làm tăng đáng kể năng suất của đội ngũ hành chính."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Collocation phổ biến: <code>significantly increase</code> (tăng đáng kể). → chọn trạng từ <code>significantly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>persuasively</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>significantly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>proficiently</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>gladly</code><br><strong>• Dịch nghĩa:</strong> Nâng cấp phần mềm sẽ làm tăng đáng kể năng suất của đội ngũ hành chính."
   },
   {
     "id": 94,
@@ -1404,12 +1404,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T04",
     "question": "Rupert's Food Service uses ______ technology to track all of its shipments.",
     "options": {
-      "A": "strict",
-      "B": "advanced",
+      "A": "advanced",
+      "B": "strict",
       "C": "numerous",
       "D": "crowded"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng trước danh từ không đếm được \"technology\" (công nghệ).<br>• <strong>Lý do chọn:</strong> Tính từ \"advanced\" (tiên tiến, hiện đại) ghép thành cụm quen thuộc \"advanced technology\" (công nghệ tiên tiến).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>strict</strong> (nghiêm ngặt, thường đi với quy định hoặc tiêu chuẩn)<br>&nbsp;&nbsp;– <strong>numerous</strong> (nhiều, bắt buộc đi với danh từ đếm được số nhiều)<br>&nbsp;&nbsp;– <strong>crowded</strong> (đông đúc, dùng cho địa điểm hoặc không gian).<br><strong>Dịch câu:</strong> <em>Rupert's Food Service sử dụng công nghệ tiên tiến để theo dõi tất cả các lô hàng của mình.</em>"
   },
   {
@@ -1421,10 +1421,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "run",
       "B": "carry",
-      "C": "meet",
-      "D": "make"
+      "C": "make",
+      "D": "meet"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>deadline</code> (hạn chót) → cần động từ tạo thành cụm từ cố định.<br>- Cấu trúc cố định (collocation): <code>meet a deadline</code> (hoàn thành đúng hạn chót, kịp thời gian biểu).<br>- Chọn động từ nguyên mẫu <strong class=\"hl-vocab\">meet</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm phát triển đã làm việc tăng ca để kịp thời hạn hoàn thành dự án.</em>"
   },
   {
@@ -1436,11 +1436,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "effective",
       "B": "effect",
-      "C": "affection",
-      "D": "affect"
+      "C": "affect",
+      "D": "affection"
     },
-    "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau động từ khuyết thiếu <strong class=\"hl-blue\">will</strong> và trạng từ chỉ tần suất/mức độ <code>directly</code> → cần một động từ nguyên mẫu đóng vai trò động từ chính trong câu.<br>- Phân biệt hai từ dễ nhầm lẫn: <strong class=\"hl-vocab\">affect</strong> (động từ: tác động, ảnh hưởng đến) và <strong class=\"hl-vocab\">effect</strong> (danh từ: tác động, hiệu ứng). Do đó loại B.<br>- Loại C vì là tính từ, loại D vì là danh từ.<br><br><strong>Dịch câu:</strong><br><em>Chính sách thuế mới sẽ ảnh hưởng trực tiếp đến biên lợi nhuận của công ty chúng tôi vào quý tới.</em>"
+    "answer": "C",
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau động từ khuyết thiếu <strong class=\"hl-blue\">will</strong> và trạng từ chỉ tần suất/mức độ <code>directly</code> → cần một động từ nguyên mẫu đóng vai trò động từ chính trong câu.<br>- Phân biệt hai từ dễ nhầm lẫn: <strong class=\"hl-vocab\">affect</strong> (động từ: tác động, ảnh hưởng đến) và <strong class=\"hl-vocab\">effect</strong> (danh từ: tác động, hiệu ứng). Do đó loại <code>effect</code>.<br>- Loại <code>effective</code> vì là tính từ, loại <code>affection</code> vì là danh từ chỉ tình cảm.<br><br><strong>Dịch câu:</strong><br><em>Chính sách thuế mới sẽ ảnh hưởng trực tiếp đến biên lợi nhuận của công ty chúng tôi vào quý tới.</em>"
   },
   {
     "id": 97,
@@ -1449,13 +1449,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2019 · T01 · P5 #109",
     "question": "To remain on schedule, editors must submit all ______ to the book to the authors by Friday.",
     "options": {
-      "A": "revisions",
+      "A": "essays",
       "B": "ideas",
-      "C": "essays",
+      "C": "revisions",
       "D": "suggestions"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Biên tập viên phải gửi <code>all ______ to the book</code> → <code>revisions</code> (các bản chỉnh sửa cho cuốn sách). → chọn danh từ <code>revisions</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>revisions</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>ideas</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>essays</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>suggestions</code><br><strong>• Dịch nghĩa:</strong> Để đảm bảo tiến độ, biên tập viên phải gửi toàn bộ bản chỉnh sửa sách cho tác giả trước thứ Sáu."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Biên tập viên phải gửi <code>all ______ to the book</code> → <code>revisions</code> (các bản chỉnh sửa cho cuốn sách). → chọn danh từ <code>revisions</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>essays</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>ideas</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>revisions</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>suggestions</code><br><strong>• Dịch nghĩa:</strong> Để đảm bảo tiến độ, biên tập viên phải gửi toàn bộ bản chỉnh sửa sách cho tác giả trước thứ Sáu."
   },
   {
     "id": 98,
@@ -1479,12 +1479,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "After months of collaboration, Matricks Technology's software developers ______ released a top-quality product.",
     "options": {
-      "A": "profoundly",
+      "A": "finally",
       "B": "overly",
-      "C": "finally",
+      "C": "profoundly",
       "D": "intensely"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Cụm mở đầu chỉ quá trình kéo dài \"After months of collaboration\" (Sau nhiều tháng hợp tác) dẫn tới kết quả \"released a top-quality product\".<br>• <strong>Lý do chọn:</strong> Trạng từ \"finally\" (cuối cùng) thể hiện kết quả đạt được sau một khoảng thời gian dài nỗ lực.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>profoundly</strong> (một cách sâu sắc, không đi với hành động \"release a product\")<br>&nbsp;&nbsp;– <strong>overly</strong> (quá mức, thường đứng trước tính từ/trạng từ mang nghĩa tiêu cực)<br>&nbsp;&nbsp;– <strong>intensely</strong> (một cách mãnh liệt/dữ dội, không hợp với động từ \"released\").<br><strong>Dịch câu:</strong> <em>Sau nhiều tháng hợp tác, các nhà phát triển phần mềm của Matricks Technology cuối cùng đã cho ra mắt một sản phẩm chất lượng hàng đầu.</em>"
   },
   {
@@ -1526,10 +1526,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "historic",
       "B": "history",
-      "C": "historically",
-      "D": "historical"
+      "C": "historical",
+      "D": "historically"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ số nhiều <code>documents</code> → cần điền một tính từ bổ nghĩa cho danh từ đó.<br>- Phân biệt cặp tính từ: <strong class=\"hl-vocab\">historical</strong> (thuộc về lịch sử, liên quan đến lịch sử hoặc ghi chép quá khứ) và <strong class=\"hl-vocab\">historic</strong> (mang tính lịch sử trọng đại, có ảnh hưởng lớn đến lịch sử tương lai).<br>- Vì đây là các tài liệu từ xưa được ghi chép lại → chọn tính từ <strong class=\"hl-vocab\">historical</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng lưu trữ chứa nhiều tài liệu lịch sử có từ thời thành lập thị trấn.</em>"
   },
   {
@@ -1539,13 +1539,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T02 · P5 #110",
     "question": "The new logo is part of a comprehensive effort to ______ the brand's identity and appeal to younger consumers.",
     "options": {
-      "A": "refresh",
-      "B": "remind",
+      "A": "remind",
+      "B": "refresh",
       "C": "refer",
       "D": "repeat"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Làm mới nhận diện thương hiệu → <code>refresh the brand's identity</code>. → chọn động từ <code>refresh</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>refresh</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>remind</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>refer</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>repeat</code><br><strong>• Dịch nghĩa:</strong> Biểu trưng mới là một phần trong nỗ lực toàn diện nhằm làm mới nhận diện thương hiệu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Làm mới nhận diện thương hiệu → <code>refresh the brand's identity</code>. → chọn động từ <code>refresh</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>remind</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>refresh</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>refer</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>repeat</code><br><strong>• Dịch nghĩa:</strong> Biểu trưng mới là một phần trong nỗ lực toàn diện nhằm làm mới nhận diện thương hiệu."
   },
   {
     "id": 104,
@@ -1555,12 +1555,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Mr. Tanaka's team worked ______ for months to secure a lucrative government contract.",
     "options": {
       "A": "readily",
-      "B": "diligently",
+      "B": "extremely",
       "C": "curiously",
-      "D": "extremely"
+      "D": "diligently"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Làm việc chăm chỉ, miệt mài trong nhiều tháng → <code>worked diligently</code>. → chọn trạng từ <code>diligently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>readily</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>diligently</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>curiously</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>extremely</code><br><strong>• Dịch nghĩa:</strong> Đội ngũ của ông Tanaka đã làm việc chăm chỉ suốt nhiều tháng để giành hợp đồng chính phủ béo bở."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Làm việc chăm chỉ, miệt mài trong nhiều tháng → <code>worked diligently</code>. → chọn trạng từ <code>diligently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>readily</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>extremely</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>curiously</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>diligently</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đội ngũ của ông Tanaka đã làm việc chăm chỉ suốt nhiều tháng để giành hợp đồng chính phủ béo bở."
   },
   {
     "id": 105,
@@ -1571,10 +1571,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "trained",
       "B": "elected",
-      "C": "potential",
-      "D": "paid"
+      "C": "paid",
+      "D": "potential"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Doanh nghiệp \"is so new\" (rất mới) nên cần giải thích đầy đủ các dịch vụ cho đối tượng \"______ clients\".<br>• <strong>Lý do chọn:</strong> Tính từ \"potential\" (tiềm năng) kết hợp thành cụm \"potential clients\" (khách hàng tiềm năng), phù hợp logic công ty mới thành lập.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>trained</strong> (được đào tạo, dùng cho nhân viên chứ không phải khách hàng)<br>&nbsp;&nbsp;– <strong>elected</strong> (được bầu chọn, dùng cho quan chức/đại biểu)<br>&nbsp;&nbsp;– <strong>paid</strong> (được trả lương / đã trả tiền, không hợp nghĩa với \"clients\" của công ty mới).<br><strong>Dịch câu:</strong> <em>Hoạt động kinh doanh của Pyxie Print còn rất mới nên chúng tôi cần giải thích đầy đủ các dịch vụ của mình cho những khách hàng tiềm năng.</em>"
   },
   {
@@ -1584,12 +1584,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Giáo trình · Ch13 Từ vựng",
     "question": "Customers can ______ an order online through our newly designed mobile application.",
     "options": {
-      "A": "give",
+      "A": "place",
       "B": "set",
       "C": "create",
-      "D": "place"
+      "D": "give"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào danh từ làm tân ngữ <code>an order</code> (một đơn hàng) đứng sau chỗ trống.<br>- Cụm từ cố định trong thương mại (collocation): <code>place an order</code> (đặt một đơn hàng).<br>- Do đó chọn động từ nguyên mẫu <strong class=\"hl-vocab\">place</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách hàng có thể đặt hàng trực tuyến thông qua ứng dụng di động mới được thiết kế của chúng tôi.</em>"
   },
   {
@@ -1599,12 +1599,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Giáo trình · Ch13 Từ vựng",
     "question": "Due to rising shipping rates, local sourcing is a more ______ option for the manufacturer.",
     "options": {
-      "A": "economical",
-      "B": "economic",
+      "A": "economic",
+      "B": "economical",
       "C": "economically",
       "D": "economy"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>option</code> và sau trạng từ so sánh <code>more</code> → cần một tính từ bổ nghĩa cho danh từ.<br>- Phân biệt cặp tính từ dễ nhầm lẫn: <strong class=\"hl-vocab\">economical</strong> (tiết kiệm chi phí, rẻ tiền) và <strong class=\"hl-vocab\">economic</strong> (thuộc về nền kinh tế).<br>- Vì câu nói về việc tiết kiệm chi pháp do giá vận chuyển tăng → chọn tính từ <strong class=\"hl-vocab\">economical</strong>.<br><br><strong>Dịch câu:</strong><br><em>Do giá vận chuyển tăng, nguồn cung ứng địa phương là một lựa chọn tiết kiệm hơn cho nhà sản xuất.</em>"
   },
   {
@@ -1615,12 +1615,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Company executives are currently reviewing the annual budget ______ submitted to them by the Financial Planning department.",
     "options": {
       "A": "deliveries",
-      "B": "requirements",
+      "B": "qualities",
       "C": "developers",
-      "D": "qualities"
+      "D": "requirements"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm <code>annual budget ______</code>: các yêu cầu/nhu cầu ngân sách thường niên → <code>requirements</code>. → chọn danh từ <code>requirements</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>deliveries</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>requirements</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>developers</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>qualities</code><br><strong>• Dịch nghĩa:</strong> Ban lãnh đạo hiện đang xem xét các yêu cầu ngân sách hàng năm do phòng Kế hoạch Tài chính trình lên."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm <code>annual budget ______</code>: các yêu cầu/nhu cầu ngân sách thường niên → <code>requirements</code>. → chọn danh từ <code>requirements</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>deliveries</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>qualities</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>developers</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>requirements</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ban lãnh đạo hiện đang xem xét các yêu cầu ngân sách hàng năm do phòng Kế hoạch Tài chính trình lên."
   },
   {
     "id": 109,
@@ -1644,12 +1644,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T03",
     "question": "______ a recent surge in demand, Vanita's Catering is hiring four additional servers.",
     "options": {
-      "A": "Everywhere",
+      "A": "Owing to",
       "B": "Possibly",
       "C": "In total",
-      "D": "Owing to"
+      "D": "Everywhere"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Trước dấu phẩy là cụm danh từ \"a recent surge in demand\" (sự tăng vọt gần đây về nhu cầu), sau dấu phẩy là kết quả \"tuyển thêm 4 nhân viên phục vụ\".<br>• <strong>Lý do chọn:</strong> Cần một giới từ/cụm giới từ chỉ nguyên nhân đứng trước cụm danh từ. \"Owing to\" (do, bởi vì) phù hợp hoàn hảo về cả cấu trúc lẫn nghĩa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>Everywhere</strong> (trạng từ: mọi nơi, không nối được cụm danh từ phía sau)<br>&nbsp;&nbsp;– <strong>Possibly</strong> (trạng từ: có thể, sai cấu trúc trước cụm danh từ)<br>&nbsp;&nbsp;– <strong>In total</strong> (trạng từ/cụm giới từ: tổng cộng, không đứng trước \"a recent surge\" để chỉ nguyên nhân).<br><strong>Dịch câu:</strong> <em>Do nhu cầu tăng vọt gần đây, Vanita's Catering đang tuyển thêm bốn nhân viên phục vụ.</em>"
   },
   {
@@ -1659,13 +1659,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2021 · T02 · P5 #116",
     "question": "______ from customers is valuable in determining where we need to improve.",
     "options": {
-      "A": "Feedback",
+      "A": "Possibility",
       "B": "Inventory",
-      "C": "Possibility",
+      "C": "Feedback",
       "D": "Distribution"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Ý kiến từ khách hàng giúp xác định điểm cần cải thiện → <code>Feedback</code> (phản hồi). → chọn danh từ <code>Feedback</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Feedback</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Inventory</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Possibility</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Distribution</code><br><strong>• Dịch nghĩa:</strong> Phản hồi từ khách hàng rất quý giá để xác định nơi chúng ta cần cải thiện."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Ý kiến từ khách hàng giúp xác định điểm cần cải thiện → <code>Feedback</code> (phản hồi). → chọn danh từ <code>Feedback</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Possibility</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Inventory</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Feedback</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Distribution</code><br><strong>• Dịch nghĩa:</strong> Phản hồi từ khách hàng rất quý giá để xác định nơi chúng ta cần cải thiện."
   },
   {
     "id": 112,
@@ -1674,12 +1674,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T02",
     "question": "In its ______ advertising campaign, Jaymor Tools demonstrates how reliable its products are.",
     "options": {
-      "A": "relative",
-      "B": "current",
+      "A": "current",
+      "B": "relative",
       "C": "spacious",
       "D": "collected"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Động từ chính chia ở hiện tại đơn <code>demonstrates</code> (đang chứng minh) và chỗ trống bổ nghĩa cho danh từ <code>advertising campaign</code> (chiến dịch quảng cáo).<br>• <strong>Lý do chọn:</strong> <strong>current</strong> (hiện tại, đang diễn ra) phù hợp với thì hiện tại đơn của câu.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>relative</strong> (tương đối, có liên quan)<br>&nbsp;&nbsp;– <strong>spacious</strong> (rộng rãi — dùng cho không gian)<br>&nbsp;&nbsp;– <strong>collected</strong> (được thu thập, điềm tĩnh)<br><strong>Dịch câu:</strong> <em>Trong chiến dịch quảng cáo hiện tại, Jaymor Tools cho thấy các sản phẩm của mình đáng tin cậy đến mức nào.</em>"
   },
   {
@@ -1689,12 +1689,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T07",
     "question": "The fund-raising event for the library was successful, ______ the author's reading was canceled.",
     "options": {
-      "A": "seldom",
+      "A": "though",
       "B": "rarely",
-      "C": "though",
+      "C": "seldom",
       "D": "secondly"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Hai mệnh đề mang nghĩa trái ngược nhau: vế 1 <em>sự kiện gây quỹ đã thành công</em>, vế 2 <em>buổi đọc sách của tác giả bị hủy</em>.<br>• <strong>Lý do chọn:</strong> Cần một liên từ chỉ sự tương phản nối hai mệnh đề → chọn <strong>though</strong> (mặc dù).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>seldom</strong> (trạng từ: hiếm khi — không nối được 2 mệnh đề)<br>&nbsp;&nbsp;– <strong>rarely</strong> (trạng từ: hiếm khi — không nối được 2 mệnh đề)<br>&nbsp;&nbsp;– <strong>secondly</strong> (trạng từ liệt kê: thứ hai là — không nối được 2 mệnh đề).<br><strong>Dịch câu:</strong> <em>Sự kiện gây quỹ cho thư viện đã diễn ra thành công, mặc dù buổi đọc sách của tác giả đã bị hủy.</em>"
   },
   {
@@ -1719,12 +1719,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T04",
     "question": "The speaker will offer five tips for making wise purchasing ______.",
     "options": {
-      "A": "decisions",
-      "B": "items",
+      "A": "items",
+      "B": "decisions",
       "C": "values",
       "D": "remedies"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Có động từ \"making\", tính từ \"wise\" (khôn ngoan) và danh từ phụ \"purchasing\" (mua sắm).<br>• <strong>Lý do chọn:</strong> Cụm cố định \"make decisions\" (đưa ra quyết định) kết hợp với \"wise purchasing\" thành \"making wise purchasing decisions\" (đưa ra các quyết định mua sắm khôn ngoan).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>items</strong> (mặt hàng/món đồ, không đi với động từ \"make\")<br>&nbsp;&nbsp;– <strong>values</strong> (giá trị, không kết hợp thành cụm \"make purchasing values\")<br>&nbsp;&nbsp;– <strong>remedies</strong> (biện pháp khắc phục/phương thuốc, sai ngữ cảnh).<br><strong>Dịch câu:</strong> <em>Diễn giả sẽ đưa ra năm mẹo để có những quyết định mua sắm khôn ngoan.</em>"
   },
   {
@@ -1749,12 +1749,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T06",
     "question": "______ of Pondview Tower are required to make rent payments on or before the first day of every month.",
     "options": {
-      "A": "Owners",
+      "A": "Tenants",
       "B": "Buyers",
-      "C": "Tenants",
+      "C": "Owners",
       "D": "Tourists"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chủ ngữ của câu là nhóm người tại tòa nhà Pondview Tower có nghĩa vụ thanh toán tiền thuê nhà (<em>make rent payments</em>) vào ngày đầu tiên mỗi tháng.<br>• <strong>Lý do chọn:</strong> Danh từ <em>Tenants</em> (người thuê nhà) là đối tượng phải trả tiền thuê nhà hàng tháng (<em>rent payments</em>).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>Owners</strong> (chủ sở hữu — không phải trả tiền thuê nhà)<br>&nbsp;&nbsp;– <strong>Buyers</strong> (người mua, không khớp với nghĩa trả tiền thuê hằng tháng)<br>&nbsp;&nbsp;– <strong>Tourists</strong> (khách du lịch, không đóng tiền thuê nhà theo tháng tại tòa nhà).<br><strong>Dịch câu:</strong> <em>Người thuê nhà tại Tòa tháp Pondview được yêu cầu thanh toán tiền thuê vào hoặc trước ngày đầu tiên của mỗi tháng.</em>"
   },
   {
@@ -1766,10 +1766,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "advises",
       "B": "requires",
-      "C": "delays",
-      "D": "guarantees"
+      "C": "guarantees",
+      "D": "delays"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Mệnh đề nguyên nhân (<em>Because...</em>) giải thích lý do tại sao chúng ta có thể ấn định chắc chắn ngày khai trương (<em>set a firm opening date</em>) cho khách sạn mới.<br>• <strong>Lý do chọn:</strong> Động từ <em>guarantees</em> (đảm bảo, cam kết) phù hợp nhất về nghĩa: nhờ công ty nội thất cam kết thời gian giao hàng nên mới chốt được ngày khai trương cố định.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>advises</strong> (khuyên bảo, thông báo, không đủ chắc chắn để chốt ngày khai trương)<br>&nbsp;&nbsp;– <strong>requires</strong> (yêu cầu, đòi hỏi, sai nghĩa)<br>&nbsp;&nbsp;– <strong>delays</strong> (trì hoãn, trái ngược với việc chốt được ngày khai trương chắc chắn).<br><strong>Dịch câu:</strong> <em>Bởi vì Công ty Nội thất Lectula đảm bảo thời gian giao hàng nên chúng tôi đã có thể ấn định một ngày khai trương chắc chắn cho khách sạn mới.</em>"
   },
   {
@@ -1779,13 +1779,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T01 · P5 #106",
     "question": "With her numerous credentials, Dr. Kwan is highly ______ to teach medieval history at Maston University.",
     "options": {
-      "A": "qualified",
-      "B": "arranged",
+      "A": "arranged",
+      "B": "qualified",
       "C": "ready",
       "D": "available"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>highly qualified to V</code> (có trình độ rất cao để làm gì). → chọn tính từ <code>qualified</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>qualified</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>arranged</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ready</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>available</code><br><strong>• Dịch nghĩa:</strong> Với nhiều bằng cấp, Tiến sĩ Kwan rất đủ năng lực giảng dạy lịch sử trung cổ tại Đại học Maston."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>highly qualified to V</code> (có trình độ rất cao để làm gì). → chọn tính từ <code>qualified</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>arranged</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>qualified</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ready</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>available</code><br><strong>• Dịch nghĩa:</strong> Với nhiều bằng cấp, Tiến sĩ Kwan rất đủ năng lực giảng dạy lịch sử trung cổ tại Đại học Maston."
   },
   {
     "id": 120,
@@ -1795,12 +1795,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Mr. Cutler has been asked to ______ domestic sales of low-calorie beverages.",
     "options": {
       "A": "possess",
-      "B": "oversee",
+      "B": "persist",
       "C": "succeed",
-      "D": "persist"
+      "D": "oversee"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Nghĩa phù hợp với phụ trách doanh số: <code>oversee</code> (giám sát, quản lý). → chọn động từ <code>oversee</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>possess</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>oversee</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>succeed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>persist</code><br><strong>• Dịch nghĩa:</strong> Ông Cutler được giao giám sát doanh số nội địa của dòng đồ uống ít calo."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Nghĩa phù hợp với phụ trách doanh số: <code>oversee</code> (giám sát, quản lý). → chọn động từ <code>oversee</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>possess</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>persist</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>succeed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>oversee</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Cutler được giao giám sát doanh số nội địa của dòng đồ uống ít calo."
   },
   {
     "id": 121,
@@ -1809,12 +1809,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T04",
     "question": "Soon after Ms. Manilla was hired, the sales department's productivity began to increase ______.",
     "options": {
-      "A": "noticeably",
-      "B": "mainly",
+      "A": "mainly",
+      "B": "noticeably",
       "C": "respectively",
       "D": "closely"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng cuối câu, bổ nghĩa cho động từ \"increase\" (tăng lên) nói về năng suất của phòng kinh doanh.<br>• <strong>Lý do chọn:</strong> Trạng từ \"noticeably\" (một cách rõ rệt, đáng kể) kết hợp tự nhiên với động từ \"increase\".<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>mainly</strong> (chủ yếu, thường đứng trước cụm danh từ/giới từ để nêu phần chính, không bổ nghĩa cho mức độ tăng)<br>&nbsp;&nbsp;– <strong>respectively</strong> (tương ứng theo thứ tự, cần có từ hai đối tượng liệt kê trở lên)<br>&nbsp;&nbsp;– <strong>closely</strong> (một cách chặt chẽ/sát sao, thường đi với \"monitor\", \"work\", không đi với \"increase\").<br><strong>Dịch câu:</strong> <em>Ngay sau khi cô Manilla được tuyển dụng, năng suất của phòng kinh doanh bắt đầu tăng lên rõ rệt.</em>"
   },
   {
@@ -1825,12 +1825,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Our line of passenger cars includes the latest ______ technology to protect vehicles and their passengers.",
     "options": {
       "A": "more safely",
-      "B": "safety",
+      "B": "saves",
       "C": "most safely",
-      "D": "saves"
+      "D": "safety"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Danh từ ghép chỉ mục đích bảo vệ hành khách: <code>safety technology</code> (công nghệ an toàn). → chọn danh từ <code>safety</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>more safely</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>safety</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>most safely</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>saves</code><br><strong>• Dịch nghĩa:</strong> Dòng xe du lịch của chúng tôi tích hợp công nghệ an toàn mới nhất để bảo vệ xe và hành khách."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Danh từ ghép chỉ mục đích bảo vệ hành khách: <code>safety technology</code> (công nghệ an toàn). → chọn danh từ <code>safety</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>more safely</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>saves</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>most safely</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>safety</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Dòng xe du lịch của chúng tôi tích hợp công nghệ an toàn mới nhất để bảo vệ xe và hành khách."
   },
   {
     "id": 123,
@@ -1856,10 +1856,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "sharply",
       "B": "voluntarily",
-      "C": "rapidly",
-      "D": "eagerly"
+      "C": "eagerly",
+      "D": "rapidly"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống cần một trạng từ bổ nghĩa cho động từ <code>anticipating</code> (mong đợi, trông chờ) mẫu xe bán tải mới nhất.<br>• <strong>Lý do chọn:</strong> Cụm từ cố định rất hay gặp trong TOEIC: <code>eagerly anticipate</code> (háo hức mong đợi) → chọn <strong>eagerly</strong>.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>sharply</strong> (mạnh mẽ, đột ngột — thường dùng với <code>increase / drop</code>)<br>&nbsp;&nbsp;– <strong>voluntarily</strong> (một cách tự nguyện — không hợp với động từ mong đợi)<br>&nbsp;&nbsp;– <strong>rapidly</strong> (nhanh chóng — không đi với <code>anticipate</code>).<br><strong>Dịch câu:</strong> <em>Khách hàng đang háo hức mong chờ mẫu xe bán tải mới nhất từ hãng Askio Automobiles.</em>"
   },
   {
@@ -1869,13 +1869,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Economy 1 · T01 · P5 #124",
     "question": "All laboratory employees make it a point to take every ______ to avoid potential hazards.",
     "options": {
-      "A": "precaution",
+      "A": "idea",
       "B": "advice",
       "C": "rule",
-      "D": "idea"
+      "D": "precaution"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>take every precaution</code> (áp dụng mọi biện pháp phòng ngừa). → chọn danh từ <code>precaution</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>precaution</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>advice</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>rule</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>idea</code><br><strong>• Dịch nghĩa:</strong> Mọi nhân viên phòng thí nghiệm luôn chú ý thực hiện mọi biện pháp phòng ngừa rủi ro."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>take every precaution</code> (áp dụng mọi biện pháp phòng ngừa). → chọn danh từ <code>precaution</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>idea</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>advice</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>rule</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>precaution</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi nhân viên phòng thí nghiệm luôn chú ý thực hiện mọi biện pháp phòng ngừa rủi ro."
   },
   {
     "id": 126,
@@ -1899,13 +1899,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2020 · T01 · P5 #124",
     "question": "For hiring purposes, five years of professional experience is ______ to having achieved certification.",
     "options": {
-      "A": "reasonable",
+      "A": "equivalent",
       "B": "appropriate",
-      "C": "equivalent",
+      "C": "reasonable",
       "D": "significant"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>be equivalent to</code> (tương đương với). → chọn tính từ <code>equivalent</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reasonable</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>appropriate</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>equivalent</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>significant</code><br><strong>• Dịch nghĩa:</strong> Khi tuyển dụng, năm năm kinh nghiệm chuyên môn được coi là tương đương với việc có chứng chỉ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>be equivalent to</code> (tương đương với). → chọn tính từ <code>equivalent</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>equivalent</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>appropriate</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reasonable</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>significant</code><br><strong>• Dịch nghĩa:</strong> Khi tuyển dụng, năm năm kinh nghiệm chuyên môn được coi là tương đương với việc có chứng chỉ."
   },
   {
     "id": 128,
@@ -1915,11 +1915,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Fisko eyeglass frames come in various ______, including round, square, and oval.",
     "options": {
       "A": "sights",
-      "B": "methods",
+      "B": "shapes",
       "C": "materials",
-      "D": "shapes"
+      "D": "methods"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phía sau liệt kê các ví dụ minh họa: <em>including round, square, and oval</em> (bao gồm hình tròn, hình vuông và hình bầu dục).<br>• <strong>Lý do chọn:</strong> Danh từ <em>shapes</em> (hình dáng, kiểu dáng) tương ứng trực tiếp với các hình dạng tròn, vuông, bầu dục của gọng kính.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>sights</strong> (cảnh tượng, tầm nhìn, sai nghĩa)<br>&nbsp;&nbsp;– <strong>methods</strong> (phương pháp, sai nghĩa)<br>&nbsp;&nbsp;– <strong>materials</strong> (chất liệu — như kim loại, nhựa..., không phải tròn hay vuông).<br><strong>Dịch câu:</strong> <em>Gọng kính Fisko có nhiều hình dáng khác nhau, bao gồm tròn, vuông và bầu dục.</em>"
   },
   {
@@ -1929,12 +1929,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T06",
     "question": "Giving leadership tasks to warehouse package handlers often ______ them to work more productively.",
     "options": {
-      "A": "motivates",
+      "A": "attracts",
       "B": "adopts",
       "C": "reinforces",
-      "D": "attracts"
+      "D": "motivates"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chủ ngữ là cụm danh động từ <em>Giving leadership tasks to warehouse package handlers</em> (việc giao nhiệm vụ lãnh đạo cho nhân viên đóng gói), phía sau có cấu trúc <em>______ them to work more productively</em>.<br>• <strong>Lý do chọn:</strong> Động từ <em>motivate</em> đi với cấu trúc <em>motivate somebody to do something</em> (thúc đẩy, tạo động lực cho ai làm gì), rất khớp về cả cấu trúc lẫn ngữ nghĩa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>adopts</strong> (áp dụng, nhận nuôi, không đi với cấu trúc <em>somebody to V0</em>)<br>&nbsp;&nbsp;– <strong>reinforces</strong> (củng cố, tăng cường, không đi với <em>somebody to V0</em>)<br>&nbsp;&nbsp;– <strong>attracts</strong> (thu hút, sai nghĩa và không đi với <em>somebody to work</em> ở ngữ cảnh này).<br><strong>Dịch câu:</strong> <em>Việc giao các nhiệm vụ lãnh đạo cho nhân viên đóng gói trong kho thường tạo động lực để họ làm việc năng suất hơn.</em>"
   },
   {
@@ -1944,13 +1944,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T01 · P5 #124",
     "question": "Sweet Sunlight Bakery has steadily built a ______ base of customers with its delicious cookies and cakes.",
     "options": {
-      "A": "brief",
-      "B": "loyal",
+      "A": "loyal",
+      "B": "brief",
       "C": "strict",
       "D": "careful"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation kinh điển: <code>a loyal customer base</code> (tệp khách hàng trung thành). → chọn tính từ <code>loyal</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>brief</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>loyal</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>strict</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>careful</code><br><strong>• Dịch nghĩa:</strong> Tiệm bánh Sweet Sunlight đã xây dựng vững chắc tệp khách hàng trung thành nhờ bánh ngon."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Collocation kinh điển: <code>a loyal customer base</code> (tệp khách hàng trung thành). → chọn tính từ <code>loyal</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>loyal</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>brief</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>strict</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>careful</code><br><strong>• Dịch nghĩa:</strong> Tiệm bánh Sweet Sunlight đã xây dựng vững chắc tệp khách hàng trung thành nhờ bánh ngon."
   },
   {
     "id": 131,
@@ -1959,13 +1959,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2021 · T02 · P5 #102",
     "question": "Mr. Yamamoto's farewell party was ______ in the cafeteria on Tuesday.",
     "options": {
-      "A": "meant",
+      "A": "held",
       "B": "taken",
-      "C": "held",
+      "C": "meant",
       "D": "built"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation sự kiện: <code>a party is held</code> (buổi tiệc được tổ chức). → chọn động từ <code>held</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>meant</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>taken</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>held</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>built</code><br><strong>• Dịch nghĩa:</strong> Tiệc chia tay ông Yamamoto được tổ chức tại nhà ăn vào thứ Ba."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation sự kiện: <code>a party is held</code> (buổi tiệc được tổ chức). → chọn động từ <code>held</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>held</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>taken</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>meant</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>built</code><br><strong>• Dịch nghĩa:</strong> Tiệc chia tay ông Yamamoto được tổ chức tại nhà ăn vào thứ Ba."
   },
   {
     "id": 132,
@@ -1976,11 +1976,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "gradual",
       "B": "more gradual",
-      "C": "most gradual",
-      "D": "gradually"
+      "C": "gradually",
+      "D": "most gradual"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Cuối câu bị động bổ nghĩa cho <code>will be installed</code> → <code>gradually</code> (dần dần/từng bước). → chọn trạng từ <code>gradually</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>gradual</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>more gradual</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>most gradual</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>gradually</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Để kiểm soát chi phí, máy đọc thẻ tín dụng mới sẽ được lắp đặt dần dần tại các chi nhánh."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Cuối câu bị động bổ nghĩa cho <code>will be installed</code> → <code>gradually</code> (dần dần/từng bước). → chọn trạng từ <code>gradually</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>gradual</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>more gradual</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>gradually</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>most gradual</code><br><strong>• Dịch nghĩa:</strong> Để kiểm soát chi phí, máy đọc thẻ tín dụng mới sẽ được lắp đặt dần dần tại các chi nhánh."
   },
   {
     "id": 133,
@@ -1989,12 +1989,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Ôn tập Part 5 · Đề 04",
     "question": "The second proposal was much ______ than the first one.",
     "options": {
-      "A": "better",
-      "B": "good",
+      "A": "good",
+      "B": "better",
       "C": "best",
       "D": "well"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Có từ <code>than</code> chỉ cấu trúc so sánh hơn và phó từ nhấn mạnh <code>much</code> đứng trước → cần dạng so sánh hơn bất quy tắc của tính từ <code>good</code>.<br>- Chọn tính từ so sánh hơn <strong class=\"hl-vocab\">better</strong> (tốt hơn).<br><br><strong>Dịch câu:</strong><br><em>Bản đề xuất thứ hai tốt hơn nhiều so với bản đề xuất đầu tiên.</em>"
   },
   {
@@ -2004,13 +2004,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T02 · P5 #118",
     "question": "Current employees interested in the new managerial position should ______ about the internal hiring process.",
     "options": {
-      "A": "provide",
-      "B": "inquire",
+      "A": "inquire",
+      "B": "provide",
       "C": "evaluate",
       "D": "control"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>inquire about</code> (hỏi thăm/tìm hiểu thông tin về). → chọn động từ <code>inquire</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>provide</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>inquire</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>evaluate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>control</code><br><strong>• Dịch nghĩa:</strong> Nhân viên hiện tại quan tâm vị trí quản lý mới nên hỏi thêm về quy trình tuyển dụng nội bộ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>inquire about</code> (hỏi thăm/tìm hiểu thông tin về). → chọn động từ <code>inquire</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>inquire</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>provide</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>evaluate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>control</code><br><strong>• Dịch nghĩa:</strong> Nhân viên hiện tại quan tâm vị trí quản lý mới nên hỏi thêm về quy trình tuyển dụng nội bộ."
   },
   {
     "id": 135,
@@ -2021,11 +2021,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "abundantly",
       "B": "obviously",
-      "C": "cautiously",
-      "D": "rightfully"
+      "C": "rightfully",
+      "D": "cautiously"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Khuyến cáo lái xe cẩn trọng → <code>drive cautiously</code>. → chọn trạng từ <code>cautiously</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>abundantly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>obviously</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cautiously</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>rightfully</code><br><strong>• Dịch nghĩa:</strong> Ủy ban giao thông thị trấn khuyến cáo tài xế lái xe thận trọng trên phố Main."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Khuyến cáo lái xe cẩn trọng → <code>drive cautiously</code>. → chọn trạng từ <code>cautiously</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>abundantly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>obviously</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>rightfully</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>cautiously</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ủy ban giao thông thị trấn khuyến cáo tài xế lái xe thận trọng trên phố Main."
   },
   {
     "id": 136,
@@ -2035,11 +2035,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "When reviewing applicants for the clerk position, Ms. Ng will consider both education and ______ experience.",
     "options": {
       "A": "quick",
-      "B": "lean",
+      "B": "prior",
       "C": "calm",
-      "D": "prior"
+      "D": "lean"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Nói về việc xét duyệt ứng viên (\"reviewing applicants\"), chỗ trống đứng trước danh từ \"experience\" (kinh nghiệm).<br>• <strong>Lý do chọn:</strong> Tính từ \"prior\" (trước đây) tạo thành cụm rất phổ biến trong tuyển dụng là \"prior experience\" (kinh nghiệm làm việc trước đây).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>quick</strong> (nhanh chóng, không dùng để miêu tả kinh nghiệm nghề nghiệp)<br>&nbsp;&nbsp;– <strong>lean</strong> (mảnh khảnh / tinh gọn, không kết hợp với \"experience\")<br>&nbsp;&nbsp;– <strong>calm</strong> (bình tĩnh, không bổ nghĩa cho \"experience\").<br><strong>Dịch câu:</strong> <em>Khi xem xét các ứng viên cho vị trí nhân viên văn phòng, bà Ng sẽ cân nhắc cả trình độ học vấn lẫn kinh nghiệm trước đây.</em>"
   },
   {
@@ -2065,11 +2065,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "______ the weekly sales reports, the assistant must prepare the meeting agenda.",
     "options": {
       "A": "Beside",
-      "B": "Besides",
-      "C": "Between",
+      "B": "Between",
+      "C": "Besides",
       "D": "Behind"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng ở đầu câu trước danh từ <code>reports</code> → cần một giới từ mang nghĩa chỉ sự bổ sung, thêm vào.<br>- Phân biệt: <strong class=\"hl-vocab\">besides</strong> (giới từ/trạng từ: ngoài ra, bên cạnh cái gì đó) và <strong class=\"hl-vocab\">beside</strong> (giới từ chỉ không gian: ngay sát bên cạnh).<br>- Chọn giới từ <strong class=\"hl-vocab\">Besides</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngoài các báo cáo doanh số hàng tuần, trợ lý phải chuẩn bị chương trình nghị sự cuộc họp.</em>"
   },
   {
@@ -2081,11 +2081,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "content",
       "B": "pictures",
-      "C": "addition",
-      "D": "promotion"
+      "C": "promotion",
+      "D": "addition"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cấu trúc <code>the ______ of A to B</code> → chỉ có <code>addition</code> (việc bổ sung video vào thông cáo báo chí). → chọn danh từ <code>addition</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>content</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>pictures</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>addition</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>promotion</code><br><strong>• Dịch nghĩa:</strong> Việc bổ sung video vào thông cáo báo chí điện tử giúp doanh nghiệp giới thiệu sản phẩm hiệu quả."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cấu trúc <code>the ______ of A to B</code> → chỉ có <code>addition</code> (việc bổ sung video vào thông cáo báo chí). → chọn danh từ <code>addition</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>content</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>pictures</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>promotion</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>addition</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Việc bổ sung video vào thông cáo báo chí điện tử giúp doanh nghiệp giới thiệu sản phẩm hiệu quả."
   },
   {
     "id": 140,
@@ -2096,10 +2096,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "drive",
       "B": "bother",
-      "C": "travel",
-      "D": "prohibit"
+      "C": "prohibit",
+      "D": "travel"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Sau <code>have the authority to</code> (có thẩm quyền làm gì) cần một động từ dạng <code>V0</code> có tân ngữ là <code>parking</code> (việc đỗ xe).<br>• <strong>Lý do chọn:</strong> <strong>prohibit</strong> (cấm) phù hợp về nghĩa: không có thẩm quyền cấm đỗ xe trên đường phố.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>drive</strong> (lái xe)<br>&nbsp;&nbsp;– <strong>bother</strong> (làm phiền)<br>&nbsp;&nbsp;– <strong>travel</strong> (đi lại)<br><strong>Dịch câu:</strong> <em>Hội đồng Thành phố Marlton không có thẩm quyền cấm đỗ xe trên các tuyến phố của thành phố.</em>"
   },
   {
@@ -2109,13 +2109,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T01 · P5 #126",
     "question": "The city's harbor is ______ to container ships and fishing vessels of all sizes.",
     "options": {
-      "A": "formal",
+      "A": "accessible",
       "B": "reasonable",
-      "C": "accessible",
+      "C": "formal",
       "D": "likely"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>be accessible to</code> (có thể tiếp cận/ra vào được cho). → chọn tính từ <code>accessible</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>formal</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reasonable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>accessible</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>likely</code><br><strong>• Dịch nghĩa:</strong> Cảng biển của thành phố đón được tàu container và tàu cá ở mọi kích cỡ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>be accessible to</code> (có thể tiếp cận/ra vào được cho). → chọn tính từ <code>accessible</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>accessible</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reasonable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>formal</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>likely</code><br><strong>• Dịch nghĩa:</strong> Cảng biển của thành phố đón được tàu container và tàu cá ở mọi kích cỡ."
   },
   {
     "id": 142,
@@ -2139,13 +2139,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2020 · T01 · P5 #123",
     "question": "Professor Han created spreadsheets to calculate the farm's irrigation needs ______.",
     "options": {
-      "A": "precisely",
+      "A": "relatively",
       "B": "dominantly",
-      "C": "relatively",
+      "C": "precisely",
       "D": "widely"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Tính toán nhu cầu tưới tiêu một cách chính xác → <code>calculate ... precisely</code>. → chọn trạng từ <code>precisely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>precisely</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>dominantly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>relatively</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>widely</code><br><strong>• Dịch nghĩa:</strong> Giáo sư Han tạo bảng tính để tính toán chính xác nhu cầu tưới tiêu của trang trại."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Tính toán nhu cầu tưới tiêu một cách chính xác → <code>calculate ... precisely</code>. → chọn trạng từ <code>precisely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relatively</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>dominantly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>precisely</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>widely</code><br><strong>• Dịch nghĩa:</strong> Giáo sư Han tạo bảng tính để tính toán chính xác nhu cầu tưới tiêu của trang trại."
   },
   {
     "id": 144,
@@ -2154,12 +2154,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T01",
     "question": "Fresh and ______ apple-cider donuts are available at Oakcrest Orchard's retail shop for £6 per dozen.",
     "options": {
-      "A": "eaten",
-      "B": "tasty",
+      "A": "tasty",
+      "B": "eaten",
       "C": "open",
       "D": "free"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống nối với tính từ <code>Fresh</code> (tươi mới) qua liên từ <code>and</code> để bổ nghĩa cho danh từ <code>apple-cider donuts</code> (bánh donut vị rượu táo); cuối câu có giá bán <code>for £6 per dozen</code>.<br>• <strong>Lý do chọn:</strong> <strong>tasty</strong> (ngon miệng) phù hợp nhất về nghĩa khi mô tả đồ ăn đang được bày bán.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>eaten</strong> (phân từ <code>V3/ed</code>: đã bị ăn)<br>&nbsp;&nbsp;– <strong>open</strong> (mở, công khai — không hợp nghĩa với bánh)<br>&nbsp;&nbsp;– <strong>free</strong> (miễn phí — mâu thuẫn với giá <code>£6</code>)<br><strong>Dịch câu:</strong> <em>Những chiếc bánh donut vị rượu táo tươi ngon hiện có bán tại cửa hàng bán lẻ của Oakcrest Orchard với giá 6 bảng một tá.</em>"
   },
   {
@@ -2171,11 +2171,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "submit",
       "B": "invent",
-      "C": "yield",
-      "D": "resolve"
+      "C": "resolve",
+      "D": "yield"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation tài chính: <code>yield higher profits</code> (mang lại/sinh ra lợi nhuận cao hơn). → chọn động từ <code>yield</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>submit</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>invent</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yield</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>resolve</code><br><strong>• Dịch nghĩa:</strong> Giám đốc điều hành hy vọng lời khuyên từ chuyên gia sẽ mang lại lợi nhuận cao hơn cho công ty."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Collocation tài chính: <code>yield higher profits</code> (mang lại/sinh ra lợi nhuận cao hơn). → chọn động từ <code>yield</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>submit</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>invent</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>resolve</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>yield</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Giám đốc điều hành hy vọng lời khuyên từ chuyên gia sẽ mang lại lợi nhuận cao hơn cho công ty."
   },
   {
     "id": 146,
@@ -2185,12 +2185,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The café ______ features poets, folk singers, and drama groups on its stage.",
     "options": {
       "A": "tightly",
-      "B": "vaguely",
+      "B": "occasionally",
       "C": "realistically",
-      "D": "occasionally"
+      "D": "vaguely"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ chỉ tần suất bổ nghĩa cho động từ <code>features</code> → <code>occasionally</code> (thỉnh thoảng). → chọn trạng từ <code>occasionally</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>tightly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>vaguely</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>realistically</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>occasionally</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Quán cà phê thỉnh thoảng mời các nhà thơ, ca sĩ dân gian và nhóm kịch lên sân khấu."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trạng từ chỉ tần suất bổ nghĩa cho động từ <code>features</code> → <code>occasionally</code> (thỉnh thoảng). → chọn trạng từ <code>occasionally</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>tightly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>occasionally</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>realistically</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>vaguely</code><br><strong>• Dịch nghĩa:</strong> Quán cà phê thỉnh thoảng mời các nhà thơ, ca sĩ dân gian và nhóm kịch lên sân khấu."
   },
   {
     "id": 147,
@@ -2230,11 +2230,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "All participants are required to register for the workshop at least one week ______.",
     "options": {
       "A": "forward",
-      "B": "on time",
-      "C": "in advance",
+      "B": "in advance",
+      "C": "on time",
       "D": "beforehand"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào trạng ngữ chỉ thời gian <code>at least one week</code> ở phía trước.<br>- Cụm từ cố định chỉ thời gian trong tiếng Anh: <code>in advance</code> (trước, trước thời hạn). Cụm <code>one week in advance</code> nghĩa là trước một tuần.<br>- Do đó chọn cụm trạng từ <strong class=\"hl-vocab\">in advance</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả những người tham gia được yêu cầu đăng ký hội thảo trước ít nhất một tuần.</em>"
   },
   {
@@ -2259,12 +2259,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T01",
     "question": "Project Earth Group is ______ for ways to reduce transport-related greenhouse gas emissions.",
     "options": {
-      "A": "looking",
+      "A": "driving",
       "B": "seeing",
-      "C": "driving",
+      "C": "looking",
       "D": "leaning"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đi trước giới từ <code>for</code> và tân ngữ <code>ways to reduce...</code> (các cách để giảm...) → cần động từ dạng <code>V-ing</code> kết hợp được với <code>for</code> mang nghĩa tìm kiếm.<br>• <strong>Lý do chọn:</strong> <strong>looking</strong> tạo thành cụm động từ <code>look for</code> (tìm kiếm), rất hợp nghĩa.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>seeing</strong> (<code>see</code> không đi với <code>for</code> để mang nghĩa tìm kiếm)<br>&nbsp;&nbsp;– <strong>driving</strong> (lái xe)<br>&nbsp;&nbsp;– <strong>leaning</strong> (dựa vào, nghiêng về)<br><strong>Dịch câu:</strong> <em>Tổ chức Project Earth Group đang tìm kiếm các giải pháp nhằm giảm lượng khí thải nhà kính liên quan đến giao thông.</em>"
   },
   {
@@ -2291,11 +2291,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "to weather",
       "B": "weatherability",
-      "C": "weather",
-      "D": "weathering"
+      "C": "weathering",
+      "D": "weather"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>the</code> và trước <code>outside</code> chỉ thời tiết ngoài trời → <code>weather</code>. → chọn danh từ <code>weather</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to weather</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>weatherability</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>weather</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>weathering</code><br><strong>• Dịch nghĩa:</strong> Trái ngược với thời tiết bên ngoài, bên trong Tiệm bánh Taft thật ấm áp và chào đón."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>the</code> và trước <code>outside</code> chỉ thời tiết ngoài trời → <code>weather</code>. → chọn danh từ <code>weather</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to weather</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>weatherability</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>weathering</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>weather</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Trái ngược với thời tiết bên ngoài, bên trong Tiệm bánh Taft thật ấm áp và chào đón."
   },
   {
     "id": 154,
@@ -2306,10 +2306,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "obscured",
       "B": "withdrew",
-      "C": "appeared",
-      "D": "noticed"
+      "C": "noticed",
+      "D": "appeared"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống cần một động từ chia quá khứ đơn dạng <code>V2/ed</code> đi với mệnh đề tân ngữ <code>that a deadline was approaching</code> (rằng hạn chót đang đến gần).<br>• <strong>Lý do chọn:</strong> <strong>noticed</strong> (nhận thấy) vừa dùng được với mệnh đề <code>that</code> vừa hợp logic dẫn đến hành động nhờ hỗ trợ.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>obscured</strong> (che khuất, làm mờ)<br>&nbsp;&nbsp;– <strong>withdrew</strong> (rút lui, rút lại)<br>&nbsp;&nbsp;– <strong>appeared</strong> (xuất hiện, có vẻ — nội động từ, không dùng cấu trúc <code>Ms. Bernard appeared that...</code>)<br><strong>Dịch câu:</strong> <em>Cô Bernard nhận thấy hạn chót đang đến gần nên cô ấy đã yêu cầu được hỗ trợ thêm.</em>"
   },
   {
@@ -2366,11 +2366,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "primary",
       "B": "enthusiastic",
-      "C": "financial",
-      "D": "informative"
+      "C": "informative",
+      "D": "financial"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Đánh giá hội thảo hữu ích/giàu thông tin nhất → <code>informative</code>. → chọn tính từ <code>informative</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>primary</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>enthusiastic</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>financial</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>informative</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Để giúp trung tâm nghệ thuật cải thiện chương trình, vui lòng cho biết phần nào của hội thảo bổ ích nhất."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Đánh giá hội thảo hữu ích/giàu thông tin nhất → <code>informative</code>. → chọn tính từ <code>informative</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>primary</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>enthusiastic</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>informative</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>financial</code><br><strong>• Dịch nghĩa:</strong> Để giúp trung tâm nghệ thuật cải thiện chương trình, vui lòng cho biết phần nào của hội thảo bổ ích nhất."
   },
   {
     "id": 159,
@@ -2395,11 +2395,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The extended warranty is good for ten years or 100,000 miles, ______ comes first.",
     "options": {
       "A": "whoever",
-      "B": "whichever",
+      "B": "another",
       "C": "either",
-      "D": "another"
+      "D": "whichever"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phía trước nêu hai điều kiện lựa chọn cho thời hạn bảo hành (<em>ten years or 100,000 miles</em>), theo sau là cụm cố định <em>______ comes first</em>.<br>• <strong>Lý do chọn:</strong> Đại từ quan hệ kết hợp <em>whichever</em> (bất cứ điều kiện nào trong số các lựa chọn đã nêu) tạo thành cụm chuẩn xác <em>whichever comes first</em> (tùy điều kiện nào đến trước).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>whoever</strong> (bất cứ ai, chỉ dùng cho người)<br>&nbsp;&nbsp;– <strong>either</strong> (một trong hai, không đóng vai trò đại từ quan hệ nối với động từ <em>comes</em> sau dấu phẩy)<br>&nbsp;&nbsp;– <strong>another</strong> (một cái khác, sai nghĩa và không nối mệnh đề sau dấu phẩy).<br><strong>Dịch câu:</strong> <em>Gói bảo hành mở rộng có hiệu lực trong mười năm hoặc 100.000 dặm, tùy điều kiện nào đến trước.</em>"
   },
   {
@@ -2409,13 +2409,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2019 · T10 · P5 #109",
     "question": "Ms. Navarro wants to fill the administrative assistant ______ as soon as possible.",
     "options": {
-      "A": "position",
-      "B": "worker",
+      "A": "worker",
+      "B": "position",
       "C": "employment",
       "D": "experience"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định tuyển dụng: <code>fill a position</code> (lấp đầy vị trí tuyển dụng). → chọn danh từ <code>position</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>position</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>worker</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>employment</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>experience</code><br><strong>• Dịch nghĩa:</strong> Bà Navarro muốn tuyển đủ vị trí trợ lý hành chính càng sớm càng tốt."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm cố định tuyển dụng: <code>fill a position</code> (lấp đầy vị trí tuyển dụng). → chọn danh từ <code>position</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>worker</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>position</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>employment</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>experience</code><br><strong>• Dịch nghĩa:</strong> Bà Navarro muốn tuyển đủ vị trí trợ lý hành chính càng sớm càng tốt."
   },
   {
     "id": 162,
@@ -2425,11 +2425,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Emerging technologies have ______ begun to transform the shipping industry in ways that were once unimaginable.",
     "options": {
       "A": "exactly",
-      "B": "already",
-      "C": "hardly",
+      "B": "hardly",
+      "C": "already",
       "D": "closely"
     },
-    "answer": "B",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Thì hiện tại hoàn thành <code>have ______ begun to transform</code> (đã ... bắt đầu biến đổi) đối chiếu với vế sau <code>were once unimaginable</code> (từng không thể tưởng tượng nổi trước đây).<br>• <strong>Lý do chọn:</strong> <strong>already</strong> (đã ... rồi) thường đi với thì hiện tại hoàn thành để nhấn mạnh việc biến đổi đã bắt đầu diễn ra.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>exactly</strong> (chính xác)<br>&nbsp;&nbsp;– <strong>hardly</strong> (hầu như không — mang nghĩa phủ định, không hợp ngữ cảnh)<br>&nbsp;&nbsp;– <strong>closely</strong> (chặt chẽ, sát sao)<br><strong>Dịch câu:</strong> <em>Các công nghệ mới nổi đã bắt đầu làm thay đổi ngành vận tải biển theo những cách từng không thể tưởng tượng được.</em>"
   },
   {
@@ -2441,10 +2441,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "slightly",
       "B": "wholly",
-      "C": "gladly",
-      "D": "busily"
+      "C": "busily",
+      "D": "gladly"
     },
-    "answer": "C",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống nằm giữa trợ động từ \"will\" và động từ \"place\" (đặt hàng hỗ trợ khách hàng).<br>• <strong>Lý do chọn:</strong> Trạng từ \"gladly\" (sẵn lòng, vui lòng) thể hiện thái độ phục vụ tận tình của nhân viên bán hàng.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>slightly</strong> (hơi, một chút, không bổ nghĩa cho hành động đặt hàng)<br>&nbsp;&nbsp;– <strong>wholly</strong> (hoàn toàn, không hợp nghĩa với \"place an order\")<br>&nbsp;&nbsp;– <strong>busily</strong> (một cách bận rộn, không phù hợp sắc thái dịch vụ khách hàng).<br><strong>Dịch câu:</strong> <em>Nhân viên của Oswald Hardware sẽ sẵn lòng đặt hàng giúp những khách hàng cần số lượng lớn hơn lượng hàng hiện có trong kho.</em>"
   },
   {
@@ -2456,11 +2456,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "family",
       "B": "world",
-      "C": "company",
-      "D": "city"
+      "C": "city",
+      "D": "company"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm địa lý tự nhiên: <code>in the city and surrounding areas</code> (trong thành phố và vùng lân cận). → chọn danh từ <code>city</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>family</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>world</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>company</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>city</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mức thu nhập đang tăng lên ở khu vực thành phố và vùng phụ cận."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm địa lý tự nhiên: <code>in the city and surrounding areas</code> (trong thành phố và vùng lân cận). → chọn danh từ <code>city</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>family</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>world</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>city</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>company</code><br><strong>• Dịch nghĩa:</strong> Mức thu nhập đang tăng lên ở khu vực thành phố và vùng phụ cận."
   },
   {
     "id": 165,
@@ -2469,12 +2469,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T02",
     "question": "Once everyone ______, we can begin the conference call.",
     "options": {
-      "A": "has arrived",
+      "A": "is arriving",
       "B": "arrived",
-      "C": "is arriving",
+      "C": "has arrived",
       "D": "to arrive"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Mệnh đề chính ở hiện tại/tương lai <code>we can begin the conference call</code> (chúng ta có thể bắt đầu cuộc gọi hội nghị) → mệnh đề thời gian bắt đầu bằng <code>Once</code> (một khi) cần thì hiện tại đơn hoặc hiện tại hoàn thành để nhấn mạnh hành động đã hoàn tất trước khi cuộc gọi bắt đầu.<br>• <strong>Lý do chọn:</strong> <strong>has arrived</strong> (đã có mặt, đã đến — hiện tại hoàn thành) hòa hợp với chủ ngữ số ít <code>everyone</code> và diễn tả đúng trình tự thời gian.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>arrived</strong> (quá khứ đơn — lệch thì với <code>can begin</code>)<br>&nbsp;&nbsp;– <strong>is arriving</strong> (hiện tại tiếp diễn — nhấn mạnh đang trên đường đến, không hợp nghĩa “đã có mặt xong xuôi để bắt đầu”)<br>&nbsp;&nbsp;– <strong>to arrive</strong> (động từ nguyên mẫu có <code>to</code> — thiếu động từ chính chia thì cho mệnh đề)<br><strong>Dịch câu:</strong> <em>Một khi mọi người đã có mặt đầy đủ, chúng ta có thể bắt đầu cuộc gọi hội nghị.</em>"
   },
   {
@@ -2499,12 +2499,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Giáo trình · Ch13 Từ vựng",
     "question": "The law firm is committed to representing each ______ with the highest level of professionalism.",
     "options": {
-      "A": "customer",
+      "A": "client",
       "B": "seller",
-      "C": "client",
+      "C": "customer",
       "D": "consumer"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Từ khóa trong câu là danh từ <strong class=\"hl-blue\">law firm</strong> (công ty luật).<br>- Phân biệt đối tượng sử dụng dịch vụ chuyên nghiệp: <strong class=\"hl-vocab\">client</strong> (khách hàng sử dụng dịch vụ tư vấn pháp lý, kế toán, y tế...) và <strong class=\"hl-vocab\">customer</strong> (khách hàng mua sản phẩm hàng hóa thông thường).<br>- Do đó chọn danh từ số ít <strong class=\"hl-vocab\">client</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty luật cam kết đại diện cho mỗi khách hàng với mức độ chuyên nghiệp cao nhất.</em>"
   },
   {
@@ -2515,11 +2515,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Small businesses ______ participate in the Get Ahead program will receive marketing tools to help them attract customers.",
     "options": {
       "A": "they",
-      "B": "what",
+      "B": "that",
       "C": "whoever",
-      "D": "that"
+      "D": "what"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Danh từ \"Small businesses\" đứng đầu câu, theo sau là động từ số nhiều \"participate...\" và động từ chính của cả câu là \"will receive\".<br>• <strong>Lý do chọn:</strong> Cần một đại từ quan hệ thay thế cho \"Small businesses\" và làm chủ ngữ cho mệnh đề quan hệ xác định \"______ participate in the Get Ahead program\". \"That\" là lựa chọn chính xác.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>they</strong> (đại từ nhân xưng, không làm từ nối mệnh đề quan hệ khiến câu bị dư động từ chia thì)<br>&nbsp;&nbsp;– <strong>what</strong> (đại từ quan hệ bao hàm \"cái mà\", không đứng sau danh từ \"Small businesses\")<br>&nbsp;&nbsp;– <strong>whoever</strong> (bất cứ ai, chỉ người và cũng không đứng sau danh từ).<br><strong>Dịch câu:</strong> <em>Các doanh nghiệp nhỏ tham gia chương trình Get Ahead sẽ nhận được các công cụ tiếp thị giúp họ thu hút khách hàng.</em>"
   },
   {
@@ -2529,13 +2529,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2020 · T01 · P5 #101",
     "question": "Departmental restructuring will be discussed at the ______ monthly meeting.",
     "options": {
-      "A": "next",
+      "A": "like",
       "B": "always",
       "C": "soon",
-      "D": "like"
+      "D": "next"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>monthly meeting</code> mang nghĩa tương lai (<code>will be discussed</code>) → tính từ <code>next</code>. → chọn tính từ <code>next</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>next</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>always</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>soon</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>like</code><br><strong>• Dịch nghĩa:</strong> Việc tái cơ cấu phòng ban sẽ được thảo luận trong cuộc họp hàng tháng sắp tới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>monthly meeting</code> mang nghĩa tương lai (<code>will be discussed</code>) → tính từ <code>next</code>. → chọn tính từ <code>next</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>like</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>always</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>soon</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>next</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Việc tái cơ cấu phòng ban sẽ được thảo luận trong cuộc họp hàng tháng sắp tới."
   },
   {
     "id": 170,
@@ -2560,11 +2560,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Atlantic Grocers must offer online shopping options or ______ losing customers to other supermarkets.",
     "options": {
       "A": "protect",
-      "B": "cancel",
-      "C": "risk",
+      "B": "risk",
+      "C": "cancel",
       "D": "hold"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Sau động từ khiếm khuyết <em>must</em> là hai động từ nguyên mẫu V0 nối với nhau bằng <em>or</em> (<em>must offer ... or ______ losing customers</em>), phía sau chỗ trống là V-ing <em>losing</em>.<br>• <strong>Lý do chọn:</strong> Động từ <em>risk</em> đi trực tiếp với V-ing (<em>risk doing something</em>: đối mặt với nguy cơ/rủi ro làm sao). Cụm <em>risk losing customers</em> mang nghĩa có nguy cơ mất khách hàng.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>protect</strong> (bảo vệ — đi với giới từ <em>from</em>, không dùng <em>protect losing</em>)<br>&nbsp;&nbsp;– <strong>cancel</strong> (hủy bỏ, không đi với V-ing <em>losing</em> và sai nghĩa)<br>&nbsp;&nbsp;– <strong>hold</strong> (giữ, tổ chức, không đi với V-ing <em>losing</em>).<br><strong>Dịch câu:</strong> <em>Atlantic Grocers phải cung cấp các lựa chọn mua sắm trực tuyến nếu không sẽ đối mặt với nguy cơ mất khách hàng vào tay các siêu thị khác.</em>"
   },
   {
@@ -2574,13 +2574,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T02 · P5 #116",
     "question": "Robles Corporation encourages employees to work toward a ______ goal, rather than pursuing individual interests.",
     "options": {
-      "A": "regular",
+      "A": "common",
       "B": "usual",
       "C": "plain",
-      "D": "common"
+      "D": "regular"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Trái nghĩa với <code>individual interests</code> → <code>a common goal</code> (mục tiêu chung). → chọn tính từ <code>common</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>regular</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>usual</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>plain</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>common</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tập đoàn Robles khuyến khích nhân viên hướng tới mục tiêu chung thay vì lợi ích cá nhân."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Trái nghĩa với <code>individual interests</code> → <code>a common goal</code> (mục tiêu chung). → chọn tính từ <code>common</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>common</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>usual</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>plain</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>regular</code><br><strong>• Dịch nghĩa:</strong> Tập đoàn Robles khuyến khích nhân viên hướng tới mục tiêu chung thay vì lợi ích cá nhân."
   },
   {
     "id": 173,
@@ -2589,13 +2589,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2022 · T01 · P5 #110",
     "question": "The Copley Corporation is frequently ______ as a company that employs workers from all over the world.",
     "options": {
-      "A": "recognized",
+      "A": "controlled",
       "B": "permitted",
       "C": "prepared",
-      "D": "controlled"
+      "D": "recognized"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>be recognized as</code> (được công nhận là). → chọn động từ <code>recognized</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>recognized</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>permitted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prepared</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>controlled</code><br><strong>• Dịch nghĩa:</strong> Tập đoàn Copley thường được công nhận là công ty tuyển dụng nhân sự từ khắp nơi trên thế giới."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cụm cố định: <code>be recognized as</code> (được công nhận là). → chọn động từ <code>recognized</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>controlled</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>permitted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prepared</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>recognized</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tập đoàn Copley thường được công nhận là công ty tuyển dụng nhân sự từ khắp nơi trên thế giới."
   },
   {
     "id": 174,
@@ -2604,13 +2604,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2020 · T06 · P5 #122",
     "question": "The seminar leader stated that addressing customer concerns ______ was one crucial element for financial success.",
     "options": {
-      "A": "largely",
-      "B": "consistently",
+      "A": "consistently",
+      "B": "largely",
       "C": "hugely",
       "D": "identically"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Giải quyết thắc mắc khách hàng một cách đều đặn/nhất quán → <code>consistently</code>. → chọn trạng từ <code>consistently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>largely</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>consistently</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hugely</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>identically</code><br><strong>• Dịch nghĩa:</strong> Người dẫn hội thảo nêu rằng giải quyết nhất quán mối quan tâm của khách hàng là yếu tố then chốt."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Giải quyết thắc mắc khách hàng một cách đều đặn/nhất quán → <code>consistently</code>. → chọn trạng từ <code>consistently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>consistently</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>largely</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hugely</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>identically</code><br><strong>• Dịch nghĩa:</strong> Người dẫn hội thảo nêu rằng giải quyết nhất quán mối quan tâm của khách hàng là yếu tố then chốt."
   },
   {
     "id": 175,
@@ -2619,12 +2619,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T01",
     "question": "Growth in the home entertainment industry has been ______ this quarter.",
     "options": {
-      "A": "separate",
+      "A": "limited",
       "B": "willing",
-      "C": "limited",
+      "C": "separate",
       "D": "assorted"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau <code>has been</code> và bổ nghĩa cho danh từ <code>Growth</code> (sự tăng trưởng) → cần tính từ mô tả mức độ tăng trưởng.<br>• <strong>Lý do chọn:</strong> <strong>limited</strong> (hạn chế, khiêm tốn) kết hợp tự nhiên với <code>growth</code> để chỉ sự tăng trưởng bị giới hạn.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>separate</strong> (tách biệt)<br>&nbsp;&nbsp;– <strong>willing</strong> (sẵn lòng — thường dùng cho người)<br>&nbsp;&nbsp;– <strong>assorted</strong> (đủ loại, hỗn hợp)<br><strong>Dịch câu:</strong> <em>Sự tăng trưởng trong ngành giải trí tại nhà khá hạn chế trong quý này.</em>"
   },
   {
@@ -2649,13 +2649,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2023 · T01 · P5 #114",
     "question": "After coating the potatoes in flour and spices, chefs should place them ______ into the deep fryer.",
     "options": {
-      "A": "directly",
+      "A": "doubtfully",
       "B": "rarely",
       "C": "honestly",
-      "D": "doubtfully"
+      "D": "directly"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Đặt thẳng trực tiếp vào chảo chiên sâu → <code>place ... directly into</code>. → chọn trạng từ <code>directly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>directly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>rarely</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>honestly</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>doubtfully</code><br><strong>• Dịch nghĩa:</strong> Sau khi phủ bột và gia vị lên khoai tây, đầu bếp nên cho thẳng vào chảo chiên ngập dầu."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Đặt thẳng trực tiếp vào chảo chiên sâu → <code>place ... directly into</code>. → chọn trạng từ <code>directly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>doubtfully</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>rarely</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>honestly</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>directly</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sau khi phủ bột và gia vị lên khoai tây, đầu bếp nên cho thẳng vào chảo chiên ngập dầu."
   },
   {
     "id": 178,
@@ -2664,12 +2664,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T05",
     "question": "The Sun-Tech ceiling fan has received more than 15,000 five-star reviews from ______ customers.",
     "options": {
-      "A": "checked",
-      "B": "satisfied",
+      "A": "satisfied",
+      "B": "checked",
       "C": "adjusted",
       "D": "allowed"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Sản phẩm nhận được hơn 15.000 đánh giá năm sao (<em>five-star reviews</em>) từ nhóm khách hàng nào đó (<em>______ customers</em>).<br>• <strong>Lý do chọn:</strong> Tính từ phân từ <em>satisfied</em> (hài lòng) tạo thành cụm quen thuộc <em>satisfied customers</em> (những khách hàng hài lòng), hoàn toàn khớp với ngữ cảnh nhận đánh giá 5 sao.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>checked</strong> (được kiểm tra, sai nghĩa)<br>&nbsp;&nbsp;– <strong>adjusted</strong> (được điều chỉnh, sai nghĩa)<br>&nbsp;&nbsp;– <strong>allowed</strong> (được cho phép, sai nghĩa).<br><strong>Dịch câu:</strong> <em>Quạt trần Sun-Tech đã nhận được hơn 15.000 lượt đánh giá năm sao từ những khách hàng hài lòng.</em>"
   },
   {
@@ -2696,10 +2696,10 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "with",
       "B": "on",
-      "C": "for",
-      "D": "of"
+      "C": "of",
+      "D": "for"
     },
-    "answer": "D",
+    "answer": "C",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau trạng từ <code>ahead</code> và trước danh từ <code>schedule</code> (lịch trình) → cần một giới từ.<br>- Cụm từ cố định trong công việc: <code>ahead of schedule</code> (trước lịch trình, trước tiến độ).<br>- Do đó chọn giới từ <strong class=\"hl-vocab\">of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhờ vào sự làm việc chăm chỉ của các kỹ sư, cây cầu đã được hoàn thành trước tiến độ.</em>"
   },
   {
@@ -2711,11 +2711,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "options": {
       "A": "congratulated",
       "B": "nominated",
-      "C": "accepted",
-      "D": "hoped"
+      "C": "hoped",
+      "D": "accepted"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Đứng trước tân ngữ <code>a trophy</code> (cúp thưởng) chỉ có thể là <code>accepted</code> (đón nhận/nhận cúp). → chọn động từ <code>accepted</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>congratulated</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>nominated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>accepted</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>hoped</code><br><strong>• Dịch nghĩa:</strong> Tại buổi tiệc của Pharmbeck, ông Jones đã nhận cúp thưởng vì thành tích trong sáng kiến cải tiến chất lượng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Đứng trước tân ngữ <code>a trophy</code> (cúp thưởng) chỉ có thể là <code>accepted</code> (đón nhận/nhận cúp). → chọn động từ <code>accepted</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>congratulated</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>nominated</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hoped</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>accepted</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tại buổi tiệc của Pharmbeck, ông Jones đã nhận cúp thưởng vì thành tích trong sáng kiến cải tiến chất lượng."
   },
   {
     "id": 182,
@@ -2725,11 +2725,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Mr. Singh wants to form a ______ to explore some employee reward programs.",
     "options": {
       "A": "supervisor",
-      "B": "suggestion",
+      "B": "committee",
       "C": "notification",
-      "D": "committee"
+      "D": "suggestion"
     },
-    "answer": "D",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Phía trước có động từ <em>form a ______</em> (thành lập một...) và mục đích là để nghiên cứu các chương trình khen thưởng nhân viên.<br>• <strong>Lý do chọn:</strong> Danh từ <em>committee</em> (ủy ban, hội đồng) kết hợp tự nhiên với động từ <em>form</em> (<em>form a committee</em>: thành lập một ủy ban).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>supervisor</strong> (người giám sát, không dùng động từ <em>form</em> cho một cá nhân)<br>&nbsp;&nbsp;– <strong>suggestion</strong> (đề xuất, đi với <em>make</em> chứ không đi với <em>form</em>)<br>&nbsp;&nbsp;– <strong>notification</strong> (thông báo, đi với <em>send/issue</em>, không đi với <em>form</em>).<br><strong>Dịch câu:</strong> <em>Ông Singh muốn thành lập một ủy ban để nghiên cứu một số chương trình khen thưởng nhân viên.</em>"
   },
   {
@@ -2739,13 +2739,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Economy 1 · T01 · P5 #102",
     "question": "The employee-of-the-year prizes will be awarded to employees who demonstrated ______ contribution to the company's overall sales.",
     "options": {
-      "A": "exceptional",
+      "A": "multiple",
       "B": "whole",
       "C": "inclusive",
-      "D": "multiple"
+      "D": "exceptional"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Nhận giải Nhân viên của Năm nhờ đóng góp xuất sắc → <code>exceptional contribution</code>. → chọn tính từ <code>exceptional</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>exceptional</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whole</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>inclusive</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>multiple</code><br><strong>• Dịch nghĩa:</strong> Giải thưởng Nhân viên của Năm được trao cho người có đóng góp xuất sắc vào tổng doanh số công ty."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Nhận giải Nhân viên của Năm nhờ đóng góp xuất sắc → <code>exceptional contribution</code>. → chọn tính từ <code>exceptional</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>multiple</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whole</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>inclusive</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>exceptional</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Giải thưởng Nhân viên của Năm được trao cho người có đóng góp xuất sắc vào tổng doanh số công ty."
   },
   {
     "id": 184,
@@ -2755,12 +2755,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The marketing director confirmed that the new software program would be ready to ______ by November 1.",
     "options": {
       "A": "facilitate",
-      "B": "launch",
+      "B": "exert",
       "C": "arise",
-      "D": "exert"
+      "D": "launch"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Phần mềm sẵn sàng ra mắt → <code>ready to launch</code>. → chọn động từ <code>launch</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>facilitate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>launch</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>arise</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>exert</code><br><strong>• Dịch nghĩa:</strong> Giám đốc tiếp thị xác nhận phần mềm mới sẽ sẵn sàng ra mắt trước ngày 1 tháng 11."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Phần mềm sẵn sàng ra mắt → <code>ready to launch</code>. → chọn động từ <code>launch</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>facilitate</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>exert</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>arise</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>launch</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Giám đốc tiếp thị xác nhận phần mềm mới sẽ sẵn sàng ra mắt trước ngày 1 tháng 11."
   },
   {
     "id": 185,
@@ -2770,12 +2770,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "In case of inclement weather, employees are encouraged to work ______ rather than travel to the office.",
     "options": {
       "A": "carefully",
-      "B": "eventually",
-      "C": "remotely",
+      "B": "remotely",
+      "C": "eventually",
       "D": "closely"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trái nghĩa với <code>travel to the office</code> → <code>work remotely</code> (làm việc từ xa). → chọn trạng từ <code>remotely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>carefully</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>eventually</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>remotely</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>closely</code><br><strong>• Dịch nghĩa:</strong> Nếu thời tiết xấu, nhân viên được khuyến khích làm việc từ xa thay vì di chuyển đến văn phòng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Trạng từ<br><strong>• Phân tích:</strong> Trái nghĩa với <code>travel to the office</code> → <code>work remotely</code> (làm việc từ xa). → chọn trạng từ <code>remotely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>carefully</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>remotely</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>eventually</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>closely</code><br><strong>• Dịch nghĩa:</strong> Nếu thời tiết xấu, nhân viên được khuyến khích làm việc từ xa thay vì di chuyển đến văn phòng."
   },
   {
     "id": 186,
@@ -2784,12 +2784,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T02",
     "question": "All students in the business management class hold ______ college degrees.",
     "options": {
-      "A": "late",
+      "A": "advanced",
       "B": "developed",
       "C": "elated",
-      "D": "advanced"
+      "D": "late"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng trước cụm danh từ <code>college degrees</code> (bằng cấp đại học) → cần một tính từ kết hợp tự nhiên với bằng cấp.<br>• <strong>Lý do chọn:</strong> <strong>advanced</strong> (cao cấp, sau đại học) tạo thành cụm danh từ quen thuộc <code>advanced college degrees</code> (bằng cấp bậc cao / sau đại học).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>late</strong> (muộn, trễ)<br>&nbsp;&nbsp;– <strong>developed</strong> (đã phát triển)<br>&nbsp;&nbsp;– <strong>elated</strong> (phấn khởi, hân hoan)<br><strong>Dịch câu:</strong> <em>Tất cả học viên trong lớp quản trị kinh doanh đều sở hữu bằng cấp đại học bậc cao.</em>"
   },
   {
@@ -2799,13 +2799,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Economy 1 · T01 · P5 #118",
     "question": "The purchasing department ______ the drastic changes to the purchasing practice with outside suppliers.",
     "options": {
-      "A": "announced",
+      "A": "agreed",
       "B": "involved",
-      "C": "agreed",
+      "C": "announced",
       "D": "maintained"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cần ngoại động từ đi trực tiếp với tân ngữ <code>the drastic changes</code> → <code>announced</code> (thông báo/công bố); <code>agreed</code> phải có <code>on/to</code>. → chọn động từ <code>announced</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>announced</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>involved</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>agreed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>maintained</code><br><strong>• Dịch nghĩa:</strong> Bộ phận thu mua công bố thay đổi lớn về quy trình mua sắm với các nhà cung cấp bên ngoài."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Động từ<br><strong>• Phân tích:</strong> Cần ngoại động từ đi trực tiếp với tân ngữ <code>the drastic changes</code> → <code>announced</code> (thông báo/công bố); <code>agreed</code> phải có <code>on/to</code>. → chọn động từ <code>announced</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>agreed</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>involved</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>announced</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>maintained</code><br><strong>• Dịch nghĩa:</strong> Bộ phận thu mua công bố thay đổi lớn về quy trình mua sắm với các nhà cung cấp bên ngoài."
   },
   {
     "id": 188,
@@ -2844,12 +2844,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Giáo trình · Ch13 Từ vựng",
     "question": "The human resources supervisor paid a sincere ______ to the team for their outstanding performance.",
     "options": {
-      "A": "complement",
+      "A": "compliment",
       "B": "complimentary",
       "C": "complementary",
-      "D": "compliment"
+      "D": "complement"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào cụm động từ đi kèm mạo từ <code>paid a sincere...</code> ở phía trước.<br>- Cấu trúc cố định (collocation): <code>pay a compliment to someone</code> (dành lời khen ngợi cho ai).<br>- Phân biệt: <strong class=\"hl-vocab\">compliment</strong> (danh từ: lời khen ngợi) và <strong class=\"hl-vocab\">complement</strong> (danh từ: phần bổ sung, bổ khuyết cho nhau). Chọn danh từ <strong class=\"hl-vocab\">compliment</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám sát viên nhân sự đã dành một lời khen chân thành cho cả nhóm vì hiệu suất xuất sắc của họ.</em>"
   },
   {
@@ -2859,12 +2859,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Giáo trình · Ch13 Từ vựng",
     "question": "We apologize that the item you ordered is currently ______ of stock.",
     "options": {
-      "A": "out",
+      "A": "off",
       "B": "away",
       "C": "in",
-      "D": "off"
+      "D": "out"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước cụm giới từ <code>of stock</code> → cần một trạng từ.<br>- Cấu trúc cố định chỉ tình trạng hàng hóa trong kho: <code>out of stock</code> (hết hàng, không còn trong kho).<br>- Do đó chọn trạng từ <strong class=\"hl-vocab\">out</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi xin lỗi vì mặt hàng bạn đặt hiện đang hết hàng trong kho.</em>"
   },
   {
@@ -2890,11 +2890,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "The company handbook outlines the high ______ that employees are expected to meet every day.",
     "options": {
       "A": "experts",
-      "B": "accounts",
-      "C": "standards",
+      "B": "standards",
+      "C": "accounts",
       "D": "recommendations"
     },
-    "answer": "C",
+    "answer": "B",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chỗ trống đứng sau <code>the high</code> và trước mệnh đề quan hệ <code>that employees are expected to meet</code> (mà nhân viên được kỳ vọng phải đáp ứng).<br>• <strong>Lý do chọn:</strong> <strong>standards</strong> (các tiêu chuẩn) kết hợp tự nhiên với động từ <code>meet</code> trong cụm <code>meet high standards</code> (đáp ứng các tiêu chuẩn cao).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>experts</strong> (các chuyên gia)<br>&nbsp;&nbsp;– <strong>accounts</strong> (tài khoản, báo cáo)<br>&nbsp;&nbsp;– <strong>recommendations</strong> (các đề xuất, khuyến nghị)<br><strong>Dịch câu:</strong> <em>Sổ tay công ty nêu rõ những tiêu chuẩn cao mà nhân viên được kỳ vọng phải đáp ứng mỗi ngày.</em>"
   },
   {
@@ -2904,12 +2904,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T05",
     "question": "Both candidates are ______ suitable for the assistant manager position.",
     "options": {
-      "A": "permanently",
+      "A": "equally",
       "B": "promptly",
       "C": "gradually",
-      "D": "equally"
+      "D": "permanently"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Chủ ngữ là <em>Both candidates</em> (cả hai ứng viên), đứng giữa động từ <em>are</em> và tính từ <em>suitable</em> (phù hợp) cần một trạng từ bổ nghĩa.<br>• <strong>Lý do chọn:</strong> Trạng từ <em>equally</em> (ngang nhau, như nhau) phù hợp nhất với chủ ngữ <em>Both candidates</em>: cả hai ứng viên đều phù hợp ngang nhau cho vị trí trợ lý quản lý.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>permanently</strong> (vĩnh viễn, lâu dài, không hợp khi so sánh hai ứng viên với <em>suitable</em>)<br>&nbsp;&nbsp;– <strong>promptly</strong> (nhanh chóng, kịp thời, sai nghĩa)<br>&nbsp;&nbsp;– <strong>gradually</strong> (dần dần, sai ngữ cảnh).<br><strong>Dịch câu:</strong> <em>Cả hai ứng viên đều phù hợp ngang nhau cho vị trí trợ lý quản lý.</em>"
   },
   {
@@ -2919,13 +2919,13 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2022 · T01 · P5 #122",
     "question": "In the last five years, production at the Harris facility has almost doubled in ______.",
     "options": {
-      "A": "volume",
+      "A": "edition",
       "B": "majority",
-      "C": "edition",
+      "C": "volume",
       "D": "economy"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm sản xuất: <code>double in volume</code> (tăng gấp đôi về sản lượng/khối lượng). → chọn danh từ <code>volume</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>volume</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>majority</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>edition</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>economy</code><br><strong>• Dịch nghĩa:</strong> Trong năm năm qua, sản xuất tại nhà máy Harris gần như tăng gấp đôi về sản lượng."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Danh từ<br><strong>• Phân tích:</strong> Cụm sản xuất: <code>double in volume</code> (tăng gấp đôi về sản lượng/khối lượng). → chọn danh từ <code>volume</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>edition</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>majority</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>volume</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>economy</code><br><strong>• Dịch nghĩa:</strong> Trong năm năm qua, sản xuất tại nhà máy Harris gần như tăng gấp đôi về sản lượng."
   },
   {
     "id": 196,
@@ -2935,11 +2935,11 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "question": "Each summer a motivational video that highlights the past year's ______ is shown to all company employees.",
     "options": {
       "A": "preferences",
-      "B": "accomplishments",
+      "B": "uncertainties",
       "C": "communications",
-      "D": "uncertainties"
+      "D": "accomplishments"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Video truyền động lực (<code>motivational video</code>) nêu bật những điều gì của năm qua (<code>highlights the past year's ______</code>) để trình chiếu cho toàn bộ nhân viên.<br>• <strong>Lý do chọn:</strong> <strong>accomplishments</strong> (những thành tựu) phù hợp nhất với mục đích khích lệ tinh thần của video.<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>preferences</strong> (sở thích, sự ưu tiên)<br>&nbsp;&nbsp;– <strong>communications</strong> (thông tin liên lạc, giao tiếp)<br>&nbsp;&nbsp;– <strong>uncertainties</strong> (những điều không chắc chắn)<br><strong>Dịch câu:</strong> <em>Mỗi mùa hè, một đoạn video truyền cảm hứng nêu bật những thành tựu của năm vừa qua được trình chiếu cho toàn thể nhân viên công ty.</em>"
   },
   {
@@ -2964,12 +2964,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "Giáo trình · Ch13 Từ vựng",
     "question": "Part-time employees receive their ______ on a weekly basis according to their hours worked.",
     "options": {
-      "A": "salary",
+      "A": "wage",
       "B": "pension",
       "C": "income",
-      "D": "wage"
+      "D": "salary"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "<strong>Giải thích chi tiết:</strong><br>- Từ khóa trong câu là <code>Part-time employees</code> (nhân viên bán thời gian) và cụm <code>hours worked</code> (giờ làm việc thực tế).<br>- Phân biệt hai danh từ chỉ thù lao: <strong class=\"hl-vocab\">wage</strong> (tiền công - thường trả theo giờ làm việc, theo ngày hoặc tuần cho lao động phổ thông/bán thời gian) và <strong class=\"hl-vocab\">salary</strong> (lương cố định theo tháng/năm trả cho nhân viên biên chế chính thức).<br>- Hợp ngữ cảnh trả tiền theo số giờ làm việc → chọn danh từ <strong class=\"hl-vocab\">wage</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên bán thời gian nhận tiền công hàng tuần dựa trên số giờ làm việc của họ.</em>"
   },
   {
@@ -2979,12 +2979,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2024 · T04",
     "question": "To ______ that its facilities are cleaned every day, the Selboa Company has hired more janitors.",
     "options": {
-      "A": "ensure",
+      "A": "provide",
       "B": "affect",
-      "C": "provide",
+      "C": "ensure",
       "D": "secure"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "<strong>Phân tích chi tiết:</strong><br>• <strong>Dấu hiệu / Ngữ cảnh:</strong> Cấu trúc \"To + V0 + that + mệnh đề\" chỉ mục đích của việc thuê thêm nhân viên vệ sinh.<br>• <strong>Lý do chọn:</strong> Động từ \"ensure\" (đảm bảo) đi rất tự nhiên với mệnh đề \"that...\" theo sau (To ensure that...: để đảm bảo rằng...).<br>• <strong>Loại các phương án sai:</strong><br>&nbsp;&nbsp;– <strong>affect</strong> (ảnh hưởng, không đi với mệnh đề \"that...\")<br>&nbsp;&nbsp;– <strong>provide</strong> (cung cấp, dùng \"provide + danh từ\" hoặc \"provide that\" mang nghĩa quy định pháp lý, không hợp nghĩa vệ sinh)<br>&nbsp;&nbsp;– <strong>secure</strong> (bảo vệ/giành được, thường đi với tân ngữ trực tiếp chứ không dùng \"secure that...\").<br><strong>Dịch câu:</strong> <em>Để đảm bảo các cơ sở của mình được dọn dẹp hằng ngày, Công ty Selboa đã thuê thêm nhân viên vệ sinh.</em>"
   },
   {
@@ -2994,12 +2994,12 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
     "source": "ETS 2021 · T01 · P5 #111",
     "question": "The theater doors will close and the show will start at precisely 8:00 p.m., so guests are reminded to be ______.",
     "options": {
-      "A": "rapid",
-      "B": "punctual",
+      "A": "punctual",
+      "B": "rapid",
       "C": "sudden",
       "D": "instant"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Bắt đầu đúng 8 giờ tối nên khách được nhắc phải <code>punctual</code> (đúng giờ). → chọn tính từ <code>punctual</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>rapid</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>punctual</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>sudden</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>instant</code><br><strong>• Dịch nghĩa:</strong> Cửa rạp sẽ đóng và buổi diễn bắt đầu đúng 8 giờ tối, vì vậy khách được nhắc phải đúng giờ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Lựa chọn từ vựng / Tính từ<br><strong>• Phân tích:</strong> Bắt đầu đúng 8 giờ tối nên khách được nhắc phải <code>punctual</code> (đúng giờ). → chọn tính từ <code>punctual</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>punctual</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>rapid</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>sudden</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>instant</code><br><strong>• Dịch nghĩa:</strong> Cửa rạp sẽ đóng và buổi diễn bắt đầu đúng 8 giờ tối, vì vậy khách được nhắc phải đúng giờ."
   }
 ];

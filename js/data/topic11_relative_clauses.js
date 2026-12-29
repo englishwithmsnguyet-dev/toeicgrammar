@@ -9,13 +9,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "ETS 2019 · T06 · P5 #124",
     "question": "Most of the people ______ attended yesterday's workshop have already submitted their feedback.",
     "options": {
-      "A": "who",
+      "A": "whose",
       "B": "those",
-      "C": "whose",
+      "C": "who",
       "D": "some"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau danh từ chỉ người <code>the people</code> và trước động từ <code>attended</code> cần đại từ quan hệ làm chủ ngữ → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>those</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>some</code><br><strong>• Dịch nghĩa:</strong> Hầu hết những người tham dự hội thảo hôm qua đã gửi phản hồi rồi."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau danh từ chỉ người <code>the people</code> và trước động từ <code>attended</code> cần đại từ quan hệ làm chủ ngữ → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>those</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>some</code><br><strong>• Dịch nghĩa:</strong> Hầu hết những người tham dự hội thảo hôm qua đã gửi phản hồi rồi."
   },
   {
     "id": 2,
@@ -55,12 +55,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The consultant ______ our CEO recommended will audit our regional supply chain.",
     "options": {
       "A": "which",
-      "B": "whose",
+      "B": "whom",
       "C": "where",
-      "D": "whom"
+      "D": "whose"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau danh từ chỉ người và trước mệnh đề <code>our CEO recommended</code> (thiếu tân ngữ) → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chuyên gia tư vấn mà giám đốc điều hành giới thiệu sẽ kiểm toán chuỗi cung ứng khu vực của chúng tôi."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau danh từ chỉ người và trước mệnh đề <code>our CEO recommended</code> (thiếu tân ngữ) → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chuyên gia tư vấn mà giám đốc điều hành giới thiệu sẽ kiểm toán chuỗi cung ứng khu vực của chúng tôi."
   },
   {
     "id": 5,
@@ -69,13 +69,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Giáo trình · Ch06 #3",
     "question": "Mr. Vance, ______ proposal was approved, is the marketing director.",
     "options": {
-      "A": "whose",
+      "A": "which",
       "B": "whom",
       "C": "who",
-      "D": "which"
+      "D": "whose"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Chỉ bản đề xuất thuộc về <code>Mr. Vance</code> trước danh từ <code>proposal</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Ông Vance, người có đề xuất được phê duyệt, là giám đốc tiếp thị."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Chỉ bản đề xuất thuộc về <code>Mr. Vance</code> trước danh từ <code>proposal</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Vance, người có đề xuất được phê duyệt, là giám đốc tiếp thị."
   },
   {
     "id": 6,
@@ -99,13 +99,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The analyst ______ presented Tuesday's revenue forecast earned praise from the CFO.",
     "options": {
-      "A": "whom",
+      "A": "who",
       "B": "whose",
-      "C": "who",
+      "C": "whom",
       "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước động từ <code>presented</code> thay cho <code>The analyst</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Chuyên viên phân tích trình bày dự báo doanh thu thứ Ba được giám đốc tài chính khen ngợi."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước động từ <code>presented</code> thay cho <code>The analyst</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Chuyên viên phân tích trình bày dự báo doanh thu thứ Ba được giám đốc tài chính khen ngợi."
   },
   {
     "id": 8,
@@ -144,13 +144,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Mr. Sato is the manager ______ headquarters appointed to oversee Seoul operations.",
     "options": {
-      "A": "which",
-      "B": "whom",
+      "A": "whom",
+      "B": "which",
       "C": "whose",
       "D": "what"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người sau <code>headquarters appointed</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Ông Sato là quản lý được trụ sở chính bổ nhiệm phụ trách vận hành tại Seoul."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người sau <code>headquarters appointed</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Ông Sato là quản lý được trụ sở chính bổ nhiệm phụ trách vận hành tại Seoul."
   },
   {
     "id": 11,
@@ -175,12 +175,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Ambassador Chaturvedi wrote that his parents taught him to do each job well, ______ it was.",
     "options": {
       "A": "whoever",
-      "B": "anyone",
+      "B": "whatever",
       "C": "everything",
-      "D": "whatever"
+      "D": "anyone"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chỉ sự vật không xác định ('dù đó là công việc gì đi nữa') → chọn <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>anyone</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>everything</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whatever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đại sứ Chaturvedi viết rằng cha mẹ dạy ông làm tốt mọi công việc, bất kể đó là việc gì."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chỉ sự vật không xác định ('dù đó là công việc gì đi nữa') → chọn <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>everything</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>anyone</code><br><strong>• Dịch nghĩa:</strong> Đại sứ Chaturvedi viết rằng cha mẹ dạy ông làm tốt mọi công việc, bất kể đó là việc gì."
   },
   {
     "id": 13,
@@ -204,13 +204,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Giáo trình · Ch06 #5",
     "question": "The office building ______ I work is located near the central station.",
     "options": {
-      "A": "when",
-      "B": "where",
+      "A": "where",
+      "B": "when",
       "C": "which",
       "D": "why"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ nơi chốn <code>The office building</code> và trước mệnh đề đầy đủ (<code>I work</code>) → dùng <code>where</code> (= in which). → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Tòa nhà văn phòng nơi tôi làm việc nằm gần ga trung tâm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ nơi chốn <code>The office building</code> và trước mệnh đề đầy đủ (<code>I work</code>) → dùng <code>where</code> (= in which). → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Tòa nhà văn phòng nơi tôi làm việc nằm gần ga trung tâm."
   },
   {
     "id": 15,
@@ -221,11 +221,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whoever",
       "B": "whatever",
-      "C": "whomever",
-      "D": "whose"
+      "C": "whose",
+      "D": "whomever"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đóng vai trò tân ngữ cho động từ <code>forwards</code> (<code>HR forwards whom</code>) → <code>whomever</code>. → chọn đại từ quan hệ kép <code>whomever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whomever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Ủy ban sẽ phỏng vấn bất kỳ ai mà phòng nhân sự chuyển sang với tư cách ứng viên sáng giá."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đóng vai trò tân ngữ cho động từ <code>forwards</code> (<code>HR forwards whom</code>) → <code>whomever</code>. → chọn đại từ quan hệ kép <code>whomever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whomever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ủy ban sẽ phỏng vấn bất kỳ ai mà phòng nhân sự chuyển sang với tư cách ứng viên sáng giá."
   },
   {
     "id": 16,
@@ -249,13 +249,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "We remember the quarter ______ our mobile app surpassed one million downloads.",
     "options": {
-      "A": "when",
+      "A": "which",
       "B": "where",
-      "C": "which",
+      "C": "when",
       "D": "whose"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the quarter</code> và trước mệnh đề đủ S+V+O → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi nhớ quý mà ứng dụng di động vượt mốc một triệu lượt tải."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the quarter</code> và trước mệnh đề đủ S+V+O → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi nhớ quý mà ứng dụng di động vượt mốc một triệu lượt tải."
   },
   {
     "id": 18,
@@ -265,12 +265,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "______ left a silver umbrella near Reception may claim it until Friday.",
     "options": {
       "A": "Whomever",
-      "B": "Whoever",
+      "B": "Which",
       "C": "Whatever",
-      "D": "Which"
+      "D": "Whoever"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chủ ngữ của <code>left</code> ('bất kỳ ai để quên') → <code>Whoever</code>. → chọn đại từ quan hệ kép <code>Whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Which</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ ai để quên chiếc ô màu bạc gần quầy lễ tân có thể nhận lại trước thứ Sáu."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chủ ngữ của <code>left</code> ('bất kỳ ai để quên') → <code>Whoever</code>. → chọn đại từ quan hệ kép <code>Whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Whoever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bất kỳ ai để quên chiếc ô màu bạc gần quầy lễ tân có thể nhận lại trước thứ Sáu."
   },
   {
     "id": 19,
@@ -295,12 +295,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The industrial park ______ our packaging supplier operates lies near the airport.",
     "options": {
       "A": "which",
-      "B": "when",
+      "B": "where",
       "C": "whose",
-      "D": "where"
+      "D": "when"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau nơi chốn <code>The industrial park</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Khu công nghiệp nơi nhà cung cấp bao bì hoạt động nằm gần sân bay."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau nơi chốn <code>The industrial park</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Khu công nghiệp nơi nhà cung cấp bao bì hoạt động nằm gần sân bay."
   },
   {
     "id": 21,
@@ -339,13 +339,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "ETS 2020 · T09 · P5 #123",
     "question": "We do not have enough fabric samples, so please promptly return ______ ones you borrowed.",
     "options": {
-      "A": "whichever",
+      "A": "whose",
       "B": "what",
       "C": "whomever",
-      "D": "whose"
+      "D": "whichever"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>ones</code> chỉ sự lựa chọn trong tập mẫu đã mượn ('bất kỳ mẫu nào bạn đã mượn') → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi không đủ mẫu vải, vì vậy vui lòng gửi lại sớm bất kỳ mẫu nào bạn đã mượn."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>ones</code> chỉ sự lựa chọn trong tập mẫu đã mượn ('bất kỳ mẫu nào bạn đã mượn') → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi không đủ mẫu vải, vì vậy vui lòng gửi lại sớm bất kỳ mẫu nào bạn đã mượn."
   },
   {
     "id": 24,
@@ -355,12 +355,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Chef Lind's cookbook, ______ will be available next week, contains only dessert recipes.",
     "options": {
       "A": "who",
-      "B": "which",
-      "C": "what",
+      "B": "what",
+      "C": "which",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Mệnh đề không xác định (có dấu phẩy) thay cho danh từ chỉ vật <code>cookbook</code> → chọn <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Sách nấu ăn của đầu bếp Lind, sẽ ra mắt tuần tới, chỉ chứa các công thức món tráng miệng."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Mệnh đề không xác định (có dấu phẩy) thay cho danh từ chỉ vật <code>cookbook</code> → chọn <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Sách nấu ăn của đầu bếp Lind, sẽ ra mắt tuần tới, chỉ chứa các công thức món tráng miệng."
   },
   {
     "id": 25,
@@ -370,12 +370,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "We will never forget the day ______ our company went public.",
     "options": {
       "A": "whose",
-      "B": "where",
-      "C": "when",
+      "B": "when",
+      "C": "where",
       "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ chỉ thời gian <code>the day</code> và trước mệnh đề đầy đủ → chọn <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi sẽ không bao giờ quên ngày công ty chính thức lên sàn chứng khoán."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ chỉ thời gian <code>the day</code> và trước mệnh đề đầy đủ → chọn <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi sẽ không bao giờ quên ngày công ty chính thức lên sàn chứng khoán."
   },
   {
     "id": 26,
@@ -384,13 +384,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Take ______ seat remains open near the front before the webinar begins.",
     "options": {
-      "A": "whoever",
+      "A": "whichever",
       "B": "whom",
       "C": "whose",
-      "D": "whichever"
+      "D": "whoever"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>seat</code> chỉ sự chọn trong các ghế trống → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hãy ngồi bất kỳ ghế nào còn trống ở phía trước trước khi buổi hội thảo trực tuyến bắt đầu."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>seat</code> chỉ sự chọn trong các ghế trống → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whoever</code><br><strong>• Dịch nghĩa:</strong> Hãy ngồi bất kỳ ghế nào còn trống ở phía trước trước khi buổi hội thảo trực tuyến bắt đầu."
   },
   {
     "id": 27,
@@ -431,11 +431,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whoever",
       "B": "whom",
-      "C": "whichever",
-      "D": "whose"
+      "C": "whose",
+      "D": "whichever"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>outdated laptops</code> → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Công ty giữ lại những chiếc laptop cũ nào còn dùng được để kiểm thử dự phòng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>outdated laptops</code> → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty giữ lại những chiếc laptop cũ nào còn dùng được để kiểm thử dự phòng."
   },
   {
     "id": 30,
@@ -459,13 +459,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Monday marks the date ______ updated parking permits become strictly mandatory.",
     "options": {
-      "A": "when",
-      "B": "where",
+      "A": "where",
+      "B": "when",
       "C": "which",
       "D": "why"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the date</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Thứ Hai đánh dấu ngày giấy phép đỗ xe mới trở nên bắt buộc hoàn toàn."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the date</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Thứ Hai đánh dấu ngày giấy phép đỗ xe mới trở nên bắt buộc hoàn toàn."
   },
   {
     "id": 32,
@@ -475,12 +475,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Customers ______ wish to return a defective item may do so within twenty days of the date of purchase.",
     "options": {
       "A": "whose",
-      "B": "who",
-      "C": "which",
+      "B": "which",
+      "C": "who",
       "D": "whichever"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước động từ <code>wish</code>, thay cho danh từ chỉ người <code>Customers</code> → dùng <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code><br><strong>• Dịch nghĩa:</strong> Khách hàng muốn trả sản phẩm lỗi có thể thực hiện trong vòng hai mươi ngày kể từ ngày mua."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước động từ <code>wish</code>, thay cho danh từ chỉ người <code>Customers</code> → dùng <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code><br><strong>• Dịch nghĩa:</strong> Khách hàng muốn trả sản phẩm lỗi có thể thực hiện trong vòng hai mươi ngày kể từ ngày mua."
   },
   {
     "id": 33,
@@ -489,13 +489,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Please remove any old brochures ______ display discontinued pricing tiers.",
     "options": {
-      "A": "who",
+      "A": "that",
       "B": "whom",
-      "C": "that",
+      "C": "who",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>display</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Vui lòng loại bỏ các tờ rơi cũ hiển thị bảng giá đã ngừng áp dụng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>display</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Vui lòng loại bỏ các tờ rơi cũ hiển thị bảng giá đã ngừng áp dụng."
   },
   {
     "id": 34,
@@ -505,12 +505,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The manager invited the clients, all of ______ were very impressed.",
     "options": {
       "A": "who",
-      "B": "which",
+      "B": "whom",
       "C": "whose",
-      "D": "whom"
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>all of</code> chỉ người (<code>the clients</code>) → bắt buộc dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người quản lý mời các khách hàng, và tất cả họ đều rất ấn tượng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>all of</code> chỉ người (<code>the clients</code>) → bắt buộc dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người quản lý mời các khách hàng, và tất cả họ đều rất ấn tượng."
   },
   {
     "id": 35,
@@ -519,13 +519,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "All engineers ______ complete the cloud certification receive a quarterly bonus.",
     "options": {
-      "A": "who",
-      "B": "whom",
+      "A": "whom",
+      "B": "who",
       "C": "whose",
       "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước động từ <code>complete</code> thay cho <code>All engineers</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Tất cả kỹ sư hoàn thành chứng chỉ đám mây đều nhận thưởng quý."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước động từ <code>complete</code> thay cho <code>All engineers</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Tất cả kỹ sư hoàn thành chứng chỉ đám mây đều nhận thưởng quý."
   },
   {
     "id": 36,
@@ -535,12 +535,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The employee ______ parking permit had expired was fined.",
     "options": {
       "A": "who",
-      "B": "whose",
-      "C": "whom",
+      "B": "whom",
+      "C": "whose",
       "D": "which"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Chỉ giấy phép đỗ xe của nhân viên (<code>whose + parking permit</code>) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Nhân viên có giấy phép đỗ xe đã hết hạn đã bị phạt."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Chỉ giấy phép đỗ xe của nhân viên (<code>whose + parking permit</code>) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Nhân viên có giấy phép đỗ xe đã hết hạn đã bị phạt."
   },
   {
     "id": 37,
@@ -549,13 +549,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The committee interviewed eight finalists, most of ______ hold master's degrees.",
     "options": {
-      "A": "who",
+      "A": "whom",
       "B": "which",
-      "C": "whom",
+      "C": "who",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>most of</code> chỉ người (<code>eight finalists</code>) → dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Ủy ban phỏng vấn tám ứng viên vòng cuối, phần lớn đều có bằng thạc sĩ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>most of</code> chỉ người (<code>eight finalists</code>) → dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Ủy ban phỏng vấn tám ứng viên vòng cuối, phần lớn đều có bằng thạc sĩ."
   },
   {
     "id": 38,
@@ -579,13 +579,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Applicants ______ references live overseas should allow extra verification time.",
     "options": {
-      "A": "whose",
+      "A": "whom",
       "B": "who",
-      "C": "whom",
+      "C": "whose",
       "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>references</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Ứng viên có người giới thiệu ở nước ngoài nên dự trù thêm thời gian xác minh."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>references</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Ứng viên có người giới thiệu ở nước ngoài nên dự trù thêm thời gian xác minh."
   },
   {
     "id": 40,
@@ -594,13 +594,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "She thanked her colleagues, without ______ the launch would have slipped.",
     "options": {
-      "A": "who",
-      "B": "whom",
+      "A": "whom",
+      "B": "who",
       "C": "which",
       "D": "that"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>without</code> chỉ người (<code>her colleagues</code>) → <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Cô cảm ơn các đồng nghiệp, những người mà thiếu họ đợt ra mắt chắc chắn đã trễ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>without</code> chỉ người (<code>her colleagues</code>) → <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Cô cảm ơn các đồng nghiệp, những người mà thiếu họ đợt ra mắt chắc chắn đã trễ."
   },
   {
     "id": 41,
@@ -625,12 +625,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "HR shared several reasons ______ employees prefer flexible hybrid scheduling.",
     "options": {
       "A": "where",
-      "B": "why",
+      "B": "when",
       "C": "which",
-      "D": "when"
+      "D": "why"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau <code>reasons</code> + mệnh đề đầy đủ → <code>why</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>why</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Phòng nhân sự chia sẻ nhiều lý do nhân viên thích lịch làm việc linh hoạt."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau <code>reasons</code> + mệnh đề đầy đủ → <code>why</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Phòng nhân sự chia sẻ nhiều lý do nhân viên thích lịch làm việc linh hoạt."
   },
   {
     "id": 43,
@@ -640,12 +640,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "A recent study has found that those ______ regularly read food labels tend to be healthier.",
     "options": {
       "A": "what",
-      "B": "where",
-      "C": "who",
+      "B": "who",
+      "C": "where",
       "D": "when"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Cụm kinh điển TOEIC: <code>those who + V</code> (những người mà...). → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Một nghiên cứu gần đây cho thấy những người thường xuyên đọc nhãn thực phẩm có xu hướng khỏe mạnh hơn."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Cụm kinh điển TOEIC: <code>those who + V</code> (những người mà...). → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Một nghiên cứu gần đây cho thấy những người thường xuyên đọc nhãn thực phẩm có xu hướng khỏe mạnh hơn."
   },
   {
     "id": 44,
@@ -656,11 +656,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "whom",
-      "C": "whose",
-      "D": "which"
+      "C": "which",
+      "D": "whose"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>offered</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi chọn địa điểm có sân khấu rộng nhất và âm thanh ổn định."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>offered</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi chọn địa điểm có sân khấu rộng nhất và âm thanh ổn định."
   },
   {
     "id": 45,
@@ -669,13 +669,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Giáo trình · Ch06 #10",
     "question": "We have database files, many of ______ are extremely confidential.",
     "options": {
-      "A": "which",
-      "B": "who",
+      "A": "who",
+      "B": "which",
       "C": "whom",
       "D": "whose"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau cụm lượng từ + giới từ <code>many of</code> chỉ vật (<code>database files</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi có nhiều tệp cơ sở dữ liệu, phần lớn trong số đó cực kỳ bảo mật."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau cụm lượng từ + giới từ <code>many of</code> chỉ vật (<code>database files</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi có nhiều tệp cơ sở dữ liệu, phần lớn trong số đó cực kỳ bảo mật."
   },
   {
     "id": 46,
@@ -685,12 +685,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Ms. Patel, ______ leads our Osaka branch, is flying in for Monday's strategy call.",
     "options": {
       "A": "whom",
-      "B": "who",
+      "B": "that",
       "C": "which",
-      "D": "that"
+      "D": "who"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau dấu phẩy (mệnh đề không xác định) chỉ người và trước động từ <code>leads</code> → chỉ dùng <code>who</code> (không dùng <code>that</code>). → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Cô Patel, người đứng đầu chi nhánh Osaka, sẽ bay về dự cuộc họp chiến lược thứ Hai."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau dấu phẩy (mệnh đề không xác định) chỉ người và trước động từ <code>leads</code> → chỉ dùng <code>who</code> (không dùng <code>that</code>). → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cô Patel, người đứng đầu chi nhánh Osaka, sẽ bay về dự cuộc họp chiến lược thứ Hai."
   },
   {
     "id": 47,
@@ -701,11 +701,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "whom",
-      "C": "whose",
-      "D": "which"
+      "C": "which",
+      "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>wallet</code> (ví của khách hàng) → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Khách hàng có chiếc ví được tìm thấy ở sảnh đã được liên hệ."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>wallet</code> (ví của khách hàng) → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Khách hàng có chiếc ví được tìm thấy ở sảnh đã được liên hệ."
   },
   {
     "id": 48,
@@ -715,12 +715,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The speed with ______ support resolved the outage impressed our clients.",
     "options": {
       "A": "that",
-      "B": "what",
+      "B": "which",
       "C": "where",
-      "D": "which"
+      "D": "what"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>with</code> chỉ sự vật (<code>The speed</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tốc độ bộ phận hỗ trợ khắc phục sự cố đã gây ấn tượng với khách hàng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>with</code> chỉ sự vật (<code>The speed</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Tốc độ bộ phận hỗ trợ khắc phục sự cố đã gây ấn tượng với khách hàng."
   },
   {
     "id": 49,
@@ -729,13 +729,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The vendor ______ Ms. Kim selected offers two-day shipping across the region.",
     "options": {
-      "A": "whom",
+      "A": "whose",
       "B": "which",
-      "C": "whose",
+      "C": "whom",
       "D": "where"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Làm tân ngữ cho mệnh đề <code>Ms. Kim selected</code> (người bán/đối tác) → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Nhà cung cấp mà cô Kim chọn hỗ trợ giao hàng trong hai ngày khắp khu vực."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Làm tân ngữ cho mệnh đề <code>Ms. Kim selected</code> (người bán/đối tác) → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Nhà cung cấp mà cô Kim chọn hỗ trợ giao hàng trong hai ngày khắp khu vực."
   },
   {
     "id": 50,
@@ -745,12 +745,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "A firm ______ headquarters sit downtown benefits from strong transit connections.",
     "options": {
       "A": "which",
-      "B": "whose",
-      "C": "who",
+      "B": "who",
+      "C": "whose",
       "D": "that"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>headquarters</code> (trụ sở của công ty) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Doanh nghiệp có trụ sở ở trung tâm được hưởng lợi từ kết nối giao thông thuận tiện."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>headquarters</code> (trụ sở của công ty) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Doanh nghiệp có trụ sở ở trung tâm được hưởng lợi từ kết nối giao thông thuận tiện."
   },
   {
     "id": 51,
@@ -759,13 +759,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The firm launched three apps, one of ______ topped productivity charts.",
     "options": {
-      "A": "whom",
+      "A": "which",
       "B": "that",
-      "C": "which",
+      "C": "whom",
       "D": "who"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>one of</code> chỉ vật (<code>apps</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Công ty ra mắt ba ứng dụng, một trong số đó đứng đầu bảng xếp hạng năng suất."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>one of</code> chỉ vật (<code>apps</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Công ty ra mắt ba ứng dụng, một trong số đó đứng đầu bảng xếp hạng năng suất."
   },
   {
     "id": 52,
@@ -775,12 +775,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "She is the mentor ______ new hires trust most during their onboarding month.",
     "options": {
       "A": "which",
-      "B": "whose",
+      "B": "whom",
       "C": "where",
-      "D": "whom"
+      "D": "whose"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người cho <code>new hires trust</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cô ấy là người hướng dẫn mà nhân viên mới tin cậy nhất trong tháng đầu nhận việc."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người cho <code>new hires trust</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Cô ấy là người hướng dẫn mà nhân viên mới tin cậy nhất trong tháng đầu nhận việc."
   },
   {
     "id": 53,
@@ -789,13 +789,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Retailers ______ inventory stays balanced avoid costly end-of-season markdowns.",
     "options": {
-      "A": "whose",
+      "A": "which",
       "B": "who",
-      "C": "which",
+      "C": "whose",
       "D": "that"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>inventory</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Nhà bán lẻ giữ tồn kho cân đối sẽ tránh được đợt giảm giá tốn kém cuối mùa."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>inventory</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Nhà bán lẻ giữ tồn kho cân đối sẽ tránh được đợt giảm giá tốn kém cuối mùa."
   },
   {
     "id": 54,
@@ -804,13 +804,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Please forward the revised agenda to ______ is chairing Friday's regional briefing.",
     "options": {
-      "A": "whomever",
-      "B": "whoever",
+      "A": "whoever",
+      "B": "whomever",
       "C": "whatever",
       "D": "whichever"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đóng vai trò chủ ngữ của mệnh đề <code>______ is chairing</code> (chỉ người bất kỳ) → chọn <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code><br><strong>• Dịch nghĩa:</strong> Vui lòng chuyển chương trình nghị sự sửa đổi tới bất kỳ ai chủ trì buổi họp khu vực thứ Sáu."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đóng vai trò chủ ngữ của mệnh đề <code>______ is chairing</code> (chỉ người bất kỳ) → chọn <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code><br><strong>• Dịch nghĩa:</strong> Vui lòng chuyển chương trình nghị sự sửa đổi tới bất kỳ ai chủ trì buổi họp khu vực thứ Sáu."
   },
   {
     "id": 55,
@@ -821,11 +821,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whom",
       "B": "who",
-      "C": "which",
-      "D": "whose"
+      "C": "whose",
+      "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Danh từ đứng trước chỉ tổ chức/vật (<code>The company</code>) làm tân ngữ cho <code>with</code> → chọn <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Công ty mà chúng tôi ký hợp đồng đặt trụ sở tại London."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Danh từ đứng trước chỉ tổ chức/vật (<code>The company</code>) làm tân ngữ cho <code>with</code> → chọn <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty mà chúng tôi ký hợp đồng đặt trụ sở tại London."
   },
   {
     "id": 56,
@@ -865,12 +865,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The firm dropped the advertising agency ______ failed to meet quarterly metrics.",
     "options": {
       "A": "who",
-      "B": "which",
-      "C": "whom",
+      "B": "whom",
+      "C": "which",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho tổ chức/vật <code>the advertising agency</code> làm chủ ngữ → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Công ty đã ngừng hợp tác với đơn vị quảng cáo không đạt chỉ số quý."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho tổ chức/vật <code>the advertising agency</code> làm chủ ngữ → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Công ty đã ngừng hợp tác với đơn vị quảng cáo không đạt chỉ số quý."
   },
   {
     "id": 59,
@@ -880,12 +880,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The showroom downtown, ______ clients test new printers, stays open on Saturdays.",
     "options": {
       "A": "which",
-      "B": "when",
-      "C": "where",
+      "B": "where",
+      "C": "when",
       "D": "that"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ nơi chốn (<code>The showroom downtown</code>) + mệnh đề đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Phòng trưng bày trung tâm, nơi khách hàng dùng thử máy in mới, vẫn mở cửa thứ Bảy."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ nơi chốn (<code>The showroom downtown</code>) + mệnh đề đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Phòng trưng bày trung tâm, nơi khách hàng dùng thử máy in mới, vẫn mở cửa thứ Bảy."
   },
   {
     "id": 60,
@@ -894,13 +894,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "We carefully documented ______ happened during last night's power fluctuation.",
     "options": {
-      "A": "which",
+      "A": "what",
       "B": "that",
       "C": "whose",
-      "D": "what"
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Làm tân ngữ của <code>documented</code>, không có danh từ tiền tố → <code>what</code>. → chọn đại từ quan hệ (what) <code>what</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi ghi chép kỹ càng những gì đã xảy ra trong đợt biến động điện đêm qua."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Làm tân ngữ của <code>documented</code>, không có danh từ tiền tố → <code>what</code>. → chọn đại từ quan hệ (what) <code>what</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>what</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi ghi chép kỹ càng những gì đã xảy ra trong đợt biến động điện đêm qua."
   },
   {
     "id": 61,
@@ -909,13 +909,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Passengers ______ bags exceed weight limits must check them at Counter 2.",
     "options": {
-      "A": "who",
+      "A": "whose",
       "B": "whom",
-      "C": "whose",
+      "C": "who",
       "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>bags</code> (hành lý của hành khách) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Hành khách có túi hành lý quá cân phải ký gửi tại Quầy 2."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>bags</code> (hành lý của hành khách) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Hành khách có túi hành lý quá cân phải ký gửi tại Quầy 2."
   },
   {
     "id": 62,
@@ -939,13 +939,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Buyers ______ spend over two hundred dollars qualify for free express delivery.",
     "options": {
-      "A": "who",
-      "B": "whom",
+      "A": "whom",
+      "B": "who",
       "C": "whose",
       "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>spend</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người mua chi trên hai trăm đô la được miễn phí giao hàng nhanh."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>spend</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người mua chi trên hai trăm đô la được miễn phí giao hàng nhanh."
   },
   {
     "id": 64,
@@ -955,12 +955,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The architect ______ glass bridge spans the atrium led today's building tour.",
     "options": {
       "A": "who",
-      "B": "whose",
-      "C": "whom",
+      "B": "whom",
+      "C": "whose",
       "D": "which"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>glass bridge</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Kiến trúc sư thiết kế cây cầu kính bắc qua sảnh dẫn dắt buổi tham quan hôm nay."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>glass bridge</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Kiến trúc sư thiết kế cây cầu kính bắc qua sảnh dẫn dắt buổi tham quan hôm nay."
   },
   {
     "id": 65,
@@ -970,12 +970,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "You may invite ______ you think would benefit most from the finance workshop.",
     "options": {
       "A": "whomever",
-      "B": "whatever",
-      "C": "whoever",
+      "B": "whoever",
+      "C": "whatever",
       "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Bẫy nâng cao: sau <code>invite</code> có <code>you think</code> chen vào, chỗ trống là chủ ngữ cho <code>would benefit</code> → dùng <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Bạn có thể mời bất kỳ ai mà bạn nghĩ sẽ hưởng lợi nhiều nhất từ hội thảo tài chính."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Bẫy nâng cao: sau <code>invite</code> có <code>you think</code> chen vào, chỗ trống là chủ ngữ cho <code>would benefit</code> → dùng <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Bạn có thể mời bất kỳ ai mà bạn nghĩ sẽ hưởng lợi nhiều nhất từ hội thảo tài chính."
   },
   {
     "id": 66,
@@ -986,11 +986,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whose",
       "B": "who",
-      "C": "whom",
-      "D": "that"
+      "C": "that",
+      "D": "whom"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho danh từ chỉ vật <code>The products</code> trong mệnh đề xác định làm chủ ngữ → chọn <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các sản phẩm được sản xuất tại nhà máy này chỉ dùng cho xuất khẩu."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho danh từ chỉ vật <code>The products</code> trong mệnh đề xác định làm chủ ngữ → chọn <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Các sản phẩm được sản xuất tại nhà máy này chỉ dùng cho xuất khẩu."
   },
   {
     "id": 67,
@@ -1015,12 +1015,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "______ signs the lease must also submit a refundable security deposit check.",
     "options": {
       "A": "Whomever",
-      "B": "Whoever",
-      "C": "Whatever",
+      "B": "Whatever",
+      "C": "Whoever",
       "D": "Which"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chủ ngữ của động từ <code>signs</code> (bất kỳ ai ký hợp đồng) → <code>Whoever</code>. → chọn đại từ quan hệ kép <code>Whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Which</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ ai ký hợp đồng thuê cũng phải nộp séc đặt cọc có hoàn lại."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chủ ngữ của động từ <code>signs</code> (bất kỳ ai ký hợp đồng) → <code>Whoever</code>. → chọn đại từ quan hệ kép <code>Whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Whatever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Which</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ ai ký hợp đồng thuê cũng phải nộp séc đặt cọc có hoàn lại."
   },
   {
     "id": 69,
@@ -1029,13 +1029,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Nothing ______ our competitors released matched our laptop's sixteen-hour battery.",
     "options": {
-      "A": "who",
+      "A": "that",
       "B": "whom",
-      "C": "that",
+      "C": "who",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau đại từ bất định <code>Nothing</code> bắt buộc dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Không sản phẩm nào đối thủ ra mắt sánh kịp pin mười sáu giờ của laptop chúng tôi."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau đại từ bất định <code>Nothing</code> bắt buộc dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Không sản phẩm nào đối thủ ra mắt sánh kịp pin mười sáu giờ của laptop chúng tôi."
   },
   {
     "id": 70,
@@ -1045,12 +1045,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "March 31 marks the deadline ______ all scholarship essays must be uploaded.",
     "options": {
       "A": "where",
-      "B": "which",
+      "B": "when",
       "C": "why",
-      "D": "when"
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời điểm <code>the deadline</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>why</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngày 31 tháng 3 đánh dấu hạn chót phải tải lên toàn bộ bài luận học bổng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời điểm <code>the deadline</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>why</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Ngày 31 tháng 3 đánh dấu hạn chót phải tải lên toàn bộ bài luận học bổng."
   },
   {
     "id": 71,
@@ -1075,12 +1075,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The software update fixed the only bug ______ affected mobile tablet users.",
     "options": {
       "A": "who",
-      "B": "that",
+      "B": "whose",
       "C": "whom",
-      "D": "whose"
+      "D": "that"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau <code>the only</code> chỉ vật → dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Bản cập nhật phần mềm đã vá lỗi duy nhất ảnh hưởng người dùng máy tính bảng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau <code>the only</code> chỉ vật → dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bản cập nhật phần mềm đã vá lỗi duy nhất ảnh hưởng người dùng máy tính bảng."
   },
   {
     "id": 73,
@@ -1119,13 +1119,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The battery charger, ______ works worldwide, fits easily inside a jacket pocket.",
     "options": {
-      "A": "which",
-      "B": "that",
+      "A": "that",
+      "B": "which",
       "C": "who",
       "D": "where"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ vật → chỉ dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Bộ sạc pin, tương thích toàn cầu, dễ dàng bỏ gọn trong túi áo khoác."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ vật → chỉ dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Bộ sạc pin, tương thích toàn cầu, dễ dàng bỏ gọn trong túi áo khoác."
   },
   {
     "id": 76,
@@ -1135,12 +1135,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The building in ______ the exhibition is held is currently under renovation.",
     "options": {
       "A": "where",
-      "B": "which",
-      "C": "whom",
+      "B": "whom",
+      "C": "which",
       "D": "that"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Ngay sau giới từ <code>in</code> chỉ vật → CHỈ dùng <code>which</code> (không dùng <code>where</code> hay <code>that</code> sau giới từ). → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Tòa nhà nơi triển lãm được tổ chức hiện đang được cải tạo."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Ngay sau giới từ <code>in</code> chỉ vật → CHỈ dùng <code>which</code> (không dùng <code>where</code> hay <code>that</code> sau giới từ). → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Tòa nhà nơi triển lãm được tổ chức hiện đang được cải tạo."
   },
   {
     "id": 77,
@@ -1151,11 +1151,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "which",
       "B": "whose",
-      "C": "whom",
-      "D": "when"
+      "C": "when",
+      "D": "whom"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Thay cho tân ngữ chỉ người <code>The applicants</code> sau <code>HR shortlisted</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Các ứng viên được phòng nhân sự đưa vào danh sách rút gọn tuần trước sẽ nhận lịch phỏng vấn hôm nay."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Thay cho tân ngữ chỉ người <code>The applicants</code> sau <code>HR shortlisted</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các ứng viên được phòng nhân sự đưa vào danh sách rút gọn tuần trước sẽ nhận lịch phỏng vấn hôm nay."
   },
   {
     "id": 78,
@@ -1224,13 +1224,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Send your final résumé to ______ coordinates hiring for your preferred city.",
     "options": {
-      "A": "whomever",
-      "B": "whoever",
+      "A": "whoever",
+      "B": "whomever",
       "C": "whatever",
       "D": "which"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chủ ngữ của động từ <code>coordinates</code> → <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Hãy gửi sơ yếu lý lịch cuối cùng tới bất kỳ ai điều phối tuyển dụng cho thành phố bạn chọn."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chủ ngữ của động từ <code>coordinates</code> → <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Hãy gửi sơ yếu lý lịch cuối cùng tới bất kỳ ai điều phối tuyển dụng cho thành phố bạn chọn."
   },
   {
     "id": 83,
@@ -1241,11 +1241,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "whom",
-      "C": "which",
-      "D": "whose"
+      "C": "whose",
+      "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>summarize</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Các báo cáo tổng hợp tỷ lệ giữ chân khách hàng theo quý được đăng mỗi thứ Sáu."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>summarize</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các báo cáo tổng hợp tỷ lệ giữ chân khách hàng theo quý được đăng mỗi thứ Sáu."
   },
   {
     "id": 84,
@@ -1269,13 +1269,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Economy 1 · T04 · P5 #117",
     "question": "Emma Jean, ______ was nominated for an Employee of the Month Award, will deliver a speech this evening.",
     "options": {
-      "A": "who",
+      "A": "whose",
       "B": "anyone",
-      "C": "whose",
+      "C": "who",
       "D": "whichever"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Mệnh đề quan hệ không xác định (có dấu phẩy) chỉ người <code>Emma Jean</code> làm chủ ngữ của <code>was nominated</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>anyone</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code><br><strong>• Dịch nghĩa:</strong> Emma Jean, người được đề cử giải Nhân viên của Tháng, sẽ phát biểu vào tối nay."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Mệnh đề quan hệ không xác định (có dấu phẩy) chỉ người <code>Emma Jean</code> làm chủ ngữ của <code>was nominated</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>anyone</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code><br><strong>• Dịch nghĩa:</strong> Emma Jean, người được đề cử giải Nhân viên của Tháng, sẽ phát biểu vào tối nay."
   },
   {
     "id": 86,
@@ -1299,13 +1299,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The firm hired four analysts, two of ______ specialize in renewable energy markets.",
     "options": {
-      "A": "who",
+      "A": "whom",
       "B": "which",
-      "C": "whom",
+      "C": "who",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>two of</code> chỉ người (<code>four analysts</code>) → bắt buộc dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Công ty tuyển bốn chuyên viên phân tích, hai người trong số đó chuyên về thị trường năng lượng tái tạo."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>two of</code> chỉ người (<code>four analysts</code>) → bắt buộc dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Công ty tuyển bốn chuyên viên phân tích, hai người trong số đó chuyên về thị trường năng lượng tái tạo."
   },
   {
     "id": 88,
@@ -1329,13 +1329,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "We partnered with a startup ______ recycling software cuts warehouse waste sharply.",
     "options": {
-      "A": "whose",
+      "A": "who",
       "B": "which",
-      "C": "who",
+      "C": "whose",
       "D": "that"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>recycling software</code> chỉ quyền sở hữu của <code>a startup</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi hợp tác với một công ty khởi nghiệp có phần mềm tái chế giảm mạnh rác thải kho hàng."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>recycling software</code> chỉ quyền sở hữu của <code>a startup</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi hợp tác với một công ty khởi nghiệp có phần mềm tái chế giảm mạnh rác thải kho hàng."
   },
   {
     "id": 90,
@@ -1361,11 +1361,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "which",
       "B": "whose",
-      "C": "whom",
-      "D": "what"
+      "C": "what",
+      "D": "whom"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Làm tân ngữ chỉ người sau <code>the board consulted</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Đó có phải là luật sư mà hội đồng đã tham vấn về vụ tranh chấp bằng sáng chế không?"
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Làm tân ngữ chỉ người sau <code>the board consulted</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đó có phải là luật sư mà hội đồng đã tham vấn về vụ tranh chấp bằng sáng chế không?"
   },
   {
     "id": 92,
@@ -1376,11 +1376,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "whom",
-      "C": "which",
-      "D": "whose"
+      "C": "whose",
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>latest book</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tác giả có cuốn sách mới nhất đứng đầu bảng bán chạy sẽ ghé thăm thứ Sáu tới."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>latest book</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Tác giả có cuốn sách mới nhất đứng đầu bảng bán chạy sẽ ghé thăm thứ Sáu tới."
   },
   {
     "id": 93,
@@ -1405,12 +1405,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The designer ______ our agency recruited from Milan revolutionized our packaging.",
     "options": {
       "A": "which",
-      "B": "whom",
-      "C": "whose",
+      "B": "whose",
+      "C": "whom",
       "D": "what"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người sau <code>our agency recruited</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Nhà thiết kế mà công ty tuyển từ Milan đã cải tổ toàn bộ bao bì của chúng tôi."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người sau <code>our agency recruited</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Nhà thiết kế mà công ty tuyển từ Milan đã cải tổ toàn bộ bao bì của chúng tôi."
   },
   {
     "id": 95,
@@ -1421,11 +1421,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "which",
-      "C": "whose",
-      "D": "that"
+      "C": "that",
+      "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>founders</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Các startup có nhà sáng lập ưu tiên bền vững thu hút mạnh các nhà đầu tư xanh."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>founders</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các startup có nhà sáng lập ưu tiên bền vững thu hút mạnh các nhà đầu tư xanh."
   },
   {
     "id": 96,
@@ -1434,13 +1434,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The café will serve ______ seasonal pastry sells out slowest during afternoon tea.",
     "options": {
-      "A": "whoever",
+      "A": "whichever",
       "B": "whom",
       "C": "whose",
-      "D": "whichever"
+      "D": "whoever"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>seasonal pastry</code> chỉ chọn trong nhóm bánh có sẵn → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Quán cà phê sẽ phục vụ bất kỳ loại bánh theo mùa nào còn lại vào giờ trà chiều."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>seasonal pastry</code> chỉ chọn trong nhóm bánh có sẵn → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whoever</code><br><strong>• Dịch nghĩa:</strong> Quán cà phê sẽ phục vụ bất kỳ loại bánh theo mùa nào còn lại vào giờ trà chiều."
   },
   {
     "id": 97,
@@ -1449,13 +1449,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Giáo trình · Ch06 #14",
     "question": "The conference ______ was scheduled for next week has been postponed.",
     "options": {
-      "A": "which",
-      "B": "whose",
+      "A": "whose",
+      "B": "which",
       "C": "who",
       "D": "whom"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho danh từ chỉ vật/sự kiện <code>The conference</code> làm chủ ngữ của <code>was scheduled</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Hội nghị dự kiến diễn ra vào tuần tới đã bị hoãn lại."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho danh từ chỉ vật/sự kiện <code>The conference</code> làm chủ ngữ của <code>was scheduled</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Hội nghị dự kiến diễn ra vào tuần tới đã bị hoãn lại."
   },
   {
     "id": 98,
@@ -1465,12 +1465,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The conference center ______ the annual expo is held accommodates five thousand guests.",
     "options": {
       "A": "which",
-      "B": "where",
-      "C": "when",
+      "B": "when",
+      "C": "where",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau nơi chốn <code>The conference center</code> và trước mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Trung tâm hội nghị nơi triển lãm thường niên diễn ra có sức chứa năm nghìn khách."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau nơi chốn <code>The conference center</code> và trước mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Trung tâm hội nghị nơi triển lãm thường niên diễn ra có sức chứa năm nghìn khách."
   },
   {
     "id": 99,
@@ -1480,12 +1480,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "We are grateful for ______ support our local sponsors offered this summer.",
     "options": {
       "A": "whoever",
-      "B": "whomever",
-      "C": "whatever",
+      "B": "whatever",
+      "C": "whomever",
       "D": "whom"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>support</code> nghĩa 'bất kỳ sự hỗ trợ nào' → <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi biết ơn bất kỳ sự hỗ trợ nào mà các nhà tài trợ địa phương đã trao mùa hè này."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>support</code> nghĩa 'bất kỳ sự hỗ trợ nào' → <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi biết ơn bất kỳ sự hỗ trợ nào mà các nhà tài trợ địa phương đã trao mùa hè này."
   },
   {
     "id": 100,
@@ -1495,12 +1495,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The elevator upgrade, ______ took three weeks to finish, reduced morning wait times.",
     "options": {
       "A": "that",
-      "B": "who",
+      "B": "which",
       "C": "whose",
-      "D": "which"
+      "D": "who"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Mệnh đề không xác định sau dấu phẩy chỉ sự việc → dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đợt nâng cấp thang máy, mất ba tuần để hoàn tất, đã giảm thời gian chờ buổi sáng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Mệnh đề không xác định sau dấu phẩy chỉ sự việc → dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Đợt nâng cấp thang máy, mất ba tuần để hoàn tất, đã giảm thời gian chờ buổi sáng."
   },
   {
     "id": 101,
@@ -1539,13 +1539,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Tenants ______ leases end in June must notify management sixty days ahead.",
     "options": {
-      "A": "whose",
+      "A": "whom",
       "B": "who",
-      "C": "whom",
+      "C": "whose",
       "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>leases</code> (hợp đồng thuê của người thuê) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người thuê có hợp đồng kết thúc tháng Sáu phải báo ban quản lý trước sáu mươi ngày."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>leases</code> (hợp đồng thuê của người thuê) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người thuê có hợp đồng kết thúc tháng Sáu phải báo ban quản lý trước sáu mươi ngày."
   },
   {
     "id": 104,
@@ -1555,12 +1555,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The box in ______ the glassware shipped contained extra foam padding.",
     "options": {
       "A": "where",
-      "B": "which",
-      "C": "that",
+      "B": "that",
+      "C": "which",
       "D": "what"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>in</code> chỉ vật (<code>The box</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Chiếc hộp đựng đồ thủy tinh khi vận chuyển có thêm lớp xốp lót dày."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>in</code> chỉ vật (<code>The box</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code><br><strong>• Dịch nghĩa:</strong> Chiếc hộp đựng đồ thủy tinh khi vận chuyển có thêm lớp xốp lót dày."
   },
   {
     "id": 105,
@@ -1569,13 +1569,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Shoppers ______ joined our loyalty club receive early holiday discount previews.",
     "options": {
-      "A": "whom",
+      "A": "who",
       "B": "whose",
-      "C": "who",
+      "C": "whom",
       "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>joined</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Khách tham gia câu lạc bộ thân thiết sẽ được xem trước khuyến mãi dịp lễ sớm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>joined</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Khách tham gia câu lạc bộ thân thiết sẽ được xem trước khuyến mãi dịp lễ sớm."
   },
   {
     "id": 106,
@@ -1585,12 +1585,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Members ______ annual dues remain unpaid will lose digital archive access.",
     "options": {
       "A": "who",
-      "B": "whom",
+      "B": "whose",
       "C": "which",
-      "D": "whose"
+      "D": "whom"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>annual dues</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hội viên chưa đóng phí thường niên sẽ mất quyền truy cập kho lưu trữ số."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>annual dues</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Hội viên chưa đóng phí thường niên sẽ mất quyền truy cập kho lưu trữ số."
   },
   {
     "id": 107,
@@ -1599,13 +1599,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Please give this spare microphone to ______ asks for it at the podium.",
     "options": {
-      "A": "whoever",
+      "A": "whichever",
       "B": "whomever",
       "C": "whatever",
-      "D": "whichever"
+      "D": "whoever"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chỗ trống làm chủ ngữ cho động từ <code>asks</code> (chỉ bất kỳ ai) → chọn <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whichever</code><br><strong>• Dịch nghĩa:</strong> Vui lòng đưa chiếc micro dự phòng này cho bất kỳ ai hỏi mượn trên bục."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chỗ trống làm chủ ngữ cho động từ <code>asks</code> (chỉ bất kỳ ai) → chọn <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whichever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whoever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng đưa chiếc micro dự phòng này cho bất kỳ ai hỏi mượn trên bục."
   },
   {
     "id": 108,
@@ -1629,13 +1629,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Peak season is the period ______ hotel occupancy regularly exceeds ninety-five percent.",
     "options": {
-      "A": "where",
+      "A": "when",
       "B": "which",
-      "C": "when",
+      "C": "where",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the period</code> và trước mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Mùa cao điểm là giai đoạn tỷ lệ lấp đầy khách sạn thường xuyên vượt 95%."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the period</code> và trước mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Mùa cao điểm là giai đoạn tỷ lệ lấp đầy khách sạn thường xuyên vượt 95%."
   },
   {
     "id": 110,
@@ -1659,13 +1659,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The laptop model ______ I ordered yesterday comes with a three-year warranty.",
     "options": {
-      "A": "which",
+      "A": "whom",
       "B": "who",
-      "C": "whom",
+      "C": "which",
       "D": "whose"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho danh từ chỉ vật <code>The laptop model</code> làm tân ngữ cho <code>I ordered</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Mẫu laptop tôi đặt hôm qua đi kèm bảo hành ba năm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho danh từ chỉ vật <code>The laptop model</code> làm tân ngữ cho <code>I ordered</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Mẫu laptop tôi đặt hôm qua đi kèm bảo hành ba năm."
   },
   {
     "id": 112,
@@ -1675,12 +1675,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "We booked a riverside hall ______ guests can enjoy sunset views during dinner.",
     "options": {
       "A": "which",
-      "B": "where",
+      "B": "whose",
       "C": "when",
-      "D": "whose"
+      "D": "where"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau địa điểm <code>a riverside hall</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi đặt một sảnh ven sông nơi khách có thể ngắm hoàng hôn trong bữa tối."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau địa điểm <code>a riverside hall</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi đặt một sảnh ven sông nơi khách có thể ngắm hoàng hôn trong bữa tối."
   },
   {
     "id": 113,
@@ -1690,12 +1690,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Regardless of ______ option the board picks, migration starts next quarter.",
     "options": {
       "A": "whoever",
-      "B": "whom",
-      "C": "whichever",
+      "B": "whichever",
+      "C": "whom",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>option</code> chỉ chọn một phương án cụ thể → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Bất kể hội đồng chọn phương án nào, việc chuyển đổi vẫn bắt đầu quý tới."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>option</code> chỉ chọn một phương án cụ thể → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Bất kể hội đồng chọn phương án nào, việc chuyển đổi vẫn bắt đầu quý tới."
   },
   {
     "id": 114,
@@ -1704,13 +1704,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The airline canceled the flight ______ had been delayed for six hours.",
     "options": {
-      "A": "who",
+      "A": "that",
       "B": "whom",
       "C": "whose",
-      "D": "that"
+      "D": "who"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>had been delayed</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hãng bay hủy chuyến bay vốn đã bị trễ suốt sáu giờ."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>had been delayed</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Hãng bay hủy chuyến bay vốn đã bị trễ suốt sáu giờ."
   },
   {
     "id": 115,
@@ -1719,13 +1719,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The bakery opened a tasting room ______ guests sample new seasonal blends.",
     "options": {
-      "A": "where",
-      "B": "which",
+      "A": "which",
+      "B": "where",
       "C": "when",
       "D": "whose"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau địa điểm <code>tasting room</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Tiệm bánh mở phòng dùng thử nơi khách nếm các hương vị mới theo mùa."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau địa điểm <code>tasting room</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Tiệm bánh mở phòng dùng thử nơi khách nếm các hương vị mới theo mùa."
   },
   {
     "id": 116,
@@ -1735,12 +1735,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The employee ______ designed the new website is a software engineer.",
     "options": {
       "A": "whom",
-      "B": "who",
-      "C": "which",
+      "B": "which",
+      "C": "who",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau danh từ chỉ người <code>The employee</code> và trước động từ <code>designed</code> → chọn <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Nhân viên đã thiết kế trang web mới là một kỹ sư phần mềm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau danh từ chỉ người <code>The employee</code> và trước động từ <code>designed</code> → chọn <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Nhân viên đã thiết kế trang web mới là một kỹ sư phần mềm."
   },
   {
     "id": 117,
@@ -1749,13 +1749,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "ETS 2019 · T02 · P5 #127",
     "question": "The second training session is for employees ______ responsibilities include processing payroll forms.",
     "options": {
-      "A": "which",
+      "A": "whose",
       "B": "what",
-      "C": "whose",
+      "C": "which",
       "D": "who"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Sau chỗ trống là danh từ không mạo từ <code>responsibilities</code> (trách nhiệm của họ) → chọn đại từ sở hữu <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Buổi đào tạo thứ hai dành cho nhân viên có nhiệm vụ xử lý biểu mẫu bảng lương."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Sau chỗ trống là danh từ không mạo từ <code>responsibilities</code> (trách nhiệm của họ) → chọn đại từ sở hữu <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Buổi đào tạo thứ hai dành cho nhân viên có nhiệm vụ xử lý biểu mẫu bảng lương."
   },
   {
     "id": 118,
@@ -1765,12 +1765,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "We tested six software platforms, none of ______ met our encryption checklist.",
     "options": {
       "A": "who",
-      "B": "whom",
+      "B": "which",
       "C": "that",
-      "D": "which"
+      "D": "whom"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>none of</code> chỉ vật (<code>software platforms</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi thử sáu nền tảng phần mềm nhưng không nền tảng nào đạt chuẩn mã hóa."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>none of</code> chỉ vật (<code>software platforms</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi thử sáu nền tảng phần mềm nhưng không nền tảng nào đạt chuẩn mã hóa."
   },
   {
     "id": 119,
@@ -1779,13 +1779,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Dr. Alvarez is the specialist ______ many regional clinics call for lab advice.",
     "options": {
-      "A": "whom",
+      "A": "where",
       "B": "which",
       "C": "whose",
-      "D": "where"
+      "D": "whom"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước mệnh đề thiếu tân ngữ <code>many regional clinics call</code> chỉ người → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Tiến sĩ Alvarez là chuyên gia mà nhiều phòng khám khu vực gọi xin tư vấn xét nghiệm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Trước mệnh đề thiếu tân ngữ <code>many regional clinics call</code> chỉ người → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tiến sĩ Alvarez là chuyên gia mà nhiều phòng khám khu vực gọi xin tư vấn xét nghiệm."
   },
   {
     "id": 120,
@@ -1794,13 +1794,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The candidate ______ portfolio impressed the panel received an immediate offer.",
     "options": {
-      "A": "who",
-      "B": "whose",
+      "A": "whose",
+      "B": "who",
       "C": "whom",
       "D": "which"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>portfolio</code> (hồ sơ năng lực của ứng viên) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Ứng viên có bộ hồ sơ năng lực gây ấn tượng với hội đồng đã nhận được lời mời ngay lập tức."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>portfolio</code> (hồ sơ năng lực của ứng viên) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Ứng viên có bộ hồ sơ năng lực gây ấn tượng với hội đồng đã nhận được lời mời ngay lập tức."
   },
   {
     "id": 121,
@@ -1809,13 +1809,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Do not share confidential pricing tables with ______ you meet at trade shows.",
     "options": {
-      "A": "whomever",
-      "B": "whoever",
+      "A": "whoever",
+      "B": "whomever",
       "C": "whatever",
       "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Tân ngữ của động từ <code>meet</code> (<code>you meet whom</code>) → <code>whomever</code>. → chọn đại từ quan hệ kép <code>whomever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whomever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Đừng chia sẻ bảng giá bảo mật với bất kỳ ai bạn gặp tại triển lãm thương mại."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Tân ngữ của động từ <code>meet</code> (<code>you meet whom</code>) → <code>whomever</code>. → chọn đại từ quan hệ kép <code>whomever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whomever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Đừng chia sẻ bảng giá bảo mật với bất kỳ ai bạn gặp tại triển lãm thương mại."
   },
   {
     "id": 122,
@@ -1825,12 +1825,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The first task ______ you must finish today is reconciling petty-cash vouchers.",
     "options": {
       "A": "who",
-      "B": "that",
-      "C": "whom",
+      "B": "whom",
+      "C": "that",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau số thứ tự <code>The first</code> chỉ vật → ưu tiên dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Đầu việc đầu tiên bạn phải xong hôm nay là đối soát phiếu chi tiền mặt."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau số thứ tự <code>The first</code> chỉ vật → ưu tiên dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Đầu việc đầu tiên bạn phải xong hôm nay là đối soát phiếu chi tiền mặt."
   },
   {
     "id": 123,
@@ -1839,13 +1839,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "October is the month ______ our retail outlets launch autumn promotions.",
     "options": {
-      "A": "where",
+      "A": "when",
       "B": "which",
-      "C": "when",
+      "C": "where",
       "D": "why"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the month</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Tháng Mười là thời điểm các cửa hàng tung chương trình khuyến mãi mùa thu."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the month</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Tháng Mười là thời điểm các cửa hàng tung chương trình khuyến mãi mùa thu."
   },
   {
     "id": 124,
@@ -1855,12 +1855,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "______ you decide regarding office relocation, let IT know thirty days ahead.",
     "options": {
       "A": "Whoever",
-      "B": "Whomever",
+      "B": "Whatever",
       "C": "Which",
-      "D": "Whatever"
+      "D": "Whomever"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Tân ngữ chỉ sự việc ('dù bạn quyết định gì') → <code>Whatever</code>. → chọn đại từ quan hệ kép <code>Whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Whomever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Whatever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Dù bạn quyết định ra sao về việc chuyển văn phòng, hãy báo bộ phận CNTT trước ba mươi ngày."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Tân ngữ chỉ sự việc ('dù bạn quyết định gì') → <code>Whatever</code>. → chọn đại từ quan hệ kép <code>Whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Whatever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Whomever</code><br><strong>• Dịch nghĩa:</strong> Dù bạn quyết định ra sao về việc chuyển văn phòng, hãy báo bộ phận CNTT trước ba mươi ngày."
   },
   {
     "id": 125,
@@ -1869,13 +1869,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Our new warehouse, ______ opened in April, triples regional storage capacity.",
     "options": {
-      "A": "which",
+      "A": "where",
       "B": "that",
       "C": "who",
-      "D": "where"
+      "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ vật làm chủ ngữ của <code>opened</code> → chỉ dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Nhà kho mới của chúng tôi, khai trương tháng Tư, tăng gấp ba sức chứa khu vực."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ vật làm chủ ngữ của <code>opened</code> → chỉ dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà kho mới của chúng tôi, khai trương tháng Tư, tăng gấp ba sức chứa khu vực."
   },
   {
     "id": 126,
@@ -1885,12 +1885,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Do you know the exact hour ______ the keynote speaker's flight lands?",
     "options": {
       "A": "where",
-      "B": "when",
+      "B": "why",
       "C": "which",
-      "D": "why"
+      "D": "when"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau thời gian <code>the exact hour</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Bạn có biết chính xác giờ chuyến bay của diễn giả chính hạ cánh không?"
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau thời gian <code>the exact hour</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>why</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bạn có biết chính xác giờ chuyến bay của diễn giả chính hạ cánh không?"
   },
   {
     "id": 127,
@@ -1914,13 +1914,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "ETS 2019 · T10 · P5 #125",
     "question": "Hemlin Corporation is looking for a sales representative ______ primary role will be expanding business in the northwest region.",
     "options": {
-      "A": "that",
+      "A": "whose",
       "B": "who",
       "C": "which",
-      "D": "whose"
+      "D": "that"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Sau chỗ trống là cụm danh từ <code>primary role</code> (vai trò chính của người đại diện) → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tập đoàn Hemlin đang tìm một đại diện kinh doanh với vai trò chính là mở rộng hoạt động tại khu vực tây bắc."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Sau chỗ trống là cụm danh từ <code>primary role</code> (vai trò chính của người đại diện) → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Tập đoàn Hemlin đang tìm một đại diện kinh doanh với vai trò chính là mở rộng hoạt động tại khu vực tây bắc."
   },
   {
     "id": 129,
@@ -1945,12 +1945,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Attendees ______ pre-registered online may pick up their badges at Express Desk A.",
     "options": {
       "A": "whom",
-      "B": "who",
+      "B": "which",
       "C": "whose",
-      "D": "which"
+      "D": "who"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước động từ <code>pre-registered</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người tham dự đã đăng ký trước trực tuyến có thể nhận thẻ tại Quầy nhanh A."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước động từ <code>pre-registered</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Người tham dự đã đăng ký trước trực tuyến có thể nhận thẻ tại Quầy nhanh A."
   },
   {
     "id": 131,
@@ -1960,12 +1960,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Hotels ______ lobbies underwent remodeling saw a twenty-percent jump in reviews.",
     "options": {
       "A": "which",
-      "B": "who",
-      "C": "whose",
+      "B": "whose",
+      "C": "who",
       "D": "where"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Dùng <code>whose</code> được cho cả vật/địa điểm để chỉ quan hệ sở hữu (<code>lobbies</code> của khách sạn). → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Các khách sạn có sảnh được cải tạo ghi nhận lượng đánh giá tăng hai mươi phần trăm."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Dùng <code>whose</code> được cho cả vật/địa điểm để chỉ quan hệ sở hữu (<code>lobbies</code> của khách sạn). → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Các khách sạn có sảnh được cải tạo ghi nhận lượng đánh giá tăng hai mươi phần trăm."
   },
   {
     "id": 132,
@@ -1976,11 +1976,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whom",
       "B": "that",
-      "C": "who",
-      "D": "which"
+      "C": "which",
+      "D": "who"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>three of</code> chỉ vật (<code>containers</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi kiểm tra mười container, ba chiếc trong số đó bị ẩm nhẹ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>three of</code> chỉ vật (<code>containers</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi kiểm tra mười container, ba chiếc trong số đó bị ẩm nhẹ."
   },
   {
     "id": 133,
@@ -1989,13 +1989,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The spokesperson, ______ journalists frequently quote, retired after thirty years.",
     "options": {
-      "A": "whom",
-      "B": "which",
+      "A": "which",
+      "B": "whom",
       "C": "whose",
       "D": "that"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Mệnh đề không xác định chỉ người làm tân ngữ của <code>journalists frequently quote</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Người phát ngôn, người thường được nhà báo trích lời, đã nghỉ hưu sau ba mươi năm."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Mệnh đề không xác định chỉ người làm tân ngữ của <code>journalists frequently quote</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Người phát ngôn, người thường được nhà báo trích lời, đã nghỉ hưu sau ba mươi năm."
   },
   {
     "id": 134,
@@ -2005,12 +2005,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "We interviewed a chef ______ pastries appear in three downtown boutiques.",
     "options": {
       "A": "who",
-      "B": "whose",
+      "B": "which",
       "C": "whom",
-      "D": "which"
+      "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>pastries</code> (bánh ngọt của đầu bếp) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi phỏng vấn một đầu bếp có các loại bánh bán tại ba cửa hàng trung tâm."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>pastries</code> (bánh ngọt của đầu bếp) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi phỏng vấn một đầu bếp có các loại bánh bán tại ba cửa hàng trung tâm."
   },
   {
     "id": 135,
@@ -2021,11 +2021,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whom",
       "B": "that",
-      "C": "which",
-      "D": "who"
+      "C": "who",
+      "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>two of</code> chỉ vật (<code>four delivery routes</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Họ đánh giá bốn tuyến giao hàng, hai trong số đó rút ngắn thời gian vận chuyển một nửa."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>two of</code> chỉ vật (<code>four delivery routes</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Họ đánh giá bốn tuyến giao hàng, hai trong số đó rút ngắn thời gian vận chuyển một nửa."
   },
   {
     "id": 136,
@@ -2036,11 +2036,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "which",
       "B": "whose",
-      "C": "where",
-      "D": "whom"
+      "C": "whom",
+      "D": "where"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người cho <code>finance invited</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các kiểm toán viên mà phòng tài chính mời đã đến vào sáng thứ Hai để kiểm tra hồ sơ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Tân ngữ chỉ người cho <code>finance invited</code> → <code>whom</code>. → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Các kiểm toán viên mà phòng tài chính mời đã đến vào sáng thứ Hai để kiểm tra hồ sơ."
   },
   {
     "id": 137,
@@ -2065,12 +2065,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Employees may choose ______ conference track aligns best with their career goals.",
     "options": {
       "A": "whoever",
-      "B": "whichever",
-      "C": "whom",
+      "B": "whom",
+      "C": "whichever",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>conference track</code> chỉ lựa chọn trong nhóm có sẵn → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Nhân viên có thể chọn bất kỳ chuyên đề hội thảo nào phù hợp nhất với mục tiêu nghề nghiệp."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>conference track</code> chỉ lựa chọn trong nhóm có sẵn → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Nhân viên có thể chọn bất kỳ chuyên đề hội thảo nào phù hợp nhất với mục tiêu nghề nghiệp."
   },
   {
     "id": 139,
@@ -2079,13 +2079,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "This is the only courier service ______ guarantees overnight customs clearance.",
     "options": {
-      "A": "who",
+      "A": "that",
       "B": "whom",
-      "C": "that",
+      "C": "who",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau cụm giới hạn <code>the only</code> chỉ vật → ưu tiên dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Đây là dịch vụ chuyển phát duy nhất đảm bảo thông quan qua đêm."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau cụm giới hạn <code>the only</code> chỉ vật → ưu tiên dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Đây là dịch vụ chuyển phát duy nhất đảm bảo thông quan qua đêm."
   },
   {
     "id": 140,
@@ -2095,12 +2095,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Our manager explained the main reason ______ we postponed the system upgrade.",
     "options": {
       "A": "where",
-      "B": "which",
+      "B": "why",
       "C": "who",
-      "D": "why"
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Cụm cố định: <code>the reason why + S + V</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Quản lý giải thích lý do chính khiến chúng tôi hoãn nâng cấp hệ thống."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Cụm cố định: <code>the reason why + S + V</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>why</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Quản lý giải thích lý do chính khiến chúng tôi hoãn nâng cấp hệ thống."
   },
   {
     "id": 141,
@@ -2126,11 +2126,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "whom",
-      "C": "which",
-      "D": "whose"
+      "C": "whose",
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>keynote</code> (bài phát biểu chính của bà Tanaka) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bà Tanaka, người có bài phát biểu thu hút hơn sáu trăm người dự, sẽ quay lại năm sau."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>keynote</code> (bài phát biểu chính của bà Tanaka) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Bà Tanaka, người có bài phát biểu thu hút hơn sáu trăm người dự, sẽ quay lại năm sau."
   },
   {
     "id": 143,
@@ -2139,13 +2139,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The terms on ______ the two firms settled will remain confidential.",
     "options": {
-      "A": "which",
+      "A": "when",
       "B": "that",
       "C": "where",
-      "D": "when"
+      "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>on</code> chỉ vật (<code>terms</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Các điều khoản mà hai công ty thống nhất sẽ được giữ bí mật."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>on</code> chỉ vật (<code>terms</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các điều khoản mà hai công ty thống nhất sẽ được giữ bí mật."
   },
   {
     "id": 144,
@@ -2155,12 +2155,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Anyone ______ spots a broken scanner should log a ticket with IT immediately.",
     "options": {
       "A": "whom",
-      "B": "who",
+      "B": "which",
       "C": "whose",
-      "D": "which"
+      "D": "who"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau đại từ bất định chỉ người <code>Anyone</code> làm chủ ngữ → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ ai phát hiện máy quét hỏng cần gửi phiếu báo cho phòng CNTT ngay."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Sau đại từ bất định chỉ người <code>Anyone</code> làm chủ ngữ → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bất kỳ ai phát hiện máy quét hỏng cần gửi phiếu báo cho phòng CNTT ngay."
   },
   {
     "id": 145,
@@ -2169,13 +2169,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The agency ______ bid offered the fastest timeline won the municipal contract.",
     "options": {
-      "A": "which",
+      "A": "whose",
       "B": "who",
-      "C": "whose",
+      "C": "which",
       "D": "that"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>bid</code> (hồ sơ thầu của công ty) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Công ty có hồ sơ thầu cam kết tiến độ nhanh nhất đã trúng hợp đồng thành phố."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>bid</code> (hồ sơ thầu của công ty) → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Công ty có hồ sơ thầu cam kết tiến độ nhanh nhất đã trúng hợp đồng thành phố."
   },
   {
     "id": 146,
@@ -2184,13 +2184,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The tool with ______ technicians calibrate sensors ships inside the case.",
     "options": {
-      "A": "that",
+      "A": "which",
       "B": "what",
       "C": "where",
-      "D": "which"
+      "D": "that"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>with</code> chỉ vật (<code>The tool</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Dụng cụ dùng để kỹ thuật viên hiệu chuẩn cảm biến được đóng kèm trong hộp."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>with</code> chỉ vật (<code>The tool</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Dụng cụ dùng để kỹ thuật viên hiệu chuẩn cảm biến được đóng kèm trong hộp."
   },
   {
     "id": 147,
@@ -2199,13 +2199,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Subscribers ______ renew early keep last year's lower monthly membership fee.",
     "options": {
-      "A": "who",
-      "B": "whom",
+      "A": "whom",
+      "B": "who",
       "C": "whose",
       "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>renew</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người đăng ký gia hạn sớm vẫn giữ mức phí hội viên thấp của năm ngoái."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>renew</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Người đăng ký gia hạn sớm vẫn giữ mức phí hội viên thấp của năm ngoái."
   },
   {
     "id": 148,
@@ -2231,11 +2231,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whomever",
       "B": "whatever",
-      "C": "whoever",
-      "D": "which"
+      "C": "which",
+      "D": "whoever"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chỗ trống làm chủ ngữ cho <code>needs</code> → chọn <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whoever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Chuyên viên hỗ trợ sẽ vui lòng giúp đỡ bất kỳ ai cần đặt lại mật khẩu."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Chỗ trống làm chủ ngữ cho <code>needs</code> → chọn <code>whoever</code>. → chọn đại từ quan hệ kép <code>whoever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whoever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chuyên viên hỗ trợ sẽ vui lòng giúp đỡ bất kỳ ai cần đặt lại mật khẩu."
   },
   {
     "id": 150,
@@ -2245,12 +2245,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Everything ______ the committee recommended has been added to next year's budget.",
     "options": {
       "A": "who",
-      "B": "whom",
+      "B": "that",
       "C": "whose",
-      "D": "that"
+      "D": "whom"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau đại từ bất định <code>Everything</code> bắt buộc dùng <code>that</code> (không dùng <code>which</code>). → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi điều ủy ban khuyến nghị đều đã được bổ sung vào ngân sách năm tới."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau đại từ bất định <code>Everything</code> bắt buộc dùng <code>that</code> (không dùng <code>which</code>). → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Mọi điều ủy ban khuyến nghị đều đã được bổ sung vào ngân sách năm tới."
   },
   {
     "id": 151,
@@ -2259,13 +2259,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Please store signed leases in the vault ______ archival records are kept.",
     "options": {
-      "A": "where",
+      "A": "when",
       "B": "which",
-      "C": "when",
+      "C": "where",
       "D": "whose"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Chỉ địa điểm <code>the vault</code> + mệnh đề đầy đủ <code>archival records are kept</code> → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Vui lòng cất hợp đồng thuê đã ký trong kho két nơi lưu giữ hồ sơ lưu trữ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Chỉ địa điểm <code>the vault</code> + mệnh đề đầy đủ <code>archival records are kept</code> → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Vui lòng cất hợp đồng thuê đã ký trong kho két nơi lưu giữ hồ sơ lưu trữ."
   },
   {
     "id": 152,
@@ -2275,12 +2275,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Choose ______ shipping speed best balances budget and arrival urgency.",
     "options": {
       "A": "whoever",
-      "B": "whichever",
-      "C": "whom",
+      "B": "whom",
+      "C": "whichever",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>shipping speed</code> chỉ lựa chọn trong nhóm có sẵn → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Hãy chọn tốc độ giao hàng nào cân bằng tốt nhất giữa ngân sách và độ khẩn cấp."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>shipping speed</code> chỉ lựa chọn trong nhóm có sẵn → <code>whichever</code>. → chọn đại từ quan hệ kép <code>whichever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whichever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Hãy chọn tốc độ giao hàng nào cân bằng tốt nhất giữa ngân sách và độ khẩn cấp."
   },
   {
     "id": 153,
@@ -2291,11 +2291,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "that",
       "B": "who",
-      "C": "which",
-      "D": "whose"
+      "C": "whose",
+      "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ vật → chỉ dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Bản tin khu vực của chúng tôi, tiếp cận mười hai nghìn người đăng ký, phát hành hàng tháng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ vật → chỉ dùng <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bản tin khu vực của chúng tôi, tiếp cận mười hai nghìn người đăng ký, phát hành hàng tháng."
   },
   {
     "id": 154,
@@ -2306,11 +2306,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "where",
       "B": "which",
-      "C": "when",
-      "D": "why"
+      "C": "why",
+      "D": "when"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ <code>the reason</code> + mệnh đề đầy đủ → <code>why</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Không ai hiểu rõ lý do vì sao vụ sáp nhập nước ngoài đột ngột đình trệ."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ <code>the reason</code> + mệnh đề đầy đủ → <code>why</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>why</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Không ai hiểu rõ lý do vì sao vụ sáp nhập nước ngoài đột ngột đình trệ."
   },
   {
     "id": 155,
@@ -2319,13 +2319,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "All bonus checks arrived on time, ______ boosted morale across the warehouse.",
     "options": {
-      "A": "which",
-      "B": "that",
+      "A": "that",
+      "B": "which",
       "C": "what",
       "D": "who"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Thay cho cả mệnh đề phía trước sau dấu phẩy → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Toàn bộ tiền thưởng đến đúng hạn, điều này nâng cao tinh thần làm việc khắp kho hàng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Thay cho cả mệnh đề phía trước sau dấu phẩy → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>what</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Toàn bộ tiền thưởng đến đúng hạn, điều này nâng cao tinh thần làm việc khắp kho hàng."
   },
   {
     "id": 156,
@@ -2334,13 +2334,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "All equipment ______ exceeds warranty age should be flagged for replacement.",
     "options": {
-      "A": "who",
-      "B": "that",
+      "A": "that",
+      "B": "who",
       "C": "whom",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>exceeds</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Mọi thiết bị quá tuổi bảo hành nên được đánh dấu để thay thế."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>exceeds</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Mọi thiết bị quá tuổi bảo hành nên được đánh dấu để thay thế."
   },
   {
     "id": 157,
@@ -2349,13 +2349,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The memo clarifies the reason ______ reimbursement receipts require timestamps.",
     "options": {
-      "A": "where",
+      "A": "why",
       "B": "which",
-      "C": "why",
+      "C": "where",
       "D": "when"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau <code>the reason</code> + mệnh đề đầy đủ → <code>why</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>why</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Thông báo làm rõ lý do biên lai hoàn tiền cần có dấu thời gian."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau <code>the reason</code> + mệnh đề đầy đủ → <code>why</code>. → chọn trạng từ quan hệ (why) <code>why</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>why</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Thông báo làm rõ lý do biên lai hoàn tiền cần có dấu thời gian."
   },
   {
     "id": 158,
@@ -2409,13 +2409,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The prototype ______ engineers tested yesterday exceeded all durability standards.",
     "options": {
-      "A": "which",
+      "A": "whose",
       "B": "who",
       "C": "whom",
-      "D": "whose"
+      "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho vật <code>The prototype</code> làm tân ngữ cho <code>engineers tested</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Mẫu thử mà các kỹ sư kiểm tra hôm qua đã vượt mọi tiêu chuẩn độ bền."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Thay cho vật <code>The prototype</code> làm tân ngữ cho <code>engineers tested</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mẫu thử mà các kỹ sư kiểm tra hôm qua đã vượt mọi tiêu chuẩn độ bền."
   },
   {
     "id": 162,
@@ -2441,11 +2441,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "Which",
       "B": "That",
-      "C": "What",
-      "D": "Who"
+      "C": "Who",
+      "D": "What"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng đầu câu làm mệnh đề danh từ chủ ngữ ('điều gây ấn tượng nhất là...') → <code>What</code>. → chọn đại từ quan hệ (what) <code>What</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>That</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>What</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Who</code><br><strong>• Dịch nghĩa:</strong> Điều gây ấn tượng nhất với kiểm toán viên là hồ sơ được sắp xếp gọn gàng."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng đầu câu làm mệnh đề danh từ chủ ngữ ('điều gây ấn tượng nhất là...') → <code>What</code>. → chọn đại từ quan hệ (what) <code>What</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>That</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>What</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Điều gây ấn tượng nhất với kiểm toán viên là hồ sơ được sắp xếp gọn gàng."
   },
   {
     "id": 164,
@@ -2454,13 +2454,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Any invoice ______ lacks a manager's signature will be returned unprocessed.",
     "options": {
-      "A": "who",
+      "A": "that",
       "B": "whom",
       "C": "whose",
-      "D": "that"
+      "D": "who"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>lacks</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Mọi hóa đơn thiếu chữ ký quản lý sẽ bị hoàn trả mà chưa xử lý."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>lacks</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Mọi hóa đơn thiếu chữ ký quản lý sẽ bị hoàn trả mà chưa xử lý."
   },
   {
     "id": 165,
@@ -2469,13 +2469,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Please drop returns at the desk ______ the green banners are hanging.",
     "options": {
-      "A": "where",
+      "A": "when",
       "B": "which",
-      "C": "when",
+      "C": "where",
       "D": "whose"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau nơi chốn <code>the desk</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Vui lòng gửi hàng hoàn trả tại quầy nơi treo các biểu ngữ màu xanh lá."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau nơi chốn <code>the desk</code> + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Vui lòng gửi hàng hoàn trả tại quầy nơi treo các biểu ngữ màu xanh lá."
   },
   {
     "id": 166,
@@ -2501,11 +2501,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "whom",
-      "C": "which",
-      "D": "whose"
+      "C": "whose",
+      "D": "which"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>rewards</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Họ áp dụng chính sách thưởng tín dụng đi lại hàng tháng cho nhân viên đi chung xe."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>rewards</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Họ áp dụng chính sách thưởng tín dụng đi lại hàng tháng cho nhân viên đi chung xe."
   },
   {
     "id": 168,
@@ -2515,12 +2515,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Kyoto, ______ our partner studio operates, hosts an annual ceramics fair.",
     "options": {
       "A": "which",
-      "B": "when",
+      "B": "where",
       "C": "that",
-      "D": "where"
+      "D": "when"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ thành phố/nơi chốn + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Kyoto, nơi xưởng đối tác hoạt động, tổ chức hội chợ gốm sứ thường niên."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau dấu phẩy chỉ thành phố/nơi chốn + mệnh đề đầy đủ → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code><br><strong>• Dịch nghĩa:</strong> Kyoto, nơi xưởng đối tác hoạt động, tổ chức hội chợ gốm sứ thường niên."
   },
   {
     "id": 169,
@@ -2544,13 +2544,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "ETS 2021 · T05 · P5 #129",
     "question": "Employees ______ cars are parked in designated client spaces should move them immediately.",
     "options": {
-      "A": "those",
-      "B": "whose",
+      "A": "whose",
+      "B": "those",
       "C": "other",
       "D": "who"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>cars</code> chỉ xe của nhân viên → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>those</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>other</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Nhân viên có xe đỗ tại khu vực dành riêng cho khách hàng vui lòng di chuyển xe ngay lập tức."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>cars</code> chỉ xe của nhân viên → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>those</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>other</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Nhân viên có xe đỗ tại khu vực dành riêng cho khách hàng vui lòng di chuyển xe ngay lập tức."
   },
   {
     "id": 171,
@@ -2560,12 +2560,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "We received twenty proposals, several of ______ included innovative cost reductions.",
     "options": {
       "A": "whom",
-      "B": "that",
-      "C": "which",
+      "B": "which",
+      "C": "that",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>several of</code> chỉ vật (<code>proposals</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi nhận được hai mươi bản đề xuất, vài bản có giải pháp tiết kiệm chi phí sáng tạo."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>several of</code> chỉ vật (<code>proposals</code>) → dùng <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi nhận được hai mươi bản đề xuất, vài bản có giải pháp tiết kiệm chi phí sáng tạo."
   },
   {
     "id": 172,
@@ -2576,11 +2576,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whom",
       "B": "whose",
-      "C": "which",
-      "D": "who"
+      "C": "who",
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước động từ <code>assist</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhân viên bán lẻ hỗ trợ khách VIP được huấn luyện chuyên sâu về sản phẩm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước động từ <code>assist</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Nhân viên bán lẻ hỗ trợ khách VIP được huấn luyện chuyên sâu về sản phẩm."
   },
   {
     "id": 173,
@@ -2589,13 +2589,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Contractors ______ insurance policies expired must renew them before Monday.",
     "options": {
-      "A": "whose",
+      "A": "whom",
       "B": "who",
-      "C": "whom",
+      "C": "whose",
       "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>insurance policies</code> → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Các nhà thầu có hợp đồng bảo hiểm hết hạn phải gia hạn trước thứ Hai."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>insurance policies</code> → chọn <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Các nhà thầu có hợp đồng bảo hiểm hết hạn phải gia hạn trước thứ Hai."
   },
   {
     "id": 174,
@@ -2605,12 +2605,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The director for ______ I drafted this deck transferred to Tokyo yesterday.",
     "options": {
       "A": "who",
-      "B": "whom",
+      "B": "which",
       "C": "that",
-      "D": "which"
+      "D": "whom"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>for</code> chỉ người (<code>The director</code>) → <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Vị giám đốc mà tôi soạn bộ slide này đã chuyển sang Tokyo hôm qua."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>for</code> chỉ người (<code>The director</code>) → <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vị giám đốc mà tôi soạn bộ slide này đã chuyển sang Tokyo hôm qua."
   },
   {
     "id": 175,
@@ -2634,13 +2634,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Employees ______ ID badges fail to scan should visit Security on floor one.",
     "options": {
-      "A": "who",
+      "A": "whose",
       "B": "whom",
       "C": "which",
-      "D": "whose"
+      "D": "who"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>ID badges</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhân viên có thẻ ID quét lỗi nên xuống Phòng An ninh tầng một."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>ID badges</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Nhân viên có thẻ ID quét lỗi nên xuống Phòng An ninh tầng một."
   },
   {
     "id": 177,
@@ -2649,13 +2649,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Our agency invited five journalists, three of ______ wrote glowing reviews.",
     "options": {
-      "A": "whom",
+      "A": "whose",
       "B": "who",
       "C": "which",
-      "D": "whose"
+      "D": "whom"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>three of</code> chỉ người (<code>journalists</code>) → <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Công ty mời năm nhà báo, ba người trong số đó viết bài đánh giá rất tích cực."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>three of</code> chỉ người (<code>journalists</code>) → <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty mời năm nhà báo, ba người trong số đó viết bài đánh giá rất tích cực."
   },
   {
     "id": 178,
@@ -2694,13 +2694,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "That is precisely ______ our customers requested during last quarter's survey.",
     "options": {
-      "A": "which",
+      "A": "what",
       "B": "that",
       "C": "whose",
-      "D": "what"
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đại từ quan hệ bao hàm danh từ <code>what</code> (= the thing that: điều mà). → chọn đại từ quan hệ (what) <code>what</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>what</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đó chính xác là điều khách hàng đã yêu cầu trong cuộc khảo sát quý trước."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đại từ quan hệ bao hàm danh từ <code>what</code> (= the thing that: điều mà). → chọn đại từ quan hệ (what) <code>what</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>what</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Đó chính xác là điều khách hàng đã yêu cầu trong cuộc khảo sát quý trước."
   },
   {
     "id": 181,
@@ -2726,11 +2726,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "who",
       "B": "that",
-      "C": "which",
-      "D": "whom"
+      "C": "whom",
+      "D": "which"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>with</code> chỉ đối tác/con người → dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các nhà cung cấp mà chúng tôi hợp tác chặt chẽ nhất hoạt động gần cảng Osaka."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>with</code> chỉ đối tác/con người → dùng <code>whom</code>. → chọn giới từ + whom <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Các nhà cung cấp mà chúng tôi hợp tác chặt chẽ nhất hoạt động gần cảng Osaka."
   },
   {
     "id": 183,
@@ -2739,13 +2739,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The retiring director, ______ everyone admired, received a custom engraved watch.",
     "options": {
-      "A": "whom",
-      "B": "which",
+      "A": "which",
+      "B": "whom",
       "C": "whose",
       "D": "that"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Mệnh đề không xác định chỉ người làm tân ngữ của <code>everyone admired</code> → <code>whom</code> (không dùng <code>that</code> sau dấu phẩy). → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Giám đốc sắp nghỉ hưu, người được mọi người ngưỡng mộ, đã nhận một chiếc đồng hồ khắc tên riêng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Mệnh đề không xác định chỉ người làm tân ngữ của <code>everyone admired</code> → <code>whom</code> (không dùng <code>that</code> sau dấu phẩy). → chọn đại từ quan hệ (whom) <code>whom</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Giám đốc sắp nghỉ hưu, người được mọi người ngưỡng mộ, đã nhận một chiếc đồng hồ khắc tên riêng."
   },
   {
     "id": 184,
@@ -2755,12 +2755,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "A bakery ______ sourdough bread won regional acclaim opened a second branch downtown.",
     "options": {
       "A": "which",
-      "B": "whose",
-      "C": "who",
+      "B": "who",
+      "C": "whose",
       "D": "that"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>sourdough bread</code> chỉ sản phẩm của tiệm bánh → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Một tiệm bánh có bánh mì men tự nhiên nổi tiếng trong vùng đã mở chi nhánh thứ hai ở trung tâm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>sourdough bread</code> chỉ sản phẩm của tiệm bánh → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Một tiệm bánh có bánh mì men tự nhiên nổi tiếng trong vùng đã mở chi nhánh thứ hai ở trung tâm."
   },
   {
     "id": 185,
@@ -2770,12 +2770,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Our store stocked fifty coats, most of ______ sold out during the weekend sale.",
     "options": {
       "A": "whom",
-      "B": "that",
-      "C": "which",
+      "B": "which",
+      "C": "that",
       "D": "who"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>most of</code> chỉ vật (<code>coats</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Cửa hàng nhập năm mươi chiếc áo khoác, phần lớn đã bán hết trong đợt giảm giá cuối tuần."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau <code>most of</code> chỉ vật (<code>coats</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Cửa hàng nhập năm mươi chiếc áo khoác, phần lớn đã bán hết trong đợt giảm giá cuối tuần."
   },
   {
     "id": 186,
@@ -2784,13 +2784,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Guests ______ prefer vegetarian dishes may notify catering prior to Wednesday.",
     "options": {
-      "A": "whom",
+      "A": "who",
       "B": "whose",
       "C": "which",
-      "D": "who"
+      "D": "whom"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>prefer</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Khách mời thích món chay có thể báo bộ phận tiệc trước thứ Tư."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>prefer</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Khách mời thích món chay có thể báo bộ phận tiệc trước thứ Tư."
   },
   {
     "id": 187,
@@ -2799,13 +2799,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The store ______ window display won awards saw weekend foot traffic double.",
     "options": {
-      "A": "whose",
-      "B": "which",
+      "A": "which",
+      "B": "whose",
       "C": "who",
       "D": "where"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>window display</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Cửa hàng có tủ kính trưng bày đoạt giải chứng kiến lượng khách cuối tuần tăng gấp đôi."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước cụm danh từ <code>window display</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>where</code><br><strong>• Dịch nghĩa:</strong> Cửa hàng có tủ kính trưng bày đoạt giải chứng kiến lượng khách cuối tuần tăng gấp đôi."
   },
   {
     "id": 188,
@@ -2814,13 +2814,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The account to ______ funds were wired belongs to our verified vendor.",
     "options": {
-      "A": "that",
-      "B": "which",
+      "A": "which",
+      "B": "that",
       "C": "where",
       "D": "whom"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>to</code> chỉ vật (<code>The account</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Tài khoản nhận chuyển khoản thuộc về nhà cung cấp đã xác minh của chúng tôi."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Giới từ + Đại từ quan hệ<br><strong>• Phân tích:</strong> Sau giới từ <code>to</code> chỉ vật (<code>The account</code>) → <code>which</code>. → chọn giới từ + which <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Tài khoản nhận chuyển khoản thuộc về nhà cung cấp đã xác minh của chúng tôi."
   },
   {
     "id": 189,
@@ -2831,11 +2831,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "options": {
       "A": "whom",
       "B": "whose",
-      "C": "who",
-      "D": "which"
+      "C": "which",
+      "D": "who"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>misplace</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Hành khách làm mất thẻ lên máy bay nên tới ngay quầy cổng số 4."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ người trước <code>misplace</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hành khách làm mất thẻ lên máy bay nên tới ngay quầy cổng số 4."
   },
   {
     "id": 190,
@@ -2844,13 +2844,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The musician ______ studio hosted the benefit concert donated all ticket revenue.",
     "options": {
-      "A": "who",
+      "A": "whose",
       "B": "whom",
       "C": "which",
-      "D": "whose"
+      "D": "who"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>studio</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhạc sĩ có phòng thu tổ chức đêm nhạc từ thiện đã quyên góp toàn bộ tiền vé."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Sở hữu (whose)<br><strong>• Phân tích:</strong> Trước danh từ <code>studio</code> → <code>whose</code>. → chọn đại từ quan hệ (whose) <code>whose</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Nhạc sĩ có phòng thu tổ chức đêm nhạc từ thiện đã quyên góp toàn bộ tiền vé."
   },
   {
     "id": 191,
@@ -2859,13 +2859,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Order ______ supplies you need to keep the downtown print room running smoothly.",
     "options": {
-      "A": "whatever",
+      "A": "whom",
       "B": "whoever",
       "C": "whomever",
-      "D": "whom"
+      "D": "whatever"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>supplies</code> nghĩa 'bất cứ vật tư gì' → <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whatever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whom</code><br><strong>• Dịch nghĩa:</strong> Hãy đặt bất kỳ vật tư nào bạn cần để giữ phòng in trung tâm hoạt động trơn tru."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>supplies</code> nghĩa 'bất cứ vật tư gì' → <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whatever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hãy đặt bất kỳ vật tư nào bạn cần để giữ phòng in trung tâm hoạt động trơn tru."
   },
   {
     "id": 192,
@@ -2875,12 +2875,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "We purchased the most affordable scanner ______ met our color-resolution needs.",
     "options": {
       "A": "who",
-      "B": "that",
-      "C": "whom",
+      "B": "whom",
+      "C": "that",
       "D": "whose"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau so sánh nhất <code>the most affordable</code> chỉ vật → ưu tiên dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi đã mua mẫu máy quét giá hợp lý nhất mà vẫn đáp ứng độ phân giải màu."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Sau so sánh nhất <code>the most affordable</code> chỉ vật → ưu tiên dùng <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi đã mua mẫu máy quét giá hợp lý nhất mà vẫn đáp ứng độ phân giải màu."
   },
   {
     "id": 193,
@@ -2890,12 +2890,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "The coastal warehouse ______ we store seasonal clothing needs roof repairs.",
     "options": {
       "A": "which",
-      "B": "when",
-      "C": "where",
+      "B": "where",
+      "C": "when",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau <code>The coastal warehouse</code> và trước mệnh đề đủ S+V+O → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Nhà kho ven biển nơi chúng tôi chứa quần áo theo mùa cần sửa lại mái."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau <code>The coastal warehouse</code> và trước mệnh đề đủ S+V+O → <code>where</code>. → chọn trạng từ quan hệ (where) <code>where</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>when</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Nhà kho ven biển nơi chúng tôi chứa quần áo theo mùa cần sửa lại mái."
   },
   {
     "id": 194,
@@ -2905,12 +2905,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Our chef prepares ______ dish the guest requests for private banquet menus.",
     "options": {
       "A": "whoever",
-      "B": "whomever",
+      "B": "whatever",
       "C": "whom",
-      "D": "whatever"
+      "D": "whomever"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>dish</code> nghĩa 'bất kỳ món nào' → <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whomever</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whatever</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đầu bếp sẽ chuẩn bị bất kỳ món nào khách yêu cầu cho thực đơn tiệc riêng."
+    "answer": "B",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Trước danh từ <code>dish</code> nghĩa 'bất kỳ món nào' → <code>whatever</code>. → chọn đại từ quan hệ kép <code>whatever</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whoever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whatever</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whomever</code><br><strong>• Dịch nghĩa:</strong> Đầu bếp sẽ chuẩn bị bất kỳ món nào khách yêu cầu cho thực đơn tiệc riêng."
   },
   {
     "id": 195,
@@ -2919,13 +2919,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The factory purchased automated cutters ______ doubled daily packaging speed.",
     "options": {
-      "A": "which",
+      "A": "whose",
       "B": "who",
       "C": "whom",
-      "D": "whose"
+      "D": "which"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>doubled</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Nhà máy đã mua máy cắt tự động giúp tăng gấp đôi tốc độ đóng gói mỗi ngày."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>doubled</code> → <code>which</code>. → chọn đại từ quan hệ (which) <code>which</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà máy đã mua máy cắt tự động giúp tăng gấp đôi tốc độ đóng gói mỗi ngày."
   },
   {
     "id": 196,
@@ -2935,12 +2935,12 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "I still recall the morning ______ our startup landed its first global client.",
     "options": {
       "A": "where",
-      "B": "when",
+      "B": "why",
       "C": "which",
-      "D": "why"
+      "D": "when"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the morning</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Tôi vẫn nhớ buổi sáng startup chúng tôi ký được khách hàng toàn cầu đầu tiên."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau danh từ thời gian <code>the morning</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>why</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tôi vẫn nhớ buổi sáng startup chúng tôi ký được khách hàng toàn cầu đầu tiên."
   },
   {
     "id": 197,
@@ -2949,13 +2949,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "That brief webinar delivered ______ our sales team had been missing for months.",
     "options": {
-      "A": "which",
+      "A": "what",
       "B": "that",
-      "C": "what",
+      "C": "which",
       "D": "whose"
     },
-    "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Không có danh từ tiền tố sau <code>delivered</code> → dùng <code>what</code> (= điều mà). → chọn đại từ quan hệ (what) <code>what</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>what</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Buổi hội thảo trực tuyến ngắn đó mang lại đúng điều đội kinh doanh đã thiếu suốt nhiều tháng."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ quan hệ kép & Nâng cao<br><strong>• Phân tích:</strong> Không có danh từ tiền tố sau <code>delivered</code> → dùng <code>what</code> (= điều mà). → chọn đại từ quan hệ (what) <code>what</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>what</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>that</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>whose</code><br><strong>• Dịch nghĩa:</strong> Buổi hội thảo trực tuyến ngắn đó mang lại đúng điều đội kinh doanh đã thiếu suốt nhiều tháng."
   },
   {
     "id": 198,
@@ -2964,13 +2964,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "The hotel offers breakfast packages ______ suit both families and solo travelers.",
     "options": {
-      "A": "who",
+      "A": "that",
       "B": "whom",
       "C": "whose",
-      "D": "that"
+      "D": "who"
     },
-    "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>suit</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>who</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Khách sạn có gói ăn sáng phù hợp cho cả gia đình và khách đi một mình."
+    "answer": "A",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ vật (which / that)<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật trước <code>suit</code> → <code>that</code>. → chọn đại từ quan hệ (that) <code>that</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>that</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>who</code><br><strong>• Dịch nghĩa:</strong> Khách sạn có gói ăn sáng phù hợp cho cả gia đình và khách đi một mình."
   },
   {
     "id": 199,
@@ -2979,13 +2979,13 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "source": "Biên soạn thêm",
     "question": "Year-end is the busiest season ______ fulfillment centers double shift staffing.",
     "options": {
-      "A": "when",
+      "A": "why",
       "B": "where",
       "C": "which",
-      "D": "why"
+      "D": "when"
     },
-    "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau thời điểm <code>the busiest season</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>when</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>why</code><br><strong>• Dịch nghĩa:</strong> Cuối năm là mùa bận rộn nhất khi các trung tâm giao vận tăng gấp đôi nhân sự ca trực."
+    "answer": "D",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Trạng từ quan hệ (where/when/why)<br><strong>• Phân tích:</strong> Sau thời điểm <code>the busiest season</code> + mệnh đề đầy đủ → <code>when</code>. → chọn trạng từ quan hệ (when) <code>when</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>why</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>where</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>when</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cuối năm là mùa bận rộn nhất khi các trung tâm giao vận tăng gấp đôi nhân sự ca trực."
   },
   {
     "id": 200,
@@ -2995,11 +2995,11 @@ window.TOEIC_GRAMMAR_BANKS[11] = [
     "question": "Any visitor ______ arrives after 5:00 P.M. must sign in at the night security desk.",
     "options": {
       "A": "whom",
-      "B": "who",
-      "C": "whose",
+      "B": "whose",
+      "C": "who",
       "D": "which"
     },
-    "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Thay cho người (<code>Any visitor</code>) làm chủ ngữ cho động từ <code>arrives</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ khách nào đến sau 5 giờ chiều đều phải ký tên tại bàn bảo vệ ca đêm."
+    "answer": "C",
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Mệnh đề quan hệ / Đại từ chỉ người (who / whom)<br><strong>• Phân tích:</strong> Thay cho người (<code>Any visitor</code>) làm chủ ngữ cho động từ <code>arrives</code> → <code>who</code>. → chọn đại từ quan hệ (who) <code>who</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>whom</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>whose</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>who</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>which</code><br><strong>• Dịch nghĩa:</strong> Bất kỳ khách nào đến sau 5 giờ chiều đều phải ký tên tại bàn bảo vệ ca đêm."
   }
 ];
