@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PHÒNG LUYỆN NGỮ PHÁP TOEIC – English with Miss Nguyet</title>
+  <title>TOEIC GRAMMAR</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50%' y='68%' font-size='60' font-weight='bold' text-anchor='middle' fill='white' font-family='sans-serif'>G</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto+Serif:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="css/styles.css?v=3.6">
+  <link rel="stylesheet" href="css/styles.css?v=3.7">
 </head>
 <body>
   <div class="bg-orb bg-orb-rose" aria-hidden="true"></div>
@@ -112,36 +113,37 @@
     </div>
   </div>
 
-  <!-- Login Modal (Name & Class Code) -->
+  <!-- Login Modal (Unified TOEIC Format) -->
   <div class="login-overlay" id="nameEntryOverlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle" style="display: none;">
     <div class="login-card">
       <button type="button" class="login-close-btn" id="closeLoginBtn" aria-label="Đóng khung đăng nhập" style="display: none;">
         <i class="fa-solid fa-xmark"></i>
       </button>
       <div class="login-avatar">
-        <span class="avatar-ring avatar-ring-lg">
+        <div class="login-avatar-halo">
           <img src="miss_nguyet.jpg" alt="Miss Nguyet">
-        </span>
+        </div>
+        <span class="login-instructor-badge">★ LEAD INSTRUCTOR</span>
       </div>
-      <span class="login-pill"><i class="fa-solid fa-graduation-cap"></i> ENGLISH WITH MISS NGUYET</span>
-      <h2 class="login-title" id="loginTitle">PHÒNG LUYỆN NGỮ PHÁP TOEIC</h2>
-      <p class="login-sub">Nhập họ tên và mã lớp để bắt đầu luyện tập nhé!</p>
+      <div class="login-welcome-tag">🎓 Welcome to Miss Nguyet's Class!</div>
+      <div class="login-course-label">TOEIC GRAMMAR</div>
+      <h2 class="login-title" id="loginTitle">NHẬP THÔNG TIN<br/>ĐỂ BẮT ĐẦU HỌC 🚀</h2>
 
       <div class="login-form">
         <div class="login-field">
-          <label for="studentNameInput">Họ và tên</label>
-          <input type="text" id="studentNameInput" class="login-input" placeholder="Ví dụ: Nguyễn Minh Anh" autocomplete="name" maxlength="80">
-          <div class="login-error" id="nameInputError" role="alert">Vui lòng nhập họ và tên của bạn!</div>
+          <label for="studentNameInput">👤 Họ và tên học viên:</label>
+          <input type="text" id="studentNameInput" class="login-input" placeholder="Nhập họ và tên của bạn..." autocomplete="off" spellcheck="false" maxlength="80">
+          <div class="login-error" id="nameInputError" role="alert">Họ và tên không được để trống!</div>
         </div>
 
         <div class="login-field">
-          <label for="studentClassInput">Mã lớp</label>
-          <input type="text" id="studentClassInput" class="login-input login-input-upper" placeholder="Ví dụ: TOEIC2026" autocomplete="off" autocapitalize="characters" maxlength="30">
-          <div class="login-error" id="classInputError" role="alert"></div>
+          <label for="studentClassInput">🏫 Mã lớp học:</label>
+          <input type="text" id="studentClassInput" class="login-input login-input-upper" placeholder="Nhập mã lớp học..." autocomplete="off" spellcheck="false" autocapitalize="characters" maxlength="30">
+          <div class="login-error" id="classInputError" role="alert">Vui lòng nhập đúng mã lớp học!</div>
         </div>
 
-        <button type="button" class="btn-primary login-submit" id="startLearningBtn">
-          VÀO LUYỆN TẬP <i class="fa-solid fa-arrow-right"></i>
+        <button type="button" class="login-submit" id="startLearningBtn">
+          BẮT ĐẦU HỌC NGAY 🚀
         </button>
       </div>
     </div>
