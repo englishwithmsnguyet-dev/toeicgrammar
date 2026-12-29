@@ -537,7 +537,7 @@
         const ss = calcStats(t.id, list);
         const spct = ss.total ? Math.round((ss.answered / ss.total) * 100) : 0;
         return `
-          <button type="button" class="set-card" data-start-set="${s.id}">
+          <div class="set-card" data-start-set="${s.id}" role="button" tabindex="0">
             <span class="set-card-label">Bộ ${String(s.id).padStart(2, "0")} · ${list.length} câu</span>
             <span class="set-card-title">${esc(s.title)}</span>
             <span class="set-card-desc">${esc(s.desc)}</span>
@@ -548,7 +548,8 @@
               <span>${ss.answered}/${ss.total} câu</span>
               <span>${pawPill(ss.correct)}</span>
             </span>
-          </button>
+            ${ss.answered === ss.total && ss.total > 0 ? `<button type="button" class="set-report-link" data-report-set="${s.id}"><i class="fa-solid fa-file-lines"></i> Xem báo cáo (${ss.accuracy}%)</button>` : ""}
+          </div>
         `;
       })
       .join("");
@@ -602,8 +603,23 @@
     document.getElementById("startAllBtn").addEventListener("click", () => startPractice(t.id, "all"));
     document.getElementById("retryWrongBtn").addEventListener("click", () => startPractice(t.id, "wrong"));
     document.getElementById("resetTopicBtn").addEventListener("click", () => resetTopic(t.id));
+    mainEl.querySelectorAll("[data-report-set]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const setId = Number(btn.dataset.reportSet);
+        const setInfo = (t.sets || []).find((x) => x.id === setId);
+        const list = bank.filter((q) => q.set === setId);
+        openReportCard(t, setInfo ? `Bộ ${String(setId).padStart(2, "0")}: ${setInfo.title}` : `Bộ ${String(setId).padStart(2, "0")}`, list, setId);
+      });
+    });
     mainEl.querySelectorAll("[data-start-set]").forEach((btn) => {
       btn.addEventListener("click", () => startPractice(t.id, "set", Number(btn.dataset.startSet)));
+      btn.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          startPractice(t.id, "set", Number(btn.dataset.startSet));
+        }
+      });
     });
   }
 
@@ -678,7 +694,8 @@
               </div>
             </div>
             <div class="topic-action-row">
-              ${st.wrong ? `<button type="button" class="btn-primary" id="summaryWrongBtn"><i class="fa-solid fa-rotate-right"></i> Làm lại ${st.wrong} câu sai</button>` : ""}
+              <button type="button" class="btn-primary" id="openReportBtn"><i class="fa-solid fa-file-lines"></i> Xem phiếu báo cáo</button>
+              ${st.wrong ? `<button type="button" class="btn-secondary" id="summaryWrongBtn"><i class="fa-solid fa-rotate-right"></i> Làm lại ${st.wrong} câu sai</button>` : ""}
               <button type="button" class="btn-secondary" id="summaryBackBtn">Chọn bộ khác</button>
             </div>
           </div>
@@ -778,6 +795,8 @@
 
     document.getElementById("backTopicBtn").addEventListener("click", () => openTopic(t.id));
     document.getElementById("resetSessionBtn").addEventListener("click", resetCurrentItems);
+    const sReport = document.getElementById("openReportBtn");
+    if (sReport) sReport.addEventListener("click", () => openReportCard(t, modeLabel, state.items, state.setId));
     const sWrong = document.getElementById("summaryWrongBtn");
     if (sWrong) sWrong.addEventListener("click", () => startPractice(t.id, "wrong"));
     const sBack = document.getElementById("summaryBackBtn");
@@ -806,8 +825,12 @@
         else playWrongSound();
         render();
         state.justStampedId = null;
+        const afterStats = calcStats(t.id, state.items);
         if (window.JimmyAssistant) {
-          window.JimmyAssistant.onAnswer(choice === q.answer, calcStats(t.id, state.items));
+          window.JimmyAssistant.onAnswer(choice === q.answer, afterStats);
+        }
+        if (afterStats.total > 0 && afterStats.answered === afterStats.total) {
+          openReportCard(t, modeLabel, state.items, state.setId);
         }
       });
     });
@@ -1318,7 +1341,194 @@
     });
   }
 
+  // --- Result Report Card Modal ---
+  const reportOverlay = document.getElementById("reportCardOverlay");
+  const closeReportBtn = document.getElementById("closeReportBtn");
+  const copyReportBtn = document.getElementById("copyReportBtn");
+  const printReportBtn = document.getElementById("printReportBtn");
+  const reportRetryWrongBtn = document.getElementById("reportRetryWrongBtn");
+  const reportCopyStatus = document.getElementById("reportCopyStatus");
+  let activeReportCtx = null;
+
+  function evaluateReportTier(accuracy) {
+    if (accuracy >= 90) return { label: "XUẤT SẮC", cls: "report-tier-excellent" };
+    if (accuracy >= 80) return { label: "TỐT", cls: "report-tier-good" };
+    if (accuracy >= 65) return { label: "KHÁ", cls: "report-tier-fair" };
+    return { label: "CẦN CỐ GẮNG", cls: "report-tier-need" };
+  }
+
+  function buildReportData(topic, label, items, setId) {
+    const ansMap = getTopicAnswers(topic.id);
+    const subMap = {};
+    const wrongList = [];
+    let answered = 0, correct = 0;
+
+    items.forEach((q, idx) => {
+      const pick = ansMap[String(q.id)];
+      const stName = q.subtopic || "Tổng hợp";
+      if (!subMap[stName]) subMap[stName] = { name: stName, total: 0, correct: 0 };
+      subMap[stName].total++;
+      if (pick) {
+        answered++;
+        if (pick === q.answer) {
+          correct++;
+          subMap[stName].correct++;
+        } else {
+          wrongList.push({ idx, num: idx + 1, q, pick });
+        }
+      }
+    });
+
+    const total = items.length;
+    const wrong = wrongList.length;
+    const accuracy = answered ? Math.round((correct / answered) * 100) : 0;
+    const subtopics = Object.values(subMap).sort((a, b) => (a.correct / a.total) - (b.correct / b.total));
+    return {
+      topic,
+      label,
+      setId,
+      total,
+      answered,
+      correct,
+      wrong,
+      accuracy,
+      tier: evaluateReportTier(accuracy),
+      subtopics,
+      wrongList,
+      studentName: currentAuth ? currentAuth.name : "Học viên",
+      studentClass: currentAuth ? currentAuth.classCode : "—",
+      finishedAt: new Date().toLocaleString("vi-VN")
+    };
+  }
+
+  function formatReportText(data) {
+    const weak = data.subtopics
+      .filter((s) => s.correct < s.total)
+      .slice(0, 4)
+      .map((s) => `${s.name} (${s.correct}/${s.total})`)
+      .join(", ");
+    const wrongNums = data.wrongList.map((w) => `#${w.num} (${w.pick}→${w.q.answer})`).join(", ");
+    return [
+      "PHIẾU BÁO CÁO KẾT QUẢ — PHÒNG LUYỆN NGỮ PHÁP TOEIC",
+      `Học viên: ${data.studentName} | Lớp: ${data.studentClass}`,
+      `Bài luyện: ${data.topic.title} — ${data.label}`,
+      `Kết quả: ${data.correct}/${data.total} câu đúng (${data.accuracy}%) — ${data.tier.label}`,
+      `Dấu chân mèo: +${data.correct} | Câu sai: ${data.wrong}`,
+      weak ? `Cần ôn kỹ: ${weak}` : "Cần ôn kỹ: Không có (làm đúng toàn bộ!)",
+      wrongNums ? `Câu sai: ${wrongNums}` : "",
+      `Thời gian: ${data.finishedAt}`
+    ].filter(Boolean).join("\n");
+  }
+
+  function openReportCard(topic, label, items, setId) {
+    if (!reportOverlay || !topic || !items || !items.length) return;
+    const data = buildReportData(topic, label, items, setId);
+    activeReportCtx = { data, topic, setId };
+    if (reportCopyStatus) reportCopyStatus.textContent = "";
+
+    document.getElementById("reportSubtitle").textContent = `${topic.title} · ${label}`;
+    document.getElementById("reportMetaGrid").innerHTML = `
+      <div class="report-meta-item"><span>Học viên</span><strong>${esc(data.studentName)}</strong></div>
+      <div class="report-meta-item"><span>Mã lớp</span><strong>${esc(data.studentClass)}</strong></div>
+      <div class="report-meta-item"><span>Thời gian</span><strong>${esc(data.finishedAt)}</strong></div>
+      <div class="report-meta-item"><span>Xếp loại</span><span class="report-tier ${data.tier.cls}">${data.tier.label}</span></div>
+    `;
+    document.getElementById("reportKpiGrid").innerHTML = `
+      <div class="report-kpi-card"><span class="report-kpi-label">ĐIỂM SỐ</span><strong class="report-kpi-val">${data.correct}/${data.total}</strong></div>
+      <div class="report-kpi-card"><span class="report-kpi-label">CHÍNH XÁC</span><strong class="report-kpi-val">${data.accuracy}%</strong></div>
+      <div class="report-kpi-card is-green"><span class="report-kpi-label">CHÂN MÈO</span><strong class="report-kpi-val">+${data.correct}</strong></div>
+      <div class="report-kpi-card is-red"><span class="report-kpi-label">CÂU SAI</span><strong class="report-kpi-val">${data.wrong}</strong></div>
+    `;
+    document.getElementById("reportSubtopics").innerHTML = data.subtopics
+      .map((s) => {
+        const pct = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+        const barCls = pct >= 80 ? "is-ok" : pct < 60 ? "is-low" : "";
+        return `
+          <div class="report-sub-row">
+            <span class="report-sub-name" title="${esc(s.name)}">${esc(s.name)}</span>
+            <div class="report-sub-bar"><div class="report-sub-fill ${barCls}" style="width:${pct}%"></div></div>
+            <span class="report-sub-score">${s.correct}/${s.total}</span>
+          </div>
+        `;
+      })
+      .join("");
+
+    const wrongEl = document.getElementById("reportWrongList");
+    if (!data.wrongList.length) {
+      wrongEl.innerHTML = `<div class="report-perfect"><i class="fa-solid fa-star"></i> Tuyệt vời! Bạn làm đúng trọn vẹn ${data.total}/${data.total} câu!</div>`;
+    } else {
+      wrongEl.innerHTML = data.wrongList
+        .map((w) => {
+          const stem = String(w.q.question || "").replace(/______/g, "___");
+          return `
+            <button type="button" class="report-wrong-item" data-report-jump="${w.idx}">
+              <span class="report-wrong-stem"><strong>Câu ${w.num}:</strong> ${esc(stem)}</span>
+              <span class="report-wrong-ans"><span class="w-bad">${w.pick}</span> → <span class="w-good">${w.q.answer}</span></span>
+            </button>
+          `;
+        })
+        .join("");
+      wrongEl.querySelectorAll("[data-report-jump]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const jumpIdx = Number(btn.dataset.reportJump);
+          closeReportCard();
+          if (state.view !== "practice" || state.topicId !== topic.id || (setId && state.setId !== setId)) {
+            if (setId) startPractice(topic.id, "set", setId);
+            else startPractice(topic.id, "all");
+          }
+          state.currentIndex = jumpIdx;
+          state.filter = "all";
+          render();
+        });
+      });
+    }
+
+    if (reportRetryWrongBtn) {
+      reportRetryWrongBtn.style.display = data.wrong > 0 ? "inline-flex" : "none";
+      reportRetryWrongBtn.textContent = `Làm lại ${data.wrong} câu sai`;
+    }
+    reportOverlay.style.display = "flex";
+  }
+
+  function closeReportCard() {
+    if (reportOverlay) reportOverlay.style.display = "none";
+  }
+
+  if (closeReportBtn) closeReportBtn.addEventListener("click", closeReportCard);
+  if (reportOverlay) {
+    reportOverlay.addEventListener("click", (e) => {
+      if (e.target === reportOverlay) closeReportCard();
+    });
+  }
+  if (copyReportBtn) {
+    copyReportBtn.addEventListener("click", async () => {
+      if (!activeReportCtx) return;
+      const text = formatReportText(activeReportCtx.data);
+      try {
+        await navigator.clipboard.writeText(text);
+        if (reportCopyStatus) reportCopyStatus.textContent = "Đã copy phiếu báo cáo!";
+      } catch {
+        alert(text);
+      }
+    });
+  }
+  if (printReportBtn) {
+    printReportBtn.addEventListener("click", () => window.print());
+  }
+  if (reportRetryWrongBtn) {
+    reportRetryWrongBtn.addEventListener("click", () => {
+      if (!activeReportCtx) return;
+      const tid = activeReportCtx.topic.id;
+      closeReportCard();
+      startPractice(tid, "wrong");
+    });
+  }
+
   document.addEventListener("keydown", (e) => {
+    if (reportOverlay && reportOverlay.style.display === "flex") {
+      if (e.key === "Escape") closeReportCard();
+      return;
+    }
     if (backupOverlay && backupOverlay.style.display === "flex") {
       if (e.key === "Escape") closeBackupModal();
       return;
@@ -1341,8 +1551,17 @@
         else playWrongSound();
         render();
         state.justStampedId = null;
+        const afterStats = calcStats(state.topicId, state.items);
         if (window.JimmyAssistant) {
-          window.JimmyAssistant.onAnswer(map[key] === q.answer, calcStats(state.topicId, state.items));
+          window.JimmyAssistant.onAnswer(map[key] === q.answer, afterStats);
+        }
+        if (afterStats.total > 0 && afterStats.answered === afterStats.total) {
+          const t = getTopic(state.topicId);
+          const setInfo = (t && t.sets || []).find((x) => x.id === state.setId);
+          const lbl = state.mode === "set" && setInfo
+            ? `Bộ ${String(state.setId).padStart(2, "0")}: ${setInfo.title}`
+            : state.mode === "wrong" ? "Ôn câu sai" : `Tất cả ${state.items.length} câu`;
+          openReportCard(t, lbl, state.items, state.setId);
         }
       }
       return;

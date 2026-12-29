@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto+Serif:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="css/styles.css?v=3.7">
+  <link rel="stylesheet" href="css/styles.css?v=3.8">
 </head>
 <body>
   <div class="bg-orb bg-orb-rose" aria-hidden="true"></div>
@@ -222,6 +222,47 @@
     </div>
   </div>
 
+  <!-- Result Report Card Modal -->
+  <div class="report-overlay" id="reportCardOverlay" role="dialog" aria-modal="true" aria-labelledby="reportCardTitle" style="display: none;">
+    <div class="report-modal" id="reportCardContent">
+      <div class="report-head">
+        <div class="report-brand">
+          <span class="avatar-ring avatar-ring-sm">
+            <img src="miss_nguyet.jpg" alt="Miss Nguyet">
+          </span>
+          <div>
+            <span class="report-pill">ENGLISH WITH MISS NGUYET</span>
+            <h3 class="report-title" id="reportCardTitle">PHIẾU BÁO CÁO KẾT QUẢ</h3>
+            <p class="report-subtitle" id="reportSubtitle">—</p>
+          </div>
+        </div>
+        <button type="button" class="login-close-btn backup-close-btn no-print" id="closeReportBtn" aria-label="Đóng phiếu báo cáo">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="report-meta-grid" id="reportMetaGrid"></div>
+      <div class="report-kpi-grid" id="reportKpiGrid"></div>
+
+      <div class="report-section">
+        <div class="report-section-title"><i class="fa-solid fa-chart-simple"></i> PHÂN TÍCH THEO DẠNG CÂU</div>
+        <div class="report-subtopics" id="reportSubtopics"></div>
+      </div>
+
+      <div class="report-section">
+        <div class="report-section-title"><i class="fa-solid fa-triangle-exclamation"></i> CÁC CÂU SAI CẦN XEM LẠI</div>
+        <div class="report-wrong-list" id="reportWrongList"></div>
+      </div>
+
+      <div class="report-actions no-print">
+        <button type="button" class="pb-btn pb-btn-primary" id="copyReportBtn"><i class="fa-solid fa-copy"></i> Sao chép gửi cô</button>
+        <button type="button" class="pb-btn pb-btn-sync" id="printReportBtn"><i class="fa-solid fa-print"></i> In / Lưu PDF</button>
+        <button type="button" class="pb-btn pb-btn-accent" id="reportRetryWrongBtn" style="display: none;"><i class="fa-solid fa-rotate-right"></i> Làm lại câu sai</button>
+        <span class="backup-sync-status" id="reportCopyStatus"></span>
+      </div>
+    </div>
+  </div>
+
   <script src="js/topics.js?v=14.0"></script>
   <script src="js/data/topic01_word_forms.js?v=7.2"></script>
   <script src="js/data/topic02_pronouns.js?v=7.2"></script>
@@ -238,7 +279,7 @@
   <script src="js/data/topic13_conditionals.js?v=13.1"></script>
   <script src="js/data/topic14_word_choice.js?v=14.1"></script>
   <script src="js/jimmy.js?v=6.2"></script>
-  <script src="js/app.js?v=6.2"></script>
+  <script src="js/app.js?v=6.3"></script>
   <script src="vstep_access_tracker.js?v=20261230_grammar" data-site-id="toeicgrammar" data-site-name="PHONG LUYEN NGU PHAP TOEIC"></script>
 </body>
 </html>
