@@ -15,7 +15,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "correspondence"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau từ hạn định <code>any</code> và trước giới từ <code>with</code> cần một danh từ chỉ sự việc ('thư từ/liên hệ trao đổi'), không phải <code>correspondent</code> (người viết thư/phóng viên). → chọn danh từ <code>correspondence</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>corresponds</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>correspondingly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>correspondent</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>correspondence</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng ghi số sê-ri sản phẩm trong mọi trao đổi liên hệ với bộ phận chăm sóc khách hàng."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau từ hạn định <code>any</code> và trước giới từ <code>with</code> cần một danh từ chỉ sự việc ('thư từ/liên hệ trao đổi'), không phải <code>correspondent</code> (người viết thư/phóng viên). → chọn danh từ <code>correspondence</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>corresponds</code> (v: tương ứng, trao đổi thư)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>correspondingly</code> (adv: tương ứng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>correspondent</code> (n: phóng viên, người viết thư)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>correspondence</code> (n: thư từ, trao đổi liên hệ) — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng ghi số sê-ri sản phẩm trong mọi trao đổi liên hệ với bộ phận chăm sóc khách hàng."
   },
   {
     "id": 2,
@@ -30,7 +30,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "predictably"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ nối <code>become</code> cần một tính từ bổ nghĩa cho chủ ngữ <code>important market trends</code> (<code>predictable</code>: có thể dự đoán được). → chọn tính từ <code>predictable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>predict</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>predictable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prediction</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>predictably</code><br><strong>• Dịch nghĩa:</strong> Bà Suto khẳng định các xu hướng thị trường quan trọng trở nên có thể dự đoán được nhờ sử dụng phân tích dữ liệu."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ nối <code>become</code> cần một tính từ bổ nghĩa cho chủ ngữ <code>important market trends</code> (<code>predictable</code>: có thể dự đoán được). → chọn tính từ <code>predictable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>predict</code> (v: dự đoán)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>predictable</code> (adj: có thể đoán trước) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>prediction</code> (n: sự dự đoán)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>predictably</code> (adv: đúng như dự đoán)<br><strong>• Dịch nghĩa:</strong> Bà Suto khẳng định các xu hướng thị trường quan trọng trở nên có thể dự đoán được nhờ sử dụng phân tích dữ liệu."
   },
   {
     "id": 3,
@@ -60,7 +60,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "occupying"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Mệnh đề đầu cần động từ chính ở quá khứ đơn song song với <code>before he became</code> → <code>occupied</code> (đảm nhiệm). → chọn động từ <code>occupied</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>occupation</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>occupied</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>occupational</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>occupying</code><br><strong>• Dịch nghĩa:</strong> Ông Brennel đã đảm nhiệm nhiều vị trí ở các bộ phận khác nhau của công ty trước khi trở thành chủ tịch."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Mệnh đề đầu cần động từ chính ở quá khứ đơn song song với <code>before he became</code> → <code>occupied</code> (đảm nhiệm). → chọn động từ <code>occupied</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>occupation</code> (n: nghề nghiệp; sự chiếm giữ)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>occupied</code> (adj/v-ed: bận rộn, có người dùng) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>occupational</code> (adj: thuộc nghề nghiệp)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>occupying</code> (v-ing: đang chiếm giữ)<br><strong>• Dịch nghĩa:</strong> Ông Brennel đã đảm nhiệm nhiều vị trí ở các bộ phận khác nhau của công ty trước khi trở thành chủ tịch."
   },
   {
     "id": 5,
@@ -120,7 +120,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "related"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ (-ate)<br><strong>• Phân tích:</strong> Sau động từ khuyết thiếu <code>can</code> và trạng từ <code>easily</code> cần động từ nguyên mẫu (đuôi <code>-ate</code>): <code>relate to</code> (đồng cảm). → chọn động từ <code>relate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>relatable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>relating</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>related</code><br><strong>• Dịch nghĩa:</strong> Khán giả có thể dễ dàng đồng cảm với nhân vật chính trong loạt phim truyền hình ăn khách này."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ (-ate)<br><strong>• Phân tích:</strong> Sau động từ khuyết thiếu <code>can</code> và trạng từ <code>easily</code> cần động từ nguyên mẫu (đuôi <code>-ate</code>): <code>relate to</code> (đồng cảm). → chọn động từ <code>relate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relate</code> (v: liên hệ, liên quan) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>relatable</code> (adj: dễ đồng cảm)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>relating</code> (v-ing: đang liên quan)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>related</code> (adj/v-ed: liên quan)<br><strong>• Dịch nghĩa:</strong> Khán giả có thể dễ dàng đồng cảm với nhân vật chính trong loạt phim truyền hình ăn khách này."
   },
   {
     "id": 9,
@@ -180,7 +180,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "responsively"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Câu thiếu động từ chính chia sau chủ ngữ số nhiều <code>Consumers</code> → <code>responded</code> (đã phản hồi). → chọn động từ <code>responded</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>responded</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>responding</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>response</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>responsively</code><br><strong>• Dịch nghĩa:</strong> Người tiêu dùng đã phản hồi nhiệt tình với các màu sơn mới do Sanwell Paint phát triển."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Câu thiếu động từ chính chia sau chủ ngữ số nhiều <code>Consumers</code> → <code>responded</code> (đã phản hồi). → chọn động từ <code>responded</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>responded</code> (v-ed: đã phản hồi) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>responding</code> (v-ing: đang phản hồi)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>response</code> (n: sự phản hồi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>responsively</code> (adv: nhanh nhạy, đáp ứng tốt)<br><strong>• Dịch nghĩa:</strong> Người tiêu dùng đã phản hồi nhiệt tình với các màu sơn mới do Sanwell Paint phát triển."
   },
   {
     "id": 13,
@@ -195,7 +195,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "preserve"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau tính từ <code>innovative</code> và song song với danh từ <code>shipping methods</code> cần một danh từ không đếm được ('sự bảo quản'). → chọn danh từ <code>preservation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>preserves</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>preservation</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>preserved</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>preserve</code><br><strong>• Dịch nghĩa:</strong> World Fish Supply giao loại cá tươi nhất có thể nhờ các phương pháp bảo quản và vận chuyển sáng tạo."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau tính từ <code>innovative</code> và song song với danh từ <code>shipping methods</code> cần một danh từ không đếm được ('sự bảo quản'). → chọn danh từ <code>preservation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>preserves</code> (v/n: bảo tồn)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>preservation</code> (n: sự bảo tồn, gìn giữ) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>preserved</code> (v-ed/adj: được bảo tồn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>preserve</code> (v: bảo tồn, giữ gìn)<br><strong>• Dịch nghĩa:</strong> World Fish Supply giao loại cá tươi nhất có thể nhờ các phương pháp bảo quản và vận chuyển sáng tạo."
   },
   {
     "id": 14,
@@ -240,7 +240,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "openly"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống đứng giữa mạo từ <code>the</code> và giới từ <code>of</code>, nên cần một danh từ ('lễ khai trương/mở cửa'). → chọn danh từ <code>opening</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>opened</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>opens</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>opening</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>openly</code><br><strong>• Dịch nghĩa:</strong> Tập đoàn Phát triển York đánh dấu lễ khai trương khu phức hợp văn phòng đường Ford bằng nghi thức cắt băng khánh thành."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống đứng giữa mạo từ <code>the</code> và giới từ <code>of</code>, nên cần một danh từ ('lễ khai trương/mở cửa'). → chọn danh từ <code>opening</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>opened</code> (v-ed: đã mở)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>opens</code> (v: mở cửa)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>opening</code> (n/v-ing: sự khai trương, vị trí trống) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>openly</code> (adv: cởi mở, công khai)<br><strong>• Dịch nghĩa:</strong> Tập đoàn Phát triển York đánh dấu lễ khai trương khu phức hợp văn phòng đường Ford bằng nghi thức cắt băng khánh thành."
   },
   {
     "id": 17,
@@ -285,7 +285,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "objection"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau từ hạn định <code>no</code> và trước giới từ <code>to</code> cần một danh từ (cụm cố định: <code>have no objection to + V-ing</code>). → chọn danh từ <code>objection</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>objected</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>objecting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>objects</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>objection</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Phó Chủ tịch Astrid Barretto không phản đối việc được xem xét cho vị trí Tổng giám đốc."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau từ hạn định <code>no</code> và trước giới từ <code>to</code> cần một danh từ (cụm cố định: <code>have no objection to + V-ing</code>). → chọn danh từ <code>objection</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>objected</code> (v-ed: đã phản đối)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>objecting</code> (v-ing: đang phản đối)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>objects</code> (n/v: đồ vật; phản đối)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>objection</code> (n: sự phản đối) — chính xác.<br><strong>• Dịch nghĩa:</strong> Phó Chủ tịch Astrid Barretto không phản đối việc được xem xét cho vị trí Tổng giám đốc."
   },
   {
     "id": 20,
@@ -300,7 +300,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "personalizes"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>promotional items</code> cần một tính từ bổ nghĩa (<code>personalized</code>: được cá nhân hóa). → chọn tính từ <code>personalized</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>personally</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>personality</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>personalized</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>personalizes</code><br><strong>• Dịch nghĩa:</strong> Công ty BYF chuyên về các vật phẩm quảng cáo được cá nhân hóa nhằm giúp doanh nghiệp quảng bá thương hiệu."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>promotional items</code> cần một tính từ bổ nghĩa (<code>personalized</code>: được cá nhân hóa). → chọn tính từ <code>personalized</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>personally</code> (adv: đích thân, cá nhân)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>personality</code> (n: tính cách)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>personalized</code> (adj/v-ed: được cá nhân hóa) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>personalizes</code> (v: cá nhân hóa)<br><strong>• Dịch nghĩa:</strong> Công ty BYF chuyên về các vật phẩm quảng cáo được cá nhân hóa nhằm giúp doanh nghiệp quảng bá thương hiệu."
   },
   {
     "id": 21,
@@ -315,7 +315,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "innovatively"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Trong cấu trúc so sánh nhất <code>the most + adj</code> sau động từ <code>is</code> cần một tính từ dài (<code>innovative</code>: sáng tạo). → chọn tính từ <code>innovative</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>innovative</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>innovations</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>innovate</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>innovatively</code><br><strong>• Dịch nghĩa:</strong> Chiến dịch quảng cáo được đề xuất của Ford Group cho đến nay là chiến dịch sáng tạo nhất mà chúng tôi từng thấy."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Trong cấu trúc so sánh nhất <code>the most + adj</code> sau động từ <code>is</code> cần một tính từ dài (<code>innovative</code>: sáng tạo). → chọn tính từ <code>innovative</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>innovative</code> (adj: sáng tạo, đổi mới) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>innovations</code> (n: những đổi mới)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>innovate</code> (v: đổi mới, sáng tạo)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>innovatively</code> (adv: một cách sáng tạo)<br><strong>• Dịch nghĩa:</strong> Chiến dịch quảng cáo được đề xuất của Ford Group cho đến nay là chiến dịch sáng tạo nhất mà chúng tôi từng thấy."
   },
   {
     "id": 22,
@@ -330,7 +330,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "partly"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>was</code> và cụm danh từ <code>the result</code> cần một trạng từ bổ nghĩa (<code>partly</code>: một phần). → chọn trạng từ <code>partly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>parts</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>parted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>parting</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>partly</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngay cả giám đốc điều hành cũng phải thừa nhận chiến thắng của Prasma Designs một phần là nhờ thời điểm may mắn."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>was</code> và cụm danh từ <code>the result</code> cần một trạng từ bổ nghĩa (<code>partly</code>: một phần). → chọn trạng từ <code>partly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>parts</code> (n/v: các bộ phận)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>parted</code> (v-ed: chia tách)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>parting</code> (v-ing/adj: lúc chia tay)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>partly</code> (adv: một phần) — chính xác.<br><strong>• Dịch nghĩa:</strong> Ngay cả giám đốc điều hành cũng phải thừa nhận chiến thắng của Prasma Designs một phần là nhờ thời điểm may mắn."
   },
   {
     "id": 23,
@@ -345,7 +345,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "relying"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Sau động từ khuyết thiếu <code>can</code> bắt buộc dùng động từ nguyên mẫu (<code>rely on</code>: dựa vào/tin cậy vào). → chọn động từ <code>rely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reliable</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>rely</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reliably</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>relying</code><br><strong>• Dịch nghĩa:</strong> Các công ty không có chuyên gia CNTT có thể dựa vào Vyber Software Advisers để được hỗ trợ dịch vụ trực tuyến."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Sau động từ khuyết thiếu <code>can</code> bắt buộc dùng động từ nguyên mẫu (<code>rely on</code>: dựa vào/tin cậy vào). → chọn động từ <code>rely</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reliable</code> (adj: đáng tin cậy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>rely</code> (v: dựa vào, tin cậy) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reliably</code> (adv: một cách đáng tin cậy)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>relying</code> (v-ing: đang dựa vào)<br><strong>• Dịch nghĩa:</strong> Các công ty không có chuyên gia CNTT có thể dựa vào Vyber Software Advisers để được hỗ trợ dịch vụ trực tuyến."
   },
   {
     "id": 24,
@@ -375,7 +375,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "technicality"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Trước động từ số nhiều <code>analyze</code> cần một danh từ chỉ người ở số nhiều làm chủ ngữ ('các kỹ thuật viên khảo sát'). → chọn danh từ <code>technicians</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>technicians</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>technically</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>technical</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>technicality</code><br><strong>• Dịch nghĩa:</strong> Các kỹ thuật viên khảo sát phân tích bố cục khu đất trên và dưới mặt đất."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Trước động từ số nhiều <code>analyze</code> cần một danh từ chỉ người ở số nhiều làm chủ ngữ ('các kỹ thuật viên khảo sát'). → chọn danh từ <code>technicians</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>technicians</code> (n: các kỹ thuật viên) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>technically</code> (adv: về mặt kỹ thuật)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>technical</code> (adj: thuộc kỹ thuật)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>technicality</code> (n: chi tiết kỹ thuật)<br><strong>• Dịch nghĩa:</strong> Các kỹ thuật viên khảo sát phân tích bố cục khu đất trên và dưới mặt đất."
   },
   {
     "id": 26,
@@ -405,7 +405,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "stabilize"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ (-ize)<br><strong>• Phân tích:</strong> Cấu trúc <code>help + O + V₀</code> cần một động từ nguyên mẫu (đuôi <code>-ize</code>): <code>stabilize</code> (ổn định). → chọn động từ <code>stabilize</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>stabilized</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>stability</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>stabilizing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>stabilize</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một chiến dịch tiếp thị số thành công đã giúp Fassler Electronics ổn định biên lợi nhuận."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ (-ize)<br><strong>• Phân tích:</strong> Cấu trúc <code>help + O + V₀</code> cần một động từ nguyên mẫu (đuôi <code>-ize</code>): <code>stabilize</code> (ổn định). → chọn động từ <code>stabilize</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>stabilized</code> (v-ed/adj: đã ổn định)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>stability</code> (n: sự ổn định)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>stabilizing</code> (v-ing: đang ổn định)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>stabilize</code> (v: ổn định lại) — chính xác.<br><strong>• Dịch nghĩa:</strong> Một chiến dịch tiếp thị số thành công đã giúp Fassler Electronics ổn định biên lợi nhuận."
   },
   {
     "id": 28,
@@ -465,7 +465,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "to know"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Câu thiếu động từ chính chia theo chủ ngữ <code>None of the employees</code> ở quá khứ đơn (khớp với <code>planned</code>) → <code>knew</code>. → chọn động từ <code>knew</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>knowingly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>knew</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>known</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to know</code><br><strong>• Dịch nghĩa:</strong> Không nhân viên nào biết rằng ông Annan có kế hoạch nghỉ hưu vào cuối năm."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Câu thiếu động từ chính chia theo chủ ngữ <code>None of the employees</code> ở quá khứ đơn (khớp với <code>planned</code>) → <code>knew</code>. → chọn động từ <code>knew</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>knowingly</code> (adv: cố ý, có chủ đích)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>knew</code> (v-ed: đã biết) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>known</code> (v-pp/adj: được biết đến)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to know</code> (to-V: để biết)<br><strong>• Dịch nghĩa:</strong> Không nhân viên nào biết rằng ông Annan có kế hoạch nghỉ hưu vào cuối năm."
   },
   {
     "id": 32,
@@ -587,7 +587,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "shipments"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm <code>A record number of</code> bắt buộc dùng danh từ đếm được số nhiều (<code>shipments</code>: các lô hàng). → chọn danh từ <code>shipments</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>shipping</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>shipment</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>shipped</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>shipments</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một số lượng kỷ lục các lô hàng thiết bị gia dụng đã cập Cảng Reece vào tháng trước."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm <code>A record number of</code> bắt buộc dùng danh từ đếm được số nhiều (<code>shipments</code>: các lô hàng). → chọn danh từ <code>shipments</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>shipping</code> (n/v-ing: việc vận chuyển)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>shipment</code> (n: lô hàng, việc giao hàng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>shipped</code> (v-ed: đã vận chuyển)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>shipments</code> (n: các lô hàng) — chính xác.<br><strong>• Dịch nghĩa:</strong> Một số lượng kỷ lục các lô hàng thiết bị gia dụng đã cập Cảng Reece vào tháng trước."
   },
   {
     "id": 40,
@@ -617,7 +617,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "lately"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đi với thì hiện tại hoàn thành <code>has been</code> ở cuối câu cần trạng từ chỉ thời gian <code>lately</code> (gần đây). → chọn trạng từ <code>lately</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>lateness</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>later</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>latest</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>lately</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Dịch vụ trực tuyến của Ngân hàng Ashburn gần đây có nhu cầu sử dụng rất cao."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đi với thì hiện tại hoàn thành <code>has been</code> ở cuối câu cần trạng từ chỉ thời gian <code>lately</code> (gần đây). → chọn trạng từ <code>lately</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>lateness</code> (n: sự trễ giờ)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>later</code> (adv/adj: sau đó, muộn hơn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>latest</code> (adj: mới nhất)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>lately</code> (adv: gần đây) — chính xác.<br><strong>• Dịch nghĩa:</strong> Dịch vụ trực tuyến của Ngân hàng Ashburn gần đây có nhu cầu sử dụng rất cao."
   },
   {
     "id": 42,
@@ -632,7 +632,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "settle"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Với trạng ngữ quá khứ <code>Last week</code>, câu cần động từ chính chia thì quá khứ đơn (<code>settled</code>: giải quyết). → chọn động từ <code>settled</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>settling</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>settled</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>settler</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>settle</code><br><strong>• Dịch nghĩa:</strong> Tuần trước, Tập đoàn Parmax đã giải quyết xong bất đồng với đối thủ chính về việc vi phạm bằng sáng chế."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Với trạng ngữ quá khứ <code>Last week</code>, câu cần động từ chính chia thì quá khứ đơn (<code>settled</code>: giải quyết). → chọn động từ <code>settled</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>settling</code> (v-ing: đang giải quyết)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>settled</code> (v-ed/adj: đã giải quyết, ổn định) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>settler</code> (n: người định cư)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>settle</code> (v: giải quyết, ổn định)<br><strong>• Dịch nghĩa:</strong> Tuần trước, Tập đoàn Parmax đã giải quyết xong bất đồng với đối thủ chính về việc vi phạm bằng sáng chế."
   },
   {
     "id": 43,
@@ -662,7 +662,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "contract"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau động từ <code>has</code> và với số lượng <code>26 different food suppliers</code> cần danh từ số nhiều <code>contracts</code> (các hợp đồng). → chọn danh từ <code>contracts</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>contracting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>contracts</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>contractor</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>contract</code><br><strong>• Dịch nghĩa:</strong> Jesper Associates hiện có hợp đồng với 26 nhà cung cấp thực phẩm khác nhau."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau động từ <code>has</code> và với số lượng <code>26 different food suppliers</code> cần danh từ số nhiều <code>contracts</code> (các hợp đồng). → chọn danh từ <code>contracts</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>contracting</code> (v-ing/adj: ký kết, co lại)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>contracts</code> (n/v: các hợp đồng) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>contractor</code> (n: nhà thầu)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>contract</code> (n/v: hợp đồng; ký hợp đồng)<br><strong>• Dịch nghĩa:</strong> Jesper Associates hiện có hợp đồng với 26 nhà cung cấp thực phẩm khác nhau."
   },
   {
     "id": 45,
@@ -677,7 +677,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "profitably"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ to be phủ định <code>was not</code> cần một tính từ mô tả chủ ngữ <code>second quarter</code> (<code>profitable</code>: có lợi nhuận). → chọn tính từ <code>profitable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>profiting</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>profitability</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>profitable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>profitably</code><br><strong>• Dịch nghĩa:</strong> Dù quý hai của Smithton Electronics không có lợi nhuận, công ty vẫn lên kế hoạch đầu tư lớn vào nghiên cứu."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ to be phủ định <code>was not</code> cần một tính từ mô tả chủ ngữ <code>second quarter</code> (<code>profitable</code>: có lợi nhuận). → chọn tính từ <code>profitable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>profiting</code> (v-ing: đang thu lợi)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>profitability</code> (n: khả năng sinh lời)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>profitable</code> (adj: có lợi nhuận) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>profitably</code> (adv: một cách sinh lời)<br><strong>• Dịch nghĩa:</strong> Dù quý hai của Smithton Electronics không có lợi nhuận, công ty vẫn lên kế hoạch đầu tư lớn vào nghiên cứu."
   },
   {
     "id": 46,
@@ -722,7 +722,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "productive"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau giới từ <code>into</code> trong cụm cố định <code>go into production</code> (đi vào sản xuất), ta dùng danh từ không đếm được <code>production</code>. → chọn danh từ <code>production</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>product</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>production</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>producer</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>productive</code><br><strong>• Dịch nghĩa:</strong> Trước khi thiết kế cập nhật có thể được đưa vào sản xuất, nó phải được ban quản lý phê duyệt."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau giới từ <code>into</code> trong cụm cố định <code>go into production</code> (đi vào sản xuất), ta dùng danh từ không đếm được <code>production</code>. → chọn danh từ <code>production</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>product</code> (n: sản phẩm)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>production</code> (n: sự sản xuất) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>producer</code> (n: nhà sản xuất)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>productive</code> (adj: năng suất, hiệu quả)<br><strong>• Dịch nghĩa:</strong> Trước khi thiết kế cập nhật có thể được đưa vào sản xuất, nó phải được ban quản lý phê duyệt."
   },
   {
     "id": 49,
@@ -737,7 +737,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "proposed"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>the</code> và danh từ <code>merger</code> cần tính từ phân từ mang nghĩa bị động (<code>proposed</code>: được đề xuất). → chọn tính từ <code>proposed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>proposal</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>proposing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>proposition</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>proposed</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bà Luo sẽ giải thích một số hệ quả có thể xảy ra của vụ sáp nhập được đề xuất với Tập đoàn Wilson-Peek."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>the</code> và danh từ <code>merger</code> cần tính từ phân từ mang nghĩa bị động (<code>proposed</code>: được đề xuất). → chọn tính từ <code>proposed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>proposal</code> (n: bản đề xuất)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>proposing</code> (v-ing: đang đề xuất)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>proposition</code> (n: đề nghị, mệnh đề)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>proposed</code> (v-ed/adj: được đề xuất) — chính xác.<br><strong>• Dịch nghĩa:</strong> Bà Luo sẽ giải thích một số hệ quả có thể xảy ra của vụ sáp nhập được đề xuất với Tập đoàn Wilson-Peek."
   },
   {
     "id": 50,
@@ -782,7 +782,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "local"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa từ hạn định <code>all</code> và cụm danh từ <code>health guidelines</code> cần một tính từ (<code>local</code>: địa phương). → chọn tính từ <code>local</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>locals</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>locally</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>localize</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>local</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Các nhà hàng tại Rondale phải tuân thủ mọi quy định y tế của địa phương."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa từ hạn định <code>all</code> và cụm danh từ <code>health guidelines</code> cần một tính từ (<code>local</code>: địa phương). → chọn tính từ <code>local</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>locals</code> (n: người dân địa phương)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>locally</code> (adv: tại địa phương)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>localize</code> (v: bản địa hóa)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>local</code> (adj: địa phương) — chính xác.<br><strong>• Dịch nghĩa:</strong> Các nhà hàng tại Rondale phải tuân thủ mọi quy định y tế của địa phương."
   },
   {
     "id": 53,
@@ -797,7 +797,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "favored"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa <code>were very</code> và phân từ quá khứ <code>acknowledged</code> cần một trạng từ bổ nghĩa cho động từ (<code>favorably</code>: tích cực, tán thưởng). → chọn trạng từ <code>favorably</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>favor</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>favorable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>favorably</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>favored</code><br><strong>• Dịch nghĩa:</strong> Những đóng góp của nhóm cho kế hoạch tiếp thị của Ription Group đã được ghi nhận rất tích cực."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa <code>were very</code> và phân từ quá khứ <code>acknowledged</code> cần một trạng từ bổ nghĩa cho động từ (<code>favorably</code>: tích cực, tán thưởng). → chọn trạng từ <code>favorably</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>favor</code> (n/v: sự ủng hộ, ân huệ; ưu tiên)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>favorable</code> (adj: thuận lợi)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>favorably</code> (adv: một cách thuận lợi) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>favored</code> (v-ed/adj: được ưa chuộng)<br><strong>• Dịch nghĩa:</strong> Những đóng góp của nhóm cho kế hoạch tiếp thị của Ription Group đã được ghi nhận rất tích cực."
   },
   {
     "id": 54,
@@ -903,7 +903,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "financial"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Liên từ <code>and</code> nối song song với danh từ <code>budgeting</code> sau cụm <code>corporate</code>, nên cần danh từ <code>finance</code> (tài chính doanh nghiệp). → chọn danh từ <code>finance</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>financially</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>financed</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>finance</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>financial</code><br><strong>• Dịch nghĩa:</strong> Bà Villanueva có nhiều kinh nghiệm trong lĩnh vực tài chính và lập ngân sách doanh nghiệp."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Liên từ <code>and</code> nối song song với danh từ <code>budgeting</code> sau cụm <code>corporate</code>, nên cần danh từ <code>finance</code> (tài chính doanh nghiệp). → chọn danh từ <code>finance</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>financially</code> (adv: về mặt tài chính)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>financed</code> (v-ed: được tài trợ vốn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>finance</code> (n/v: tài chính; cấp vốn) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>financial</code> (adj: thuộc tài chính)<br><strong>• Dịch nghĩa:</strong> Bà Villanueva có nhiều kinh nghiệm trong lĩnh vực tài chính và lập ngân sách doanh nghiệp."
   },
   {
     "id": 61,
@@ -948,7 +948,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "assumable"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng sau cụm <code>the common</code> và trước động từ <code>was</code> cần một danh từ số ít làm chủ ngữ ('nhận định/giả định chung'). → chọn danh từ <code>assumption</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>assume</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assuming</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>assumption</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>assumable</code><br><strong>• Dịch nghĩa:</strong> Khi chủ tịch ngân hàng nghỉ hưu, nhận định chung là phó chủ tịch sẽ tiếp quản."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng sau cụm <code>the common</code> và trước động từ <code>was</code> cần một danh từ số ít làm chủ ngữ ('nhận định/giả định chung'). → chọn danh từ <code>assumption</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>assume</code> (v: giả định, đảm nhận)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assuming</code> (v-ing/conj: giả sử)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>assumption</code> (n: giả định) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>assumable</code> (adj: có thể giả định)<br><strong>• Dịch nghĩa:</strong> Khi chủ tịch ngân hàng nghỉ hưu, nhận định chung là phó chủ tịch sẽ tiếp quản."
   },
   {
     "id": 64,
@@ -1009,7 +1009,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "agreement"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>the</code> và danh từ bổ nghĩa <code>trade</code> cần một danh từ chính để tạo cụm <code>the trade agreement</code> (hiệp định thương mại). → chọn danh từ <code>agreement</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>agreeing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>agreeably</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>agrees</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>agreement</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hầu hết ngành sản xuất đã báo cáo lợi nhuận cao hơn nhờ hiệp định thương mại."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>the</code> và danh từ bổ nghĩa <code>trade</code> cần một danh từ chính để tạo cụm <code>the trade agreement</code> (hiệp định thương mại). → chọn danh từ <code>agreement</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>agreeing</code> (v-ing: đang đồng ý)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>agreeably</code> (adv: dễ chịu, hòa nhã)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>agrees</code> (v: đồng ý)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>agreement</code> (n: thỏa thuận, hợp đồng) — chính xác.<br><strong>• Dịch nghĩa:</strong> Hầu hết ngành sản xuất đã báo cáo lợi nhuận cao hơn nhờ hiệp định thương mại."
   },
   {
     "id": 68,
@@ -1039,7 +1039,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "separate"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Sau động từ + tân ngữ <code>submit each reimbursement request</code> cần một trạng từ chỉ cách thức (<code>separately</code>: riêng biệt). → chọn trạng từ <code>separately</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>separateness</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>separates</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>separately</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>separate</code><br><strong>• Dịch nghĩa:</strong> Vui lòng nộp riêng từng yêu cầu hoàn tiền theo từng danh mục như đã nêu trong thông báo tháng trước."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Sau động từ + tân ngữ <code>submit each reimbursement request</code> cần một trạng từ chỉ cách thức (<code>separately</code>: riêng biệt). → chọn trạng từ <code>separately</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>separateness</code> (n: sự tách biệt)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>separates</code> (v: tách biệt)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>separately</code> (adv: một cách riêng rẽ) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>separate</code> (adj/v: riêng biệt; tách rời)<br><strong>• Dịch nghĩa:</strong> Vui lòng nộp riêng từng yêu cầu hoàn tiền theo từng danh mục như đã nêu trong thông báo tháng trước."
   },
   {
     "id": 70,
@@ -1054,7 +1054,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "reinforces"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Câu thiếu động từ chính; vế sau là <code>was doing well</code> (quá khứ) nên chọn động từ quá khứ đơn <code>reinforced</code> (củng cố). → chọn động từ <code>reinforced</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reinforcing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reinforced</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reinforcement</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reinforces</code><br><strong>• Dịch nghĩa:</strong> Số liệu doanh số mới nhất đã củng cố nhận định của phó chủ tịch rằng công ty đang hoạt động tốt."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Động từ<br><strong>• Phân tích:</strong> Câu thiếu động từ chính; vế sau là <code>was doing well</code> (quá khứ) nên chọn động từ quá khứ đơn <code>reinforced</code> (củng cố). → chọn động từ <code>reinforced</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>reinforcing</code> (v-ing: đang củng cố)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reinforced</code> (v-ed/adj: được củng cố) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reinforcement</code> (n: sự củng cố, tăng cường)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reinforces</code> (v: củng cố)<br><strong>• Dịch nghĩa:</strong> Số liệu doanh số mới nhất đã củng cố nhận định của phó chủ tịch rằng công ty đang hoạt động tốt."
   },
   {
     "id": 71,
@@ -1069,7 +1069,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "distributed"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau danh từ <code>product</code> và song song với <code>customer service</code> cần danh từ chỉ hoạt động <code>distribution</code> (việc phân phối). → chọn danh từ <code>distribution</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>distribute</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>distributor</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>distribution</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>distributed</code><br><strong>• Dịch nghĩa:</strong> Chi nhánh Tokyo phụ trách phân phối sản phẩm và dịch vụ khách hàng cho công ty."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau danh từ <code>product</code> và song song với <code>customer service</code> cần danh từ chỉ hoạt động <code>distribution</code> (việc phân phối). → chọn danh từ <code>distribution</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>distribute</code> (v: phân phối)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>distributor</code> (n: nhà phân phối)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>distribution</code> (n: sự phân phối) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>distributed</code> (v-ed: được phân phối)<br><strong>• Dịch nghĩa:</strong> Chi nhánh Tokyo phụ trách phân phối sản phẩm và dịch vụ khách hàng cho công ty."
   },
   {
     "id": 72,
@@ -1084,7 +1084,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "relevancies"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa <code>the</code> và cụm danh từ <code>permit applications</code> cần một tính từ (<code>relevant</code>: liên quan). → chọn tính từ <code>relevant</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relevant</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>relevance</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>relevantly</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>relevancies</code><br><strong>• Dịch nghĩa:</strong> Trước khi có thể bắt đầu thi công tại công trường, các hồ sơ xin giấy phép liên quan phải được xử lý."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa <code>the</code> và cụm danh từ <code>permit applications</code> cần một tính từ (<code>relevant</code>: liên quan). → chọn tính từ <code>relevant</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>relevant</code> (adj: có liên quan, phù hợp) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>relevance</code> (n: sự liên quan)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>relevantly</code> (adv: một cách phù hợp)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>relevancies</code> (n: các yếu tố liên quan)<br><strong>• Dịch nghĩa:</strong> Trước khi có thể bắt đầu thi công tại công trường, các hồ sơ xin giấy phép liên quan phải được xử lý."
   },
   {
     "id": 73,
@@ -1099,7 +1099,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "full"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>is</code> và tính từ <code>refundable</code> cần một trạng từ chỉ mức độ (<code>fully refundable</code>: hoàn tiền 100%). → chọn trạng từ <code>fully</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>fullest</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>fuller</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>fully</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>full</code><br><strong>• Dịch nghĩa:</strong> Phí đăng ký được hoàn lại toàn bộ trong vòng tối đa hai tuần trước ngày diễn ra hội nghị."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>is</code> và tính từ <code>refundable</code> cần một trạng từ chỉ mức độ (<code>fully refundable</code>: hoàn tiền 100%). → chọn trạng từ <code>fully</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>fullest</code> (adj sup: đầy đủ nhất)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>fuller</code> (adj comp: đầy đủ hơn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>fully</code> (adv: hoàn toàn, đầy đủ) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>full</code> (adj: đầy đủ)<br><strong>• Dịch nghĩa:</strong> Phí đăng ký được hoàn lại toàn bộ trong vòng tối đa hai tuần trước ngày diễn ra hội nghị."
   },
   {
     "id": 74,
@@ -1234,7 +1234,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "replaces"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống đứng sau mạo từ <code>a</code> ở cuối câu, nên bắt buộc là danh từ đếm được số ít (<code>replacement</code>: thẻ thay thế). → chọn danh từ <code>replacement</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>replacing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>replace</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>replacement</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>replaces</code><br><strong>• Dịch nghĩa:</strong> Nếu giấy phép đỗ xe của bạn bị hỏng, hãy mang đến trạm cổng vào để đổi thẻ mới."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống đứng sau mạo từ <code>a</code> ở cuối câu, nên bắt buộc là danh từ đếm được số ít (<code>replacement</code>: thẻ thay thế). → chọn danh từ <code>replacement</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>replacing</code> (v-ing: đang thay thế)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>replace</code> (v: thay thế)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>replacement</code> (n: sự thay thế, vật thay thế) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>replaces</code> (v: thay thế)<br><strong>• Dịch nghĩa:</strong> Nếu giấy phép đỗ xe của bạn bị hỏng, hãy mang đến trạm cổng vào để đổi thẻ mới."
   },
   {
     "id": 83,
@@ -1265,7 +1265,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "greatest"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng ngay sau nội động từ <code>differ</code> để chỉ mức độ khác biệt, nên cần một trạng từ (<code>greatly</code>: đáng kể). → chọn trạng từ <code>greatly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>great</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>greater</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>greatly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>greatest</code><br><strong>• Dịch nghĩa:</strong> Mức lương của quản lý khách sạn cấp cao khác nhau đáng kể tùy theo công ty, địa điểm và kinh nghiệm."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng ngay sau nội động từ <code>differ</code> để chỉ mức độ khác biệt, nên cần một trạng từ (<code>greatly</code>: đáng kể). → chọn trạng từ <code>greatly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>great</code> (adj: lớn, tuyệt vời)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>greater</code> (adj comp: lớn hơn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>greatly</code> (adv: rất nhiều, đáng kể) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>greatest</code> (adj sup: lớn nhất)<br><strong>• Dịch nghĩa:</strong> Mức lương của quản lý khách sạn cấp cao khác nhau đáng kể tùy theo công ty, địa điểm và kinh nghiệm."
   },
   {
     "id": 85,
@@ -1295,7 +1295,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "notifies"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau ngoại động từ <code>receive</code> và trước mệnh đề danh từ <code>that ...</code> cần một danh từ làm tân ngữ ('thông báo'). → chọn danh từ <code>notification</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>notify</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>notifying</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>notification</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>notifies</code><br><strong>• Dịch nghĩa:</strong> Bà Garcia rất vui khi nhận được thông báo rằng công ty bà sắp xuất hiện trên tạp chí In Town Times."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau ngoại động từ <code>receive</code> và trước mệnh đề danh từ <code>that ...</code> cần một danh từ làm tân ngữ ('thông báo'). → chọn danh từ <code>notification</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>notify</code> (v: thông báo)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>notifying</code> (v-ing: đang thông báo)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>notification</code> (n: sự thông báo) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>notifies</code> (v: thông báo)<br><strong>• Dịch nghĩa:</strong> Bà Garcia rất vui khi nhận được thông báo rằng công ty bà sắp xuất hiện trên tạp chí In Town Times."
   },
   {
     "id": 87,
@@ -1325,7 +1325,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "generalize"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Nằm giữa trợ động từ <code>will not</code> và động từ chính <code>approve</code> cần một trạng từ (<code>generally</code>: nhìn chung/thường). → chọn trạng từ <code>generally</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>generalization</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>generally</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>general</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>generalize</code><br><strong>• Dịch nghĩa:</strong> Người giám sát thường sẽ không phê duyệt nghỉ phép cho nhân viên trong những tháng hoạt động cao điểm."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Nằm giữa trợ động từ <code>will not</code> và động từ chính <code>approve</code> cần một trạng từ (<code>generally</code>: nhìn chung/thường). → chọn trạng từ <code>generally</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>generalization</code> (n: sự khái quát hóa)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>generally</code> (adv: nhìn chung, thường) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>general</code> (adj: chung, tổng quát)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>generalize</code> (v: khái quát hóa)<br><strong>• Dịch nghĩa:</strong> Người giám sát thường sẽ không phê duyệt nghỉ phép cho nhân viên trong những tháng hoạt động cao điểm."
   },
   {
     "id": 89,
@@ -1370,7 +1370,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "width"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và danh từ <code>array</code> cần một tính từ (cụm cố định: <code>a wide array of</code>). → chọn tính từ <code>wide</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>wide</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>widen</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>widely</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>width</code><br><strong>• Dịch nghĩa:</strong> Cung cấp dịch vụ hàn chính xác cho nhiều ngành công nghiệp, Mistone Metalworks vừa kỷ niệm một thế kỷ phục vụ tại Quebec."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và danh từ <code>array</code> cần một tính từ (cụm cố định: <code>a wide array of</code>). → chọn tính từ <code>wide</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>wide</code> (adj: rộng) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>widen</code> (v: mở rộng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>widely</code> (adv: rộng rãi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>width</code> (n: chiều rộng)<br><strong>• Dịch nghĩa:</strong> Cung cấp dịch vụ hàn chính xác cho nhiều ngành công nghiệp, Mistone Metalworks vừa kỷ niệm một thế kỷ phục vụ tại Quebec."
   },
   {
     "id": 92,
@@ -1385,7 +1385,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "frequented"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Sau động từ <code>met</code> và trước giới từ <code>with</code> cần một trạng từ chỉ tần suất (<code>frequently</code>: thường xuyên). → chọn trạng từ <code>frequently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>frequent</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>frequenting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>frequently</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>frequented</code><br><strong>• Dịch nghĩa:</strong> Ông Okada thường xuyên gặp quản lý tòa nhà để thảo luận về dự án phá dỡ."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Sau động từ <code>met</code> và trước giới từ <code>with</code> cần một trạng từ chỉ tần suất (<code>frequently</code>: thường xuyên). → chọn trạng từ <code>frequently</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>frequent</code> (adj/v: thường xuyên; lui tới)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>frequenting</code> (v-ing: đang lui tới)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>frequently</code> (adv: thường xuyên) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>frequented</code> (v-ed: thường xuyên lui tới)<br><strong>• Dịch nghĩa:</strong> Ông Okada thường xuyên gặp quản lý tòa nhà để thảo luận về dự án phá dỡ."
   },
   {
     "id": 93,
@@ -1415,7 +1415,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "benefiting"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống nằm giữa mạo từ <code>the</code> và giới từ <code>of</code> nên cần một danh từ (<code>benefits</code>: các lợi ích). → chọn danh từ <code>benefits</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>beneficial</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>benefits</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>benefited</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>benefiting</code><br><strong>• Dịch nghĩa:</strong> Ông Gupta đã giải thích những lợi ích của cơ sở dữ liệu khách hàng nâng cấp cho đội ngũ kinh doanh."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống nằm giữa mạo từ <code>the</code> và giới từ <code>of</code> nên cần một danh từ (<code>benefits</code>: các lợi ích). → chọn danh từ <code>benefits</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>beneficial</code> (adj: có lợi)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>benefits</code> (n/v: lợi ích, phúc lợi) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>benefited</code> (v-ed: được hưởng lợi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>benefiting</code> (v-ing: đang hưởng lợi)<br><strong>• Dịch nghĩa:</strong> Ông Gupta đã giải thích những lợi ích của cơ sở dữ liệu khách hàng nâng cấp cho đội ngũ kinh doanh."
   },
   {
     "id": 95,
@@ -1490,7 +1490,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "agreeing"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng sau cụm <code>a business</code> và trước <code>with</code> cần danh từ số ít tạo cụm <code>business agreement</code> (thỏa thuận kinh doanh). → chọn danh từ <code>agreement</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>agreed</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>agreement</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>agreeable</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>agreeing</code><br><strong>• Dịch nghĩa:</strong> KCLN Associates sẽ ký thỏa thuận kinh doanh với nhà thầu ngay khi một số điều khoản được đàm phán lại."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng sau cụm <code>a business</code> và trước <code>with</code> cần danh từ số ít tạo cụm <code>business agreement</code> (thỏa thuận kinh doanh). → chọn danh từ <code>agreement</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>agreed</code> (v-ed: đã đồng ý)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>agreement</code> (n: thỏa thuận, hợp đồng) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>agreeable</code> (adj: dễ chịu, tán thành)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>agreeing</code> (v-ing: đang đồng ý)<br><strong>• Dịch nghĩa:</strong> KCLN Associates sẽ ký thỏa thuận kinh doanh với nhà thầu ngay khi một số điều khoản được đàm phán lại."
   },
   {
     "id": 100,
@@ -1655,7 +1655,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "equip"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau danh từ bổ nghĩa <code>office</code> và trước ví dụ <code>such as desks and printers</code> cần danh từ không đếm được <code>equipment</code> (thiết bị). → chọn danh từ <code>equipment</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>equipment</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>equipping</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>equipped</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>equip</code><br><strong>• Dịch nghĩa:</strong> Chúng tôi có thể mua thiết bị văn phòng như bàn và máy in từ bất kỳ nhà cung cấp được duyệt nào của công ty."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau danh từ bổ nghĩa <code>office</code> và trước ví dụ <code>such as desks and printers</code> cần danh từ không đếm được <code>equipment</code> (thiết bị). → chọn danh từ <code>equipment</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>equipment</code> (n: thiết bị) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>equipping</code> (v-ing: đang trang bị)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>equipped</code> (v-ed/adj: được trang bị)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>equip</code> (v: trang bị)<br><strong>• Dịch nghĩa:</strong> Chúng tôi có thể mua thiết bị văn phòng như bàn và máy in từ bất kỳ nhà cung cấp được duyệt nào của công ty."
   },
   {
     "id": 111,
@@ -1670,7 +1670,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "increasingly"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Nằm giữa trợ động từ <code>are</code> và động từ <code>ordering</code> cần một trạng từ bổ nghĩa (<code>increasingly</code>: ngày càng). → chọn trạng từ <code>increasingly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>increased</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>increasing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>increase</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>increasingly</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Sewerd Furnishings đang đóng cửa một số phòng trưng bày vì khách hàng ngày càng đặt mua nội thất trực tuyến."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Nằm giữa trợ động từ <code>are</code> và động từ <code>ordering</code> cần một trạng từ bổ nghĩa (<code>increasingly</code>: ngày càng). → chọn trạng từ <code>increasingly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>increased</code> (v-ed/adj: đã tăng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>increasing</code> (v-ing/adj: đang tăng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>increase</code> (v/n: tăng; sự gia tăng)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>increasingly</code> (adv: ngày càng) — chính xác.<br><strong>• Dịch nghĩa:</strong> Sewerd Furnishings đang đóng cửa một số phòng trưng bày vì khách hàng ngày càng đặt mua nội thất trực tuyến."
   },
   {
     "id": 112,
@@ -1700,7 +1700,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "competitor"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng sau tính từ sở hữu và tính từ <code>its main</code> ở cuối câu cần một danh từ (<code>competitor</code>: đối thủ cạnh tranh). → chọn danh từ <code>competitor</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>competing</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>competitive</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>competitively</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>competitor</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty Điện thoại Talk-Talk sẽ sớm sáp nhập với đối thủ cạnh tranh chính của mình."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng sau tính từ sở hữu và tính từ <code>its main</code> ở cuối câu cần một danh từ (<code>competitor</code>: đối thủ cạnh tranh). → chọn danh từ <code>competitor</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>competing</code> (adj/v-ing: cạnh tranh)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>competitive</code> (adj: có tính cạnh tranh)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>competitively</code> (adv: một cách cạnh tranh)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>competitor</code> (n: đối thủ cạnh tranh) — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty Điện thoại Talk-Talk sẽ sớm sáp nhập với đối thủ cạnh tranh chính của mình."
   },
   {
     "id": 114,
@@ -1790,7 +1790,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "increasingly"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>an</code> và trước giới từ <code>in</code> cần một danh từ số ít bắt đầu bằng nguyên âm (<code>increase</code>: sự gia tăng). → chọn danh từ <code>increase</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>increases</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>increase</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>increased</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>increasingly</code><br><strong>• Dịch nghĩa:</strong> Tờ báo đã chứng kiến sự gia tăng về số lượng người đăng ký đọc phiên bản trực tuyến."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>an</code> và trước giới từ <code>in</code> cần một danh từ số ít bắt đầu bằng nguyên âm (<code>increase</code>: sự gia tăng). → chọn danh từ <code>increase</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>increases</code> (v/n: tăng lên)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>increase</code> (v/n: tăng; sự gia tăng) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>increased</code> (v-ed/adj: đã tăng)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>increasingly</code> (adv: ngày càng)<br><strong>• Dịch nghĩa:</strong> Tờ báo đã chứng kiến sự gia tăng về số lượng người đăng ký đọc phiên bản trực tuyến."
   },
   {
     "id": 120,
@@ -1805,7 +1805,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "manages"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và cụm danh từ <code>five-step plan</code> cần một tính từ (<code>manageable</code>: dễ quản lý/khả thi). → chọn tính từ <code>manageable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>manageably</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>managing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>manageable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>manages</code><br><strong>• Dịch nghĩa:</strong> Chính sách mới ban hành tái cấu trúc khoản nợ của công ty theo một kế hoạch năm bước khả thi."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và cụm danh từ <code>five-step plan</code> cần một tính từ (<code>manageable</code>: dễ quản lý/khả thi). → chọn tính từ <code>manageable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>manageably</code> (adv: dễ quản lý)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>managing</code> (v-ing/adj: đang quản lý)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>manageable</code> (adj: có thể quản lý được) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>manages</code> (v: quản lý)<br><strong>• Dịch nghĩa:</strong> Chính sách mới ban hành tái cấu trúc khoản nợ của công ty theo một kế hoạch năm bước khả thi."
   },
   {
     "id": 121,
@@ -1985,7 +1985,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "profitability"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>the</code> và giới từ <code>of</code> cần một danh từ (<code>profitability</code>: khả năng sinh lời). → chọn danh từ <code>profitability</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>profitable</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>profited</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>profitably</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>profitability</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Một báo cáo khả quan về khả năng sinh lời của Seesom Eyewear đã thuyết phục các đối tác đầu tư vào công ty."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>the</code> và giới từ <code>of</code> cần một danh từ (<code>profitability</code>: khả năng sinh lời). → chọn danh từ <code>profitability</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>profitable</code> (adj: có lợi nhuận)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>profited</code> (v-ed: thu lợi nhuận)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>profitably</code> (adv: một cách sinh lời)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>profitability</code> (n: khả năng sinh lời) — chính xác.<br><strong>• Dịch nghĩa:</strong> Một báo cáo khả quan về khả năng sinh lời của Seesom Eyewear đã thuyết phục các đối tác đầu tư vào công ty."
   },
   {
     "id": 133,
@@ -2000,7 +2000,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "impressively"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ to be <code>were</code>, chủ ngữ chỉ người (<code>Guests</code>) đi kèm giới từ <code>with</code> nên chọn tính từ đuôi -ed: <code>impressed</code>. → chọn tính từ <code>impressed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>impressive</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>impressed</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>impressing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>impressively</code><br><strong>• Dịch nghĩa:</strong> Khách mời rất ấn tượng với cách trang trí bàn tiệc trong buổi dạ tiệc của công ty."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ to be <code>were</code>, chủ ngữ chỉ người (<code>Guests</code>) đi kèm giới từ <code>with</code> nên chọn tính từ đuôi -ed: <code>impressed</code>. → chọn tính từ <code>impressed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>impressive</code> (adj: ấn tượng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>impressed</code> (adj/v-ed: bị ấn tượng) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>impressing</code> (v-ing: đang gây ấn tượng)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>impressively</code> (adv: một cách ấn tượng)<br><strong>• Dịch nghĩa:</strong> Khách mời rất ấn tượng với cách trang trí bàn tiệc trong buổi dạ tiệc của công ty."
   },
   {
     "id": 134,
@@ -2090,7 +2090,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "certifiably"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm tính từ + danh từ <code>original warranty</code> cần danh từ số ít (thay thế bởi <code>a new one</code> ở vế sau) → <code>certificate</code>. → chọn danh từ <code>certificate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>certify</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>certifiable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>certificate</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>certifiably</code><br><strong>• Dịch nghĩa:</strong> Nếu khách hàng làm mất giấy bảo hành gốc, họ có thể tải bản mới từ trang web."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm tính từ + danh từ <code>original warranty</code> cần danh từ số ít (thay thế bởi <code>a new one</code> ở vế sau) → <code>certificate</code>. → chọn danh từ <code>certificate</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>certify</code> (v: chứng nhận)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>certifiable</code> (adj: có thể chứng nhận)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>certificate</code> (n: chứng chỉ, giấy chứng nhận) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>certifiably</code> (adv: có thể chứng nhận được)<br><strong>• Dịch nghĩa:</strong> Nếu khách hàng làm mất giấy bảo hành gốc, họ có thể tải bản mới từ trang web."
   },
   {
     "id": 140,
@@ -2105,7 +2105,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "thoughtfully"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng trước phân từ quá khứ <code>prepared</code> dùng như tính từ cần một trạng từ (<code>thoughtfully prepared</code>: chuẩn bị chu đáo). → chọn trạng từ <code>thoughtfully</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>thought</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>thoughtfulness</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>thoughts</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>thoughtfully</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà hàng Main Street phục vụ thực đơn bữa trưa và bữa tối được chuẩn bị chu đáo."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng trước phân từ quá khứ <code>prepared</code> dùng như tính từ cần một trạng từ (<code>thoughtfully prepared</code>: chuẩn bị chu đáo). → chọn trạng từ <code>thoughtfully</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>thought</code> (n/v-ed: suy nghĩ; đã nghĩ)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>thoughtfulness</code> (n: sự chu đáo)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>thoughts</code> (n: những suy nghĩ)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>thoughtfully</code> (adv: chu đáo, sâu sắc) — chính xác.<br><strong>• Dịch nghĩa:</strong> Nhà hàng Main Street phục vụ thực đơn bữa trưa và bữa tối được chuẩn bị chu đáo."
   },
   {
     "id": 141,
@@ -2180,7 +2180,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "favorably"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>the</code> và danh từ <code>effects</code> cần một tính từ (<code>favorable</code>: có lợi, tích cực). → chọn tính từ <code>favorable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>favorable</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>favor</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>favors</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>favorably</code><br><strong>• Dịch nghĩa:</strong> Hasin Fariz đã chuyển thể một nghiên cứu về các tác động tích cực của giấc ngủ thành một cuốn sách bán chạy."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>the</code> và danh từ <code>effects</code> cần một tính từ (<code>favorable</code>: có lợi, tích cực). → chọn tính từ <code>favorable</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>favorable</code> (adj: thuận lợi) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>favor</code> (n/v: sự ủng hộ, ân huệ; ưu tiên)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>favors</code> (v/n: ủng hộ, ân huệ)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>favorably</code> (adv: một cách thuận lợi)<br><strong>• Dịch nghĩa:</strong> Hasin Fariz đã chuyển thể một nghiên cứu về các tác động tích cực của giấc ngủ thành một cuốn sách bán chạy."
   },
   {
     "id": 146,
@@ -2225,7 +2225,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "productive"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau ngoại động từ <code>increasing</code> và trước giới từ <code>in</code> cần một danh từ làm tân ngữ (<code>production</code>: sản lượng/sản xuất). → chọn danh từ <code>production</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>produced</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>producing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>production</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>productive</code><br><strong>• Dịch nghĩa:</strong> Giám đốc Wingstom Foods đã khen ngợi bà Weiss vì nâng cao sản lượng ở bộ phận bánh."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau ngoại động từ <code>increasing</code> và trước giới từ <code>in</code> cần một danh từ làm tân ngữ (<code>production</code>: sản lượng/sản xuất). → chọn danh từ <code>production</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>produced</code> (v-ed: được sản xuất)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>producing</code> (v-ing: đang sản xuất)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>production</code> (n: sự sản xuất) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>productive</code> (adj: năng suất, hiệu quả)<br><strong>• Dịch nghĩa:</strong> Giám đốc Wingstom Foods đã khen ngợi bà Weiss vì nâng cao sản lượng ở bộ phận bánh."
   },
   {
     "id": 149,
@@ -2270,7 +2270,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "impressively"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau tính từ sở hữu <code>its</code> và trước giới từ <code>of</code> cần một danh từ (<code>impression</code>: ấn tượng). → chọn danh từ <code>impression</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>impress</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>impressive</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>impression</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>impressively</code><br><strong>• Dịch nghĩa:</strong> Các nghiên cứu cho thấy khán giả trung bình hình thành ấn tượng về diễn giả ngay trong vài giây đầu của bài thuyết trình."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau tính từ sở hữu <code>its</code> và trước giới từ <code>of</code> cần một danh từ (<code>impression</code>: ấn tượng). → chọn danh từ <code>impression</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>impress</code> (v: gây ấn tượng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>impressive</code> (adj: ấn tượng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>impression</code> (n: ấn tượng) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>impressively</code> (adv: một cách ấn tượng)<br><strong>• Dịch nghĩa:</strong> Các nghiên cứu cho thấy khán giả trung bình hình thành ấn tượng về diễn giả ngay trong vài giây đầu của bài thuyết trình."
   },
   {
     "id": 152,
@@ -2285,7 +2285,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "convenient"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ nối <code>is more</code> (so sánh hơn) cần một tính từ (<code>convenient</code>: thuận tiện). → chọn tính từ <code>convenient</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>conveniences</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>conveniently</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>convenience</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>convenient</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Khảo sát mới nhất cho thấy cửa hàng ở trung tâm thuận tiện hơn cho khách địa phương so với cơ sở ngoại ô."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ nối <code>is more</code> (so sánh hơn) cần một tính từ (<code>convenient</code>: thuận tiện). → chọn tính từ <code>convenient</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>conveniences</code> (n: tiện nghi)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>conveniently</code> (adv: một cách thuận tiện)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>convenience</code> (n: sự tiện lợi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>convenient</code> (adj: tiện lợi) — chính xác.<br><strong>• Dịch nghĩa:</strong> Khảo sát mới nhất cho thấy cửa hàng ở trung tâm thuận tiện hơn cho khách địa phương so với cơ sở ngoại ô."
   },
   {
     "id": 153,
@@ -2300,7 +2300,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "quick"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa chủ ngữ <code>Milante Shoes</code> và động từ <code>altered</code> cần một trạng từ (<code>quickly</code>: nhanh chóng). → chọn trạng từ <code>quickly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>quickly</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>quickest</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>quicken</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>quick</code><br><strong>• Dịch nghĩa:</strong> Milante Shoes đã nhanh chóng thay đổi chiến lược tiếp thị sau biến động kinh tế gần đây."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa chủ ngữ <code>Milante Shoes</code> và động từ <code>altered</code> cần một trạng từ (<code>quickly</code>: nhanh chóng). → chọn trạng từ <code>quickly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>quickly</code> (adv: một cách nhanh chóng) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>quickest</code> (adj sup: nhanh nhất)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>quicken</code> (v: đẩy nhanh)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>quick</code> (adj: nhanh)<br><strong>• Dịch nghĩa:</strong> Milante Shoes đã nhanh chóng thay đổi chiến lược tiếp thị sau biến động kinh tế gần đây."
   },
   {
     "id": 154,
@@ -2345,7 +2345,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "conservatively"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và danh từ <code>estimate</code> cần một tính từ (<code>conservative estimate</code>: ước tính thận trọng). → chọn tính từ <code>conservative</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>conserve</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>conservative</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>conserves</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>conservatively</code><br><strong>• Dịch nghĩa:</strong> Bà Jones đã đưa ra một ước tính thận trọng về chi phí mở rộng phân phối trên toàn tiểu bang."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và danh từ <code>estimate</code> cần một tính từ (<code>conservative estimate</code>: ước tính thận trọng). → chọn tính từ <code>conservative</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>conserve</code> (v: bảo tồn, tiết kiệm)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>conservative</code> (adj: bảo thủ, dè dặt) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>conserves</code> (v: bảo tồn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>conservatively</code> (adv: một cách dè dặt)<br><strong>• Dịch nghĩa:</strong> Bà Jones đã đưa ra một ước tính thận trọng về chi phí mở rộng phân phối trên toàn tiểu bang."
   },
   {
     "id": 157,
@@ -2360,7 +2360,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "effected"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng sau danh động từ <code>negotiating</code> để bổ nghĩa cách thức đàm phán, nên cần trạng từ (<code>effectively</code>: hiệu quả). → chọn trạng từ <code>effectively</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>effective</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>effecting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>effectively</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>effected</code><br><strong>• Dịch nghĩa:</strong> Cấp trên của bà Taniguchi khen ngợi bà vì đã đàm phán hiệu quả với Tập đoàn Furuyama."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng sau danh động từ <code>negotiating</code> để bổ nghĩa cách thức đàm phán, nên cần trạng từ (<code>effectively</code>: hiệu quả). → chọn trạng từ <code>effectively</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>effective</code> (adj: hiệu quả)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>effecting</code> (v-ing: đang thực hiện)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>effectively</code> (adv: một cách hiệu quả) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>effected</code> (v-ed: đã thực hiện)<br><strong>• Dịch nghĩa:</strong> Cấp trên của bà Taniguchi khen ngợi bà vì đã đàm phán hiệu quả với Tập đoàn Furuyama."
   },
   {
     "id": 158,
@@ -2405,7 +2405,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "surprisingly"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và tính từ <code>short</code> cần một trạng từ bổ nghĩa cho tính từ (<code>surprisingly short</code>: ngắn đến bất ngờ). → chọn trạng từ <code>surprisingly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>surprise</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>surprising</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>surprised</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>surprisingly</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cây cầu Cullingford chỉ mất một khoảng thời gian ngắn đến bất ngờ để sửa chữa."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và tính từ <code>short</code> cần một trạng từ bổ nghĩa cho tính từ (<code>surprisingly short</code>: ngắn đến bất ngờ). → chọn trạng từ <code>surprisingly</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>surprise</code> (n/v: sự ngạc nhiên; làm ngạc nhiên)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>surprising</code> (adj: đáng ngạc nhiên)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>surprised</code> (adj: cảm thấy ngạc nhiên)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>surprisingly</code> (adv: một cách đáng ngạc nhiên) — chính xác.<br><strong>• Dịch nghĩa:</strong> Cây cầu Cullingford chỉ mất một khoảng thời gian ngắn đến bất ngờ để sửa chữa."
   },
   {
     "id": 161,
@@ -2465,7 +2465,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "complimenting"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau sở hữu cách <code>The hotel's</code> và trước cụm danh từ <code>shuttle bus</code> cần một tính từ (<code>complimentary</code>: miễn phí). → chọn tính từ <code>complimentary</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>compliments</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>compliment</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>complimentary</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>complimenting</code><br><strong>• Dịch nghĩa:</strong> Xe buýt trung chuyển miễn phí của khách sạn sẽ đưa khách đến các địa danh chính của Hồng Kông."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau sở hữu cách <code>The hotel's</code> và trước cụm danh từ <code>shuttle bus</code> cần một tính từ (<code>complimentary</code>: miễn phí). → chọn tính từ <code>complimentary</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>compliments</code> (n/v: lời khen)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>compliment</code> (n/v: lời khen; khen ngợi)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>complimentary</code> (adj: miễn phí; khen ngợi) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>complimenting</code> (v-ing: đang khen ngợi)<br><strong>• Dịch nghĩa:</strong> Xe buýt trung chuyển miễn phí của khách sạn sẽ đưa khách đến các địa danh chính của Hồng Kông."
   },
   {
     "id": 165,
@@ -2510,7 +2510,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "to assess"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm mạo từ + tính từ <code>A recent</code> và trước động từ <code>found</code> cần một danh từ số ít làm chủ ngữ (<code>assessment</code>: đợt đánh giá). → chọn danh từ <code>assessment</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>assessed</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assessable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>assessment</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to assess</code><br><strong>• Dịch nghĩa:</strong> Một đợt đánh giá gần đây cho thấy giá trị bất động sản tại vùng Agate Valley đã tăng 3% từ tháng 1 đến tháng 6."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm mạo từ + tính từ <code>A recent</code> và trước động từ <code>found</code> cần một danh từ số ít làm chủ ngữ (<code>assessment</code>: đợt đánh giá). → chọn danh từ <code>assessment</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>assessed</code> (v-ed: được đánh giá)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assessable</code> (adj: có thể đánh giá)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>assessment</code> (n: sự đánh giá) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to assess</code> (to-V: để đánh giá)<br><strong>• Dịch nghĩa:</strong> Một đợt đánh giá gần đây cho thấy giá trị bất động sản tại vùng Agate Valley đã tăng 3% từ tháng 1 đến tháng 6."
   },
   {
     "id": 168,
@@ -2570,7 +2570,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "innovate"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm <code>the latest design</code> cần danh từ chính để hoàn thành cụm danh từ (<code>design innovation</code>: đổi mới thiết kế). → chọn danh từ <code>innovation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>innovation</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>innovative</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>innovatively</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>innovate</code><br><strong>• Dịch nghĩa:</strong> Ông Wu chịu trách nhiệm về cải tiến thiết kế mới nhất tại Công ty Shu Faucet."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau cụm <code>the latest design</code> cần danh từ chính để hoàn thành cụm danh từ (<code>design innovation</code>: đổi mới thiết kế). → chọn danh từ <code>innovation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>innovation</code> (n: sự đổi mới) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>innovative</code> (adj: sáng tạo, đổi mới)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>innovatively</code> (adv: một cách sáng tạo)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>innovate</code> (v: đổi mới, sáng tạo)<br><strong>• Dịch nghĩa:</strong> Ông Wu chịu trách nhiệm về cải tiến thiết kế mới nhất tại Công ty Shu Faucet."
   },
   {
     "id": 172,
@@ -2601,7 +2601,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "steadier"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Nằm giữa trợ động từ <code>will</code> và động từ nguyên mẫu <code>rise</code> cần một trạng từ (<code>steadily</code>: đều đặn). → chọn trạng từ <code>steadily</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>steadily</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>steady</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>steadying</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>steadier</code><br><strong>• Dịch nghĩa:</strong> Năng suất khu vườn của bạn sẽ tăng đều đặn khi bạn bổ sung phân bón Natrium Compost vào đất."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Nằm giữa trợ động từ <code>will</code> và động từ nguyên mẫu <code>rise</code> cần một trạng từ (<code>steadily</code>: đều đặn). → chọn trạng từ <code>steadily</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>steadily</code> (adv: đều đặn, vững vàng) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>steady</code> (adj/v: ổn định, đều đặn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>steadying</code> (v-ing: đang giữ vững)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>steadier</code> (adj comp: ổn định hơn)<br><strong>• Dịch nghĩa:</strong> Năng suất khu vườn của bạn sẽ tăng đều đặn khi bạn bổ sung phân bón Natrium Compost vào đất."
   },
   {
     "id": 174,
@@ -2631,7 +2631,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "additionally"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>require</code> và danh từ <code>chairs</code> cần một tính từ bổ nghĩa (<code>additional</code>: thêm, bổ sung). → chọn tính từ <code>additional</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>addition</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>additional</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>additions</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>additionally</code><br><strong>• Dịch nghĩa:</strong> Người tổ chức sự kiện xác định diễn đàn ngày thứ Ba sẽ cần thêm ghế ngồi."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>require</code> và danh từ <code>chairs</code> cần một tính từ bổ nghĩa (<code>additional</code>: thêm, bổ sung). → chọn tính từ <code>additional</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>addition</code> (n: sự bổ sung)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>additional</code> (adj: bổ sung, thêm) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>additions</code> (n: các phần bổ sung)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>additionally</code> (adv: ngoài ra, thêm vào đó)<br><strong>• Dịch nghĩa:</strong> Người tổ chức sự kiện xác định diễn đàn ngày thứ Ba sẽ cần thêm ghế ngồi."
   },
   {
     "id": 176,
@@ -2676,7 +2676,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "employing"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau <code>the city's largest</code> và xét nghĩa 'cung cấp hơn 1.000 việc làm', ta cần danh từ chỉ đơn vị tuyển dụng <code>employer</code>. → chọn danh từ <code>employer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>employment</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>employable</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>employer</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>employing</code><br><strong>• Dịch nghĩa:</strong> Là đơn vị tuyển dụng lớn nhất thành phố, Bệnh viện Bailin cung cấp hơn 1.000 việc làm chỉ tính riêng cơ sở phía tây."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau <code>the city's largest</code> và xét nghĩa 'cung cấp hơn 1.000 việc làm', ta cần danh từ chỉ đơn vị tuyển dụng <code>employer</code>. → chọn danh từ <code>employer</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>employment</code> (n: việc làm, sự tuyển dụng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>employable</code> (adj: có thể tuyển dụng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>employer</code> (n: nhà tuyển dụng) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>employing</code> (v-ing: đang tuyển dụng)<br><strong>• Dịch nghĩa:</strong> Là đơn vị tuyển dụng lớn nhất thành phố, Bệnh viện Bailin cung cấp hơn 1.000 việc làm chỉ tính riêng cơ sở phía tây."
   },
   {
     "id": 179,
@@ -2691,7 +2691,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "cautiousness"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Sau động từ <code>drive</code> cần một trạng từ bổ nghĩa cho cách thức lái xe (<code>cautiously</code>: cẩn thận). → chọn trạng từ <code>cautiously</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>caution</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>cautiously</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cautious</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>cautiousness</code><br><strong>• Dịch nghĩa:</strong> Các tài xế trên đường cao tốc Partan được nhắc nhở lái xe cẩn thận trong suốt tháng Bảy do đang thi công."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Sau động từ <code>drive</code> cần một trạng từ bổ nghĩa cho cách thức lái xe (<code>cautiously</code>: cẩn thận). → chọn trạng từ <code>cautiously</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>caution</code> (n/v: sự thận trọng; cảnh báo)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>cautiously</code> (adv: một cách thận trọng) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>cautious</code> (adj: thận trọng)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>cautiousness</code> (n: tính thận trọng)<br><strong>• Dịch nghĩa:</strong> Các tài xế trên đường cao tốc Partan được nhắc nhở lái xe cẩn thận trong suốt tháng Bảy do đang thi công."
   },
   {
     "id": 180,
@@ -2706,7 +2706,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "impressed"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa <code>the most</code> và danh từ chỉ vật <code>part</code> cần tính từ mang nghĩa chủ động/tính chất (<code>impressive</code>: ấn tượng). → chọn tính từ <code>impressive</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>impression</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>impresses</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>impressive</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>impressed</code><br><strong>• Dịch nghĩa:</strong> Người tham dự nói rằng màn bắn pháo hoa là phần ấn tượng nhất của lễ hội."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa <code>the most</code> và danh từ chỉ vật <code>part</code> cần tính từ mang nghĩa chủ động/tính chất (<code>impressive</code>: ấn tượng). → chọn tính từ <code>impressive</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>impression</code> (n: ấn tượng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>impresses</code> (v: gây ấn tượng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>impressive</code> (adj: ấn tượng) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>impressed</code> (adj/v-ed: bị ấn tượng)<br><strong>• Dịch nghĩa:</strong> Người tham dự nói rằng màn bắn pháo hoa là phần ấn tượng nhất của lễ hội."
   },
   {
     "id": 181,
@@ -2751,7 +2751,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "substantially"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>generated</code> và danh từ <code>interest</code> cần một tính từ (<code>substantial</code>: đáng kể). → chọn tính từ <code>substantial</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>substance</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>substantial</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>substances</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>substantially</code><br><strong>• Dịch nghĩa:</strong> Chiến dịch quảng cáo số đã tạo ra sự quan tâm đáng kể đối với dòng sản phẩm quần áo."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa động từ <code>generated</code> và danh từ <code>interest</code> cần một tính từ (<code>substantial</code>: đáng kể). → chọn tính từ <code>substantial</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>substance</code> (n: chất liệu, bản chất)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>substantial</code> (adj: đáng kể, lớn) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>substances</code> (n: các chất)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>substantially</code> (adv: một cách đáng kể)<br><strong>• Dịch nghĩa:</strong> Chiến dịch quảng cáo số đã tạo ra sự quan tâm đáng kể đối với dòng sản phẩm quần áo."
   },
   {
     "id": 184,
@@ -2766,7 +2766,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "respectful"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa chủ ngữ <code>Building management</code> và động từ <code>asks</code> cần một trạng từ (<code>respectfully</code>: trân trọng). → chọn trạng từ <code>respectfully</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>respects</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>respected</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>respectfully</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>respectful</code><br><strong>• Dịch nghĩa:</strong> Ban quản lý tòa nhà trân trọng đề nghị nhân viên tránh tụ tập trò chuyện tại sảnh."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Trạng từ<br><strong>• Phân tích:</strong> Đứng giữa chủ ngữ <code>Building management</code> và động từ <code>asks</code> cần một trạng từ (<code>respectfully</code>: trân trọng). → chọn trạng từ <code>respectfully</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>respects</code> (v/n: tôn trọng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>respected</code> (adj/v-ed: được kính trọng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>respectfully</code> (adv: một cách tôn trọng) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>respectful</code> (adj: lễ phép, tôn trọng)<br><strong>• Dịch nghĩa:</strong> Ban quản lý tòa nhà trân trọng đề nghị nhân viên tránh tụ tập trò chuyện tại sảnh."
   },
   {
     "id": 185,
@@ -2796,7 +2796,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "excessive"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống đứng giữa mạo từ <code>an</code> và giới từ <code>of</code> nên cần một danh từ (cụm <code>an excess of</code>: lượng dư thừa). → chọn danh từ <code>excess</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>exceeding</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>exceedingly</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>excess</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>excessive</code><br><strong>• Dịch nghĩa:</strong> Vì sai sót khi đặt hàng, Vival Market đã nhận dư 200 bao gạo."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Chỗ trống đứng giữa mạo từ <code>an</code> và giới từ <code>of</code> nên cần một danh từ (cụm <code>an excess of</code>: lượng dư thừa). → chọn danh từ <code>excess</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>exceeding</code> (v-ing: vượt quá)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>exceedingly</code> (adv: cực kỳ, hết sức)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>excess</code> (n/adj: sự dư thừa; quá mức) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>excessive</code> (adj: quá mức, thái quá)<br><strong>• Dịch nghĩa:</strong> Vì sai sót khi đặt hàng, Vival Market đã nhận dư 200 bao gạo."
   },
   {
     "id": 187,
@@ -2916,7 +2916,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "presentable"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau sở hữu cách <code>Mr. Ruotolo's</code> và trước giới từ <code>on</code> cần một danh từ làm chủ ngữ cho động từ <code>is scheduled</code>. → chọn danh từ <code>presentation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>present</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>presentation</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>presented</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>presentable</code><br><strong>• Dịch nghĩa:</strong> Bài thuyết trình của ông Ruotolo về các thay đổi thuế mới được lên lịch vào lúc 10 giờ sáng."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau sở hữu cách <code>Mr. Ruotolo's</code> và trước giới từ <code>on</code> cần một danh từ làm chủ ngữ cho động từ <code>is scheduled</code>. → chọn danh từ <code>presentation</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>present</code> (v/adj/n: trình bày; hiện tại)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>presentation</code> (n: bài thuyết trình) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>presented</code> (v-ed: đã trình bày)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>presentable</code> (adj: chỉnh chu, lịch sự)<br><strong>• Dịch nghĩa:</strong> Bài thuyết trình của ông Ruotolo về các thay đổi thuế mới được lên lịch vào lúc 10 giờ sáng."
   },
   {
     "id": 195,
@@ -2961,7 +2961,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "reminder"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>a</code> và trước <code>to all employees</code> cần danh từ số ít (<code>reminder</code>: lời nhắc nhở). → chọn danh từ <code>reminder</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>remind</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reminded</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reminding</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reminder</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đây là lời nhắc nhở tới tất cả nhân viên cần nộp báo cáo chi phí trước cuối tháng."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Danh từ<br><strong>• Phân tích:</strong> Sau mạo từ <code>a</code> và trước <code>to all employees</code> cần danh từ số ít (<code>reminder</code>: lời nhắc nhở). → chọn danh từ <code>reminder</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>remind</code> (v: nhắc nhở)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>reminded</code> (v-ed: đã nhắc nhở)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>reminding</code> (v-ing: đang nhắc nhở)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>reminder</code> (n: lời nhắc, thư nhắc) — chính xác.<br><strong>• Dịch nghĩa:</strong> Đây là lời nhắc nhở tới tất cả nhân viên cần nộp báo cáo chi phí trước cuối tháng."
   },
   {
     "id": 198,
@@ -2976,7 +2976,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "function"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ nối <code>is still</code> ở cuối mệnh đề cần một tính từ mô tả chủ ngữ <code>it</code> (<code>functional</code>: vẫn hoạt động tốt). → chọn tính từ <code>functional</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>functional</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>functionally</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>functioned</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>function</code><br><strong>• Dịch nghĩa:</strong> Mặc dù chiếc bàn bị trầy nhẹ khi lắp ráp, nó vẫn sử dụng tốt."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Sau động từ nối <code>is still</code> ở cuối mệnh đề cần một tính từ mô tả chủ ngữ <code>it</code> (<code>functional</code>: vẫn hoạt động tốt). → chọn tính từ <code>functional</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>functional</code> (adj: hữu dụng, hoạt động tốt) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>functionally</code> (adv: về mặt chức năng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>functioned</code> (v-ed: đã hoạt động)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>function</code> (n/v: chức năng; hoạt động)<br><strong>• Dịch nghĩa:</strong> Mặc dù chiếc bàn bị trầy nhẹ khi lắp ráp, nó vẫn sử dụng tốt."
   },
   {
     "id": 199,
@@ -3006,6 +3006,6 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "convincing"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và danh từ chỉ vật <code>argument</code> cần tính từ đuôi -ing (<code>convincing</code>: thuyết phục). → chọn tính từ <code>convincing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>convincingly</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>convince</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>convinced</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>convincing</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tại buổi tọa đàm, bà Yang đã đưa ra lập luận thuyết phục cho hoạt động kinh doanh thân thiện với môi trường."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ loại (Word Form) / Tính từ<br><strong>• Phân tích:</strong> Đứng giữa mạo từ <code>a</code> và danh từ chỉ vật <code>argument</code> cần tính từ đuôi -ing (<code>convincing</code>: thuyết phục). → chọn tính từ <code>convincing</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>convincingly</code> (adv: một cách thuyết phục)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>convince</code> (v: thuyết phục)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>convinced</code> (adj/v-ed: bị thuyết phục, tin chắc)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>convincing</code> (adj: có sức thuyết phục) — chính xác.<br><strong>• Dịch nghĩa:</strong> Tại buổi tọa đàm, bà Yang đã đưa ra lập luận thuyết phục cho hoạt động kinh doanh thân thiện với môi trường."
   }
 ];
