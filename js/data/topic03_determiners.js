@@ -45,7 +45,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "all"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ chỉ số lượng (some/any/several)<br><strong>• Phân tích:</strong> Danh từ đếm được số ít <code>neighborhood</code> đi với <code>any</code> (bất kỳ khu phố nào); loại <code>several/all/other</code>. → chọn từ hạn định <code>any</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>any</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>other</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>several</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>all</code><br><strong>• Dịch nghĩa:</strong> Khách hàng của Hoonton Realty có thể tìm tin bất động sản ở bất kỳ khu phố nào nhờ cơ sở dữ liệu trực tuyến đặc biệt."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ chỉ số lượng (some/any/several)<br><strong>• Phân tích:</strong> Danh từ đếm được số ít <code>neighborhood</code> đi với <code>any</code> (bất kỳ khu phố nào); loại <code>several/all/other</code>. → chọn từ hạn định <code>any</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>any</code> (det/pron: bất kỳ, một ít nào) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>other</code> (det: khác (+ N số nhiều / không đếm được))<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>all</code> (det/pron: tất cả)<br><strong>• Dịch nghĩa:</strong> Khách hàng của Hoonton Realty có thể tìm tin bất động sản ở bất kỳ khu phố nào nhờ cơ sở dữ liệu trực tuyến đặc biệt."
   },
   {
     "id": 4,
@@ -75,7 +75,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "either"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Cụm <code>______ of the three</code> nói về nhóm từ 3 đối tượng trở lên → loại <code>either</code> (chỉ dùng cho 2); chọn <code>each</code>. → chọn từ hạn định <code>each</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>each</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>other</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>either</code><br><strong>• Dịch nghĩa:</strong> Một chiến dịch tiếp thị được thiết kế để hướng đến từng nhóm trong ba nhóm nhân khẩu học chúng tôi xác định."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Cụm <code>______ of the three</code> nói về nhóm từ 3 đối tượng trở lên → loại <code>either</code> (chỉ dùng cho 2); chọn <code>each</code>. → chọn từ hạn định <code>each</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>each</code> (det/pron: mỗi (+ N số ít)) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>which</code> (đại từ QH: cái mà (chỉ vật))<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>other</code> (det: khác (+ N số nhiều / không đếm được))<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>either</code> (det/pron: một trong hai)<br><strong>• Dịch nghĩa:</strong> Một chiến dịch tiếp thị được thiết kế để hướng đến từng nhóm trong ba nhóm nhân khẩu học chúng tôi xác định."
   },
   {
     "id": 6,
@@ -135,7 +135,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "natural"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ chỉ số lượng (some/any/several)<br><strong>• Phân tích:</strong> Trước danh từ đếm được số nhiều <code>interns</code> cần từ chỉ số lượng <code>several</code> (một vài). → chọn từ chỉ số lượng <code>several</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>given</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>several</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whole</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>natural</code><br><strong>• Dịch nghĩa:</strong> Nhóm nghiên cứu của Amoxitron sẽ tuyển một vài thực tập sinh để hỗ trợ công việc phòng thí nghiệm."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ chỉ số lượng (some/any/several)<br><strong>• Phân tích:</strong> Trước danh từ đếm được số nhiều <code>interns</code> cần từ chỉ số lượng <code>several</code> (một vài). → chọn từ chỉ số lượng <code>several</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>given</code> (adj/prep: nhất định, được cho)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>several</code> (det/pron: một vài (+ N số nhiều)) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>whole</code> (adj: toàn bộ)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>natural</code> (adj: tự nhiên)<br><strong>• Dịch nghĩa:</strong> Nhóm nghiên cứu của Amoxitron sẽ tuyển một vài thực tập sinh để hỗ trợ công việc phòng thí nghiệm."
   },
   {
     "id": 10,
@@ -150,7 +150,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "one"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (other/another)<br><strong>• Phân tích:</strong> Đứng trước mệnh đề quan hệ số ít <code>that suits</code> và nói về 1 trong 4 hồ sơ → chọn <code>one</code> (loại <code>either</code> chỉ dùng cho 2). → chọn đại từ / từ hạn định <code>one</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>some</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>others</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>either</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>one</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi sẽ xem xét cả bốn hồ sơ dịch vụ vệ sinh và chọn một hồ sơ phù hợp với nhu cầu."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (other/another)<br><strong>• Phân tích:</strong> Đứng trước mệnh đề quan hệ số ít <code>that suits</code> và nói về 1 trong 4 hồ sơ → chọn <code>one</code> (loại <code>either</code> chỉ dùng cho 2). → chọn đại từ / từ hạn định <code>one</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>some</code> (det/pron: một vài, một ít)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>either</code> (det/pron: một trong hai)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>one</code> (pron/det: một (người/cái)) — chính xác.<br><strong>• Dịch nghĩa:</strong> Chúng tôi sẽ xem xét cả bốn hồ sơ dịch vụ vệ sinh và chọn một hồ sơ phù hợp với nhu cầu."
   },
   {
     "id": 11,
@@ -165,7 +165,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "All"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Danh từ đếm được số ít <code>necklace</code> + động từ số ít <code>is given</code> → chọn <code>Each</code> (mỗi chiếc). → chọn từ hạn định <code>Each</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whenever</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Each</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Also</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>All</code><br><strong>• Dịch nghĩa:</strong> Mỗi sợi dây chuyền do Gillis Designers xuất xưởng đều được kiểm tra chất lượng kỹ lưỡng."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Danh từ đếm được số ít <code>necklace</code> + động từ số ít <code>is given</code> → chọn <code>Each</code> (mỗi chiếc). → chọn từ hạn định <code>Each</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Whenever</code> (conj: bất cứ khi nào)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Each</code> (det/pron: mỗi (+ N số ít)) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Also</code> (adv: cũng)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>All</code> (det/pron: tất cả)<br><strong>• Dịch nghĩa:</strong> Mỗi sợi dây chuyền do Gillis Designers xuất xưởng đều được kiểm tra chất lượng kỹ lưỡng."
   },
   {
     "id": 12,
@@ -225,7 +225,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "some"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Vế trước nhắc đến đúng hai hãng phim (<code>Cabrera Pictures and Marcella Images</code>) + động từ số nhiều <code>are</code> → <code>both</code>. → chọn từ hạn định <code>both</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>both</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>several</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>everybody</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>some</code><br><strong>• Dịch nghĩa:</strong> Mặc dù Cabrera Pictures và Marcella Images làm những bộ phim rất khác nhau, cả hai đều là xưởng phim thành công."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Vế trước nhắc đến đúng hai hãng phim (<code>Cabrera Pictures and Marcella Images</code>) + động từ số nhiều <code>are</code> → <code>both</code>. → chọn từ hạn định <code>both</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>both</code> (det/pron: cả hai (+ N số nhiều)) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>everybody</code> (pron: mọi người (+ V số ít))<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>some</code> (det/pron: một vài, một ít)<br><strong>• Dịch nghĩa:</strong> Mặc dù Cabrera Pictures và Marcella Images làm những bộ phim rất khác nhau, cả hai đều là xưởng phim thành công."
   },
   {
     "id": 16,
@@ -330,7 +330,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "any"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ chỉ số lượng (some/any/several)<br><strong>• Phân tích:</strong> Danh từ không đếm được/đếm được số ít <code>perfume or cologne</code> → dùng <code>any</code> (bất kỳ loại nào); loại <code>few/many</code>. → chọn từ hạn định <code>any</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>few</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>single</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>many</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>any</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Dùng mã giảm giá SAVE20 để mua bất kỳ loại nước hoa nào với mức giảm 20%."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ chỉ số lượng (some/any/several)<br><strong>• Phân tích:</strong> Danh từ không đếm được/đếm được số ít <code>perfume or cologne</code> → dùng <code>any</code> (bất kỳ loại nào); loại <code>few/many</code>. → chọn từ hạn định <code>any</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>single</code> (adj: đơn lẻ, duy nhất)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>any</code> (det/pron: bất kỳ, một ít nào) — chính xác.<br><strong>• Dịch nghĩa:</strong> Dùng mã giảm giá SAVE20 để mua bất kỳ loại nước hoa nào với mức giảm 20%."
   },
   {
     "id": 23,
@@ -360,7 +360,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Neither"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Cấu trúc tương quan cố định: <code>neither ... nor ...</code> (không ai trong hai người). → chọn từ hạn định <code>Neither</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Both</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>None</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Whoever</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Neither</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cả bà Chang lẫn ông Kao đều không nhận được email phác thảo đề xuất dự án."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Từ hạn định &amp; Từ chỉ số lượng / Từ hạn định (each/every/both)<br><strong>• Phân tích:</strong> Cấu trúc tương quan cố định: <code>neither ... nor ...</code> (không ai trong hai người). → chọn từ hạn định <code>Neither</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>None</code> (pron: không có cái/ai nào)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Whoever</code> (đại từ QH: bất cứ ai (chủ ngữ))<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Neither</code> (det/pron: không cái nào trong hai) — chính xác.<br><strong>• Dịch nghĩa:</strong> Cả bà Chang lẫn ông Kao đều không nhận được email phác thảo đề xuất dự án."
   },
   {
     "id": 25,

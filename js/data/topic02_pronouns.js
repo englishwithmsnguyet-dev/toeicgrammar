@@ -15,7 +15,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>marketing team</code> cần tính từ sở hữu chỉ <code>Ms. Carpenter</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>her</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Bà Carpenter sẽ tham dự hội nghị cùng đội ngũ tiếp thị của bà."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>marketing team</code> cần tính từ sở hữu chỉ <code>Ms. Carpenter</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>her</code> (O/tính từ SH: cô ấy; của cô ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code> (phản thân: chính cô ấy)<br><strong>• Dịch nghĩa:</strong> Bà Carpenter sẽ tham dự hội nghị cùng đội ngũ tiếp thị của bà."
   },
   {
     "id": 2,
@@ -45,7 +45,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> là mệnh đề giả định có động từ <code>be given</code>, nên cần đại từ chủ ngữ chỉ <code>Daniel Nishida</code>. → chọn đại từ chủ ngữ <code>he</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>he</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>his</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>him</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code><br><strong>• Dịch nghĩa:</strong> Daniel Nishida, giám đốc cung ứng, yêu cầu ông được trao toàn quyền phê duyệt mọi hóa đơn."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> là mệnh đề giả định có động từ <code>be given</code>, nên cần đại từ chủ ngữ chỉ <code>Daniel Nishida</code>. → chọn đại từ chủ ngữ <code>he</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>he</code> (S: anh ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>his</code> (tính từ SH / đại từ SH: của anh ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code> (phản thân: chính anh ấy)<br><strong>• Dịch nghĩa:</strong> Daniel Nishida, giám đốc cung ứng, yêu cầu ông được trao toàn quyền phê duyệt mọi hóa đơn."
   },
   {
     "id": 4,
@@ -60,7 +60,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "themselves"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Chủ ngữ và tân ngữ cùng chỉ <code>many graphic designers</code> nên cần đại từ phản thân <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>it</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>their</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>itself</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>themselves</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Theo tạp chí Florida Digital Designer, nhiều nhà thiết kế đồ họa không coi bản thân là nghệ sĩ truyền thống."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Chủ ngữ và tân ngữ cùng chỉ <code>many graphic designers</code> nên cần đại từ phản thân <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>it</code> (S/O: nó)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>themselves</code> (phản thân: chính họ) — chính xác.<br><strong>• Dịch nghĩa:</strong> Theo tạp chí Florida Digital Designer, nhiều nhà thiết kế đồ họa không coi bản thân là nghệ sĩ truyền thống."
   },
   {
     "id": 5,
@@ -90,7 +90,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ tân ngữ<br><strong>• Phân tích:</strong> Sau động từ <code>help</code> cần đại từ tân ngữ chỉ <code>Ms. Durkin</code> (người khác giúp cô ấy, không phải tự giúp mình). → chọn đại từ tân ngữ <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>her</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Cô Durkin kêu gọi tình nguyện viên giúp cô ấy trong chương trình thể dục cho nhân viên."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ tân ngữ<br><strong>• Phân tích:</strong> Sau động từ <code>help</code> cần đại từ tân ngữ chỉ <code>Ms. Durkin</code> (người khác giúp cô ấy, không phải tự giúp mình). → chọn đại từ tân ngữ <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>her</code> (O/tính từ SH: cô ấy; của cô ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code> (phản thân: chính cô ấy)<br><strong>• Dịch nghĩa:</strong> Cô Durkin kêu gọi tình nguyện viên giúp cô ấy trong chương trình thể dục cho nhân viên."
   },
   {
     "id": 7,
@@ -135,7 +135,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "we"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Trước động từ chính <code>help</code> cần đại từ chủ ngữ số nhiều <code>we</code>. → chọn đại từ chủ ngữ <code>we</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>us</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>our</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ourselves</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>we</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Tại Câu lạc bộ Mua sắm Vanguard, chúng tôi giúp hội viên tìm hàng chất lượng với giá thấp nhất có thể."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Trước động từ chính <code>help</code> cần đại từ chủ ngữ số nhiều <code>we</code>. → chọn đại từ chủ ngữ <code>we</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>our</code> (tính từ SH: của chúng tôi)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ourselves</code> (phản thân: chính chúng tôi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>we</code> (S: chúng tôi) — chính xác.<br><strong>• Dịch nghĩa:</strong> Tại Câu lạc bộ Mua sắm Vanguard, chúng tôi giúp hội viên tìm hàng chất lượng với giá thấp nhất có thể."
   },
   {
     "id": 10,
@@ -150,7 +150,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Đứng cuối câu nhấn mạnh chủ ngữ số nhiều <code>customers</code> ('tự mình lấy') → <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>their own</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>them</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>themselves</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>their</code><br><strong>• Dịch nghĩa:</strong> Khách hàng Green Grocer nên nhờ nhân viên hỗ trợ thay vì tự mình lấy hàng trên kệ cao."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Đứng cuối câu nhấn mạnh chủ ngữ số nhiều <code>customers</code> ('tự mình lấy') → <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>their own</code> (nhấn mạnh: của riêng họ)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>themselves</code> (phản thân: chính họ) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>their</code> (tính từ SH: của họ)<br><strong>• Dịch nghĩa:</strong> Khách hàng Green Grocer nên nhờ nhân viên hỗ trợ thay vì tự mình lấy hàng trên kệ cao."
   },
   {
     "id": 11,
@@ -180,7 +180,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ tân ngữ<br><strong>• Phân tích:</strong> Sau động từ <code>help</code> cần đại từ tân ngữ <code>you</code> (chủ ngữ là <code>software</code> nên không dùng phản thân <code>yourself</code>). → chọn đại từ tân ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>you</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>your</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>yourself</code><br><strong>• Dịch nghĩa:</strong> Phần mềm phân tích Deltran có thể giúp bạn phát hiện vấn đề, dự đoán xu hướng và cải thiện kinh doanh."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ tân ngữ<br><strong>• Phân tích:</strong> Sau động từ <code>help</code> cần đại từ tân ngữ <code>you</code> (chủ ngữ là <code>software</code> nên không dùng phản thân <code>yourself</code>). → chọn đại từ tân ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>you</code> (S/O: bạn, các bạn) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>your</code> (tính từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>yourself</code> (phản thân: chính bạn)<br><strong>• Dịch nghĩa:</strong> Phần mềm phân tích Deltran có thể giúp bạn phát hiện vấn đề, dự đoán xu hướng và cải thiện kinh doanh."
   },
   {
     "id": 13,
@@ -225,7 +225,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "themselves"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Nhấn mạnh danh từ số nhiều đứng ngay trước <code>the homeowners</code> → <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>itself</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>himself</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ourselves</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>themselves</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cuốn sách mới của Aaron Park giới thiệu ảnh những ngôi nhà do chính chủ nhà tự thiết kế và xây dựng."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Nhấn mạnh danh từ số nhiều đứng ngay trước <code>the homeowners</code> → <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>himself</code> (phản thân: chính anh ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ourselves</code> (phản thân: chính chúng tôi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>themselves</code> (phản thân: chính họ) — chính xác.<br><strong>• Dịch nghĩa:</strong> Cuốn sách mới của Aaron Park giới thiệu ảnh những ngôi nhà do chính chủ nhà tự thiết kế và xây dựng."
   },
   {
     "id": 16,
@@ -255,7 +255,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Chỗ trống đứng trước danh từ <code>documents</code> nên cần tính từ sở hữu <code>her</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>her</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Quản lý khu vực sẽ đến vào ngày mai, vì vậy vui lòng đảm bảo tất cả tài liệu của bà ấy đã sẵn sàng."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Chỗ trống đứng trước danh từ <code>documents</code> nên cần tính từ sở hữu <code>her</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>her</code> (O/tính từ SH: cô ấy; của cô ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code> (phản thân: chính cô ấy)<br><strong>• Dịch nghĩa:</strong> Quản lý khu vực sẽ đến vào ngày mai, vì vậy vui lòng đảm bảo tất cả tài liệu của bà ấy đã sẵn sàng."
   },
   {
     "id": 18,
@@ -285,7 +285,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "themselves"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>expert chefs</code> cần tính từ sở hữu <code>their</code>. → chọn tính từ sở hữu <code>their</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>they</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>them</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>their</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>themselves</code><br><strong>• Dịch nghĩa:</strong> Mỗi mẻ nước sốt tại Generita's Bistro đều được chế biến tỉ mỉ bởi các đầu bếp giàu kinh nghiệm của họ."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>expert chefs</code> cần tính từ sở hữu <code>their</code>. → chọn tính từ sở hữu <code>their</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>their</code> (tính từ SH: của họ) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>themselves</code> (phản thân: chính họ)<br><strong>• Dịch nghĩa:</strong> Mỗi mẻ nước sốt tại Generita's Bistro đều được chế biến tỉ mỉ bởi các đầu bếp giàu kinh nghiệm của họ."
   },
   {
     "id": 20,
@@ -330,7 +330,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "you"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau liên từ <code>If</code> và trước động từ <code>are</code> cần đại từ chủ ngữ <code>you</code>. → chọn đại từ chủ ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>your</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yourself</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>you</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Nếu bạn không hài lòng với sản phẩm, hãy hoàn trả để được hoàn tiền đầy đủ trong vòng 30 ngày kể từ khi mua."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau liên từ <code>If</code> và trước động từ <code>are</code> cần đại từ chủ ngữ <code>you</code>. → chọn đại từ chủ ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>your</code> (tính từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yourself</code> (phản thân: chính bạn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>you</code> (S/O: bạn, các bạn) — chính xác.<br><strong>• Dịch nghĩa:</strong> Nếu bạn không hài lòng với sản phẩm, hãy hoàn trả để được hoàn tiền đầy đủ trong vòng 30 ngày kể từ khi mua."
   },
   {
     "id": 23,
@@ -345,7 +345,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Cụm cố định <code>by + đại từ phản thân</code> ('tự bản thân nó/chúng'); <code>cookies</code> số nhiều → <code>by themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>themselves</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>they</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>theirs</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>them</code><br><strong>• Dịch nghĩa:</strong> Bánh quy Kespi ăn không đã ngon, nhưng khi dùng kèm một ly sữa còn ngon hơn nữa."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Cụm cố định <code>by + đại từ phản thân</code> ('tự bản thân nó/chúng'); <code>cookies</code> số nhiều → <code>by themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>themselves</code> (phản thân: chính họ) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>theirs</code> (đại từ SH: của họ)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>them</code> (O: họ, chúng)<br><strong>• Dịch nghĩa:</strong> Bánh quy Kespi ăn không đã ngon, nhưng khi dùng kèm một ly sữa còn ngon hơn nữa."
   },
   {
     "id": 24,
@@ -375,7 +375,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "you"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ tân ngữ<br><strong>• Phân tích:</strong> Sau động từ <code>send</code> và trước tân ngữ trực tiếp <code>an e-mail</code> cần đại từ tân ngữ <code>you</code>. → chọn đại từ tân ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>your</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>yourselves</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yourself</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>you</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty Pangea sẽ gửi cho bạn một email xác nhận đã nhận hồ sơ ứng tuyển."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ tân ngữ<br><strong>• Phân tích:</strong> Sau động từ <code>send</code> và trước tân ngữ trực tiếp <code>an e-mail</code> cần đại từ tân ngữ <code>you</code>. → chọn đại từ tân ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>your</code> (tính từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>yourselves</code> (phản thân: chính các bạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yourself</code> (phản thân: chính bạn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>you</code> (S/O: bạn, các bạn) — chính xác.<br><strong>• Dịch nghĩa:</strong> Công ty Pangea sẽ gửi cho bạn một email xác nhận đã nhận hồ sơ ứng tuyển."
   },
   {
     "id": 26,
@@ -405,7 +405,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "that"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>readiness</code> chỉ tính chất của <code>the meat</code> nên cần tính từ sở hữu <code>its</code>. → chọn tính từ sở hữu <code>its</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>its</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>both</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>this</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code><br><strong>• Dịch nghĩa:</strong> Nấu thịt trong 30 phút để đảm bảo thịt đã chín sẵn sàng để dùng."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>readiness</code> chỉ tính chất của <code>the meat</code> nên cần tính từ sở hữu <code>its</code>. → chọn tính từ sở hữu <code>its</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>its</code> (tính từ SH: của nó) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br><strong>• Dịch nghĩa:</strong> Nấu thịt trong 30 phút để đảm bảo thịt đã chín sẵn sàng để dùng."
   },
   {
     "id": 28,
@@ -420,7 +420,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "you"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>if</code> và trước động từ <code>need</code> cần đại từ chủ ngữ <code>you</code>. → chọn đại từ chủ ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>your</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>yourself</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>you</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng liên hệ nhà phân phối sản phẩm chứ không phải cửa hàng bán lẻ nếu bạn cần linh kiện thay thế."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>if</code> và trước động từ <code>need</code> cần đại từ chủ ngữ <code>you</code>. → chọn đại từ chủ ngữ <code>you</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>your</code> (tính từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>yourself</code> (phản thân: chính bạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>you</code> (S/O: bạn, các bạn) — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng liên hệ nhà phân phối sản phẩm chứ không phải cửa hàng bán lẻ nếu bạn cần linh kiện thay thế."
   },
   {
     "id": 29,
@@ -435,7 +435,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Đứng ngay sau chủ ngữ <code>the team members</code> để nhấn mạnh → <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>they</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>themselves</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>theirs</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>them</code><br><strong>• Dịch nghĩa:</strong> Mặc dù bản thân các thành viên trong đội không rảnh sau trận đấu, huấn luyện viên vẫn vui vẻ trả lời phỏng vấn."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Đứng ngay sau chủ ngữ <code>the team members</code> để nhấn mạnh → <code>themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>themselves</code> (phản thân: chính họ) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>theirs</code> (đại từ SH: của họ)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>them</code> (O: họ, chúng)<br><strong>• Dịch nghĩa:</strong> Mặc dù bản thân các thành viên trong đội không rảnh sau trận đấu, huấn luyện viên vẫn vui vẻ trả lời phỏng vấn."
   },
   {
     "id": 30,
@@ -495,7 +495,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ours"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>park</code> cần tính từ sở hữu <code>our</code> (công viên của chúng ta). → chọn tính từ sở hữu <code>our</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>we</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>our</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>us</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>ours</code><br><strong>• Dịch nghĩa:</strong> Để giữ cho công viên của chúng ta luôn đẹp, vui lòng bỏ rác không tái chế vào thùng rác có sẵn."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>park</code> cần tính từ sở hữu <code>our</code> (công viên của chúng ta). → chọn tính từ sở hữu <code>our</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>our</code> (tính từ SH: của chúng tôi) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>ours</code> (đại từ SH: của chúng tôi)<br><strong>• Dịch nghĩa:</strong> Để giữ cho công viên của chúng ta luôn đẹp, vui lòng bỏ rác không tái chế vào thùng rác có sẵn."
   },
   {
     "id": 34,
@@ -525,7 +525,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Chủ ngữ <code>Interviewees</code> cùng chỉ đối tượng sau <code>among</code> → cụm cố định <code>talk among themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>themselves</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>them</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>their</code><br><strong>• Dịch nghĩa:</strong> Các ứng viên phỏng vấn được đề nghị không trò chuyện với nhau khi chờ tại khu lễ tân."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Chủ ngữ <code>Interviewees</code> cùng chỉ đối tượng sau <code>among</code> → cụm cố định <code>talk among themselves</code>. → chọn đại từ phản thân <code>themselves</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>themselves</code> (phản thân: chính họ) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code> (đại từ SH: của họ)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>their</code> (tính từ SH: của họ)<br><strong>• Dịch nghĩa:</strong> Các ứng viên phỏng vấn được đề nghị không trò chuyện với nhau khi chờ tại khu lễ tân."
   },
   {
     "id": 36,
@@ -555,7 +555,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "they"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Sau giới từ <code>of</code> và trước cụm danh từ <code>parking regulations</code> cần tính từ sở hữu (<code>our</code>). → chọn tính từ sở hữu <code>our</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>our</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>they</code><br><strong>• Dịch nghĩa:</strong> Các thực tập sinh mới rất chú ý tuân thủ quy định đỗ xe của chúng tôi."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Sau giới từ <code>of</code> và trước cụm danh từ <code>parking regulations</code> cần tính từ sở hữu (<code>our</code>). → chọn tính từ sở hữu <code>our</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>our</code> (tính từ SH: của chúng tôi) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code> (đại từ SH: của họ)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>ours</code> (đại từ SH: của chúng tôi)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>they</code> (S: họ, chúng)<br><strong>• Dịch nghĩa:</strong> Các thực tập sinh mới rất chú ý tuân thủ quy định đỗ xe của chúng tôi."
   },
   {
     "id": 38,
@@ -585,7 +585,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> và trước động từ <code>would deliver</code> cần đại từ chủ ngữ chỉ <code>Ms. Jha</code>. → chọn đại từ chủ ngữ <code>she</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>her</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>she</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Bà Jha cam đoan với khách hàng rằng bà sẽ giao hợp đồng vào chiều hôm đó."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>that</code> và trước động từ <code>would deliver</code> cần đại từ chủ ngữ chỉ <code>Ms. Jha</code>. → chọn đại từ chủ ngữ <code>she</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>her</code> (O/tính từ SH: cô ấy; của cô ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>she</code> (S: cô ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code> (phản thân: chính cô ấy)<br><strong>• Dịch nghĩa:</strong> Bà Jha cam đoan với khách hàng rằng bà sẽ giao hợp đồng vào chiều hôm đó."
   },
   {
     "id": 40,
@@ -600,7 +600,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Yourself"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng đầu câu trước danh từ <code>account</code> cần tính từ sở hữu <code>Your</code>. → chọn tính từ sở hữu <code>Your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>You</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Yours</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Your</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Yourself</code><br><strong>• Dịch nghĩa:</strong> Tài khoản của bạn sẽ được ghi có sau khi chúng tôi nhận được hàng hoàn trả."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng đầu câu trước danh từ <code>account</code> cần tính từ sở hữu <code>Your</code>. → chọn tính từ sở hữu <code>Your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>You</code> (S/O: bạn, các bạn)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>Yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>Your</code> (tính từ SH: của bạn) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>Yourself</code> (phản thân: chính bạn)<br><strong>• Dịch nghĩa:</strong> Tài khoản của bạn sẽ được ghi có sau khi chúng tôi nhận được hàng hoàn trả."
   },
   {
     "id": 41,
@@ -630,7 +630,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "she"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Đứng cuối câu nhấn mạnh chủ ngữ số ít <code>The manager</code> ('tự mình hướng dẫn') → <code>herself</code>. → chọn đại từ phản thân <code>herself</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>her</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>herself</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>she</code><br><strong>• Dịch nghĩa:</strong> Người quản lý thường tự mình hướng dẫn nhân viên mới thực hiện các quy trình an toàn."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Đứng cuối câu nhấn mạnh chủ ngữ số ít <code>The manager</code> ('tự mình hướng dẫn') → <code>herself</code>. → chọn đại từ phản thân <code>herself</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>her</code> (O/tính từ SH: cô ấy; của cô ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>herself</code> (phản thân: chính cô ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>she</code> (S: cô ấy)<br><strong>• Dịch nghĩa:</strong> Người quản lý thường tự mình hướng dẫn nhân viên mới thực hiện các quy trình an toàn."
   },
   {
     "id": 43,
@@ -690,7 +690,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>chance</code> cần tính từ sở hữu <code>your</code>. → chọn tính từ sở hữu <code>your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>you</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>your</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>yourself</code><br><strong>• Dịch nghĩa:</strong> Hãy ứng tuyển vào Joneston Stores ngay hôm nay để không bỏ lỡ cơ hội gia nhập đội ngũ bán hàng tuyệt vời của bạn."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>chance</code> cần tính từ sở hữu <code>your</code>. → chọn tính từ sở hữu <code>your</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>you</code> (S/O: bạn, các bạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>your</code> (tính từ SH: của bạn) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>yourself</code> (phản thân: chính bạn)<br><strong>• Dịch nghĩa:</strong> Hãy ứng tuyển vào Joneston Stores ngay hôm nay để không bỏ lỡ cơ hội gia nhập đội ngũ bán hàng tuyệt vời của bạn."
   },
   {
     "id": 47,
@@ -720,7 +720,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "itself"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Nhấn mạnh danh từ chỉ vật số ít <code>the play</code> → <code>itself</code>. → chọn đại từ phản thân <code>itself</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>themselves</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>them</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>it</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>itself</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Buổi tập dượt vở kịch kéo dài bốn giờ, trong khi bản thân vở kịch chỉ diễn trong ba giờ."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ phản thân<br><strong>• Phân tích:</strong> Nhấn mạnh danh từ chỉ vật số ít <code>the play</code> → <code>itself</code>. → chọn đại từ phản thân <code>itself</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>themselves</code> (phản thân: chính họ)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>it</code> (S/O: nó)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>itself</code> (phản thân: chính nó) — chính xác.<br><strong>• Dịch nghĩa:</strong> Buổi tập dượt vở kịch kéo dài bốn giờ, trong khi bản thân vở kịch chỉ diễn trong ba giờ."
   },
   {
     "id": 49,
@@ -780,7 +780,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Sau giới từ <code>to</code> và trước danh từ <code>assistant</code> cần tính từ sở hữu <code>her</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>her</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Trong lúc giám đốc truyền thông vắng mặt, mọi email và cuộc gọi sẽ được chuyển tới trợ lý của bà ấy."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Sau giới từ <code>to</code> và trước danh từ <code>assistant</code> cần tính từ sở hữu <code>her</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>her</code> (O/tính từ SH: cô ấy; của cô ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code> (phản thân: chính cô ấy)<br><strong>• Dịch nghĩa:</strong> Trong lúc giám đốc truyền thông vắng mặt, mọi email và cuộc gọi sẽ được chuyển tới trợ lý của bà ấy."
   },
   {
     "id": 53,
@@ -810,7 +810,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Mệnh đề quan hệ rút gọn <code>(that) ______ considers</code> cần đại từ chủ ngữ số ít thay cho <code>The review board</code>. → chọn đại từ chủ ngữ <code>it</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>its</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>itself</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>its own</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>it</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Hội đồng thẩm định đã công bố danh sách các công ty mà họ đánh giá là giàu lòng thiện nguyện nhất."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Mệnh đề quan hệ rút gọn <code>(that) ______ considers</code> cần đại từ chủ ngữ số ít thay cho <code>The review board</code>. → chọn đại từ chủ ngữ <code>it</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>its</code> (tính từ SH: của nó)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>its own</code> (nhấn mạnh: của riêng nó)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>it</code> (S/O: nó) — chính xác.<br><strong>• Dịch nghĩa:</strong> Hội đồng thẩm định đã công bố danh sách các công ty mà họ đánh giá là giàu lòng thiện nguyện nhất."
   },
   {
     "id": 55,
@@ -840,7 +840,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>internship</code> cần tính từ sở hữu chỉ <code>Ms. Lan Le</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>her</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code><br><strong>• Dịch nghĩa:</strong> Cô Lan Lê sẽ hoàn thành kỳ thực tập của mình tại Tiệm bánh George vào tuần tới."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước danh từ <code>internship</code> cần tính từ sở hữu chỉ <code>Ms. Lan Le</code>. → chọn tính từ sở hữu <code>her</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>her</code> (O/tính từ SH: cô ấy; của cô ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>herself</code> (phản thân: chính cô ấy)<br><strong>• Dịch nghĩa:</strong> Cô Lan Lê sẽ hoàn thành kỳ thực tập của mình tại Tiệm bánh George vào tuần tới."
   },
   {
     "id": 57,
@@ -870,7 +870,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "us"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>how</code> và trước động từ <code>would impact</code> cần đại từ chủ ngữ số ít <code>it</code> thay cho <code>the decrease in production</code>. → chọn đại từ chủ ngữ <code>it</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>it</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>us</code><br><strong>• Dịch nghĩa:</strong> Ngay sau khi thông báo cắt giảm sản lượng, mọi người bắt đầu thảo luận việc đó sẽ ảnh hưởng ra sao đến lịch làm việc."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Đại từ chủ ngữ<br><strong>• Phân tích:</strong> Sau <code>how</code> và trước động từ <code>would impact</code> cần đại từ chủ ngữ số ít <code>it</code> thay cho <code>the decrease in production</code>. → chọn đại từ chủ ngữ <code>it</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>it</code> (S/O: nó) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>theirs</code> (đại từ SH: của họ)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>us</code> (O: chúng tôi)<br><strong>• Dịch nghĩa:</strong> Ngay sau khi thông báo cắt giảm sản lượng, mọi người bắt đầu thảo luận việc đó sẽ ảnh hưởng ra sao đến lịch làm việc."
   },
   {
     "id": 59,
@@ -900,7 +900,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "his"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>new book</code> cần tính từ sở hữu chỉ <code>Tito Flores</code>. → chọn tính từ sở hữu <code>his</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>himself</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>him</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>he</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>his</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cuộc phỏng vấn với tác giả Tito Flores về cuốn sách mới của ông sẽ phát sóng tối nay."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>new book</code> cần tính từ sở hữu chỉ <code>Tito Flores</code>. → chọn tính từ sở hữu <code>his</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>himself</code> (phản thân: chính anh ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>his</code> (tính từ SH / đại từ SH: của anh ấy) — chính xác.<br><strong>• Dịch nghĩa:</strong> Cuộc phỏng vấn với tác giả Tito Flores về cuốn sách mới của ông sẽ phát sóng tối nay."
   },
   {
     "id": 61,
@@ -976,7 +976,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>press releases</code> cần tính từ sở hữu chỉ <code>Mr. Sweeney</code>. → chọn tính từ sở hữu <code>his</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>he</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>him</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>his</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code><br><strong>• Dịch nghĩa:</strong> Ông Sweeney hài lòng nhất khi các thông cáo báo chí của ông được đăng nguyên bản."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Đại từ / Tính từ sở hữu<br><strong>• Phân tích:</strong> Đứng trước cụm danh từ <code>press releases</code> cần tính từ sở hữu chỉ <code>Mr. Sweeney</code>. → chọn tính từ sở hữu <code>his</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>his</code> (tính từ SH / đại từ SH: của anh ấy) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>himself</code> (phản thân: chính anh ấy)<br><strong>• Dịch nghĩa:</strong> Ông Sweeney hài lòng nhất khi các thông cáo báo chí của ông được đăng nguyên bản."
   },
   {
     "id": 66,
