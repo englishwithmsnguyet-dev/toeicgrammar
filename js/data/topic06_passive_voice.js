@@ -106,7 +106,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is maintained"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Chủ động vs. Bị động<br><strong>• Phân tích:</strong> Phía sau có tân ngữ danh từ trực tiếp <code>an online list</code> → chia chủ động số ít <code>maintains</code> (loại bị động <code>is maintained</code>). → chọn động từ chủ động <code>maintains</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>maintenance</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>maintaining</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>maintains</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>is maintained</code><br><strong>• Dịch nghĩa:</strong> Sở Đường cao tốc Delmar duy trì danh sách trực tuyến về các tuyến đường hiện đang đóng cửa."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Chủ động vs. Bị động<br><strong>• Phân tích:</strong> Phía sau có tân ngữ danh từ trực tiếp <code>an online list</code> → chia chủ động số ít <code>maintains</code> (loại bị động <code>is maintained</code>). → chọn động từ chủ động <code>maintains</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>maintenance</code> (n: sự bảo trì)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>maintaining</code> (V-ing: bảo trì, duy trì)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>maintains</code> (V-s/es: bảo trì, duy trì) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>is maintained</code> (HT bị động: được bảo trì, duy trì)<br><strong>• Dịch nghĩa:</strong> Sở Đường cao tốc Delmar duy trì danh sách trực tuyến về các tuyến đường hiện đang đóng cửa."
   },
   {
     "id": 8,
@@ -121,7 +121,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was recorded"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật <code>The mayor's speech</code> và song song với <code>will be broadcast</code> → bị động quá khứ đơn <code>was recorded</code>. → chọn bị động quá khứ đơn <code>was recorded</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>record</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>recording</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>being recorded</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was recorded</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Bài phát biểu của thị trưởng tại buổi điểm tâm doanh nghiệp thứ Hai đã được ghi hình và sẽ phát sóng cuối tuần này."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật <code>The mayor's speech</code> và song song với <code>will be broadcast</code> → bị động quá khứ đơn <code>was recorded</code>. → chọn bị động quá khứ đơn <code>was recorded</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>record</code> (V: ghi lại)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>recording</code> (V-ing: ghi lại)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>being recorded</code> (being + V-pp: đang được ghi lại)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was recorded</code> (QK bị động: đã được ghi lại) — chính xác.<br><strong>• Dịch nghĩa:</strong> Bài phát biểu của thị trưởng tại buổi điểm tâm doanh nghiệp thứ Hai đã được ghi hình và sẽ phát sóng cuối tuần này."
   },
   {
     "id": 9,
@@ -211,7 +211,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be processed"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động tương lai & khuyết thiếu<br><strong>• Phân tích:</strong> Sau động từ khuyết thiếu <code>cannot</code> + chủ ngữ vật <code>Your order</code> (không có tân ngữ sau chỗ trống) → bị động <code>be processed</code>. → chọn bị động khuyết thiếu <code>be processed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to process</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>has processed</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>being processed</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>be processed</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Đơn hàng của bạn không thể được xử lý cho đến khi chúng tôi nhận đủ thanh toán."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động tương lai & khuyết thiếu<br><strong>• Phân tích:</strong> Sau động từ khuyết thiếu <code>cannot</code> + chủ ngữ vật <code>Your order</code> (không có tân ngữ sau chỗ trống) → bị động <code>be processed</code>. → chọn bị động khuyết thiếu <code>be processed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to process</code> (to-V: để xử lý)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>has processed</code> (HTHT: đã xử lý)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>being processed</code> (being + V-pp: đang được xử lý)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>be processed</code> (bị động nguyên mẫu: được xử lý) — chính xác.<br><strong>• Dịch nghĩa:</strong> Đơn hàng của bạn không thể được xử lý cho đến khi chúng tôi nhận đủ thanh toán."
   },
   {
     "id": 15,
@@ -271,7 +271,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "obtaining"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động tương lai & khuyết thiếu<br><strong>• Phân tích:</strong> Sau <code>must</code> và chủ ngữ chỉ vật <code>Written permission</code> → bị động khuyết thiếu <code>be obtained</code>. → chọn bị động khuyết thiếu <code>be obtained</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>be obtained</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to obtain</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>obtained</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>obtaining</code><br><strong>• Dịch nghĩa:</strong> Phải xin phép bằng văn bản trước khi sử dụng biểu trưng của Tập đoàn Thavor."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động tương lai & khuyết thiếu<br><strong>• Phân tích:</strong> Sau <code>must</code> và chủ ngữ chỉ vật <code>Written permission</code> → bị động khuyết thiếu <code>be obtained</code>. → chọn bị động khuyết thiếu <code>be obtained</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>be obtained</code> (bị động nguyên mẫu: được đạt được, có được) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>to obtain</code> (to-V: để đạt được, có được)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>obtained</code> (V-ed/pp: đạt được, có được)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>obtaining</code> (V-ing: đạt được, có được)<br><strong>• Dịch nghĩa:</strong> Phải xin phép bằng văn bản trước khi sử dụng biểu trưng của Tập đoàn Thavor."
   },
   {
     "id": 19,
@@ -286,7 +286,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "divided"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Có trợ động từ <code>were equally</code> + trạng từ chỉ cách thức → hoàn thành cấu trúc bị động <code>were equally divided</code>. → chọn bị động quá khứ đơn <code>divided</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>divisions</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>dividing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>divide</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>divided</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Số tiền thu được từ việc bán Tập đoàn Delcrest đã được chia đều cho các cổ đông."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Có trợ động từ <code>were equally</code> + trạng từ chỉ cách thức → hoàn thành cấu trúc bị động <code>were equally divided</code>. → chọn bị động quá khứ đơn <code>divided</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>divisions</code> (n: các bộ phận)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>dividing</code> (V-ing: chia ra)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>divide</code> (V: chia ra)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>divided</code> (V-ed/pp: chia ra) — chính xác.<br><strong>• Dịch nghĩa:</strong> Số tiền thu được từ việc bán Tập đoàn Delcrest đã được chia đều cho các cổ đông."
   },
   {
     "id": 20,
@@ -301,7 +301,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have constructed"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động tương lai & khuyết thiếu<br><strong>• Phân tích:</strong> Chủ ngữ vật <code>All four walls</code> + không có tân ngữ trực tiếp (<code>of glass</code>) → bị động <code>will be constructed</code>. → chọn bị động tương lai <code>will be constructed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>construct</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>constructing</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will be constructed</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>have constructed</code><br><strong>• Dịch nghĩa:</strong> Cả bốn bức tường của nhà kính sẽ được xây dựng bằng kính cường lực hoàn toàn."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động tương lai & khuyết thiếu<br><strong>• Phân tích:</strong> Chủ ngữ vật <code>All four walls</code> + không có tân ngữ trực tiếp (<code>of glass</code>) → bị động <code>will be constructed</code>. → chọn bị động tương lai <code>will be constructed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>construct</code> (V: xây dựng)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>constructing</code> (V-ing: xây dựng)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will be constructed</code> (TL bị động: sẽ được xây dựng) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>have constructed</code> (HTHT: đã xây dựng)<br><strong>• Dịch nghĩa:</strong> Cả bốn bức tường của nhà kính sẽ được xây dựng bằng kính cường lực hoàn toàn."
   },
   {
     "id": 21,
@@ -316,7 +316,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "are attached"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ số nhiều <code>spreadsheets</code> + giới từ <code>to</code> (không có tân ngữ trực tiếp) → bị động hiện tại đơn <code>are attached</code>. → chọn bị động hiện tại đơn <code>are attached</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>is attaching</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>had attached</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>attachment</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>are attached</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng xem lại số liệu doanh số dự kiến trong các bảng tính được đính kèm trong email."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ số nhiều <code>spreadsheets</code> + giới từ <code>to</code> (không có tân ngữ trực tiếp) → bị động hiện tại đơn <code>are attached</code>. → chọn bị động hiện tại đơn <code>are attached</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>is attaching</code> (HTTD: đang đính kèm)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>had attached</code> (QKHT: đã đính kèm)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>attachment</code> (n: tệp đính kèm)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>are attached</code> (HT bị động: được đính kèm) — chính xác.<br><strong>• Dịch nghĩa:</strong> Vui lòng xem lại số liệu doanh số dự kiến trong các bảng tính được đính kèm trong email."
   },
   {
     "id": 22,
@@ -511,7 +511,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was serving"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ là món ăn (<code>The salmon dish</code>) + giới từ <code>with</code> → bị động hiện tại đơn <code>is served</code> (được phục vụ kèm). → chọn bị động hiện tại đơn <code>is served</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to serve</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is served</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will serve</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was serving</code><br><strong>• Dịch nghĩa:</strong> Món cá hồi tại Salia's Cafe được phục vụ kèm lớp sốt đường nâu, mù tạt và tiêu."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ là món ăn (<code>The salmon dish</code>) + giới từ <code>with</code> → bị động hiện tại đơn <code>is served</code> (được phục vụ kèm). → chọn bị động hiện tại đơn <code>is served</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to serve</code> (to-V: để phục vụ)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is served</code> (HT bị động: được phục vụ) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will serve</code> (TLĐ: sẽ phục vụ)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was serving</code> (QKTD: đang phục vụ)<br><strong>• Dịch nghĩa:</strong> Món cá hồi tại Salia's Cafe được phục vụ kèm lớp sốt đường nâu, mù tạt và tiêu."
   },
   {
     "id": 35,
@@ -586,7 +586,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "to be needed"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật số nhiều <code>updates</code> → cần động từ bị động hiện tại đơn <code>are needed</code> (có cần cập nhật không). → chọn bị động hiện tại đơn <code>are needed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>are needed</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>have need</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>needing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to be needed</code><br><strong>• Dịch nghĩa:</strong> Cô Hyun đang xem xét sổ tay đào tạo để kiểm tra xem có cần cập nhật gì không."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Câu bị động / Bị động hiện tại & quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ chỉ vật số nhiều <code>updates</code> → cần động từ bị động hiện tại đơn <code>are needed</code> (có cần cập nhật không). → chọn bị động hiện tại đơn <code>are needed</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>are needed</code> (HT bị động: được cần) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>have need</code> (dạng sai tự nhiên (đúng là need / are needed))<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>needing</code> (V-ing: cần)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to be needed</code> (to be + V-pp: để được cần)<br><strong>• Dịch nghĩa:</strong> Cô Hyun đang xem xét sổ tay đào tạo để kiểm tra xem có cần cập nhật gì không."
   },
   {
     "id": 40,

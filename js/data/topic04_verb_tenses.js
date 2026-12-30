@@ -30,7 +30,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "expired"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại đơn<br><strong>• Phân tích:</strong> Trong mệnh đề trạng ngữ thời gian bắt đầu bằng <code>After</code>, ta dùng hiện tại đơn (chủ ngữ số ít <code>the lease</code>) → <code>expires</code>. → chọn thì hiện tại đơn <code>expires</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>expires</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is expiring</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will be expiring</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>expired</code><br><strong>• Dịch nghĩa:</strong> Sau khi hợp đồng thuê hết hạn, khách hàng có thể chọn mua xe hoặc trả lại đại lý địa phương."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại đơn<br><strong>• Phân tích:</strong> Trong mệnh đề trạng ngữ thời gian bắt đầu bằng <code>After</code>, ta dùng hiện tại đơn (chủ ngữ số ít <code>the lease</code>) → <code>expires</code>. → chọn thì hiện tại đơn <code>expires</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>expires</code> (V-s/es: hết hạn) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is expiring</code> (HTTD: đang hết hạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>will be expiring</code> (TLTD: sẽ đang hết hạn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>expired</code> (V-ed/pp: hết hạn)<br><strong>• Dịch nghĩa:</strong> Sau khi hợp đồng thuê hết hạn, khách hàng có thể chọn mua xe hoặc trả lại đại lý địa phương."
   },
   {
     "id": 3,
@@ -91,7 +91,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was urged"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ hoàn thành<br><strong>• Phân tích:</strong> Hành động kêu gọi diễn ra trước cuộc họp tuần trước (<code>were obligated</code>) và có tân ngữ <code>all employees</code> → quá khứ hoàn thành <code>had urged</code>. → chọn thì quá khứ hoàn thành <code>had urged</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to have urged</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>will have urged</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>had urged</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was urged</code><br><strong>• Dịch nghĩa:</strong> Bà DeSoto đã kêu gọi toàn bộ nhân viên tham dự cuộc họp ngân sách tuần trước dù chỉ các cán bộ bắt buộc có mặt."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ hoàn thành<br><strong>• Phân tích:</strong> Hành động kêu gọi diễn ra trước cuộc họp tuần trước (<code>were obligated</code>) và có tân ngữ <code>all employees</code> → quá khứ hoàn thành <code>had urged</code>. → chọn thì quá khứ hoàn thành <code>had urged</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to have urged</code> (to have + V-pp: đã thúc giục)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>will have urged</code> (TLHT: sẽ đã thúc giục)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>had urged</code> (QKHT: đã thúc giục) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was urged</code> (QK bị động: đã được thúc giục)<br><strong>• Dịch nghĩa:</strong> Bà DeSoto đã kêu gọi toàn bộ nhân viên tham dự cuộc họp ngân sách tuần trước dù chỉ các cán bộ bắt buộc có mặt."
   },
   {
     "id": 7,
@@ -106,7 +106,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is assisted"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì tương lai hoàn thành<br><strong>• Phân tích:</strong> Phối thì thời gian: <code>while she is on a business trip</code> (hiện tại) → mệnh đề chính dùng tương lai đơn <code>will assist</code>. → chọn thì tương lai đơn <code>will assist</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>will assist</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assisted</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to assist</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>is assisted</code><br><strong>• Dịch nghĩa:</strong> Ông Jones sẽ hỗ trợ khách hàng của cô Cheng trong lúc cô đi công tác ở Hồng Kông."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì tương lai hoàn thành<br><strong>• Phân tích:</strong> Phối thì thời gian: <code>while she is on a business trip</code> (hiện tại) → mệnh đề chính dùng tương lai đơn <code>will assist</code>. → chọn thì tương lai đơn <code>will assist</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>will assist</code> (TLĐ: sẽ hỗ trợ) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>assisted</code> (V-ed/pp: hỗ trợ)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to assist</code> (to-V: để hỗ trợ)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>is assisted</code> (HT bị động: được hỗ trợ)<br><strong>• Dịch nghĩa:</strong> Ông Jones sẽ hỗ trợ khách hàng của cô Cheng trong lúc cô đi công tác ở Hồng Kông."
   },
   {
     "id": 8,
@@ -136,7 +136,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "manufacture"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại hoàn thành tiếp diễn<br><strong>• Phân tích:</strong> Dấu hiệu thời gian <code>for more than a century</code> (hơn một thế kỷ tính đến nay) → chia thì hiện tại hoàn thành <code>has manufactured</code>. → chọn thì hiện tại hoàn thành <code>has manufactured</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>manufactures</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>has manufactured</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>is manufacturing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>manufacture</code><br><strong>• Dịch nghĩa:</strong> Mamton Home Furnishings đã sản xuất nội thất đặt riêng tại Pennsylvania trong hơn một thế kỷ."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại hoàn thành tiếp diễn<br><strong>• Phân tích:</strong> Dấu hiệu thời gian <code>for more than a century</code> (hơn một thế kỷ tính đến nay) → chia thì hiện tại hoàn thành <code>has manufactured</code>. → chọn thì hiện tại hoàn thành <code>has manufactured</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>manufactures</code> (V-s/es: sản xuất)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>has manufactured</code> (HTHT: đã sản xuất) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>is manufacturing</code> (HTTD: đang sản xuất)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>manufacture</code> (V: sản xuất)<br><strong>• Dịch nghĩa:</strong> Mamton Home Furnishings đã sản xuất nội thất đặt riêng tại Pennsylvania trong hơn một thế kỷ."
   },
   {
     "id": 10,
@@ -181,7 +181,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has sold"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại hoàn thành<br><strong>• Phân tích:</strong> Dấu hiệu <code>So far</code> (cho đến nay) + chủ động có tân ngữ → chia hiện tại hoàn thành <code>has sold</code>. → chọn thì hiện tại hoàn thành <code>has sold</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>will sell</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>was sold</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>are selling</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>has sold</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Cho đến nay, cửa hàng Grantley đã bán được nhiều hơn 20% điện thoại di động so với năm ngoái."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại hoàn thành<br><strong>• Phân tích:</strong> Dấu hiệu <code>So far</code> (cho đến nay) + chủ động có tân ngữ → chia hiện tại hoàn thành <code>has sold</code>. → chọn thì hiện tại hoàn thành <code>has sold</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>will sell</code> (TLĐ: sẽ bán)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>was sold</code> (QK bị động: đã được bán)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>are selling</code> (HTTD: đang bán)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>has sold</code> (HTHT: đã bán) — chính xác.<br><strong>• Dịch nghĩa:</strong> Cho đến nay, cửa hàng Grantley đã bán được nhiều hơn 20% điện thoại di động so với năm ngoái."
   },
   {
     "id": 13,
@@ -241,7 +241,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "to expire"
     },
     "answer": "A",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại hoàn thành tiếp diễn<br><strong>• Phân tích:</strong> Diễn tả việc vừa xảy ra để lại kết quả ở hiện tại (<code>so please log on again</code>) → thì hiện tại hoàn thành <code>has expired</code>. → chọn thì hiện tại hoàn thành <code>has expired</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>has expired</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>expiring</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>expiration</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to expire</code><br><strong>• Dịch nghĩa:</strong> Phiên giao dịch ngân hàng trực tuyến hiện tại của bạn đã hết hạn, vui lòng đăng nhập lại."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì hiện tại hoàn thành tiếp diễn<br><strong>• Phân tích:</strong> Diễn tả việc vừa xảy ra để lại kết quả ở hiện tại (<code>so please log on again</code>) → thì hiện tại hoàn thành <code>has expired</code>. → chọn thì hiện tại hoàn thành <code>has expired</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>has expired</code> (HTHT: đã hết hạn) — chính xác.<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>expiring</code> (V-ing: hết hạn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>expiration</code> (n: sự hết hạn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>to expire</code> (to-V: để hết hạn)<br><strong>• Dịch nghĩa:</strong> Phiên giao dịch ngân hàng trực tuyến hiện tại của bạn đã hết hạn, vui lòng đăng nhập lại."
   },
   {
     "id": 17,
@@ -256,7 +256,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "consulted"
     },
     "answer": "D",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ đơn<br><strong>• Phân tích:</strong> Trạng từ <code>yesterday</code> (hôm qua) yêu cầu thì quá khứ đơn <code>consulted</code>. → chọn thì quá khứ đơn <code>consulted</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>consults</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is consulting</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to consult</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>consulted</code> — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Guo đã trao đổi với thợ điện hôm qua về dự án đi lại đường dây điện."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ đơn<br><strong>• Phân tích:</strong> Trạng từ <code>yesterday</code> (hôm qua) yêu cầu thì quá khứ đơn <code>consulted</code>. → chọn thì quá khứ đơn <code>consulted</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>consults</code> (V-s/es: tham khảo, tư vấn)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>is consulting</code> (HTTD: đang tham khảo, tư vấn)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>to consult</code> (to-V: để tham khảo, tư vấn)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>consulted</code> (V-ed/pp: tham khảo, tư vấn) — chính xác.<br><strong>• Dịch nghĩa:</strong> Ông Guo đã trao đổi với thợ điện hôm qua về dự án đi lại đường dây điện."
   },
   {
     "id": 18,
@@ -301,7 +301,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was written"
     },
     "answer": "B",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ số ít <code>Mr. Sokolov</code> + tân ngữ <code>a positive review</code> → động từ chủ động quá khứ đơn <code>wrote</code>. → chọn thì quá khứ đơn <code>wrote</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>write</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>wrote</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>writing</code><br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was written</code><br><strong>• Dịch nghĩa:</strong> Ông Sokolov đã viết một đánh giá tích cực về kỳ lưu trú tại Khách sạn Olana."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Các thì / Thì quá khứ đơn<br><strong>• Phân tích:</strong> Chủ ngữ số ít <code>Mr. Sokolov</code> + tân ngữ <code>a positive review</code> → động từ chủ động quá khứ đơn <code>wrote</code>. → chọn thì quá khứ đơn <code>wrote</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>write</code> (V: viết)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>wrote</code> (V-ed: đã viết) — chính xác.<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>writing</code> (V-ing: viết)<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>was written</code> (QK bị động: đã được được viết)<br><strong>• Dịch nghĩa:</strong> Ông Sokolov đã viết một đánh giá tích cực về kỳ lưu trú tại Khách sạn Olana."
   },
   {
     "id": 21,

@@ -45,7 +45,7 @@ window.TOEIC_GRAMMAR_BANKS[5] = [
       "D": "are"
     },
     "answer": "C",
-    "explanation": "<strong>• Dạng câu hỏi:</strong> Sự hòa hợp Chủ ngữ – Động từ / Cụm đi kèm (along with/as well as)<br><strong>• Phân tích:</strong> Chủ ngữ là danh từ không đếm được số ít <code>Free Internet service</code> → bắt buộc chia động từ số ít <code>is</code>. → chọn động từ số ít <code>is</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to be</code><br>&nbsp;&nbsp;– <strong>(B)</strong> <code>being</code><br>&nbsp;&nbsp;– <strong>(C)</strong> <code>is</code> — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>are</code><br><strong>• Dịch nghĩa:</strong> Dịch vụ Internet miễn phí có sẵn ở sảnh nhưng không có trong các phòng nghỉ."
+    "explanation": "<strong>• Dạng câu hỏi:</strong> Sự hòa hợp Chủ ngữ – Động từ / Cụm đi kèm (along with/as well as)<br><strong>• Phân tích:</strong> Chủ ngữ là danh từ không đếm được số ít <code>Free Internet service</code> → bắt buộc chia động từ số ít <code>is</code>. → chọn động từ số ít <code>is</code>.<br>&nbsp;&nbsp;– <strong>(A)</strong> <code>to be</code> (to-V: để thì, là, ở)<br>&nbsp;&nbsp;– <strong>(B)</strong> <code>being</code> (V-ing: đang là, bị)<br>&nbsp;&nbsp;– <strong>(C)</strong> <code>is</code> (be (số ít): thì, là, ở) — chính xác.<br>&nbsp;&nbsp;– <strong>(D)</strong> <code>are</code> (be (số nhiều): thì, là, ở)<br><strong>• Dịch nghĩa:</strong> Dịch vụ Internet miễn phí có sẵn ở sảnh nhưng không có trong các phòng nghỉ."
   },
   {
     "id": 4,

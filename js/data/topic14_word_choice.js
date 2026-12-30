@@ -375,7 +375,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "prior to"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cần một giới từ đi kèm với dạng V-ing <code>entering</code> phía sau.<br>- Cấu trúc: <code>prior to + V-ing / Noun</code> = <code>before</code> (trước khi).<br>- Do đó chọn cụm giới từ <strong class=\"hl-vocab\">prior to</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tall cả khách tham quan phải nhận thẻ khách tại quầy lễ tân trước khi vào cơ sở.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cần một giới từ đi kèm với dạng V-ing <code>entering</code> phía sau.<br>- Cấu trúc: <code>prior to + V-ing / Noun</code> = <code>before</code> (trước khi).<br>- Do đó chọn cụm giới từ <strong class=\"hl-vocab\">prior to</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>except</code> (prep: ngoại trừ)<br>&nbsp;&nbsp;– <code>ahead</code> (adv: phía trước)<br>&nbsp;&nbsp;– <code>inside</code> (prep: bên trong)<br><br><strong>Dịch câu:</strong><br><em>Tall cả khách tham quan phải nhận thẻ khách tại quầy lễ tân trước khi vào cơ sở.</em>"
   },
   {
     "id": 26,
@@ -840,7 +840,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "inside"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cần một giới từ phù hợp ngữ cảnh đi cùng danh động từ <code>compromising</code>.<br>- Ý nghĩa: giảm chi phí vận hành mà <strong>không làm ảnh hưởng/thỏa hiệp</strong> đến chất lượng sản phẩm → chọn giới từ <strong class=\"hl-vocab\">without</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chính sách mới nhằm mục đích giảm chi phí vận hành mà không làm ảnh hưởng đến chất lượng sản phẩm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cần một giới từ phù hợp ngữ cảnh đi cùng danh động từ <code>compromising</code>.<br>- Ý nghĩa: giảm chi phí vận hành mà <strong>không làm ảnh hưởng/thỏa hiệp</strong> đến chất lượng sản phẩm → chọn giới từ <strong class=\"hl-vocab\">without</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>besides</code> (prep/adv: ngoài ra, bên cạnh)<br>&nbsp;&nbsp;– <code>except</code> (prep: ngoại trừ)<br>&nbsp;&nbsp;– <code>inside</code> (prep: bên trong)<br><br><strong>Dịch câu:</strong><br><em>Chính sách mới nhằm mục đích giảm chi phí vận hành mà không làm ảnh hưởng đến chất lượng sản phẩm.</em>"
   },
   {
     "id": 57,
@@ -960,7 +960,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "raised"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau từ chỉ mục đích <strong class=\"hl-blue\">to</strong> và trước cụm danh từ làm tân ngữ <code>their hands</code> (tay của họ) → cần một ngoại động từ nguyên mẫu.<br>- Phân biệt hai động từ: <strong class=\"hl-vocab\">raise</strong> (ngoại động từ: giơ lên, nâng lên - bắt buộc có tân ngữ đi kèm phía sau) và <strong class=\"hl-vocab\">rise</strong> (nội động từ: tự tăng lên, mọc lên - không có tân ngữ phía sau).<br>- Chọn ngoại động từ nguyên mẫu <strong class=\"hl-vocab\">raise</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người giám sát đã yêu cầu tất cả nhân viên giơ tay nếu họ có câu hỏi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau từ chỉ mục đích <strong class=\"hl-blue\">to</strong> và trước cụm danh từ làm tân ngữ <code>their hands</code> (tay của họ) → cần một ngoại động từ nguyên mẫu.<br>- Phân biệt hai động từ: <strong class=\"hl-vocab\">raise</strong> (ngoại động từ: giơ lên, nâng lên - bắt buộc có tân ngữ đi kèm phía sau) và <strong class=\"hl-vocab\">rise</strong> (nội động từ: tự tăng lên, mọc lên - không có tân ngữ phía sau).<br>- Chọn ngoại động từ nguyên mẫu <strong class=\"hl-vocab\">raise</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>rising</code> (V-ing/adj: đang tăng lên)<br>&nbsp;&nbsp;– <code>raised</code> (V-ed/pp: đã tăng/quyên góp)<br><br><strong>Dịch câu:</strong><br><em>Người giám sát đã yêu cầu tất cả nhân viên giơ tay nếu họ có câu hỏi.</em>"
   },
   {
     "id": 65,
@@ -1005,7 +1005,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "adopt"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chọn động từ nguyên mẫu phù hợp ngữ cảnh thông qua/áp dụng các quy định mới → chọn động từ phù hợp nghĩa.<br>- Chọn động từ <strong class=\"hl-vocab\">adopt</strong> (thông qua/áp dụng/nhận làm).<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải áp dụng các quy định mới để tuân thủ các tiêu chuẩn môi trường.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chọn động từ nguyên mẫu phù hợp ngữ cảnh thông qua/áp dụng các quy định mới → chọn động từ phù hợp nghĩa.<br>- Chọn động từ <strong class=\"hl-vocab\">adopt</strong> (thông qua/áp dụng/nhận làm).<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>addict</code> (n/v: người nghiện; gây nghiện)<br>&nbsp;&nbsp;– <code>adapt</code> (v: thích nghi, điều chỉnh)<br>&nbsp;&nbsp;– <code>adept</code> (adj: thành thạo, điêu luyện)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải áp dụng các quy định mới để tuân thủ các tiêu chuẩn môi trường.</em>"
   },
   {
     "id": 68,
@@ -1365,7 +1365,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "about"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng giữa tính từ <code>free</code> và danh từ <code>charge</code> → cần giới từ để tạo thành trạng ngữ cố định.<br>- Thành ngữ thương mại cố định: <code>free of charge</code> (miễn phí).<br>- Do đó chọn giới từ <strong class=\"hl-vocab\">of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách sạn cung cấp dịch vụ truy cập internet tốc độ cao miễn phí cho tất cả khách lưu trú.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng giữa tính từ <code>free</code> và danh từ <code>charge</code> → cần giới từ để tạo thành trạng ngữ cố định.<br>- Thành ngữ thương mại cố định: <code>free of charge</code> (miễn phí).<br>- Do đó chọn giới từ <strong class=\"hl-vocab\">of</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>for</code> (prep: cho, để)<br>&nbsp;&nbsp;– <code>with</code> (prep: với, bằng)<br>&nbsp;&nbsp;– <code>about</code> (prep: về, khoảng)<br><br><strong>Dịch câu:</strong><br><em>Khách sạn cung cấp dịch vụ truy cập internet tốc độ cao miễn phí cho tất cả khách lưu trú.</em>"
   },
   {
     "id": 92,
@@ -1425,7 +1425,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "meet"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>deadline</code> (hạn chót) → cần động từ tạo thành cụm từ cố định.<br>- Cấu trúc cố định (collocation): <code>meet a deadline</code> (hoàn thành đúng hạn chót, kịp thời gian biểu).<br>- Chọn động từ nguyên mẫu <strong class=\"hl-vocab\">meet</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm phát triển đã làm việc tăng ca để kịp thời hạn hoàn thành dự án.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>deadline</code> (hạn chót) → cần động từ tạo thành cụm từ cố định.<br>- Cấu trúc cố định (collocation): <code>meet a deadline</code> (hoàn thành đúng hạn chót, kịp thời gian biểu).<br>- Chọn động từ nguyên mẫu <strong class=\"hl-vocab\">meet</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>run</code> (v: chạy, vận hành)<br>&nbsp;&nbsp;– <code>carry</code> (v: mang, vận chuyển)<br>&nbsp;&nbsp;– <code>make</code> (v: làm, tạo ra)<br><br><strong>Dịch câu:</strong><br><em>Nhóm phát triển đã làm việc tăng ca để kịp thời hạn hoàn thành dự án.</em>"
   },
   {
     "id": 96,
@@ -1470,7 +1470,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "pretend"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chọn động từ nguyên mẫu đứng sau <code>to</code> chỉ mục tiêu phòng ngừa sự cố tai nạn lao động → chọn động từ thích hợp.<br>- Chọn động từ <strong class=\"hl-vocab\">prevent</strong> (ngăn ngừa/phòng chống).<br><br><strong>Dịch câu:</strong><br><em>Các hướng dẫn an toàn mới nhằm mục đích ngăn ngừa tai nạn tại nơi làm việc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chọn động từ nguyên mẫu đứng sau <code>to</code> chỉ mục tiêu phòng ngừa sự cố tai nạn lao động → chọn động từ thích hợp.<br>- Chọn động từ <strong class=\"hl-vocab\">prevent</strong> (ngăn ngừa/phòng chống).<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>protect</code> (v: bảo vệ)<br>&nbsp;&nbsp;– <code>promote</code> (v: thăng chức, quảng bá)<br>&nbsp;&nbsp;– <code>pretend</code> (v: giả vờ)<br><br><strong>Dịch câu:</strong><br><em>Các hướng dẫn an toàn mới nhằm mục đích ngăn ngừa tai nạn tại nơi làm việc.</em>"
   },
   {
     "id": 99,
@@ -1530,7 +1530,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "historically"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ số nhiều <code>documents</code> → cần điền một tính từ bổ nghĩa cho danh từ đó.<br>- Phân biệt cặp tính từ: <strong class=\"hl-vocab\">historical</strong> (thuộc về lịch sử, liên quan đến lịch sử hoặc ghi chép quá khứ) và <strong class=\"hl-vocab\">historic</strong> (mang tính lịch sử trọng đại, có ảnh hưởng lớn đến lịch sử tương lai).<br>- Vì đây là các tài liệu từ xưa được ghi chép lại → chọn tính từ <strong class=\"hl-vocab\">historical</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng lưu trữ chứa nhiều tài liệu lịch sử có từ thời thành lập thị trấn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ số nhiều <code>documents</code> → cần điền một tính từ bổ nghĩa cho danh từ đó.<br>- Phân biệt cặp tính từ: <strong class=\"hl-vocab\">historical</strong> (thuộc về lịch sử, liên quan đến lịch sử hoặc ghi chép quá khứ) và <strong class=\"hl-vocab\">historic</strong> (mang tính lịch sử trọng đại, có ảnh hưởng lớn đến lịch sử tương lai).<br>- Vì đây là các tài liệu từ xưa được ghi chép lại → chọn tính từ <strong class=\"hl-vocab\">historical</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>history</code> (n: lịch sử)<br>&nbsp;&nbsp;– <code>historically</code> (adv: về mặt lịch sử)<br><br><strong>Dịch câu:</strong><br><em>Phòng lưu trữ chứa nhiều tài liệu lịch sử có từ thời thành lập thị trấn.</em>"
   },
   {
     "id": 103,
@@ -1590,7 +1590,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "give"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào danh từ làm tân ngữ <code>an order</code> (một đơn hàng) đứng sau chỗ trống.<br>- Cụm từ cố định trong thương mại (collocation): <code>place an order</code> (đặt một đơn hàng).<br>- Do đó chọn động từ nguyên mẫu <strong class=\"hl-vocab\">place</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách hàng có thể đặt hàng trực tuyến thông qua ứng dụng di động mới được thiết kế của chúng tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào danh từ làm tân ngữ <code>an order</code> (một đơn hàng) đứng sau chỗ trống.<br>- Cụm từ cố định trong thương mại (collocation): <code>place an order</code> (đặt một đơn hàng).<br>- Do đó chọn động từ nguyên mẫu <strong class=\"hl-vocab\">place</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>set</code> (v: đặt, thiết lập)<br>&nbsp;&nbsp;– <code>create</code> (v: tạo ra)<br>&nbsp;&nbsp;– <code>give</code> (v: đưa, trao)<br><br><strong>Dịch câu:</strong><br><em>Khách hàng có thể đặt hàng trực tuyến thông qua ứng dụng di động mới được thiết kế của chúng tôi.</em>"
   },
   {
     "id": 107,
@@ -1605,7 +1605,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "economy"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>option</code> và sau trạng từ so sánh <code>more</code> → cần một tính từ bổ nghĩa cho danh từ.<br>- Phân biệt cặp tính từ dễ nhầm lẫn: <strong class=\"hl-vocab\">economical</strong> (tiết kiệm chi phí, rẻ tiền) và <strong class=\"hl-vocab\">economic</strong> (thuộc về nền kinh tế).<br>- Vì câu nói về việc tiết kiệm chi pháp do giá vận chuyển tăng → chọn tính từ <strong class=\"hl-vocab\">economical</strong>.<br><br><strong>Dịch câu:</strong><br><em>Do giá vận chuyển tăng, nguồn cung ứng địa phương là một lựa chọn tiết kiệm hơn cho nhà sản xuất.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>option</code> và sau trạng từ so sánh <code>more</code> → cần một tính từ bổ nghĩa cho danh từ.<br>- Phân biệt cặp tính từ dễ nhầm lẫn: <strong class=\"hl-vocab\">economical</strong> (tiết kiệm chi phí, rẻ tiền) và <strong class=\"hl-vocab\">economic</strong> (thuộc về nền kinh tế).<br>- Vì câu nói về việc tiết kiệm chi pháp do giá vận chuyển tăng → chọn tính từ <strong class=\"hl-vocab\">economical</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>economically</code> (adv: về mặt kinh tế / tiết kiệm)<br>&nbsp;&nbsp;– <code>economy</code> (n: nền kinh tế)<br><br><strong>Dịch câu:</strong><br><em>Do giá vận chuyển tăng, nguồn cung ứng địa phương là một lựa chọn tiết kiệm hơn cho nhà sản xuất.</em>"
   },
   {
     "id": 108,
@@ -1995,7 +1995,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "well"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Có từ <code>than</code> chỉ cấu trúc so sánh hơn và phó từ nhấn mạnh <code>much</code> đứng trước → cần dạng so sánh hơn bất quy tắc của tính từ <code>good</code>.<br>- Chọn tính từ so sánh hơn <strong class=\"hl-vocab\">better</strong> (tốt hơn).<br><br><strong>Dịch câu:</strong><br><em>Bản đề xuất thứ hai tốt hơn nhiều so với bản đề xuất đầu tiên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Có từ <code>than</code> chỉ cấu trúc so sánh hơn và phó từ nhấn mạnh <code>much</code> đứng trước → cần dạng so sánh hơn bất quy tắc của tính từ <code>good</code>.<br>- Chọn tính từ so sánh hơn <strong class=\"hl-vocab\">better</strong> (tốt hơn).<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>best</code> (adj/adv sup: tốt nhất)<br>&nbsp;&nbsp;– <code>well</code> (adv: tốt, giỏi)<br><br><strong>Dịch câu:</strong><br><em>Bản đề xuất thứ hai tốt hơn nhiều so với bản đề xuất đầu tiên.</em>"
   },
   {
     "id": 134,
@@ -2055,7 +2055,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "write"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đi kèm với cụm danh từ phía sau <code>a formal complaint</code> (khiếu nại chính thức).<br>- Cụm từ cố định (collocation): <code>file a complaint</code> (nộp đơn khiếu nại, chính thức khiếu nại).<br>- Do đó chọn động từ nguyên mẫu <strong class=\"hl-vocab\">file</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách hàng thất vọng đã quyết định nộp đơn khiếu nại chính thức đối với dịch vụ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đi kèm với cụm danh từ phía sau <code>a formal complaint</code> (khiếu nại chính thức).<br>- Cụm từ cố định (collocation): <code>file a complaint</code> (nộp đơn khiếu nại, chính thức khiếu nại).<br>- Do đó chọn động từ nguyên mẫu <strong class=\"hl-vocab\">file</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>deliver</code> (v: giao hàng)<br>&nbsp;&nbsp;– <code>document</code> (v/n: ghi chép; tài liệu)<br>&nbsp;&nbsp;– <code>write</code> (v: viết)<br><br><strong>Dịch câu:</strong><br><em>Khách hàng thất vọng đã quyết định nộp đơn khiếu nại chính thức đối với dịch vụ.</em>"
   },
   {
     "id": 138,
@@ -2070,7 +2070,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "Behind"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng ở đầu câu trước danh từ <code>reports</code> → cần một giới từ mang nghĩa chỉ sự bổ sung, thêm vào.<br>- Phân biệt: <strong class=\"hl-vocab\">besides</strong> (giới từ/trạng từ: ngoài ra, bên cạnh cái gì đó) và <strong class=\"hl-vocab\">beside</strong> (giới từ chỉ không gian: ngay sát bên cạnh).<br>- Chọn giới từ <strong class=\"hl-vocab\">Besides</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngoài các báo cáo doanh số hàng tuần, trợ lý phải chuẩn bị chương trình nghị sự cuộc họp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng ở đầu câu trước danh từ <code>reports</code> → cần một giới từ mang nghĩa chỉ sự bổ sung, thêm vào.<br>- Phân biệt: <strong class=\"hl-vocab\">besides</strong> (giới từ/trạng từ: ngoài ra, bên cạnh cái gì đó) và <strong class=\"hl-vocab\">beside</strong> (giới từ chỉ không gian: ngay sát bên cạnh).<br>- Chọn giới từ <strong class=\"hl-vocab\">Besides</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>Between</code> (prep: ở giữa 2 đối tượng)<br>&nbsp;&nbsp;– <code>Behind</code> (prep: phía sau)<br><br><strong>Dịch câu:</strong><br><em>Ngoài các báo cáo doanh số hàng tuần, trợ lý phải chuẩn bị chương trình nghị sự cuộc họp.</em>"
   },
   {
     "id": 139,
@@ -2220,7 +2220,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "exceptional"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau danh từ <code>shipments</code> và trước cụm danh từ <code>those containing...</code> → cần một giới từ mang ý nghĩa ngoại trừ để nối hai thành phần trong câu.<br>- Phân biệt cặp từ phát âm tương tự: <strong class=\"hl-vocab\">except</strong> (giới từ: ngoại trừ) và <strong class=\"hl-vocab\">accept</strong> (động từ: chấp nhận). Do đó chọn giới từ <strong class=\"hl-vocab\">except</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kho hàng chính chấp nhận tất cả các lô hàng ngoại trừ những lô hàng chứa vật liệu nguy hiểm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau danh từ <code>shipments</code> và trước cụm danh từ <code>those containing...</code> → cần một giới từ mang ý nghĩa ngoại trừ để nối hai thành phần trong câu.<br>- Phân biệt cặp từ phát âm tương tự: <strong class=\"hl-vocab\">except</strong> (giới từ: ngoại trừ) và <strong class=\"hl-vocab\">accept</strong> (động từ: chấp nhận). Do đó chọn giới từ <strong class=\"hl-vocab\">except</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>exception</code> (n: ngoại lệ)<br>&nbsp;&nbsp;– <code>exceptional</code> (adj: xuất sắc, đặc biệt)<br><br><strong>Dịch câu:</strong><br><em>Kho hàng chính chấp nhận tất cả các lô hàng ngoại trừ những lô hàng chứa vật liệu nguy hiểm.</em>"
   },
   {
     "id": 149,
@@ -2235,7 +2235,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "beforehand"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào trạng ngữ chỉ thời gian <code>at least one week</code> ở phía trước.<br>- Cụm từ cố định chỉ thời gian trong tiếng Anh: <code>in advance</code> (trước, trước thời hạn). Cụm <code>one week in advance</code> nghĩa là trước một tuần.<br>- Do đó chọn cụm trạng từ <strong class=\"hl-vocab\">in advance</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả những người tham gia được yêu cầu đăng ký hội thảo trước ít nhất một tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào trạng ngữ chỉ thời gian <code>at least one week</code> ở phía trước.<br>- Cụm từ cố định chỉ thời gian trong tiếng Anh: <code>in advance</code> (trước, trước thời hạn). Cụm <code>one week in advance</code> nghĩa là trước một tuần.<br>- Do đó chọn cụm trạng từ <strong class=\"hl-vocab\">in advance</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>forward</code> (adv: về phía trước)<br>&nbsp;&nbsp;– <code>on time</code> (adv: đúng giờ)<br>&nbsp;&nbsp;– <code>beforehand</code> (adv: trước đó)<br><br><strong>Dịch câu:</strong><br><em>Tất cả những người tham gia được yêu cầu đăng ký hội thảo trước ít nhất một tuần.</em>"
   },
   {
     "id": 150,
@@ -2505,7 +2505,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "consumer"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Từ khóa trong câu là danh từ <strong class=\"hl-blue\">law firm</strong> (công ty luật).<br>- Phân biệt đối tượng sử dụng dịch vụ chuyên nghiệp: <strong class=\"hl-vocab\">client</strong> (khách hàng sử dụng dịch vụ tư vấn pháp lý, kế toán, y tế...) và <strong class=\"hl-vocab\">customer</strong> (khách hàng mua sản phẩm hàng hóa thông thường).<br>- Do đó chọn danh từ số ít <strong class=\"hl-vocab\">client</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty luật cam kết đại diện cho mỗi khách hàng với mức độ chuyên nghiệp cao nhất.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Từ khóa trong câu là danh từ <strong class=\"hl-blue\">law firm</strong> (công ty luật).<br>- Phân biệt đối tượng sử dụng dịch vụ chuyên nghiệp: <strong class=\"hl-vocab\">client</strong> (khách hàng sử dụng dịch vụ tư vấn pháp lý, kế toán, y tế...) và <strong class=\"hl-vocab\">customer</strong> (khách hàng mua sản phẩm hàng hóa thông thường).<br>- Do đó chọn danh từ số ít <strong class=\"hl-vocab\">client</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>seller</code> (n: người bán)<br>&nbsp;&nbsp;– <code>consumer</code> (n: người tiêu dùng cuối)<br><br><strong>Dịch câu:</strong><br><em>Công ty luật cam kết đại diện cho mỗi khách hàng với mức độ chuyên nghiệp cao nhất.</em>"
   },
   {
     "id": 168,
@@ -2685,7 +2685,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "advisable"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau tính từ <code>valuable</code> (có giá trị) → cần một danh từ để tạo thành cụm danh từ làm tân ngữ cho động từ <code>offered</code>.<br>- Phân biệt: <strong class=\"hl-vocab\">advice</strong> (danh từ: lời khuyên - không đếm được) và <strong class=\"hl-vocab\">advise</strong> (động từ: khuyên bảo).<br>- Do đó chọn danh từ <strong class=\"hl-vocab\">advice</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cố vấn tài chính đã đưa ra lời khuyên quý giá về cách giảm chi phí vận hành.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau tính từ <code>valuable</code> (có giá trị) → cần một danh từ để tạo thành cụm danh từ làm tân ngữ cho động từ <code>offered</code>.<br>- Phân biệt: <strong class=\"hl-vocab\">advice</strong> (danh từ: lời khuyên - không đếm được) và <strong class=\"hl-vocab\">advise</strong> (động từ: khuyên bảo).<br>- Do đó chọn danh từ <strong class=\"hl-vocab\">advice</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>advisor</code> (n: cố vấn)<br>&nbsp;&nbsp;– <code>advisable</code> (adj: nên làm, hợp lý)<br><br><strong>Dịch câu:</strong><br><em>Cố vấn tài chính đã đưa ra lời khuyên quý giá về cách giảm chi phí vận hành.</em>"
   },
   {
     "id": 180,
@@ -2700,7 +2700,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "for"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau trạng từ <code>ahead</code> và trước danh từ <code>schedule</code> (lịch trình) → cần một giới từ.<br>- Cụm từ cố định trong công việc: <code>ahead of schedule</code> (trước lịch trình, trước tiến độ).<br>- Do đó chọn giới từ <strong class=\"hl-vocab\">of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhờ vào sự làm việc chăm chỉ của các kỹ sư, cây cầu đã được hoàn thành trước tiến độ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau trạng từ <code>ahead</code> và trước danh từ <code>schedule</code> (lịch trình) → cần một giới từ.<br>- Cụm từ cố định trong công việc: <code>ahead of schedule</code> (trước lịch trình, trước tiến độ).<br>- Do đó chọn giới từ <strong class=\"hl-vocab\">of</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>with</code> (prep: với, bằng)<br>&nbsp;&nbsp;– <code>for</code> (prep: cho, để)<br><br><strong>Dịch câu:</strong><br><em>Nhờ vào sự làm việc chăm chỉ của các kỹ sư, cây cầu đã được hoàn thành trước tiến độ.</em>"
   },
   {
     "id": 181,
@@ -2850,7 +2850,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "complement"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào cụm động từ đi kèm mạo từ <code>paid a sincere...</code> ở phía trước.<br>- Cấu trúc cố định (collocation): <code>pay a compliment to someone</code> (dành lời khen ngợi cho ai).<br>- Phân biệt: <strong class=\"hl-vocab\">compliment</strong> (danh từ: lời khen ngợi) và <strong class=\"hl-vocab\">complement</strong> (danh từ: phần bổ sung, bổ khuyết cho nhau). Chọn danh từ <strong class=\"hl-vocab\">compliment</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám sát viên nhân sự đã dành một lời khen chân thành cho cả nhóm vì hiệu suất xuất sắc của họ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Căn cứ vào cụm động từ đi kèm mạo từ <code>paid a sincere...</code> ở phía trước.<br>- Cấu trúc cố định (collocation): <code>pay a compliment to someone</code> (dành lời khen ngợi cho ai).<br>- Phân biệt: <strong class=\"hl-vocab\">compliment</strong> (danh từ: lời khen ngợi) và <strong class=\"hl-vocab\">complement</strong> (danh từ: phần bổ sung, bổ khuyết cho nhau). Chọn danh từ <strong class=\"hl-vocab\">compliment</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>complimentary</code> (adj: miễn phí; khen ngợi)<br>&nbsp;&nbsp;– <code>complementary</code> (adj: bổ sung cho nhau)<br><br><strong>Dịch câu:</strong><br><em>Giám sát viên nhân sự đã dành một lời khen chân thành cho cả nhóm vì hiệu suất xuất sắc của họ.</em>"
   },
   {
     "id": 191,
@@ -2865,7 +2865,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "out"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước cụm giới từ <code>of stock</code> → cần một trạng từ.<br>- Cấu trúc cố định chỉ tình trạng hàng hóa trong kho: <code>out of stock</code> (hết hàng, không còn trong kho).<br>- Do đó chọn trạng từ <strong class=\"hl-vocab\">out</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi xin lỗi vì mặt hàng bạn đặt hiện đang hết hàng trong kho.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước cụm giới từ <code>of stock</code> → cần một trạng từ.<br>- Cấu trúc cố định chỉ tình trạng hàng hóa trong kho: <code>out of stock</code> (hết hàng, không còn trong kho).<br>- Do đó chọn trạng từ <strong class=\"hl-vocab\">out</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>off</code> (prep/adv: tắt, rời khỏi)<br>&nbsp;&nbsp;– <code>away</code> (adv: ra xa, đi vắng)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi xin lỗi vì mặt hàng bạn đặt hiện đang hết hàng trong kho.</em>"
   },
   {
     "id": 192,
@@ -2970,7 +2970,7 @@ window.TOEIC_GRAMMAR_BANKS[14] = [
       "D": "salary"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Từ khóa trong câu là <code>Part-time employees</code> (nhân viên bán thời gian) và cụm <code>hours worked</code> (giờ làm việc thực tế).<br>- Phân biệt hai danh từ chỉ thù lao: <strong class=\"hl-vocab\">wage</strong> (tiền công - thường trả theo giờ làm việc, theo ngày hoặc tuần cho lao động phổ thông/bán thời gian) và <strong class=\"hl-vocab\">salary</strong> (lương cố định theo tháng/năm trả cho nhân viên biên chế chính thức).<br>- Hợp ngữ cảnh trả tiền theo số giờ làm việc → chọn danh từ <strong class=\"hl-vocab\">wage</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên bán thời gian nhận tiền công hàng tuần dựa trên số giờ làm việc của họ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Từ khóa trong câu là <code>Part-time employees</code> (nhân viên bán thời gian) và cụm <code>hours worked</code> (giờ làm việc thực tế).<br>- Phân biệt hai danh từ chỉ thù lao: <strong class=\"hl-vocab\">wage</strong> (tiền công - thường trả theo giờ làm việc, theo ngày hoặc tuần cho lao động phổ thông/bán thời gian) và <strong class=\"hl-vocab\">salary</strong> (lương cố định theo tháng/năm trả cho nhân viên biên chế chính thức).<br>- Hợp ngữ cảnh trả tiền theo số giờ làm việc → chọn danh từ <strong class=\"hl-vocab\">wage</strong>.<br><strong>• Nghĩa các từ còn lại:</strong><br>&nbsp;&nbsp;– <code>pension</code> (n: lương hưu)<br>&nbsp;&nbsp;– <code>income</code> (n: thu nhập chung)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên bán thời gian nhận tiền công hàng tuần dựa trên số giờ làm việc của họ.</em>"
   },
   {
     "id": 199,
