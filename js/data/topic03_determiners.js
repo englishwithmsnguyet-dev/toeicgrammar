@@ -30,7 +30,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "every"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho tính từ <code>complete</code> mang nghĩa 'gần như hoàn tất' → chọn trạng từ <strong>almost</strong>.<br><br><strong>Dịch câu:</strong><br><em>Việc chuyển đổi phần mềm gần như đã hoàn tất, chỉ còn bước kiểm tra mật khẩu cuối cùng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho tính từ <code>complete</code> mang nghĩa 'gần như hoàn tất' → chọn trạng từ <strong>almost</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Việc chuyển đổi phần mềm gần như đã hoàn tất, chỉ còn bước kiểm tra mật khẩu cuối cùng.</em>"
   },
   {
     "id": 3,
@@ -90,7 +90,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>attention</code> là danh từ không đếm được → chọn từ chỉ số lượng <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Việc cải tạo của chúng tôi đòi hỏi nhiều sự chú ý tới quy chuẩn an toàn điện dưới tầng hầm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>attention</code> là danh từ không đếm được → chọn từ chỉ số lượng <strong>much</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Việc cải tạo của chúng tôi đòi hỏi nhiều sự chú ý tới quy chuẩn an toàn điện dưới tầng hầm.</em>"
   },
   {
     "id": 7,
@@ -105,7 +105,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>hour</code> có âm <code>h</code> câm → bắt đầu bằng âm nguyên âm /aʊ/ → dùng mạo từ <strong>an</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hành khách phải có mặt ít nhất một giờ trước giờ khởi hành chuyến bay quốc tế dự kiến.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>hour</code> có âm <code>h</code> câm → bắt đầu bằng âm nguyên âm /aʊ/ → dùng mạo từ <strong>an</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Hành khách phải có mặt ít nhất một giờ trước giờ khởi hành chuyến bay quốc tế dự kiến.</em>"
   },
   {
     "id": 8,
@@ -120,7 +120,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "All"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ số nhiều <code>employees</code> (không có <code>the/of</code>) → chọn <strong>All</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả nhân viên đi làm bằng tàu hỏa đều đủ điều kiện nhận phụ cấp đi lại hàng tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ số nhiều <code>employees</code> (không có <code>the/of</code>) → chọn <strong>All</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>Most of</code> (hầu hết trong số (+ the/my + N))<br><br><strong>Dịch câu:</strong><br><em>Tất cả nhân viên đi làm bằng tàu hỏa đều đủ điều kiện nhận phụ cấp đi lại hàng tháng.</em>"
   },
   {
     "id": 9,
@@ -180,7 +180,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a few"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>data</code> trong ngữ cảnh TOEIC dùng như danh từ không đếm được ('dữ liệu') → chọn <strong>a great deal of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khảo sát tiếp thị đã thu thập được rất nhiều dữ liệu hữu ích về thói quen trả hàng của khách.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>data</code> trong ngữ cảnh TOEIC dùng như danh từ không đếm được ('dữ liệu') → chọn <strong>a great deal of</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>a few</code> (det: một vài (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Khảo sát tiếp thị đã thu thập được rất nhiều dữ liệu hữu ích về thói quen trả hàng của khách.</em>"
   },
   {
     "id": 13,
@@ -195,7 +195,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh tiêu cực ('chỉ dẫn không rõ ràng → rất ít khách tìm được'), <code>visitors</code> đếm được số nhiều → chọn <strong>few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì chỉ dẫn không rõ ràng nên rất ít khách tìm được lối vào tòa nhà phụ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh tiêu cực ('chỉ dẫn không rõ ràng → rất ít khách tìm được'), <code>visitors</code> đếm được số nhiều → chọn <strong>few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Vì chỉ dẫn không rõ ràng nên rất ít khách tìm được lối vào tòa nhà phụ.</em>"
   },
   {
     "id": 14,
@@ -210,7 +210,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số nhiều <code>digital tools</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngoài phần mềm tính lương, công ty còn cung cấp các công cụ số khác cho kế toán từ xa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số nhiều <code>digital tools</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Ngoài phần mềm tính lương, công ty còn cung cấp các công cụ số khác cho kế toán từ xa.</em>"
   },
   {
     "id": 15,
@@ -240,7 +240,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>difference</code> mang nghĩa sự khác biệt nói chung (không đếm được trong <code>much difference</code>) → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi không nghĩ có nhiều khác biệt giữa gói bảo hành tiêu chuẩn và gói cao cấp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>difference</code> mang nghĩa sự khác biệt nói chung (không đếm được trong <code>much difference</code>) → chọn <strong>much</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Tôi không nghĩ có nhiều khác biệt giữa gói bảo hành tiêu chuẩn và gói cao cấp.</em>"
   },
   {
     "id": 17,
@@ -255,7 +255,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>time</code> không đếm được → 'một chút thời gian thêm' → chọn <strong>a little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Anh ấy cần thêm một chút thời gian để đối chiếu tổng tiền nhà cung cấp với sao kê ngân hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>time</code> không đếm được → 'một chút thời gian thêm' → chọn <strong>a little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>a few</code> (det: một vài (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Anh ấy cần thêm một chút thời gian để đối chiếu tổng tiền nhà cung cấp với sao kê ngân hàng.</em>"
   },
   {
     "id": 18,
@@ -270,7 +270,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "All of"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>the brochures</code> (có <code>the</code>) → chọn <strong>All of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả các tờ rơi phát tại triển lãm đều nhấn mạnh sáng kiến tái chế của chúng tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>the brochures</code> (có <code>the</code>) → chọn <strong>All of</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Most</code> (det: hầu hết (+ N))<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br><br><strong>Dịch câu:</strong><br><em>Tất cả các tờ rơi phát tại triển lãm đều nhấn mạnh sáng kiến tái chế của chúng tôi.</em>"
   },
   {
     "id": 19,
@@ -285,7 +285,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>printer</code> → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi mua thêm một máy in khác, hãy kiểm tra xem hộp mực hiện tại có còn tương thích không.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>printer</code> → chọn từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Trước khi mua thêm một máy in khác, hãy kiểm tra xem hộp mực hiện tại có còn tương thích không.</em>"
   },
   {
     "id": 20,
@@ -300,7 +300,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a few"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>colleagues</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi thấy một vài đồng nghiệp đang chờ bên ngoài quán cà phê ngay trước khi hội thảo bắt đầu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>colleagues</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Tôi thấy một vài đồng nghiệp đang chờ bên ngoài quán cà phê ngay trước khi hội thảo bắt đầu.</em>"
   },
   {
     "id": 21,
@@ -315,7 +315,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Almost"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm xác định <code>the invoices</code> (có <code>the</code>) → chọn <strong>All</strong> (<code>All (of) the + N số nhiều</code>).<br><br><strong>Dịch câu:</strong><br><em>Tất cả các hóa đơn từ tháng Sáu đều đã được xác minh và lưu vào kho lưu trữ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm xác định <code>the invoices</code> (có <code>the</code>) → chọn <strong>All</strong> (<code>All (of) the + N số nhiều</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br>&nbsp;&nbsp;– <code>Each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br><br><strong>Dịch câu:</strong><br><em>Tất cả các hóa đơn từ tháng Sáu đều đã được xác minh và lưu vào kho lưu trữ.</em>"
   },
   {
     "id": 22,
@@ -375,7 +375,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "little"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>plenty of</code> dùng được trước danh từ đếm được số nhiều <code>technicians</code> mang nghĩa 'dồi dào/đủ nhiều' → chọn <strong>plenty of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì chúng tôi tuyển thêm nhân sự nên giờ có dồi dào kỹ thuật viên trực ca cuối tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>plenty of</code> dùng được trước danh từ đếm được số nhiều <code>technicians</code> mang nghĩa 'dồi dào/đủ nhiều' → chọn <strong>plenty of</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Vì chúng tôi tuyển thêm nhân sự nên giờ có dồi dào kỹ thuật viên trực ca cuối tuần.</em>"
   },
   {
     "id": 26,
@@ -390,7 +390,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số nhiều <code>remain</code> → dùng <code>A large number of + N số nhiều + V số nhiều</code> → chọn <strong>A</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một lượng lớn giấy phép đỗ xe vẫn chưa có người nhận tại phòng bảo vệ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số nhiều <code>remain</code> → dùng <code>A large number of + N số nhiều + V số nhiều</code> → chọn <strong>A</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>The</code> (mạo từ xác định: cái đó/đã biết)<br>&nbsp;&nbsp;– <code>Each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Một lượng lớn giấy phép đỗ xe vẫn chưa có người nhận tại phòng bảo vệ.</em>"
   },
   {
     "id": 27,
@@ -420,7 +420,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ số ít <code>objection</code> để phủ định ('không có sự phản đối nào') → chọn <strong>no</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không có sự phản đối nào được nêu ra sau khi ông Kim trình bày lịch ca làm sửa đổi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ số ít <code>objection</code> để phủ định ('không có sự phản đối nào') → chọn <strong>no</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>none</code> (pron: không cái/ai nào)<br>&nbsp;&nbsp;– <code>any</code> (det/pron: bất kỳ, một ít nào)<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Không có sự phản đối nào được nêu ra sau khi ông Kim trình bày lịch ca làm sửa đổi.</em>"
   },
   {
     "id": 29,
@@ -435,7 +435,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the other"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong 5 đề xuất đã xác định, 3 đề xuất đạt và 'tất cả những đề xuất còn lại' → chọn <strong>the others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong năm đề xuất đã nộp, ba đề xuất nằm trong hạn mức ngân sách và những đề xuất còn lại vượt mức.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong 5 đề xuất đã xác định, 3 đề xuất đạt và 'tất cả những đề xuất còn lại' → chọn <strong>the others</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Trong năm đề xuất đã nộp, ba đề xuất nằm trong hạn mức ngân sách và những đề xuất còn lại vượt mức.</em>"
   },
   {
     "id": 30,
@@ -450,7 +450,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong câu khẳng định với 2 đề xuất ('đề xuất nào trong hai cái cũng cần thêm người') → chọn <strong>Either</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ đề xuất nào trong hai đề xuất đều cần thêm nhân sự nên ban quản lý sẽ tuyển ba nhân viên thời vụ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong câu khẳng định với 2 đề xuất ('đề xuất nào trong hai cái cũng cần thêm người') → chọn <strong>Either</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Neither</code> (det/pron: không cái nào trong hai)<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ đề xuất nào trong hai đề xuất đều cần thêm nhân sự nên ban quản lý sẽ tuyển ba nhân viên thời vụ.</em>"
   },
   {
     "id": 31,
@@ -465,7 +465,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>paper</code> (giấy in) là danh từ không đếm được → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta nên đặt bao nhiêu giấy cho các buổi hội thảo đào tạo nhân viên tháng tới?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>paper</code> (giấy in) là danh từ không đếm được → chọn <strong>much</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chúng ta nên đặt bao nhiêu giấy cho các buổi hội thảo đào tạo nhân viên tháng tới?</em>"
   },
   {
     "id": 32,
@@ -480,7 +480,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>energy</code> là danh từ không đếm được trong so sánh hơn → chọn <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Màn hình LED hiện đại tiêu thụ ít năng lượng hơn nhiều so với màn hình LCD truyền thống.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>energy</code> là danh từ không đếm được trong so sánh hơn → chọn <strong>less</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Màn hình LED hiện đại tiêu thụ ít năng lượng hơn nhiều so với màn hình LCD truyền thống.</em>"
   },
   {
     "id": 33,
@@ -495,7 +495,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Mostly"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>the questions</code> (có <code>the</code>) bắt buộc dùng <strong>Most of</strong> (không dùng <code>Most the</code>).<br><br><strong>Dịch câu:</strong><br><em>Hầu hết các câu hỏi đặt ra trong hội thảo trực tuyến tập trung vào gia hạn bảo hành.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>the questions</code> (có <code>the</code>) bắt buộc dùng <strong>Most of</strong> (không dùng <code>Most the</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br><br><strong>Dịch câu:</strong><br><em>Hầu hết các câu hỏi đặt ra trong hội thảo trực tuyến tập trung vào gia hạn bảo hành.</em>"
   },
   {
     "id": 34,
@@ -510,7 +510,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>flight</code> ('một chuyến bay khác') → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hãy giữ thẻ lên máy bay cho đến khi chúng tôi kiểm tra xem có chuyến bay nào sớm hơn không.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>flight</code> ('một chuyến bay khác') → chọn từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Hãy giữ thẻ lên máy bay cho đến khi chúng tôi kiểm tra xem có chuyến bay nào sớm hơn không.</em>"
   },
   {
     "id": 35,
@@ -525,7 +525,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm liên từ cố định <code>Every time + mệnh đề</code> (mỗi khi...) → chọn <strong>Every</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi lần tường lửa cập nhật, nhân viên đều phải nhập lại thông tin đăng nhập VPN.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm liên từ cố định <code>Every time + mệnh đề</code> (mỗi khi...) → chọn <strong>Every</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>All</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Mỗi lần tường lửa cập nhật, nhân viên đều phải nhập lại thông tin đăng nhập VPN.</em>"
   },
   {
     "id": 36,
@@ -540,7 +540,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>money</code> là danh từ không đếm được → chọn <strong>a great deal of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty đã đầu tư rất nhiều tiền vào an ninh mạng sau cảnh báo lừa đảo năm ngoái.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>money</code> là danh từ không đếm được → chọn <strong>a great deal of</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Công ty đã đầu tư rất nhiều tiền vào an ninh mạng sau cảnh báo lừa đảo năm ngoái.</em>"
   },
   {
     "id": 37,
@@ -555,7 +555,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>attendees</code> đếm được số nhiều, <code>Surprisingly</code> gợi nghĩa tiêu cực ('rất ít người nhớ mang') → chọn <strong>few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đáng ngạc nhiên là rất ít người tham dự nhớ mang theo phiếu hội thảo bản in.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>attendees</code> đếm được số nhiều, <code>Surprisingly</code> gợi nghĩa tiêu cực ('rất ít người nhớ mang') → chọn <strong>few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Đáng ngạc nhiên là rất ít người tham dự nhớ mang theo phiếu hội thảo bản in.</em>"
   },
   {
     "id": 38,
@@ -570,7 +570,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "all"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho cụm giới từ <code>of undergraduate design students</code> ('chủ yếu gồm...') → chọn trạng từ <strong>mostly</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khán giả buổi giảng thứ Ba chủ yếu là sinh viên thiết kế bậc đại học.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho cụm giới từ <code>of undergraduate design students</code> ('chủ yếu gồm...') → chọn trạng từ <strong>mostly</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br><br><strong>Dịch câu:</strong><br><em>Khán giả buổi giảng thứ Ba chủ yếu là sinh viên thiết kế bậc đại học.</em>"
   },
   {
     "id": 39,
@@ -585,7 +585,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "fewer"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>shelf space</code> không đếm được đi với <code>than</code> → chọn <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mẫu máy nhỏ gọn này chiếm ít diện tích kệ hơn máy in để bàn trước đây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>shelf space</code> không đếm được đi với <code>than</code> → chọn <strong>less</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br><br><strong>Dịch câu:</strong><br><em>Mẫu máy nhỏ gọn này chiếm ít diện tích kệ hơn máy in để bàn trước đây.</em>"
   },
   {
     "id": 40,
@@ -600,7 +600,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the other"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Few</code> và trước danh từ số nhiều <code>hotels</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Rất ít khách sạn khác trong quận cung cấp dịch vụ đưa đón sân bay miễn phí sớm như vậy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Few</code> và trước danh từ số nhiều <code>hotels</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Rất ít khách sạn khác trong quận cung cấp dịch vụ đưa đón sân bay miễn phí sớm như vậy.</em>"
   },
   {
     "id": 41,
@@ -615,7 +615,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "each"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>enough + N số nhiều</code> (<code>extension cords</code>) mang nghĩa 'đủ số lượng' → chọn <strong>enough</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã không đặt đủ dây nối điện để cung cấp cho mọi gian hàng ở Hội trường C.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>enough + N số nhiều</code> (<code>extension cords</code>) mang nghĩa 'đủ số lượng' → chọn <strong>enough</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã không đặt đủ dây nối điện để cung cấp cho mọi gian hàng ở Hội trường C.</em>"
   },
   {
     "id": 42,
@@ -645,7 +645,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước giới từ <code>of</code> đi với động từ số ít <code>brings</code> → dùng <strong>Each</strong> (không dùng <code>every of</code>!).<br><br><strong>Dịch câu:</strong><br><em>Mỗi thực tập sinh mới được tuyển đều mang đến một nền tảng riêng về phân tích dữ liệu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước giới từ <code>of</code> đi với động từ số ít <code>brings</code> → dùng <strong>Each</strong> (không dùng <code>every of</code>!).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>All</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Mỗi thực tập sinh mới được tuyển đều mang đến một nền tảng riêng về phân tích dữ liệu.</em>"
   },
   {
     "id": 44,
@@ -660,7 +660,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of + N không đếm được</code> (<code>effort</code>) → cụm <code>a great deal of</code> → chọn <strong>deal</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Reyes đã bỏ rất nhiều công sức để chuẩn bị các phần minh họa trong bài phát biểu chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of + N không đếm được</code> (<code>effort</code>) → cụm <code>a great deal of</code> → chọn <strong>deal</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>number</code> (n: số lượng (đếm được))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Ông Reyes đã bỏ rất nhiều công sức để chuẩn bị các phần minh họa trong bài phát biểu chính.</em>"
   },
   {
     "id": 45,
@@ -675,7 +675,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Few"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ chính chia số ít <code>has doubled</code> → cấu trúc <code>The number of + N số nhiều + V số ít</code> → chọn <strong>The</strong>.<br><br><strong>Dịch câu:</strong><br><em>Số lượng đơn đặt hàng trực tuyến đã tăng gấp đôi kể từ khi bản cập nhật thanh toán di động ra mắt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ chính chia số ít <code>has doubled</code> → cấu trúc <code>The number of + N số nhiều + V số ít</code> → chọn <strong>The</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>Few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Số lượng đơn đặt hàng trực tuyến đã tăng gấp đôi kể từ khi bản cập nhật thanh toán di động ra mắt.</em>"
   },
   {
     "id": 46,
@@ -705,7 +705,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Most of"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước tính từ sở hữu <code>our</code> bắt buộc có <code>of</code> → chọn <strong>Most of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết các nhà cung cấp lâu năm của chúng tôi đều đồng ý giữ nguyên giá nguyên liệu hiện tại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước tính từ sở hữu <code>our</code> bắt buộc có <code>of</code> → chọn <strong>Most of</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br><br><strong>Dịch câu:</strong><br><em>Hầu hết các nhà cung cấp lâu năm của chúng tôi đều đồng ý giữ nguyên giá nguyên liệu hiện tại.</em>"
   },
   {
     "id": 48,
@@ -720,7 +720,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số ít <code>conference space</code> (không gian phòng họp khác) → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu phòng họp này đang được sử dụng, chúng ta có thể chuyển buổi họp sang một phòng họp khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số ít <code>conference space</code> (không gian phòng họp khác) → chọn từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Nếu phòng họp này đang được sử dụng, chúng ta có thể chuyển buổi họp sang một phòng họp khác.</em>"
   },
   {
     "id": 49,
@@ -735,7 +735,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "All"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>participant</code> → chọn từ hạn định <strong>Each</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi người tham dự sẽ nhận được chứng chỉ khi hoàn tất buổi hội thảo tám giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>participant</code> → chọn từ hạn định <strong>Each</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>All</code> (det/pron: tất cả)<br><br><strong>Dịch câu:</strong><br><em>Mỗi người tham dự sẽ nhận được chứng chỉ khi hoàn tất buổi hội thảo tám giờ.</em>"
   },
   {
     "id": 50,
@@ -750,7 +750,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>progress</code> là danh từ không đếm được trong câu phủ định → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì mưa lớn nên không có nhiều tiến triển trong việc lắp mái ngoài trời.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>progress</code> là danh từ không đếm được trong câu phủ định → chọn <strong>much</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Vì mưa lớn nên không có nhiều tiến triển trong việc lắp mái ngoài trời.</em>"
   },
   {
     "id": 51,
@@ -765,7 +765,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>unique</code> bắt đầu bằng âm /j/ (phụ âm) → dùng mạo từ <strong>a</strong> (không dùng <code>an</code>!).<br><br><strong>Dịch câu:</strong><br><em>Giám đốc của chúng tôi đã dành một buổi chiều độc đáo tham quan bảo tàng dệt may lịch sử.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>unique</code> bắt đầu bằng âm /j/ (phụ âm) → dùng mạo từ <strong>a</strong> (không dùng <code>an</code>!).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Giám đốc của chúng tôi đã dành một buổi chiều độc đáo tham quan bảo tàng dệt may lịch sử.</em>"
   },
   {
     "id": 52,
@@ -780,7 +780,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>minutes</code> là danh từ đếm được số nhiều, mang nghĩa tích cực ('đủ để thử micro') → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta còn vài phút trước khi khách đến, đủ thời gian để kiểm tra micro.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>minutes</code> là danh từ đếm được số nhiều, mang nghĩa tích cực ('đủ để thử micro') → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chúng ta còn vài phút trước khi khách đến, đủ thời gian để kiểm tra micro.</em>"
   },
   {
     "id": 53,
@@ -795,7 +795,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "all"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho trạng từ <code>exclusively</code> ('gần như hoàn toàn trực tuyến') → chọn trạng từ <strong>almost</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty vận hành gần như hoàn toàn trực tuyến, chỉ duy trì duy nhất một phòng trưng bày chủ lực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho trạng từ <code>exclusively</code> ('gần như hoàn toàn trực tuyến') → chọn trạng từ <strong>almost</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>most of</code> (hầu hết trong số (+ the/my + N))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br><br><strong>Dịch câu:</strong><br><em>Công ty vận hành gần như hoàn toàn trực tuyến, chỉ duy trì duy nhất một phòng trưng bày chủ lực.</em>"
   },
   {
     "id": 54,
@@ -825,7 +825,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>printer station</code> → chọn <strong>each</strong>.<br><br><strong>Dịch câu:</strong><br><em>Có một thùng rác tái chế đặt cạnh từng trạm máy in từ tầng hai đến tầng sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>printer station</code> → chọn <strong>each</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Có một thùng rác tái chế đặt cạnh từng trạm máy in từ tầng hai đến tầng sáu.</em>"
   },
   {
     "id": 56,
@@ -840,7 +840,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "fewer"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>mistakes</code> là danh từ đếm được số nhiều đi với <code>than</code> → chọn <strong>fewer</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy phân loại tự động mắc ít lỗi hơn so với việc dán nhãn kiện hàng thủ công.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>mistakes</code> là danh từ đếm được số nhiều đi với <code>than</code> → chọn <strong>fewer</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Máy phân loại tự động mắc ít lỗi hơn so với việc dán nhãn kiện hàng thủ công.</em>"
   },
   {
     "id": 57,
@@ -855,7 +855,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "all"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước từ hạn định <code>every</code> → cụm cố định <code>almost every + N ít</code> → chọn <strong>almost</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem xét gần như từng dòng của hợp đồng cấp phép cùng cố vấn bên ngoài.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước từ hạn định <code>every</code> → cụm cố định <code>almost every + N ít</code> → chọn <strong>almost</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem xét gần như từng dòng của hợp đồng cấp phép cùng cố vấn bên ngoài.</em>"
   },
   {
     "id": 58,
@@ -870,7 +870,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "other"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số nhiều <code>local gyms</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không giống các phòng tập địa phương khác, Harbor Fitness mở cửa hai mươi tư giờ mỗi ngày trong tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số nhiều <code>local gyms</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Không giống các phòng tập địa phương khác, Harbor Fitness mở cửa hai mươi tư giờ mỗi ngày trong tuần.</em>"
   },
   {
     "id": 59,
@@ -885,7 +885,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>of the submitted logos</code> (đếm được số nhiều) → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ một vài logo được gửi nắm bắt đúng tinh thần hiện đại của thương hiệu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>of the submitted logos</code> (đếm được số nhiều) → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chỉ một vài logo được gửi nắm bắt đúng tinh thần hiện đại của thương hiệu.</em>"
   },
   {
     "id": 60,
@@ -900,7 +900,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đã xác định rõ 6 trong 10 phòng → '4 phòng còn lại' không lặp lại danh từ → chọn <strong>the others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sáu trong mười phòng đã được đặt trước; những phòng còn lại vẫn trống cho khách dự hội thảo đến trực tiếp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đã xác định rõ 6 trong 10 phòng → '4 phòng còn lại' không lặp lại danh từ → chọn <strong>the others</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Sáu trong mười phòng đã được đặt trước; những phòng còn lại vẫn trống cho khách dự hội thảo đến trực tiếp.</em>"
   },
   {
     "id": 61,
@@ -915,7 +915,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ đếm được số ít <code>forklift</code> mang nghĩa 'một chiếc nữa/khác' → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhà kho cần thêm một chiếc xe nâng nữa vì bến bốc hàng thứ hai sẽ mở vào thứ Hai tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ đếm được số ít <code>forklift</code> mang nghĩa 'một chiếc nữa/khác' → chọn từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Nhà kho cần thêm một chiếc xe nâng nữa vì bến bốc hàng thứ hai sẽ mở vào thứ Hai tới.</em>"
   },
   {
     "id": 62,
@@ -945,7 +945,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>applicants</code> là danh từ đếm được số nhiều (<code>So many + N số nhiều</code>) → chọn <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhiều ứng viên nộp đơn cho vị trí biên tập viên từ xa đến nỗi vòng phỏng vấn kéo dài ba tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>applicants</code> là danh từ đếm được số nhiều (<code>So many + N số nhiều</code>) → chọn <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Nhiều ứng viên nộp đơn cho vị trí biên tập viên từ xa đến nỗi vòng phỏng vấn kéo dài ba tuần.</em>"
   },
   {
     "id": 64,
@@ -960,7 +960,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ chính chia số nhiều <code>are attending</code> → cấu trúc <code>A number of + N số nhiều + V số nhiều</code> (= nhiều) → chọn <strong>A</strong>.<br><br><strong>Dịch câu:</strong><br><em>Rất nhiều người mua quốc tế sẽ tham dự hội chợ dệt may vào tháng tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ chính chia số nhiều <code>are attending</code> → cấu trúc <code>A number of + N số nhiều + V số nhiều</code> (= nhiều) → chọn <strong>A</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>The</code> (mạo từ xác định: cái đó/đã biết)<br>&nbsp;&nbsp;– <code>Each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Rất nhiều người mua quốc tế sẽ tham dự hội chợ dệt may vào tháng tới.</em>"
   },
   {
     "id": 65,
@@ -990,7 +990,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước từ hạn định <code>all</code> → cụm kinh điển <code>Almost all + N số nhiều</code> → chọn <strong>Almost</strong>.<br><br><strong>Dịch câu:</strong><br><em>Gần như tất cả thực tập sinh nhận được lời mời toàn thời gian đều đồng ý trong vòng 48 giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước từ hạn định <code>all</code> → cụm kinh điển <code>Almost all + N số nhiều</code> → chọn <strong>Almost</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Gần như tất cả thực tập sinh nhận được lời mời toàn thời gian đều đồng ý trong vòng 48 giờ.</em>"
   },
   {
     "id": 67,
@@ -1020,7 +1020,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "all"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>offers</code> đi với 2 địa điểm → chọn từ hạn định <strong>neither</strong> ('không nơi nào cung cấp').<br><br><strong>Dịch câu:</strong><br><em>Trong hai địa điểm ở trung tâm, không nơi nào có bãi đỗ xe ngầm miễn phí cho khách.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>offers</code> đi với 2 địa điểm → chọn từ hạn định <strong>neither</strong> ('không nơi nào cung cấp').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br><br><strong>Dịch câu:</strong><br><em>Trong hai địa điểm ở trung tâm, không nơi nào có bãi đỗ xe ngầm miễn phí cho khách.</em>"
   },
   {
     "id": 69,
@@ -1035,7 +1035,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>phone reservations</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào mùa du lịch cao điểm, lễ tân của chúng tôi xử lý rất nhiều lượt đặt phòng qua điện thoại mỗi ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>phone reservations</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Vào mùa du lịch cao điểm, lễ tân của chúng tôi xử lý rất nhiều lượt đặt phòng qua điện thoại mỗi ngày.</em>"
   },
   {
     "id": 70,
@@ -1050,7 +1050,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "A"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỉ một con số tổng đã xác định cụ thể (<code>billed this quarter</code>) → dùng mạo từ <strong>The</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tổng số giờ làm thêm được thanh toán quý này đã vượt kỷ lục năm ngoái.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỉ một con số tổng đã xác định cụ thể (<code>billed this quarter</code>) → dùng mạo từ <strong>The</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Tổng số giờ làm thêm được thanh toán quý này đã vượt kỷ lục năm ngoái.</em>"
   },
   {
     "id": 71,
@@ -1065,7 +1065,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>complaints</code> là danh từ đếm được số nhiều → chọn <strong>fewer</strong> (ít phàn nàn hơn).<br><br><strong>Dịch câu:</strong><br><em>Bố cục thanh toán cập nhật gây ra ít phàn nàn của khách hàng hơn trong tháng đầu ra mắt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>complaints</code> là danh từ đếm được số nhiều → chọn <strong>fewer</strong> (ít phàn nàn hơn).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Bố cục thanh toán cập nhật gây ra ít phàn nàn của khách hàng hơn trong tháng đầu ra mắt.</em>"
   },
   {
     "id": 72,
@@ -1080,7 +1080,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>of us</code> chỉ toàn bộ nhóm người nói → chọn <strong>All</strong> (<code>All of us</code>).<br><br><strong>Dịch câu:</strong><br><em>Tất cả chúng tôi đều bất ngờ khi máy đóng gói mới tăng sản lượng nhanh đến thế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>of us</code> chỉ toàn bộ nhóm người nói → chọn <strong>All</strong> (<code>All of us</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Tất cả chúng tôi đều bất ngờ khi máy đóng gói mới tăng sản lượng nhanh đến thế.</em>"
   },
   {
     "id": 73,
@@ -1095,7 +1095,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>visitors</code> là danh từ đếm được số nhiều → chọn từ chỉ lượng <strong>Numerous</strong> ('rất nhiều').<br><br><strong>Dịch câu:</strong><br><em>Rất nhiều khách tham quan hỏi liệu các tour có hướng dẫn có tiếp tục trong đợt sửa chữa mùa đông không.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>visitors</code> là danh từ đếm được số nhiều → chọn từ chỉ lượng <strong>Numerous</strong> ('rất nhiều').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>Little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Rất nhiều khách tham quan hỏi liệu các tour có hướng dẫn có tiếp tục trong đợt sửa chữa mùa đông không.</em>"
   },
   {
     "id": 74,
@@ -1110,7 +1110,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the other"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đối chiếu <code>Some ... whereas others ...</code> (chưa xác định tổng số) → chọn <strong>others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một số hành khách ký gửi hành lý nặng, trong khi những người khác chỉ mang một ba lô nhỏ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đối chiếu <code>Some ... whereas others ...</code> (chưa xác định tổng số) → chọn <strong>others</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Một số hành khách ký gửi hành lý nặng, trong khi những người khác chỉ mang một ba lô nhỏ.</em>"
   },
   {
     "id": 75,
@@ -1125,7 +1125,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a few"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>minutes</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ vài phút giãn cơ mỗi ngày cũng có thể giảm căng mỏi cổ cho nhân viên văn phòng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>minutes</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chỉ vài phút giãn cơ mỗi ngày cũng có thể giảm căng mỏi cổ cho nhân viên văn phòng.</em>"
   },
   {
     "id": 76,
@@ -1140,7 +1140,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>Hardly any + N</code> (hầu như không có) với danh từ không đếm được <code>warning</code> → chọn <strong>any</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu như chẳng có cảnh báo nào được đưa ra trước khi việc đóng đường làm đổi tuyến xe buýt sáng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>Hardly any + N</code> (hầu như không có) với danh từ không đếm được <code>warning</code> → chọn <strong>any</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Hầu như chẳng có cảnh báo nào được đưa ra trước khi việc đóng đường làm đổi tuyến xe buýt sáng.</em>"
   },
   {
     "id": 77,
@@ -1155,7 +1155,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "another"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước khoảng thời gian bổ sung <code>ten minutes</code> mang nghĩa 'thêm 10 phút nữa' → chọn <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm chúng tôi cần thêm mười phút nữa để hoàn tất việc tải lên video thuyết trình quý.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước khoảng thời gian bổ sung <code>ten minutes</code> mang nghĩa 'thêm 10 phút nữa' → chọn <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br><br><strong>Dịch câu:</strong><br><em>Nhóm chúng tôi cần thêm mười phút nữa để hoàn tất việc tải lên video thuyết trình quý.</em>"
   },
   {
     "id": 78,
@@ -1170,7 +1170,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Several"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>involves</code> + danh từ số ít <code>option</code> → chọn <strong>Either</strong> ('phương án nào cũng').<br><br><strong>Dịch câu:</strong><br><em>Phương án nào trong hai phương án cũng đòi hỏi di dời máy chủ qua đêm, có thể làm gián đoạn truy cập của khách.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>involves</code> + danh từ số ít <code>option</code> → chọn <strong>Either</strong> ('phương án nào cũng').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>Several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Phương án nào trong hai phương án cũng đòi hỏi di dời máy chủ qua đêm, có thể làm gián đoạn truy cập của khách.</em>"
   },
   {
     "id": 79,
@@ -1185,7 +1185,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "fewer"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>water</code> không đếm được, mang nghĩa 'rất ít' → chọn <strong>little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ rất ít nước rò ra thảm trước khi bộ phận bảo trì khóa van lại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>water</code> không đếm được, mang nghĩa 'rất ít' → chọn <strong>little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>a few</code> (det: một vài (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chỉ rất ít nước rò ra thảm trước khi bộ phận bảo trì khóa van lại.</em>"
   },
   {
     "id": 80,
@@ -1200,7 +1200,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "another"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>day</code> mang nghĩa 'thêm một ngày nữa' → chọn <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi mất ba ngày đàm phán hợp đồng thuê và thêm một ngày kiểm tra đồng hồ điện nước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>day</code> mang nghĩa 'thêm một ngày nữa' → chọn <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi mất ba ngày đàm phán hợp đồng thuê và thêm một ngày kiểm tra đồng hồ điện nước.</em>"
   },
   {
     "id": 81,
@@ -1215,7 +1215,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>side</code> mang nghĩa 'bên nào cũng có / cả hai bên' → chọn <strong>either</strong> (<code>either side</code>).<br><br><strong>Dịch câu:</strong><br><em>Có máy bán hàng tự động đặt ở mỗi bên của thang cuốn sảnh chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>side</code> mang nghĩa 'bên nào cũng có / cả hai bên' → chọn <strong>either</strong> (<code>either side</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Có máy bán hàng tự động đặt ở mỗi bên của thang cuốn sảnh chính.</em>"
   },
   {
     "id": 82,
@@ -1230,7 +1230,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>storage space</code> là danh từ không đếm được trong câu phủ định → chọn từ chỉ số lượng <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ hậu cần không còn nhiều không gian lưu trữ cho hàng hóa theo mùa nữa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>storage space</code> là danh từ không đếm được trong câu phủ định → chọn từ chỉ số lượng <strong>much</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ hậu cần không còn nhiều không gian lưu trữ cho hàng hóa theo mùa nữa.</em>"
   },
   {
     "id": 83,
@@ -1245,7 +1245,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>lumber</code> (gỗ xẻ) là danh từ không đếm được → cụm <code>a considerable amount of</code> → chọn <strong>amount</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi cần một lượng gỗ đáng kể để hoàn thành việc cải tạo sảnh.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>lumber</code> (gỗ xẻ) là danh từ không đếm được → cụm <code>a considerable amount of</code> → chọn <strong>amount</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>number</code> (n: số lượng (đếm được))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi cần một lượng gỗ đáng kể để hoàn thành việc cải tạo sảnh.</em>"
   },
   {
     "id": 84,
@@ -1260,7 +1260,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>employees</code> là danh từ đếm được số nhiều, đi với <code>Only</code> mang nghĩa 'chỉ một vài' → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ một vài nhân viên tham gia buổi tập yoga tự chọn vào giờ nghỉ trưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>employees</code> là danh từ đếm được số nhiều, đi với <code>Only</code> mang nghĩa 'chỉ một vài' → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chỉ một vài nhân viên tham gia buổi tập yoga tự chọn vào giờ nghỉ trưa.</em>"
   },
   {
     "id": 85,
@@ -1275,7 +1275,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "every"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>the afternoon</code> ('suốt cả buổi chiều') → chọn <strong>all</strong> (<code>all the afternoon</code>).<br><br><strong>Dịch câu:</strong><br><em>Cô ấy dành cả buổi chiều để soát lỗi bản tin thường niên gửi cổ đông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>the afternoon</code> ('suốt cả buổi chiều') → chọn <strong>all</strong> (<code>all the afternoon</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>most</code> (det: hầu hết (+ N))<br>&nbsp;&nbsp;– <code>almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Cô ấy dành cả buổi chiều để soát lỗi bản tin thường niên gửi cổ đông.</em>"
   },
   {
     "id": 86,
@@ -1305,7 +1305,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "other"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ đếm được số nhiều <code>supporting receipts</code> (sau <code>all</code>) → cần từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đính kèm tất cả các hóa đơn chứng từ khác trước khi nộp bộ hồ sơ hoàn tiền.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ đếm được số nhiều <code>supporting receipts</code> (sau <code>all</code>) → cần từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đính kèm tất cả các hóa đơn chứng từ khác trước khi nộp bộ hồ sơ hoàn tiền.</em>"
   },
   {
     "id": 88,
@@ -1320,7 +1320,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>electricity</code> là danh từ không đếm được → chọn <strong>a lot of</strong> (dùng được cho cả không đếm được và đếm được).<br><br><strong>Dịch câu:</strong><br><em>Việc lắp bóng đèn LED đã tiết kiệm rất nhiều điện năng trong trọn năm tài chính đầu tiên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>electricity</code> là danh từ không đếm được → chọn <strong>a lot of</strong> (dùng được cho cả không đếm được và đếm được).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Việc lắp bóng đèn LED đã tiết kiệm rất nhiều điện năng trong trọn năm tài chính đầu tiên.</em>"
   },
   {
     "id": 89,
@@ -1335,7 +1335,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chữ <code>M</code> trong <code>MBA</code> đọc là /em/, bắt đầu bằng âm nguyên âm /e/ → dùng mạo từ <strong>an</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi cần một thạc sĩ MBA có kỹ năng phân tích tốt để dẫn dắt nhóm thí điểm này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chữ <code>M</code> trong <code>MBA</code> đọc là /em/, bắt đầu bằng âm nguyên âm /e/ → dùng mạo từ <strong>an</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Tôi cần một thạc sĩ MBA có kỹ năng phân tích tốt để dẫn dắt nhóm thí điểm này.</em>"
   },
   {
     "id": 90,
@@ -1350,7 +1350,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>experience</code> không đếm được, ngữ cảnh phủ định ('hầu như không có kinh nghiệm nên phải hỏi Tài chính') → chọn <strong>little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thật lòng mà nói tôi có rất ít kinh nghiệm về thuế lương nên hãy hỏi Phòng Tài chính nhé.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>experience</code> không đếm được, ngữ cảnh phủ định ('hầu như không có kinh nghiệm nên phải hỏi Tài chính') → chọn <strong>little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>a few</code> (det: một vài (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Thật lòng mà nói tôi có rất ít kinh nghiệm về thuế lương nên hãy hỏi Phòng Tài chính nhé.</em>"
   },
   {
     "id": 91,
@@ -1365,7 +1365,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "All"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ số nhiều <code>staff members</code> (không có <code>the</code>) → chọn <strong>All</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả nhân viên phải tắt màn hình máy tính trước khi rời tòa nhà vào buổi tối.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ số nhiều <code>staff members</code> (không có <code>the</code>) → chọn <strong>All</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>Most of</code> (hầu hết trong số (+ the/my + N))<br><br><strong>Dịch câu:</strong><br><em>Tất cả nhân viên phải tắt màn hình máy tính trước khi rời tòa nhà vào buổi tối.</em>"
   },
   {
     "id": 92,
@@ -1380,7 +1380,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "every"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu khẳng định/yêu cầu lịch sự với danh từ số nhiều <code>printed copies</code> → chọn <strong>some</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng để lại vài bản thực đơn in sẵn tại quầy hỗ trợ khách hàng trước buổi trưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu khẳng định/yêu cầu lịch sự với danh từ số nhiều <code>printed copies</code> → chọn <strong>some</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Vui lòng để lại vài bản thực đơn in sẵn tại quầy hỗ trợ khách hàng trước buổi trưa.</em>"
   },
   {
     "id": 93,
@@ -1395,7 +1395,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "another"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước khoản tiền cụ thể <code>$2 million</code> mang nghĩa 'thêm 2 triệu đô nữa' → dùng từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tổng giám đốc dự kiến đầu tư thêm 2 triệu đô la vào thiết bị đóng gói tự động trong năm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước khoản tiền cụ thể <code>$2 million</code> mang nghĩa 'thêm 2 triệu đô nữa' → dùng từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Tổng giám đốc dự kiến đầu tư thêm 2 triệu đô la vào thiết bị đóng gói tự động trong năm nay.</em>"
   },
   {
     "id": 94,
@@ -1410,7 +1410,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm chỉ lịch lặp lại <code>every Tuesday and Thursday</code> (mỗi thứ Ba và thứ Năm) → chọn <strong>every</strong>.<br><br><strong>Dịch câu:</strong><br><em>Dịch vụ chuyển phát đến lấy hàng ở bến bốc hàng của chúng tôi vào mỗi thứ Ba và thứ Năm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm chỉ lịch lặp lại <code>every Tuesday and Thursday</code> (mỗi thứ Ba và thứ Năm) → chọn <strong>every</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Dịch vụ chuyển phát đến lấy hàng ở bến bốc hàng của chúng tôi vào mỗi thứ Ba và thứ Năm.</em>"
   },
   {
     "id": 95,
@@ -1425,7 +1425,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>change</code> không đếm được mang nghĩa tích cực 'hầu như không thay đổi' → chọn <strong>little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vụ sáp nhập hầu như không gây thay đổi lịch làm việc hàng ngày, giúp nhân viên bán thời gian yên tâm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>change</code> không đếm được mang nghĩa tích cực 'hầu như không thay đổi' → chọn <strong>little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Vụ sáp nhập hầu như không gây thay đổi lịch làm việc hàng ngày, giúp nhân viên bán thời gian yên tâm.</em>"
   },
   {
     "id": 96,
@@ -1440,7 +1440,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Another"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>reputable vendors</code> là danh từ đếm được số nhiều → chọn <strong>Several</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một vài nhà cung cấp uy tín đã từ chối đấu thầu vì tiến độ hoàn thành quá gấp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>reputable vendors</code> là danh từ đếm được số nhiều → chọn <strong>Several</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>Little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>Another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Một vài nhà cung cấp uy tín đã từ chối đấu thầu vì tiến độ hoàn thành quá gấp.</em>"
   },
   {
     "id": 97,
@@ -1455,7 +1455,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "each"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Any</code> và trước danh từ số nhiều <code>inquiries</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ thắc mắc nào khác liên quan đến bảo hành nên được chuyển tới bộ phận Chăm sóc Khách hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Any</code> và trước danh từ số nhiều <code>inquiries</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ thắc mắc nào khác liên quan đến bảo hành nên được chuyển tới bộ phận Chăm sóc Khách hàng.</em>"
   },
   {
     "id": 98,
@@ -1470,7 +1470,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "lots of"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>brochures</code> là danh từ đếm được số nhiều → chọn <strong>lots of</strong> (có sẵn <code>of</code>).<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi vẫn còn rất nhiều tờ rơi dư nên chưa cần đặt in thêm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>brochures</code> là danh từ đếm được số nhiều → chọn <strong>lots of</strong> (có sẵn <code>of</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>a great deal</code> (lượng lớn (+ of + N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi vẫn còn rất nhiều tờ rơi dư nên chưa cần đặt in thêm.</em>"
   },
   {
     "id": 99,
@@ -1485,7 +1485,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>jargon</code> (thuật ngữ chuyên ngành) là danh từ không đếm được → chọn <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sổ tay rút gọn chứa ít thuật ngữ chuyên ngành hơn, giúp việc đào tạo nhân viên mới mượt mà hơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>jargon</code> (thuật ngữ chuyên ngành) là danh từ không đếm được → chọn <strong>less</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Sổ tay rút gọn chứa ít thuật ngữ chuyên ngành hơn, giúp việc đào tạo nhân viên mới mượt mà hơn.</em>"
   },
   {
     "id": 100,
@@ -1500,7 +1500,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "other"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau số đếm <code>two</code> và trước danh từ số nhiều <code>languages</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngoài tiếng Anh và tiếng Tây Ban Nha, nhân viên lễ tân còn nói trôi chảy hai ngôn ngữ khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau số đếm <code>two</code> và trước danh từ số nhiều <code>languages</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Ngoài tiếng Anh và tiếng Tây Ban Nha, nhân viên lễ tân còn nói trôi chảy hai ngôn ngữ khác.</em>"
   },
   {
     "id": 101,
@@ -1515,7 +1515,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "amount"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>delegates</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Có bao nhiêu đại biểu từ các văn phòng châu Âu đã xác nhận đặt phòng khách sạn rồi?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>delegates</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>amount</code> (n: số lượng (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Có bao nhiêu đại biểu từ các văn phòng châu Âu đã xác nhận đặt phòng khách sạn rồi?</em>"
   },
   {
     "id": 102,
@@ -1530,7 +1530,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>PDF</code> bắt đầu bằng âm phụ âm /p/ và nhắc đến lần đầu (chưa xác định) → dùng mạo từ <strong>a</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng gửi sơ yếu lý lịch dưới dạng một tệp đính kèm PDF không lớn hơn năm megabyte.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>PDF</code> bắt đầu bằng âm phụ âm /p/ và nhắc đến lần đầu (chưa xác định) → dùng mạo từ <strong>a</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>an</code> (mạo từ: một (+ nguyên âm))<br>&nbsp;&nbsp;– <code>the</code> (mạo từ xác định: cái đó/đã biết)<br>&nbsp;&nbsp;– <code>any</code> (det/pron: bất kỳ, một ít nào)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng gửi sơ yếu lý lịch dưới dạng một tệp đính kèm PDF không lớn hơn năm megabyte.</em>"
   },
   {
     "id": 103,
@@ -1545,7 +1545,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>ink</code> là danh từ không đếm được, mang nghĩa 'rất ít, gần như hết' → chọn <strong>little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mực xanh lam trong hộp sắp cạn sạch rồi, vui lòng thay sớm nhé.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>ink</code> là danh từ không đếm được, mang nghĩa 'rất ít, gần như hết' → chọn <strong>little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Mực xanh lam trong hộp sắp cạn sạch rồi, vui lòng thay sớm nhé.</em>"
   },
   {
     "id": 104,
@@ -1560,7 +1560,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of the funding</code> (có <code>of</code>) → chọn <strong>Most</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phần lớn kinh phí cho thư viện cộng đồng đến từ các khoản tài trợ của doanh nghiệp địa phương.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of the funding</code> (có <code>of</code>) → chọn <strong>Most</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Phần lớn kinh phí cho thư viện cộng đồng đến từ các khoản tài trợ của doanh nghiệp địa phương.</em>"
   },
   {
     "id": 105,
@@ -1590,7 +1590,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ đếm được số ít <code>consultation</code> → chọn từ hạn định <strong>another</strong> ('một buổi tư vấn khác').<br><br><strong>Dịch câu:</strong><br><em>Bà Lin đề nghị lên lịch một buổi tư vấn khác sau khi khách hàng xem qua bản nháp ban đầu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ đếm được số ít <code>consultation</code> → chọn từ hạn định <strong>another</strong> ('một buổi tư vấn khác').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Bà Lin đề nghị lên lịch một buổi tư vấn khác sau khi khách hàng xem qua bản nháp ban đầu.</em>"
   },
   {
     "id": 107,
@@ -1620,7 +1620,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "deal"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>travelers</code> là danh từ đếm được số nhiều → dùng <code>A surprising number of</code> → chọn <strong>number</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một lượng đáng ngạc nhiên du khách đã chọn vé hoàn tiền trong mùa mưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>travelers</code> là danh từ đếm được số nhiều → dùng <code>A surprising number of</code> → chọn <strong>number</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>amount</code> (n: số lượng (không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>deal</code> (n: lượng (a great deal of))<br><br><strong>Dịch câu:</strong><br><em>Một lượng đáng ngạc nhiên du khách đã chọn vé hoàn tiền trong mùa mưa.</em>"
   },
   {
     "id": 109,
@@ -1635,7 +1635,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a few"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>background details</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bạn phiền thêm vài thông tin bối cảnh vào trang trình chiếu bốn trước thứ Sáu được không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>background details</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Bạn phiền thêm vài thông tin bối cảnh vào trang trình chiếu bốn trước thứ Sáu được không?</em>"
   },
   {
     "id": 110,
@@ -1650,7 +1650,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Most of"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ số nhiều chung chung <code>modern smartphones</code> → chọn <strong>Most</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết điện thoại thông minh hiện đại ngày nay đều tích hợp sẵn khả năng sạc không dây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ số nhiều chung chung <code>modern smartphones</code> → chọn <strong>Most</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>Most of</code> (hầu hết trong số (+ the/my + N))<br><br><strong>Dịch câu:</strong><br><em>Hầu hết điện thoại thông minh hiện đại ngày nay đều tích hợp sẵn khả năng sạc không dây.</em>"
   },
   {
     "id": 111,
@@ -1665,7 +1665,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "None"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước giới từ <code>of</code> ('không có mẫu nào') → chọn <strong>None</strong> (không dùng <code>No of</code>).<br><br><strong>Dịch câu:</strong><br><em>Không có nguyên mẫu ban đầu nào vượt qua bài kiểm tra chống nước mà không bị rò rỉ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước giới từ <code>of</code> ('không có mẫu nào') → chọn <strong>None</strong> (không dùng <code>No of</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br>&nbsp;&nbsp;– <code>Each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Không có nguyên mẫu ban đầu nào vượt qua bài kiểm tra chống nước mà không bị rò rỉ.</em>"
   },
   {
     "id": 112,
@@ -1680,7 +1680,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "one"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ số nhiều <code>applicants' portfolios</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem bản nháp của bà Sato và giờ cần đánh giá hồ sơ của các ứng viên khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ số nhiều <code>applicants' portfolios</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>one</code> (pron/det: một (người/cái))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem bản nháp của bà Sato và giờ cần đánh giá hồ sơ của các ứng viên khác.</em>"
   },
   {
     "id": 113,
@@ -1695,7 +1695,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "every"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau trạng từ <code>Nearly</code> và trước danh từ đếm được số ít <code>passenger</code> → chọn <strong>every</strong> (<code>Nearly every + N ít</code>).<br><br><strong>Dịch câu:</strong><br><em>Gần như mọi hành khách trên chuyến tàu bị trễ đều nhận được phiếu đi tàu cho lần sau.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau trạng từ <code>Nearly</code> và trước danh từ đếm được số ít <code>passenger</code> → chọn <strong>every</strong> (<code>Nearly every + N ít</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Gần như mọi hành khách trên chuyến tàu bị trễ đều nhận được phiếu đi tàu cho lần sau.</em>"
   },
   {
     "id": 114,
@@ -1710,7 +1710,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>not much point in V-ing</code> (không có nhiều ích lợi) vì <code>point</code> mang nghĩa không đếm được → chọn <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không có nhiều ích lợi khi in tờ rơi nếu lịch hội nghị cứ tiếp tục thay đổi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>not much point in V-ing</code> (không có nhiều ích lợi) vì <code>point</code> mang nghĩa không đếm được → chọn <strong>much</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Không có nhiều ích lợi khi in tờ rơi nếu lịch hội nghị cứ tiếp tục thay đổi.</em>"
   },
   {
     "id": 115,
@@ -1725,7 +1725,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>snowstorms</code> là danh từ đếm được số nhiều → chọn <strong>fewer</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi dự báo mùa đông tới sẽ có ít bão tuyết hơn dựa trên dự báo khí hậu khu vực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>snowstorms</code> là danh từ đếm được số nhiều → chọn <strong>fewer</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi dự báo mùa đông tới sẽ có ít bão tuyết hơn dựa trên dự báo khí hậu khu vực.</em>"
   },
   {
     "id": 116,
@@ -1740,7 +1740,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "little"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời mời lịch sự <code>Would you like...?</code> dùng <strong>some</strong> (không dùng <code>any</code>).<br><br><strong>Dịch câu:</strong><br><em>Quý vị có muốn mang một ít đồ ăn nhẹ vào phòng họp trước khi cuộc gọi bắt đầu không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời mời lịch sự <code>Would you like...?</code> dùng <strong>some</strong> (không dùng <code>any</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Quý vị có muốn mang một ít đồ ăn nhẹ vào phòng họp trước khi cuộc gọi bắt đầu không?</em>"
   },
   {
     "id": 117,
@@ -1755,7 +1755,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "another"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỉ có đúng 2 lối vào → lối thứ nhất đã nêu, lối còn lại là <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ có hai lối vào: cổng sảnh chính và lối còn lại bên cạnh nhà để xe.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỉ có đúng 2 lối vào → lối thứ nhất đã nêu, lối còn lại là <strong>the other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Chỉ có hai lối vào: cổng sảnh chính và lối còn lại bên cạnh nhà để xe.</em>"
   },
   {
     "id": 118,
@@ -1770,7 +1770,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Either"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số nhiều <code>sides</code> → chọn từ hạn định <strong>Both</strong> (<code>both sides</code> = cả hai mặt).<br><br><strong>Dịch câu:</strong><br><em>Cả hai mặt của hợp đồng pháp lý phải được ký nháy để xác nhận không thiếu trang nào.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số nhiều <code>sides</code> → chọn từ hạn định <strong>Both</strong> (<code>both sides</code> = cả hai mặt).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br>&nbsp;&nbsp;– <code>Either</code> (det/pron: một trong hai)<br><br><strong>Dịch câu:</strong><br><em>Cả hai mặt của hợp đồng pháp lý phải được ký nháy để xác nhận không thiếu trang nào.</em>"
   },
   {
     "id": 119,
@@ -1785,7 +1785,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>patience</code> (sự kiên nhẫn) là danh từ không đếm được → chọn <strong>a great deal of</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cô ấy đã giữ rất nhiều sự kiên nhẫn trong buổi đàm phán và cuối cùng đạt được hợp đồng thuê thuận lợi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>patience</code> (sự kiên nhẫn) là danh từ không đếm được → chọn <strong>a great deal of</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Cô ấy đã giữ rất nhiều sự kiên nhẫn trong buổi đàm phán và cuối cùng đạt được hợp đồng thuê thuận lợi.</em>"
   },
   {
     "id": 120,
@@ -1800,7 +1800,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a few"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>minutes</code> đếm được số nhiều → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bạn có thể dành ra vài phút để xem qua dàn ý bài phát biểu của tôi chiều nay không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>minutes</code> đếm được số nhiều → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Bạn có thể dành ra vài phút để xem qua dàn ý bài phát biểu của tôi chiều nay không?</em>"
   },
   {
     "id": 121,
@@ -1815,7 +1815,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>honor</code> có chữ <code>h</code> câm, bắt đầu bằng âm nguyên âm /ɒ/ → dùng mạo từ <strong>an</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thật là một vinh dự khi được cộng tác cùng Tiến sĩ Sato tại hội nghị năng lượng tái tạo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>honor</code> có chữ <code>h</code> câm, bắt đầu bằng âm nguyên âm /ɒ/ → dùng mạo từ <strong>an</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Thật là một vinh dự khi được cộng tác cùng Tiến sĩ Sato tại hội nghị năng lượng tái tạo.</em>"
   },
   {
     "id": 122,
@@ -1830,7 +1830,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>paper checks</code> là danh từ đếm được số nhiều → so sánh ít hơn dùng <strong>fewer</strong> (không dùng <code>less</code>).<br><br><strong>Dịch câu:</strong><br><em>Sau khi áp dụng thanh toán trực tuyến, văn phòng nhận được ít séc giấy hơn mỗi tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>paper checks</code> là danh từ đếm được số nhiều → so sánh ít hơn dùng <strong>fewer</strong> (không dùng <code>less</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Sau khi áp dụng thanh toán trực tuyến, văn phòng nhận được ít séc giấy hơn mỗi tháng.</em>"
   },
   {
     "id": 123,
@@ -1875,7 +1875,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "other"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>several</code> và trước cụm danh từ số nhiều <code>Asian markets</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty chúng tôi hợp tác với các nhà cung cấp tại Nhật Bản, Hàn Quốc và một số thị trường châu Á khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>several</code> và trước cụm danh từ số nhiều <code>Asian markets</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Công ty chúng tôi hợp tác với các nhà cung cấp tại Nhật Bản, Hàn Quốc và một số thị trường châu Á khác.</em>"
   },
   {
     "id": 126,
@@ -1905,7 +1905,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định đi với danh từ không đếm được: <code>a great deal of + N không đếm được</code> → chọn <strong>great</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhờ quảng bá sớm, triển lãm thương mại đã thu hút rất nhiều sự đưa tin của truyền thông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định đi với danh từ không đếm được: <code>a great deal of + N không đếm được</code> → chọn <strong>great</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Nhờ quảng bá sớm, triển lãm thương mại đã thu hút rất nhiều sự đưa tin của truyền thông.</em>"
   },
   {
     "id": 128,
@@ -1920,7 +1920,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "fewer"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>preparation</code> không đếm được, đi với <code>Even with</code> ('dù chỉ có ít thời gian chuẩn bị') → chọn <strong>little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngay cả khi ít có sự chuẩn bị, bà Cho vẫn trình bày bản tóm tắt rõ ràng và lôi cuốn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>preparation</code> không đếm được, đi với <code>Even with</code> ('dù chỉ có ít thời gian chuẩn bị') → chọn <strong>little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br><br><strong>Dịch câu:</strong><br><em>Ngay cả khi ít có sự chuẩn bị, bà Cho vẫn trình bày bản tóm tắt rõ ràng và lôi cuốn.</em>"
   },
   {
     "id": 129,
@@ -1935,7 +1935,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "almost"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước con số cụ thể <code>200</code> mang nghĩa 'gần 200' → chọn trạng từ <strong>almost</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội ẩm thực đã chuẩn bị gần 200 suất cơm hộp cho hội nghị thứ Bảy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước con số cụ thể <code>200</code> mang nghĩa 'gần 200' → chọn trạng từ <strong>almost</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>most of</code> (hầu hết trong số (+ the/my + N))<br>&nbsp;&nbsp;– <code>all of</code> (tất cả trong số)<br><br><strong>Dịch câu:</strong><br><em>Đội ẩm thực đã chuẩn bị gần 200 suất cơm hộp cho hội nghị thứ Bảy.</em>"
   },
   {
     "id": 130,
@@ -1950,7 +1950,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "another"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>awards</code> là danh từ đếm được số nhiều → chọn <strong>several</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong năm qua, công ty đã nhận được một vài giải thưởng cho thiết kế bao bì bền vững.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>awards</code> là danh từ đếm được số nhiều → chọn <strong>several</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Trong năm qua, công ty đã nhận được một vài giải thưởng cho thiết kế bao bì bền vững.</em>"
   },
   {
     "id": 131,
@@ -1965,7 +1965,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có cụm xác định rõ <code>on floor four</code> chỉ chiếc máy in còn lại → chọn từ hạn định <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên đã sửa máy photocopy ở tầng hai, nhưng chiếc máy in còn lại ở tầng bốn vẫn bị kẹt giấy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có cụm xác định rõ <code>on floor four</code> chỉ chiếc máy in còn lại → chọn từ hạn định <strong>the other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên đã sửa máy photocopy ở tầng hai, nhưng chiếc máy in còn lại ở tầng bốn vẫn bị kẹt giấy.</em>"
   },
   {
     "id": 132,
@@ -1980,7 +1980,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>invoice</code> → chọn từ hạn định <strong>Each</strong>.<br><br><strong>Dịch câu:</strong><br><em>Từng hóa đơn phải ghi mã phòng ban trước khi Phòng Tài chính xử lý thanh toán.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>invoice</code> → chọn từ hạn định <strong>Each</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>All</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Từng hóa đơn phải ghi mã phòng ban trước khi Phòng Tài chính xử lý thanh toán.</em>"
   },
   {
     "id": 133,
@@ -1995,7 +1995,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>small cafés</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, rất nhiều quán cà phê nhỏ đã mở cửa dọc theo lối đi ven sông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>small cafés</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, rất nhiều quán cà phê nhỏ đã mở cửa dọc theo lối đi ven sông.</em>"
   },
   {
     "id": 134,
@@ -2010,7 +2010,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "any"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước so sánh nhất <code>most experienced</code> bắt buộc dùng mạo từ xác định <strong>the</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Chen là kỹ sư giàu kinh nghiệm nhất trong toàn bộ bộ phận robot của chúng tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước so sánh nhất <code>most experienced</code> bắt buộc dùng mạo từ xác định <strong>the</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>an</code> (mạo từ: một (+ nguyên âm))<br>&nbsp;&nbsp;– <code>any</code> (det/pron: bất kỳ, một ít nào)<br><br><strong>Dịch câu:</strong><br><em>Ông Chen là kỹ sư giàu kinh nghiệm nhất trong toàn bộ bộ phận robot của chúng tôi.</em>"
   },
   {
     "id": 135,
@@ -2025,7 +2025,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "every"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>almost all + N số nhiều</code> → chọn <strong>almost</strong>.<br><br><strong>Dịch câu:</strong><br><em>Do cơn bão, gần như tất cả chuyến bay đến đều bị chuyển hướng sang các sân bay lân cận.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>almost all + N số nhiều</code> → chọn <strong>almost</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Do cơn bão, gần như tất cả chuyến bay đến đều bị chuyển hướng sang các sân bay lân cận.</em>"
   },
   {
     "id": 136,
@@ -2040,7 +2040,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>ran out of</code> (nghĩa phủ định 'cạn kiệt') với danh từ không đếm được <code>toner</code> → chọn <strong>any</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì cạn sạch hộp mực dự phòng nên máy in thứ hai đã ngừng hoạt động hôm thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>ran out of</code> (nghĩa phủ định 'cạn kiệt') với danh từ không đếm được <code>toner</code> → chọn <strong>any</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Vì cạn sạch hộp mực dự phòng nên máy in thứ hai đã ngừng hoạt động hôm thứ Sáu.</em>"
   },
   {
     "id": 137,
@@ -2055,7 +2055,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "others"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đối chiếu nhóm không xác định số lượng <code>Some ... while others ...</code> → chọn <strong>others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một số đại biểu dự phiên phát biểu sáng, trong khi những người khác đi tham quan các gian hàng triển lãm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đối chiếu nhóm không xác định số lượng <code>Some ... while others ...</code> → chọn <strong>others</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Một số đại biểu dự phiên phát biểu sáng, trong khi những người khác đi tham quan các gian hàng triển lãm.</em>"
   },
   {
     "id": 138,
@@ -2070,7 +2070,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Almost</code> và trước danh từ đếm được số ít <code>seat</code> → chọn <strong>every</strong>.<br><br><strong>Dịch câu:</strong><br><em>Gần như mọi ghế trong khán phòng đều đã kín chỗ mười phút trước bài phát biểu chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Almost</code> và trước danh từ đếm được số ít <code>seat</code> → chọn <strong>every</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Gần như mọi ghế trong khán phòng đều đã kín chỗ mười phút trước bài phát biểu chính.</em>"
   },
   {
     "id": 139,
@@ -2085,7 +2085,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Hardly any of + N số nhiều</code> (hầu như không ai trong số...) → chọn <strong>any</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu như không có ai trong số người tham dự ở lại sau 4 giờ chiều cho phần hỏi đáp tự chọn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Hardly any of + N số nhiều</code> (hầu như không ai trong số...) → chọn <strong>any</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Hầu như không có ai trong số người tham dự ở lại sau 4 giờ chiều cho phần hỏi đáp tự chọn.</em>"
   },
   {
     "id": 140,
@@ -2100,7 +2100,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a little"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>luck</code> là danh từ không đếm được → 'một chút may mắn' dùng <strong>a little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ cần một chút may mắn, đơn vị chuyển phát sẽ thông quan kịp trước hạn cuối tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>luck</code> là danh từ không đếm được → 'một chút may mắn' dùng <strong>a little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>a few</code> (det: một vài (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chỉ cần một chút may mắn, đơn vị chuyển phát sẽ thông quan kịp trước hạn cuối tuần.</em>"
   },
   {
     "id": 141,
@@ -2115,7 +2115,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>patience</code> là danh từ không đếm được → 'thêm một chút kiên nhẫn nữa' dùng <strong>a little</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ cần thêm một chút kiên nhẫn nữa, đội ngũ có thể xử lý xong lỗi phần mềm trước giờ đóng cửa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>patience</code> là danh từ không đếm được → 'thêm một chút kiên nhẫn nữa' dùng <strong>a little</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>a few</code> (det: một vài (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chỉ cần thêm một chút kiên nhẫn nữa, đội ngũ có thể xử lý xong lỗi phần mềm trước giờ đóng cửa.</em>"
   },
   {
     "id": 142,
@@ -2160,7 +2160,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ đếm được số ít <code>company</code> (chưa xác định cụ thể giữa nhiều công ty) → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì nhà cung cấp đầu tiên từ chối gói thầu, chúng tôi đã mời một công ty khác gửi báo giá.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ đếm được số ít <code>company</code> (chưa xác định cụ thể giữa nhiều công ty) → chọn từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Vì nhà cung cấp đầu tiên từ chối gói thầu, chúng tôi đã mời một công ty khác gửi báo giá.</em>"
   },
   {
     "id": 145,
@@ -2190,7 +2190,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "plenty"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước giới từ <code>of</code> và danh từ không đếm được <code>parking</code> → cụm <code>plenty of</code> (rất nhiều/dồi dào).<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đến sớm vì phía sau khán phòng sẽ có rất nhiều chỗ đỗ xe.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước giới từ <code>of</code> và danh từ không đếm được <code>parking</code> → cụm <code>plenty of</code> (rất nhiều/dồi dào).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đến sớm vì phía sau khán phòng sẽ có rất nhiều chỗ đỗ xe.</em>"
   },
   {
     "id": 147,
@@ -2205,7 +2205,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>European</code> bắt đầu bằng âm bán nguyên âm /j/ (như chữ 'y') → dùng mạo từ <strong>A</strong> (không dùng <code>An</code>!).<br><br><strong>Dịch câu:</strong><br><em>Một nhà phân phối châu Âu đã bày tỏ sự quan tâm đến việc kinh doanh dòng trà hữu cơ của chúng tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>European</code> bắt đầu bằng âm bán nguyên âm /j/ (như chữ 'y') → dùng mạo từ <strong>A</strong> (không dùng <code>An</code>!).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Một nhà phân phối châu Âu đã bày tỏ sự quan tâm đến việc kinh doanh dòng trà hữu cơ của chúng tôi.</em>"
   },
   {
     "id": 148,
@@ -2220,7 +2220,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Mostly"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ số nhiều không xác định <code>retail chains</code> → chọn <strong>Most</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết các chuỗi bán lẻ đều gặp lượng hàng hoàn trả cao hơn ngay sau dịp lễ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ số nhiều không xác định <code>retail chains</code> → chọn <strong>Most</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Most of</code> (hầu hết trong số (+ the/my + N))<br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br><br><strong>Dịch câu:</strong><br><em>Hầu hết các chuỗi bán lẻ đều gặp lượng hàng hoàn trả cao hơn ngay sau dịp lễ.</em>"
   },
   {
     "id": 149,
@@ -2235,7 +2235,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề điều kiện đảo ngữ <code>Should you encounter...</code> ('nếu gặp bất kỳ lỗi nào') → chọn <strong>any</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu bạn gặp bất kỳ lỗi nào trong lúc cài đặt, hãy khởi động lại thiết bị trước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề điều kiện đảo ngữ <code>Should you encounter...</code> ('nếu gặp bất kỳ lỗi nào') → chọn <strong>any</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>no</code> (det: không (+ N))<br>&nbsp;&nbsp;– <code>none</code> (pron: không cái/ai nào)<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Nếu bạn gặp bất kỳ lỗi nào trong lúc cài đặt, hãy khởi động lại thiết bị trước.</em>"
   },
   {
     "id": 150,
@@ -2250,7 +2250,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ số nhiều <code>locally sourced breakfast items</code> → chọn từ hạn định <strong>other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quán cà phê của chúng tôi bán cà phê espresso, bánh ngọt tươi và các món điểm tâm nguồn gốc địa phương khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ số nhiều <code>locally sourced breakfast items</code> → chọn từ hạn định <strong>other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Quán cà phê của chúng tôi bán cà phê espresso, bánh ngọt tươi và các món điểm tâm nguồn gốc địa phương khác.</em>"
   },
   {
     "id": 151,
@@ -2265,7 +2265,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Liên từ đối lập <code>yet</code> + danh từ số ít <code>clause</code> + động từ số ít <code>covers</code> → chọn <strong>neither</strong> ('không điều khoản nào').<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem hai hợp đồng thuê nhưng không điều khoản nào quy định đầy đủ về sửa mái.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Liên từ đối lập <code>yet</code> + danh từ số ít <code>clause</code> + động từ số ít <code>covers</code> → chọn <strong>neither</strong> ('không điều khoản nào').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem hai hợp đồng thuê nhưng không điều khoản nào quy định đầy đủ về sửa mái.</em>"
   },
   {
     "id": 152,
@@ -2295,7 +2295,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "An"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>university</code> bắt đầu bằng âm /j/ → dùng mạo từ <strong>A</strong> (không dùng <code>An</code>).<br><br><strong>Dịch câu:</strong><br><em>Một khuôn viên trường đại học gần cảng sẽ đăng cai triển lãm nghề nghiệp mùa thu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>university</code> bắt đầu bằng âm /j/ → dùng mạo từ <strong>A</strong> (không dùng <code>An</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>Few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Một khuôn viên trường đại học gần cảng sẽ đăng cai triển lãm nghề nghiệp mùa thu.</em>"
   },
   {
     "id": 154,
@@ -2310,7 +2310,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>sugar</code> là danh từ không đếm được → chọn <strong>a little</strong> ('một chút').<br><br><strong>Dịch câu:</strong><br><em>Tôi xin mượn một ít đường và kem để pha cà phê tiếp khách được không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>sugar</code> là danh từ không đếm được → chọn <strong>a little</strong> ('một chút').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>a few</code> (det: một vài (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Tôi xin mượn một ít đường và kem để pha cà phê tiếp khách được không?</em>"
   },
   {
     "id": 155,
@@ -2325,7 +2325,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "numerous"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>practical ways</code> là danh từ đếm được số nhiều → chọn <strong>numerous</strong> ('rất nhiều').<br><br><strong>Dịch câu:</strong><br><em>Bà Diaz đã đề xuất rất nhiều cách thiết thực để cắt giảm rác thải bao bì trên tất cả các kho.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>practical ways</code> là danh từ đếm được số nhiều → chọn <strong>numerous</strong> ('rất nhiều').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Bà Diaz đã đề xuất rất nhiều cách thiết thực để cắt giảm rác thải bao bì trên tất cả các kho.</em>"
   },
   {
     "id": 156,
@@ -2340,7 +2340,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the others"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số ít <code>bilingual coordinator</code> → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý dự định tuyển thêm một điều phối viên song ngữ trước khi chi nhánh Tokyo mở rộng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số ít <code>bilingual coordinator</code> → chọn từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý dự định tuyển thêm một điều phối viên song ngữ trước khi chi nhánh Tokyo mở rộng.</em>"
   },
   {
     "id": 157,
@@ -2355,7 +2355,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Each"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>needs</code> sau <code>of these quarterly spreadsheets</code> → chọn <strong>Each</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi bảng tính quý này đều cần một lần rà soát cuối từ kiểm toán viên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>needs</code> sau <code>of these quarterly spreadsheets</code> → chọn <strong>Each</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>All</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Mỗi bảng tính quý này đều cần một lần rà soát cuối từ kiểm toán viên.</em>"
   },
   {
     "id": 158,
@@ -2370,7 +2370,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>delays</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã tránh được nhiều sự chậm trễ không cần thiết nhờ nộp giấy tờ hải quan sớm ba ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>delays</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã tránh được nhiều sự chậm trễ không cần thiết nhờ nộp giấy tờ hải quan sớm ba ngày.</em>"
   },
   {
     "id": 159,
@@ -2385,7 +2385,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a few"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>days</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong> ('vài ngày').<br><br><strong>Dịch câu:</strong><br><em>Vui lòng chờ vài ngày để khoản hoàn tiền hiển thị trên sao kê thẻ tín dụng của bạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>days</code> là danh từ đếm được số nhiều → chọn <strong>a few</strong> ('vài ngày').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>a little</code> (det: một ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Vui lòng chờ vài ngày để khoản hoàn tiền hiển thị trên sao kê thẻ tín dụng của bạn.</em>"
   },
   {
     "id": 160,
@@ -2400,7 +2400,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of Ms. Rivera's clients</code> (sở hữu cách + <code>of</code>) → chọn <strong>Most</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết khách hàng của bà Rivera đều giới thiệu công ty kế toán của bà cho đồng nghiệp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước <code>of Ms. Rivera's clients</code> (sở hữu cách + <code>of</code>) → chọn <strong>Most</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Hầu hết khách hàng của bà Rivera đều giới thiệu công ty kế toán của bà cho đồng nghiệp.</em>"
   },
   {
     "id": 161,
@@ -2430,7 +2430,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong câu phủ định (<code>do not need</code>) với danh từ không đếm được <code>experience</code> → chọn <strong>any</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên không cần bất kỳ kinh nghiệm lập trình nào trước đó để đăng ký khóa học Excel.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong câu phủ định (<code>do not need</code>) với danh từ không đếm được <code>experience</code> → chọn <strong>any</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>some</code> (det/pron: một vài, một ít)<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Nhân viên không cần bất kỳ kinh nghiệm lập trình nào trước đó để đăng ký khóa học Excel.</em>"
   },
   {
     "id": 163,
@@ -2445,7 +2445,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "other"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>No</code> trước danh từ số ít <code>department</code> ('không phòng ban nào khác') → chọn từ hạn định <strong>other</strong> (<code>no other + N</code>).<br><br><strong>Dịch câu:</strong><br><em>Không có phòng ban nào khác báo cáo mức tiết kiệm năng lượng tương đương trong đợt nâng cấp mùa hè.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>No</code> trước danh từ số ít <code>department</code> ('không phòng ban nào khác') → chọn từ hạn định <strong>other</strong> (<code>no other + N</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Không có phòng ban nào khác báo cáo mức tiết kiệm năng lượng tương đương trong đợt nâng cấp mùa hè.</em>"
   },
   {
     "id": 164,
@@ -2460,7 +2460,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>employee</code> chỉ toàn bộ từng người → chọn từ hạn định <strong>Every</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi nhân viên đều phải hoàn thành khóa ôn tập an ninh mạng trước ngày 15 tháng 12.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước danh từ đếm được số ít <code>employee</code> chỉ toàn bộ từng người → chọn từ hạn định <strong>Every</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Mọi nhân viên đều phải hoàn thành khóa ôn tập an ninh mạng trước ngày 15 tháng 12.</em>"
   },
   {
     "id": 165,
@@ -2475,7 +2475,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>feedback</code> là danh từ không đếm được → chọn từ chỉ số lượng <strong>much</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu không có nhiều phản hồi từ người dùng thử nghiệm, các kỹ sư không thể sửa các lỗi còn sót.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>feedback</code> là danh từ không đếm được → chọn từ chỉ số lượng <strong>much</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Nếu không có nhiều phản hồi từ người dùng thử nghiệm, các kỹ sư không thể sửa các lỗi còn sót.</em>"
   },
   {
     "id": 166,
@@ -2490,7 +2490,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "any"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ <code>signed contract</code> đã xác định rõ bởi mệnh đề <code>you received yesterday</code> → dùng mạo từ xác định <strong>the</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng gửi lại bản hợp đồng đã ký mà bạn nhận được hôm qua cho bộ phận pháp chế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ <code>signed contract</code> đã xác định rõ bởi mệnh đề <code>you received yesterday</code> → dùng mạo từ xác định <strong>the</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>any</code> (det/pron: bất kỳ, một ít nào)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng gửi lại bản hợp đồng đã ký mà bạn nhận được hôm qua cho bộ phận pháp chế.</em>"
   },
   {
     "id": 167,
@@ -2505,7 +2505,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>fuel</code> là danh từ không đếm được → so sánh ít hơn dùng <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tuyến đường mới tiêu tốn ít nhiên liệu hơn đáng kể so với quốc lộ ven biển cũ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>fuel</code> là danh từ không đếm được → so sánh ít hơn dùng <strong>less</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Tuyến đường mới tiêu tốn ít nhiên liệu hơn đáng kể so với quốc lộ ven biển cũ.</em>"
   },
   {
     "id": 168,
@@ -2520,7 +2520,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>budget</code> trong ngữ cảnh 'một phần ngân sách' (không đếm được) ở câu khẳng định → chọn <strong>some</strong>.<br><br><strong>Dịch câu:</strong><br><em>May mắn là chúng tôi vẫn còn một ít ngân sách để nâng cấp hệ thống đèn studio.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>budget</code> trong ngữ cảnh 'một phần ngân sách' (không đếm được) ở câu khẳng định → chọn <strong>some</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>May mắn là chúng tôi vẫn còn một ít ngân sách để nâng cấp hệ thống đèn studio.</em>"
   },
   {
     "id": 169,
@@ -2535,7 +2535,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "another"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số ít <code>qualified finalist</code> → chọn từ hạn định <strong>another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu ứng viên này từ chối lời mời, phòng nhân sự đã có sẵn một ứng viên tiềm năng khác để phỏng vấn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước cụm danh từ đếm được số ít <code>qualified finalist</code> → chọn từ hạn định <strong>another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>the others</code> (những cái còn lại)<br><br><strong>Dịch câu:</strong><br><em>Nếu ứng viên này từ chối lời mời, phòng nhân sự đã có sẵn một ứng viên tiềm năng khác để phỏng vấn.</em>"
   },
   {
     "id": 170,
@@ -2550,7 +2550,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Every"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc cặp <code>Both A and B</code> đi với hai chủ ngữ → chọn <strong>Both</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả tổng giám đốc lẫn giám đốc tài chính đều sẽ tham dự buổi họp nhà đầu tư tại Singapore.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc cặp <code>Both A and B</code> đi với hai chủ ngữ → chọn <strong>Both</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Either</code> (det/pron: một trong hai)<br>&nbsp;&nbsp;– <code>Each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>Every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Cả tổng giám đốc lẫn giám đốc tài chính đều sẽ tham dự buổi họp nhà đầu tư tại Singapore.</em>"
   },
   {
     "id": 171,
@@ -2565,7 +2565,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>time</code> là danh từ không đếm được → chọn <strong>plenty of</strong> ('dư dả thời gian').<br><br><strong>Dịch câu:</strong><br><em>Vì còn dư dả thời gian trước chuyến bay nên chúng tôi ghé qua phòng chờ một lát.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>time</code> là danh từ không đếm được → chọn <strong>plenty of</strong> ('dư dả thời gian').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Vì còn dư dả thời gian trước chuyến bay nên chúng tôi ghé qua phòng chờ một lát.</em>"
   },
   {
     "id": 172,
@@ -2580,7 +2580,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>urgent</code> bắt đầu bằng âm nguyên âm /ɜː/ → dùng mạo từ <strong>an</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cuộc khảo sát nhấn mạnh một nhu cầu cấp bách về việc nâng cấp thông gió phòng nghỉ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>urgent</code> bắt đầu bằng âm nguyên âm /ɜː/ → dùng mạo từ <strong>an</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Cuộc khảo sát nhấn mạnh một nhu cầu cấp bách về việc nâng cấp thông gió phòng nghỉ.</em>"
   },
   {
     "id": 173,
@@ -2595,7 +2595,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>money</code> là danh từ không đếm được → so sánh ít hơn chọn <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng chúng tôi chi ít tiền hơn cho quảng cáo báo giấy năm nay sau khi chuyển sang trực tuyến.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>money</code> là danh từ không đếm được → so sánh ít hơn chọn <strong>less</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Phòng chúng tôi chi ít tiền hơn cho quảng cáo báo giấy năm nay sau khi chuyển sang trực tuyến.</em>"
   },
   {
     "id": 174,
@@ -2610,7 +2610,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Each"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số nhiều <code>were</code> → loại <code>Every/Each</code>; đứng trước <code>of the + N số nhiều</code> → chọn <strong>Half</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một nửa số kệ kho hàng đã được dán nhãn rõ ràng trong đợt tổng vệ sinh cuối tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số nhiều <code>were</code> → loại <code>Every/Each</code>; đứng trước <code>of the + N số nhiều</code> → chọn <strong>Half</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Almost</code> (adv: hầu như)<br><br><strong>Dịch câu:</strong><br><em>Một nửa số kệ kho hàng đã được dán nhãn rõ ràng trong đợt tổng vệ sinh cuối tuần.</em>"
   },
   {
     "id": 175,
@@ -2625,7 +2625,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "others"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Không có danh từ theo sau, mang nghĩa 'những người khác' nói chung → chọn <strong>others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng tránh thảo luận ngân sách khách hàng với những người khác ngoài bộ phận kế toán.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Không có danh từ theo sau, mang nghĩa 'những người khác' nói chung → chọn <strong>others</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Vui lòng tránh thảo luận ngân sách khách hàng với những người khác ngoài bộ phận kế toán.</em>"
   },
   {
     "id": 176,
@@ -2640,7 +2640,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "neither"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc cặp <code>either ... or ...</code> → chọn <strong>either</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách mời có thể chọn món chính chay hoặc hải sản tại bữa tiệc trao giải.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc cặp <code>either ... or ...</code> → chọn <strong>either</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>neither</code> (det/pron: không cái nào trong hai)<br><br><strong>Dịch câu:</strong><br><em>Khách mời có thể chọn món chính chay hoặc hải sản tại bữa tiệc trao giải.</em>"
   },
   {
     "id": 177,
@@ -2655,7 +2655,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "lot"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>a lot of + N không đếm được</code> (<code>practice</code>) → chọn <strong>lot</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cần rất nhiều sự luyện tập để trình bày các dự báo tài chính phức tạp một cách rõ ràng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>a lot of + N không đếm được</code> (<code>practice</code>) → chọn <strong>lot</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Cần rất nhiều sự luyện tập để trình bày các dự báo tài chính phức tạp một cách rõ ràng.</em>"
   },
   {
     "id": 178,
@@ -2670,7 +2670,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "much"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>calls</code> là danh từ đếm được số nhiều → chọn <strong>fewer</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi ra mắt trang câu hỏi thường gặp, nhân viên hỗ trợ xử lý ít cuộc gọi lặp lại về hóa đơn hơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>calls</code> là danh từ đếm được số nhiều → chọn <strong>fewer</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi ra mắt trang câu hỏi thường gặp, nhân viên hỗ trợ xử lý ít cuộc gọi lặp lại về hóa đơn hơn.</em>"
   },
   {
     "id": 179,
@@ -2685,7 +2685,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "almost"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước phần trăm cụ thể <code>90 percent</code> → chọn trạng từ <strong>almost</strong> ('gần 90%').<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ đã hoàn thành gần 90 phần trăm công việc cải tạo trước thời hạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước phần trăm cụ thể <code>90 percent</code> → chọn trạng từ <strong>almost</strong> ('gần 90%').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>most of</code> (hầu hết trong số (+ the/my + N))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ đã hoàn thành gần 90 phần trăm công việc cải tạo trước thời hạn.</em>"
   },
   {
     "id": 180,
@@ -2700,7 +2700,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>seating</code> là danh từ không đếm được → chọn <strong>enough</strong> ('đủ chỗ ngồi').<br><br><strong>Dịch câu:</strong><br><em>Nếu bên trong không đủ chỗ ngồi, các ghế dài dự phòng đã được sắp xếp dưới lều.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>seating</code> là danh từ không đếm được → chọn <strong>enough</strong> ('đủ chỗ ngồi').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Nếu bên trong không đủ chỗ ngồi, các ghế dài dự phòng đã được sắp xếp dưới lều.</em>"
   },
   {
     "id": 181,
@@ -2715,7 +2715,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "every"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>promising architects</code> là danh từ đếm được số nhiều → chọn <strong>several</strong> ('một vài').<br><br><strong>Dịch câu:</strong><br><em>Ủy ban đã đưa ra danh sách rút gọn gồm một vài kiến trúc sư triển vọng trình bày ý tưởng quảng trường.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>promising architects</code> là danh từ đếm được số nhiều → chọn <strong>several</strong> ('một vài').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Ủy ban đã đưa ra danh sách rút gọn gồm một vài kiến trúc sư triển vọng trình bày ý tưởng quảng trường.</em>"
   },
   {
     "id": 182,
@@ -2730,7 +2730,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "others"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đối chiếu 2 chi nhánh đã xác định ('một chi nhánh... còn chi nhánh kia...') → chọn từ hạn định <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một chi nhánh chỉ tập trung vào bán lẻ, trong khi chi nhánh còn lại phụ trách đơn hàng doanh nghiệp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đối chiếu 2 chi nhánh đã xác định ('một chi nhánh... còn chi nhánh kia...') → chọn từ hạn định <strong>the other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br><br><strong>Dịch câu:</strong><br><em>Một chi nhánh chỉ tập trung vào bán lẻ, trong khi chi nhánh còn lại phụ trách đơn hàng doanh nghiệp.</em>"
   },
   {
     "id": 183,
@@ -2745,7 +2745,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>fits</code> và danh từ số ít <code>option</code> trong hai lựa chọn → chọn từ hạn định <strong>either</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã đánh giá hai nền tảng CRM, và lựa chọn nào trong hai nền tảng đó cũng vừa ngân sách CNTT năm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>fits</code> và danh từ số ít <code>option</code> trong hai lựa chọn → chọn từ hạn định <strong>either</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã đánh giá hai nền tảng CRM, và lựa chọn nào trong hai nền tảng đó cũng vừa ngân sách CNTT năm.</em>"
   },
   {
     "id": 184,
@@ -2760,7 +2760,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>emails</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quá nhiều email đã bị gửi đi kèm bảng giá cũ trước khi thông báo đính chính được phát đi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>emails</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Quá nhiều email đã bị gửi đi kèm bảng giá cũ trước khi thông báo đính chính được phát đi.</em>"
   },
   {
     "id": 185,
@@ -2775,7 +2775,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "a"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>amount of organic waste</code> đã được xác định cụ thể bởi <code>recycled locally</code> → dùng <strong>the</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đã có sự gia tăng mạnh về lượng rác thải hữu cơ được tái chế tại địa phương.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>amount of organic waste</code> đã được xác định cụ thể bởi <code>recycled locally</code> → dùng <strong>the</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Đã có sự gia tăng mạnh về lượng rác thải hữu cơ được tái chế tại địa phương.</em>"
   },
   {
     "id": 186,
@@ -2790,7 +2790,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>typos</code> là danh từ đếm được số nhiều, ngữ cảnh tích cực ('may mắn phát hiện ra một vài lỗi nhỏ') → chọn <strong>a few</strong>.<br><br><strong>Dịch câu:</strong><br><em>May mắn thay, chuyên viên phân tích đã phát hiện vài lỗi đánh máy nhỏ trước khi báo cáo được đem in.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>typos</code> là danh từ đếm được số nhiều, ngữ cảnh tích cực ('may mắn phát hiện ra một vài lỗi nhỏ') → chọn <strong>a few</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>May mắn thay, chuyên viên phân tích đã phát hiện vài lỗi đánh máy nhỏ trước khi báo cáo được đem in.</em>"
   },
   {
     "id": 187,
@@ -2805,7 +2805,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "Most of"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trực tiếp trước danh từ số nhiều không có <code>the/my/these</code> → chọn <strong>Most</strong> (không dùng <code>Almost</code> hay <code>Most of</code>).<br><br><strong>Dịch câu:</strong><br><em>Hầu hết người tham dự đều khen ngợi các buổi hội thảo thực hành trong khảo sát sau sự kiện.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trực tiếp trước danh từ số nhiều không có <code>the/my/these</code> → chọn <strong>Most</strong> (không dùng <code>Almost</code> hay <code>Most of</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Mostly</code> (adv: chủ yếu là)<br><br><strong>Dịch câu:</strong><br><em>Hầu hết người tham dự đều khen ngợi các buổi hội thảo thực hành trong khảo sát sau sự kiện.</em>"
   },
   {
     "id": 188,
@@ -2820,7 +2820,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "the other"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>two</code> đã nhắc tới, <code>the other three</code> chỉ đúng '3 chiếc còn lại' đã xác định → chọn <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hai camera an ninh đã được nâng cấp hôm qua, và ba chiếc còn lại sẽ được lắp đặt vào ngày mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>two</code> đã nhắc tới, <code>the other three</code> chỉ đúng '3 chiếc còn lại' đã xác định → chọn <strong>the other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br><br><strong>Dịch câu:</strong><br><em>Hai camera an ninh đã được nâng cấp hôm qua, và ba chiếc còn lại sẽ được lắp đặt vào ngày mai.</em>"
   },
   {
     "id": 189,
@@ -2835,7 +2835,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "both"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm nhấn mạnh <code>every single day</code> (mỗi ngày một lần, không sót ngày nào) → chọn <strong>every</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quán cà phê đổi món súp mỗi ngày để dùng nguyên liệu theo mùa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm nhấn mạnh <code>every single day</code> (mỗi ngày một lần, không sót ngày nào) → chọn <strong>every</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Quán cà phê đổi món súp mỗi ngày để dùng nguyên liệu theo mùa.</em>"
   },
   {
     "id": 190,
@@ -2850,7 +2850,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>people</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không nhiều người nhận ra các chương trình tái chế giúp cắt giảm chi phí bãi rác thành phố nhanh thế nào.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>people</code> là danh từ đếm được số nhiều → chọn từ chỉ số lượng <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Không nhiều người nhận ra các chương trình tái chế giúp cắt giảm chi phí bãi rác thành phố nhanh thế nào.</em>"
   },
   {
     "id": 191,
@@ -2865,7 +2865,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "few"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>annual profits</code> đi với tỷ lệ trích phần trăm → cụm <code>a small percentage of</code> (chọn <strong>percentage</strong>; <code>number of</code> chỉ đi với số đếm cụ thể).<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi quyên góp một tỷ lệ nhỏ lợi nhuận hàng năm cho các chương trình xóa mù chữ khu vực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>annual profits</code> đi với tỷ lệ trích phần trăm → cụm <code>a small percentage of</code> (chọn <strong>percentage</strong>; <code>number of</code> chỉ đi với số đếm cụ thể).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi quyên góp một tỷ lệ nhỏ lợi nhuận hàng năm cho các chương trình xóa mù chữ khu vực.</em>"
   },
   {
     "id": 192,
@@ -2880,7 +2880,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "fewer"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>errors</code> là danh từ đếm được số nhiều → so sánh ít hơn chọn <strong>fewer</strong>.<br><br><strong>Dịch câu:</strong><br><em>Có ít lỗi hơn hẳn trong bảng tính sau khi chúng tôi bật kiểm tra công thức tự động.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>errors</code> là danh từ đếm được số nhiều → so sánh ít hơn chọn <strong>fewer</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Có ít lỗi hơn hẳn trong bảng tính sau khi chúng tôi bật kiểm tra công thức tự động.</em>"
   },
   {
     "id": 193,
@@ -2895,7 +2895,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "every"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước tính từ <code>empty</code> → chọn trạng từ <strong>almost</strong> ('gần như trống không').<br><br><strong>Dịch câu:</strong><br><em>Khu phòng điều hành gần như trống không trong khi các giám đốc dự hội nghị ở nước ngoài.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước tính từ <code>empty</code> → chọn trạng từ <strong>almost</strong> ('gần như trống không').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>all of</code> (tất cả trong số)<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Khu phòng điều hành gần như trống không trong khi các giám đốc dự hội nghị ở nước ngoài.</em>"
   },
   {
     "id": 194,
@@ -2910,7 +2910,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "various"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>topics</code> là danh từ số nhiều → chọn <strong>various</strong> ('đa dạng, nhiều chủ đề khác nhau').<br><br><strong>Dịch câu:</strong><br><em>Sổ tay nhân sự đề cập đến nhiều chủ đề khác nhau từ làm việc từ xa đến phụ cấp công tác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>topics</code> là danh từ số nhiều → chọn <strong>various</strong> ('đa dạng, nhiều chủ đề khác nhau').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Sổ tay nhân sự đề cập đến nhiều chủ đề khác nhau từ làm việc từ xa đến phụ cấp công tác.</em>"
   },
   {
     "id": 195,
@@ -2925,7 +2925,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>applicant</code> + động từ số ít <code>meets</code> → chọn <strong>every</strong> (<code>Not every</code> = không phải mọi).<br><br><strong>Dịch câu:</strong><br><em>Không phải ứng viên nào cũng đáp ứng yêu cầu thông thạo song ngữ cho vị trí tại Tokyo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Danh từ số ít <code>applicant</code> + động từ số ít <code>meets</code> → chọn <strong>every</strong> (<code>Not every</code> = không phải mọi).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>all</code> (det/pron: tất cả)<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Không phải ứng viên nào cũng đáp ứng yêu cầu thông thạo song ngữ cho vị trí tại Tokyo.</em>"
   },
   {
     "id": 196,
@@ -2940,7 +2940,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "less"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>options</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhà cung cấp mới có đưa ra nhiều lựa chọn cho thùng giao hàng tái chế không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>options</code> là danh từ đếm được số nhiều → chọn <strong>many</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>much</code> (det: nhiều (+ N không đếm được))<br>&nbsp;&nbsp;– <code>little</code> (det: rất ít (+ N không đếm được))<br>&nbsp;&nbsp;– <code>less</code> (det comp: ít hơn (không đếm được))<br><br><strong>Dịch câu:</strong><br><em>Nhà cung cấp mới có đưa ra nhiều lựa chọn cho thùng giao hàng tái chế không?</em>"
   },
   {
     "id": 197,
@@ -2955,7 +2955,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>noise</code> là danh từ không đếm được → so sánh ít hơn chọn <strong>less</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì tầng sáu ít tiếng ồn hơn nên các biên tập viên thích làm việc ở đó.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>noise</code> là danh từ không đếm được → so sánh ít hơn chọn <strong>less</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>fewer</code> (det comp: ít hơn (đếm được))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Vì tầng sáu ít tiếng ồn hơn nên các biên tập viên thích làm việc ở đó.</em>"
   },
   {
     "id": 198,
@@ -2970,7 +2970,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "several"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>equipment</code> là danh từ không đếm được → chọn <strong>all</strong> (<code>all equipment</code>).<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đảm bảo mọi thiết bị đều được cất lại vào tủ khóa sau buổi quay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>equipment</code> là danh từ không đếm được → chọn <strong>all</strong> (<code>all equipment</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đảm bảo mọi thiết bị đều được cất lại vào tủ khóa sau buổi quay.</em>"
   },
   {
     "id": 199,
@@ -2985,7 +2985,7 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "each"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>of the + N số nhiều</code> → chọn <strong>none</strong> ('không ai trong số các quản lý khu vực').<br><br><strong>Dịch câu:</strong><br><em>Hiện tại chưa có quản lý khu vực nào ký vào hiến chương an toàn mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>of the + N số nhiều</code> → chọn <strong>none</strong> ('không ai trong số các quản lý khu vực').<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>every</code> (det: mọi (+ N số ít))<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Hiện tại chưa có quản lý khu vực nào ký vào hiến chương an toàn mới.</em>"
   },
   {
     "id": 200,
@@ -3000,6 +3000,6 @@ window.TOEIC_GRAMMAR_BANKS[3] = [
       "D": "another"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hai bản sao xác định ('một bản... và bản còn lại...') → chọn <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau khi in hóa đơn, lưu một bản tại văn phòng và gửi email bản còn lại cho khách hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hai bản sao xác định ('một bản... và bản còn lại...') → chọn <strong>the other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Sau khi in hóa đơn, lưu một bản tại văn phòng và gửi email bản còn lại cho khách hàng.</em>"
   }
 ];

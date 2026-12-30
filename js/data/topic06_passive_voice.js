@@ -15,7 +15,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "reviewing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Trạng từ chỉ thời gian tương lai <code>tomorrow</code> kết hợp với ngữ cảnh bị động (hợp đồng được xem xét) yêu cầu chia bị động ở Tương lai đơn: 'will be + V3/ed' → chọn <code>will be reviewed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will be reviewed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng cuối cùng sẽ được xem xét bởi bộ phận pháp lý vào ngày mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Trạng từ chỉ thời gian tương lai <code>tomorrow</code> kết hợp với ngữ cảnh bị động (hợp đồng được xem xét) yêu cầu chia bị động ở Tương lai đơn: 'will be + V3/ed' → chọn <code>will be reviewed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will be reviewed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviews</code> (V-s/es: xem xét)<br>&nbsp;&nbsp;– <code>is reviewed</code> (HT bị động: được xem xét)<br>&nbsp;&nbsp;– <code>reviewing</code> (V-ing: xem xét)<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng cuối cùng sẽ được xem xét bởi bộ phận pháp lý vào ngày mai.</em>"
   },
   {
     "id": 2,
@@ -30,7 +30,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "sends"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số ít <code>The package</code> (bưu kiện) không thể tự gửi đi, đi kèm trạng ngữ quá khứ <code>yesterday morning</code> → cần chia bị động ở thì quá khứ đơn.<br>- Chọn cấu trúc bị động quá khứ đơn <strong class=\"hl-vocab\">was sent</strong> (đã được gửi).<br><br><strong>Dịch câu:</strong><br><em>Bưu kiện đã được gửi đến địa chỉ nhà của khách hàng vào sáng hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số ít <code>The package</code> (bưu kiện) không thể tự gửi đi, đi kèm trạng ngữ quá khứ <code>yesterday morning</code> → cần chia bị động ở thì quá khứ đơn.<br>- Chọn cấu trúc bị động quá khứ đơn <strong class=\"hl-vocab\">was sent</strong> (đã được gửi).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is sending</code> (HTTD: đang gửi)<br>&nbsp;&nbsp;– <code>sends</code> (V-s/es: gửi)<br><br><strong>Dịch câu:</strong><br><em>Bưu kiện đã được gửi đến địa chỉ nhà của khách hàng vào sáng hôm qua.</em>"
   },
   {
     "id": 3,
@@ -45,7 +45,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "were repairing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Diễn tả hành động đang được thực hiện ở dạng bị động trong quá khứ thì hành động khác xen vào (<code>when the electricity cut out</code>) nên chia bị động ở Quá khứ tiếp diễn → chọn <code>were being repaired</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">were being repaired</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các máy tính văn phòng đang được sửa chữa bởi kỹ thuật viên thì mất điện.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Diễn tả hành động đang được thực hiện ở dạng bị động trong quá khứ thì hành động khác xen vào (<code>when the electricity cut out</code>) nên chia bị động ở Quá khứ tiếp diễn → chọn <code>were being repaired</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">were being repaired</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are repaired</code> (HT bị động: được sửa chữa)<br>&nbsp;&nbsp;– <code>were repairing</code> (QKTD: đang sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Các máy tính văn phòng đang được sửa chữa bởi kỹ thuật viên thì mất điện.</em>"
   },
   {
     "id": 4,
@@ -60,7 +60,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is put"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc trước sự kiện quá khứ (<code>Prior to the press launch</code>) → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been put</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước buổi ra mắt báo chí, nguyên mẫu đã được đưa qua năm mươi bài thử độ bền.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc trước sự kiện quá khứ (<code>Prior to the press launch</code>) → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been put</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has put</code> (HTHT: đã đặt)<br>&nbsp;&nbsp;– <code>puts</code> (V-s/es: đặt)<br>&nbsp;&nbsp;– <code>is put</code> (HT bị động: được đặt)<br><br><strong>Dịch câu:</strong><br><em>Trước buổi ra mắt báo chí, nguyên mẫu đã được đưa qua năm mươi bài thử độ bền.</em>"
   },
   {
     "id": 5,
@@ -91,7 +91,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "delivers"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>delivered</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nhờ người chuyển các tập hồ sơ thuế quý này thẳng tới Phòng Kế toán trước trưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>delivered</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>delivering</code> (V-ing: giao hàng)<br>&nbsp;&nbsp;– <code>delivers</code> (V-s/es: giao hàng)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nhờ người chuyển các tập hồ sơ thuế quý này thẳng tới Phòng Kế toán trước trưa.</em>"
   },
   {
     "id": 7,
@@ -136,7 +136,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have equipped"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>Currently</code> + chủ ngữ vật <code>all warehouse forklifts</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being equipped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, tất cả xe nâng kho đều đang được trang bị cảm biến cảnh báo khoảng cách cải tiến.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>Currently</code> + chủ ngữ vật <code>all warehouse forklifts</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being equipped</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have equipped</code> (HTHT: đã trang bị)<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, tất cả xe nâng kho đều đang được trang bị cảm biến cảnh báo khoảng cách cải tiến.</em>"
   },
   {
     "id": 10,
@@ -151,7 +151,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "fixes"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước mốc quá khứ <code>before the rain returned</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been fixed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi nhẹ nhõm khi thấy trần nhà bị dột đã được sửa xong trước khi trời mưa lại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước mốc quá khứ <code>before the rain returned</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been fixed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has fixed</code> (HTHT: đã sửa chữa)<br>&nbsp;&nbsp;– <code>fixes</code> (V-s/es: sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi nhẹ nhõm khi thấy trần nhà bị dột đã được sửa xong trước khi trời mưa lại.</em>"
   },
   {
     "id": 11,
@@ -166,7 +166,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "logging"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>All warranty claims</code> + <code>must</code> → chọn <strong>must be logged</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi yêu cầu bảo hành phải được ghi nhận trên cổng trực tuyến bảo mật trước khi sửa chữa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>All warranty claims</code> + <code>must</code> → chọn <strong>must be logged</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>must log</code> (modal: phải ghi nhật ký)<br>&nbsp;&nbsp;– <code>logging</code> (V-ing: ghi nhật ký)<br><br><strong>Dịch câu:</strong><br><em>Mọi yêu cầu bảo hành phải được ghi nhận trên cổng trực tuyến bảo mật trước khi sửa chữa.</em>"
   },
   {
     "id": 12,
@@ -181,7 +181,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "phasing out"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>propose that + S + be + V3</code> → chọn <strong>be phased out</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám đốc đề xuất loại bỏ dần logo cũ trong vòng sáu tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>propose that + S + be + V3</code> → chọn <strong>be phased out</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>phases out</code> (V-s: loại bỏ dần)<br>&nbsp;&nbsp;– <code>phasing out</code> (V-ing: loại bỏ dần)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc đề xuất loại bỏ dần logo cũ trong vòng sáu tháng.</em>"
   },
   {
     "id": 13,
@@ -196,7 +196,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been proposed"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>a detailed timeline</code> → chia <strong>chủ động</strong> → chọn <strong>proposed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ủy ban đã đề xuất một lộ trình chi tiết cho việc cải tạo khán phòng phía bắc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>a detailed timeline</code> → chia <strong>chủ động</strong> → chọn <strong>proposed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was proposed</code> (QK bị động: đã được đề xuất)<br>&nbsp;&nbsp;– <code>is proposed</code> (HT bị động: được đề xuất)<br>&nbsp;&nbsp;– <code>been proposed</code> (V-pp bị động sai (nội ĐT): đã được đề xuất)<br><br><strong>Dịch câu:</strong><br><em>Ủy ban đã đề xuất một lộ trình chi tiết cho việc cải tạo khán phòng phía bắc.</em>"
   },
   {
     "id": 14,
@@ -226,7 +226,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "cleared"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm quá khứ xác định <code>At 4:00 P.M. yesterday</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being cleared</strong>.<br><br><strong>Dịch câu:</strong><br><em>Lúc 4 giờ chiều hôm qua, giấy tờ hải quan đang được thông quan cho chuyến hàng y tế khẩn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm quá khứ xác định <code>At 4:00 P.M. yesterday</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being cleared</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are cleared</code> (HT bị động: được làm sạch, duyệt)<br><br><strong>Dịch câu:</strong><br><em>Lúc 4 giờ chiều hôm qua, giấy tờ hải quan đang được thông quan cho chuyến hàng y tế khẩn.</em>"
   },
   {
     "id": 16,
@@ -241,7 +241,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "authorizing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be authorized in writing</code> → chọn <strong>are authorized</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi điều chỉnh hóa đơn đều được phê duyệt bằng văn bản trước khi chốt sổ cuối tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be authorized in writing</code> → chọn <strong>are authorized</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>authorizing</code> (V-ing: ủy quyền)<br><br><strong>Dịch câu:</strong><br><em>Mọi điều chỉnh hóa đơn đều được phê duyệt bằng văn bản trước khi chốt sổ cuối tháng.</em>"
   },
   {
     "id": 17,
@@ -256,7 +256,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "offers"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>comprehensive tax planning</code> → chia <strong>chủ động</strong> → chọn <strong>offers</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty kế toán của chúng tôi cung cấp dịch vụ hoạch định thuế toàn diện cho người làm tự do.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>comprehensive tax planning</code> → chia <strong>chủ động</strong> → chọn <strong>offers</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is offered</code> (HT bị động: được cung cấp)<br>&nbsp;&nbsp;– <code>was offered</code> (QK bị động: đã được cung cấp)<br>&nbsp;&nbsp;– <code>be offered</code> (bị động nguyên mẫu: được cung cấp)<br><br><strong>Dịch câu:</strong><br><em>Công ty kế toán của chúng tôi cung cấp dịch vụ hoạch định thuế toàn diện cho người làm tự do.</em>"
   },
   {
     "id": 18,
@@ -331,7 +331,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "cleaned"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>right now</code> + chủ ngữ vật <code>The lobby carpet</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being cleaned</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thảm sảnh chính đang được vệ sinh ngay lúc này, vui lòng đi vào bằng hành lang phía nam.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>right now</code> + chủ ngữ vật <code>The lobby carpet</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being cleaned</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is cleaned</code> (HT bị động: được dọn dẹp)<br>&nbsp;&nbsp;– <code>cleans</code> (V-s/es: dọn dẹp)<br><br><strong>Dịch câu:</strong><br><em>Thảm sảnh chính đang được vệ sinh ngay lúc này, vui lòng đi vào bằng hành lang phía nam.</em>"
   },
   {
     "id": 23,
@@ -346,7 +346,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "are approving"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>already</code> kết hợp bị động của chủ ngữ số nhiều <code>proposals</code> (các đề xuất đã được phê duyệt) yêu cầu chia bị động ở Hiện tại hoàn thành: 'have been + V3/ed' → chọn <code>have been approved</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">have been approved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các đề xuất dự án đã được phê duyệt bởi ủy ban đánh giá rồi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>already</code> kết hợp bị động của chủ ngữ số nhiều <code>proposals</code> (các đề xuất đã được phê duyệt) yêu cầu chia bị động ở Hiện tại hoàn thành: 'have been + V3/ed' → chọn <code>have been approved</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">have been approved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have approved</code> (HTHT: đã phê duyệt)<br>&nbsp;&nbsp;– <code>are approving</code> (HTTD: đang phê duyệt)<br><br><strong>Dịch câu:</strong><br><em>Các đề xuất dự án đã được phê duyệt bởi ủy ban đánh giá rồi.</em>"
   },
   {
     "id": 24,
@@ -361,7 +361,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "requiring"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be required to V</code> (được yêu cầu làm gì) → chọn <strong>are required</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi khách dự hội nghị được yêu cầu đeo thẻ dây xuyên suốt thời gian ở địa điểm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be required to V</code> (được yêu cầu làm gì) → chọn <strong>are required</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>requiring</code> (V-ing: yêu cầu)<br><br><strong>Dịch câu:</strong><br><em>Mọi khách dự hội nghị được yêu cầu đeo thẻ dây xuyên suốt thời gian ở địa điểm.</em>"
   },
   {
     "id": 25,
@@ -376,7 +376,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "implemented"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>insist that + S + be + V3/ed</code> → chọn <strong>be implemented</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hội đồng kiên quyết yêu cầu quy trình an toàn sửa đổi phải được triển khai không chậm trễ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>insist that + S + be + V3/ed</code> → chọn <strong>be implemented</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>implements</code> (V-s/es: triển khai)<br>&nbsp;&nbsp;– <code>implementing</code> (V-ing: triển khai)<br><br><strong>Dịch câu:</strong><br><em>Hội đồng kiên quyết yêu cầu quy trình an toàn sửa đổi phải được triển khai không chậm trễ.</em>"
   },
   {
     "id": 26,
@@ -391,7 +391,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "rose"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>rise</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động quá khứ đơn <strong>rose</strong>.<br><br><strong>Dịch câu:</strong><br><em>Điểm hài lòng của khách hàng đã tăng mười hai điểm sau khi cải tổ bộ phận hỗ trợ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>rise</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động quá khứ đơn <strong>rose</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were risen</code> (QK bị động: đã được tăng lên)<br>&nbsp;&nbsp;– <code>are risen</code> (HT bị động: được tăng lên)<br>&nbsp;&nbsp;– <code>have been risen</code> (HTHT bị động: đã được tăng lên)<br><br><strong>Dịch câu:</strong><br><em>Điểm hài lòng của khách hàng đã tăng mười hai điểm sau khi cải tổ bộ phận hỗ trợ.</em>"
   },
   {
     "id": 27,
@@ -406,7 +406,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "conducted"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ khuyết thiếu <code>must</code> ở thể bị động (cuộc kiểm tra an toàn phải được tiến hành) yêu cầu cấu trúc: 'modal + be + V3/ed' → chọn <code>be conducted</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">be conducted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cuộc kiểm tra an toàn tòa nhà phải được tiến hành trước chiều thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ khuyết thiếu <code>must</code> ở thể bị động (cuộc kiểm tra an toàn phải được tiến hành) yêu cầu cấu trúc: 'modal + be + V3/ed' → chọn <code>be conducted</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">be conducted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>conducting</code> (V-ing: tiến hành)<br><br><strong>Dịch câu:</strong><br><em>Cuộc kiểm tra an toàn tòa nhà phải được tiến hành trước chiều thứ Sáu.</em>"
   },
   {
     "id": 28,
@@ -421,7 +421,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "place"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn ra đồng thời với <code>as the first guests arrived</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being placed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các lẵng hoa tươi đang được bài trí khắp sảnh thông tầng khi những vị khách đầu tiên tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn ra đồng thời với <code>as the first guests arrived</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being placed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are placed</code> (HT bị động: được đặt)<br><br><strong>Dịch câu:</strong><br><em>Các lẵng hoa tươi đang được bài trí khắp sảnh thông tầng khi những vị khách đầu tiên tới.</em>"
   },
   {
     "id": 29,
@@ -436,7 +436,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have been upgraded"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>Since January</code> + <code>with automated sorting belts</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been upgraded</strong>.<br><br><strong>Dịch câu:</strong><br><em>Từ tháng Giêng đến nay, ba kho khu vực đã được nâng cấp bằng băng chuyền phân loại tự động.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>Since January</code> + <code>with automated sorting belts</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been upgraded</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have upgraded</code> (HTHT: đã nâng cấp)<br>&nbsp;&nbsp;– <code>are upgrading</code> (HTTD: đang nâng cấp)<br><br><strong>Dịch câu:</strong><br><em>Từ tháng Giêng đến nay, ba kho khu vực đã được nâng cấp bằng băng chuyền phân loại tự động.</em>"
   },
   {
     "id": 30,
@@ -451,7 +451,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "reminding"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be reminded to V</code> (được nhắc nhở) → chọn <strong>are reminded</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách hàng được nhắc nhở kiểm tra kiện hàng dễ vỡ ngay khi nhận từ nhân viên giao.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be reminded to V</code> (được nhắc nhở) → chọn <strong>are reminded</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reminds</code> (V-s/es: nhắc nhở)<br>&nbsp;&nbsp;– <code>reminding</code> (V-ing: nhắc nhở)<br><br><strong>Dịch câu:</strong><br><em>Khách hàng được nhắc nhở kiểm tra kiện hàng dễ vỡ ngay khi nhận từ nhân viên giao.</em>"
   },
   {
     "id": 31,
@@ -466,7 +466,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "with"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be covered with</code> (được phủ bằng) → chọn <strong>with</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi thùng hàng đều được phủ bạt chống thấm nước trước cơn bão.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be covered with</code> (được phủ bằng) → chọn <strong>with</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>by</code> (prep: bởi)<br>&nbsp;&nbsp;– <code>to</code> (prep: đến/cho)<br>&nbsp;&nbsp;– <code>of</code> (prep: của)<br><br><strong>Dịch câu:</strong><br><em>Mọi thùng hàng đều được phủ bạt chống thấm nước trước cơn bão.</em>"
   },
   {
     "id": 32,
@@ -481,7 +481,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been emerged"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>emerge</code> (xuất hiện, nổi lên) là <strong>nội động từ</strong> không chia bị động → chọn chủ động <strong>emerged</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một chuỗi cà phê đặc sản mới đã xuất hiện tại ba trung tâm thương mại ngoại ô quý trước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>emerge</code> (xuất hiện, nổi lên) là <strong>nội động từ</strong> không chia bị động → chọn chủ động <strong>emerged</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was emerged</code> (QK bị động: đã được nổi lên)<br>&nbsp;&nbsp;– <code>is emerged</code> (HT bị động: được nổi lên)<br>&nbsp;&nbsp;– <code>been emerged</code> (V-pp bị động sai (nội ĐT): đã được nổi lên)<br><br><strong>Dịch câu:</strong><br><em>Một chuỗi cà phê đặc sản mới đã xuất hiện tại ba trung tâm thương mại ngoại ô quý trước.</em>"
   },
   {
     "id": 33,
@@ -496,7 +496,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "retaining"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>ought to</code> + chủ ngữ vật <code>All visitor logs</code> → chọn <strong>be retained</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi sổ ghi khách ra vào cần được lưu giữ tối thiểu ba năm tài chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>ought to</code> + chủ ngữ vật <code>All visitor logs</code> → chọn <strong>be retained</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>retaining</code> (V-ing: giữ lại)<br><br><strong>Dịch câu:</strong><br><em>Mọi sổ ghi khách ra vào cần được lưu giữ tối thiểu ba năm tài chính.</em>"
   },
   {
     "id": 34,
@@ -526,7 +526,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "reprints"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>already</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>has been reprinted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi tờ rơi hội nghị đều đã được in lại kèm lịch phát biểu chính cập nhật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>already</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>has been reprinted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has reprinted</code> (HTHT: đã in lại)<br>&nbsp;&nbsp;– <code>reprints</code> (V-s/es: in lại)<br><br><strong>Dịch câu:</strong><br><em>Mọi tờ rơi hội nghị đều đã được in lại kèm lịch phát biểu chính cập nhật.</em>"
   },
   {
     "id": 36,
@@ -541,7 +541,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "charging"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be charged with + V-ing</code> (được giao trọng trách) → chọn <strong>is charged</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận bảo hành được giao trách nhiệm giải quyết hiệu quả các khiếu nại hàng hư hỏng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be charged with + V-ing</code> (được giao trọng trách) → chọn <strong>is charged</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>charges</code> (V-s/es: tính phí)<br>&nbsp;&nbsp;– <code>charging</code> (V-ing: tính phí)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận bảo hành được giao trách nhiệm giải quyết hiệu quả các khiếu nại hàng hư hỏng.</em>"
   },
   {
     "id": 37,
@@ -556,7 +556,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "achieving"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Noticeable savings</code> + không có tân ngữ → chia <strong>bị động quá khứ đơn</strong> → <strong>were achieved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mức tiết kiệm cước vận chuyển đáng kể đã đạt được khi chúng tôi gộp các kho phía tây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Noticeable savings</code> + không có tân ngữ → chia <strong>bị động quá khứ đơn</strong> → <strong>were achieved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have achieved</code> (HTHT: đã đạt được)<br>&nbsp;&nbsp;– <code>achieving</code> (V-ing: đạt được)<br><br><strong>Dịch câu:</strong><br><em>Mức tiết kiệm cước vận chuyển đáng kể đã đạt được khi chúng tôi gộp các kho phía tây.</em>"
   },
   {
     "id": 38,
@@ -571,7 +571,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be brought"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + chủ ngữ vật <code>Extra folding chairs</code> → chọn <strong>be brought</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ghế gấp bổ sung sẽ được mang vào Phòng 4C trước buổi họp toàn thể lúc trưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + chủ ngữ vật <code>Extra folding chairs</code> → chọn <strong>be brought</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>bring</code> (V: mang lại)<br>&nbsp;&nbsp;– <code>bringing</code> (V-ing: mang lại)<br><br><strong>Dịch câu:</strong><br><em>Ghế gấp bổ sung sẽ được mang vào Phòng 4C trước buổi họp toàn thể lúc trưa.</em>"
   },
   {
     "id": 39,
@@ -601,7 +601,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "processing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>would normally</code> + chủ ngữ vật → chọn <strong>be processed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đơn xin hoàn tiền thông thường sẽ được xử lý trong vòng mười ngày làm việc kể từ khi nhận.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>would normally</code> + chủ ngữ vật → chọn <strong>be processed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>processing</code> (V-ing: xử lý)<br><br><strong>Dịch câu:</strong><br><em>Đơn xin hoàn tiền thông thường sẽ được xử lý trong vòng mười ngày làm việc kể từ khi nhận.</em>"
   },
   {
     "id": 41,
@@ -616,7 +616,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have replaced"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đang diễn ra <code>this quarter</code> + chủ ngữ vật <code>Several legacy software modules</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being replaced</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một số học phần phần mềm cũ đang được thay thế bằng giải pháp đám mây quý này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đang diễn ra <code>this quarter</code> + chủ ngữ vật <code>Several legacy software modules</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being replaced</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were replaced</code> (QK bị động: đã được thay thế)<br>&nbsp;&nbsp;– <code>are replacing</code> (HTTD: đang thay thế)<br>&nbsp;&nbsp;– <code>have replaced</code> (HTHT: đã thay thế)<br><br><strong>Dịch câu:</strong><br><em>Một số học phần phần mềm cũ đang được thay thế bằng giải pháp đám mây quý này.</em>"
   },
   {
     "id": 42,
@@ -631,7 +631,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is prepared"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Hành động bị động xảy ra trước một hành động quá khứ khác (<code>before the guests arrived</code>) yêu cầu chia bị động ở Quá khứ hoàn thành: 'had been + V3/ed' → chọn <code>had been prepared</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">had been prepared</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng họp đã được chuẩn bị cho bữa tiệc trước khi các khách mời đến.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Hành động bị động xảy ra trước một hành động quá khứ khác (<code>before the guests arrived</code>) yêu cầu chia bị động ở Quá khứ hoàn thành: 'had been + V3/ed' → chọn <code>had been prepared</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">had been prepared</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>had prepared</code> (QKHT: đã chuẩn bị)<br>&nbsp;&nbsp;– <code>is prepared</code> (HT bị động: được chuẩn bị)<br><br><strong>Dịch câu:</strong><br><em>Phòng họp đã được chuẩn bị cho bữa tiệc trước khi các khách mời đến.</em>"
   },
   {
     "id": 43,
@@ -646,7 +646,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "designing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be designed to V</code> (được thiết kế để) → chọn <strong>is designed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản vá phần mềm sửa đổi được thiết kế để xử lý lỗi ngắt kết nối Bluetooth chập chờn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be designed to V</code> (được thiết kế để) → chọn <strong>is designed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>designs</code> (V-s/es: thiết kế)<br>&nbsp;&nbsp;– <code>designing</code> (V-ing: thiết kế)<br><br><strong>Dịch câu:</strong><br><em>Bản vá phần mềm sửa đổi được thiết kế để xử lý lỗi ngắt kết nối Bluetooth chập chờn.</em>"
   },
   {
     "id": 44,
@@ -661,7 +661,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "for"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be filled with</code> (đầy ắp, chứa đầy) → chọn <strong>with</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cửa hàng mới mở của chúng tôi tràn ngập các sản phẩm gốm thủ công địa phương.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be filled with</code> (đầy ắp, chứa đầy) → chọn <strong>with</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>by</code> (prep: bởi)<br>&nbsp;&nbsp;– <code>at</code> (prep: tại)<br>&nbsp;&nbsp;– <code>for</code> (prep: cho)<br><br><strong>Dịch câu:</strong><br><em>Cửa hàng mới mở của chúng tôi tràn ngập các sản phẩm gốm thủ công địa phương.</em>"
   },
   {
     "id": 45,
@@ -676,7 +676,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "expiring"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>expire</code> (hết hạn) là <strong>nội động từ</strong> không chia bị động → chọn chủ động <strong>expire</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả phiếu giảm giá sẽ tự động hết hạn vào nửa đêm ngày 31 tháng 12.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>expire</code> (hết hạn) là <strong>nội động từ</strong> không chia bị động → chọn chủ động <strong>expire</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are expired</code> (HT bị động: được hết hạn)<br>&nbsp;&nbsp;– <code>were expired</code> (QK bị động: đã được hết hạn)<br>&nbsp;&nbsp;– <code>expiring</code> (V-ing: hết hạn)<br><br><strong>Dịch câu:</strong><br><em>Tất cả phiếu giảm giá sẽ tự động hết hạn vào nửa đêm ngày 31 tháng 12.</em>"
   },
   {
     "id": 46,
@@ -691,7 +691,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "will be distributed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu tương lai <code>next week</code> kết hợp với chủ ngữ chỉ vật <code>report</code> (báo cáo được phân phát) yêu cầu bị động ở Tương lai đơn: 'will be + V3/ed' → chọn <code>will be distributed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will be distributed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Báo cáo tài chính thường niên sẽ được phân phát tới tất cả cổ đông vào tuần tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu tương lai <code>next week</code> kết hợp với chủ ngữ chỉ vật <code>report</code> (báo cáo được phân phát) yêu cầu bị động ở Tương lai đơn: 'will be + V3/ed' → chọn <code>will be distributed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will be distributed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will distribute</code> (TLĐ: sẽ phân phối)<br>&nbsp;&nbsp;– <code>distributes</code> (V-s/es: phân phối)<br><br><strong>Dịch câu:</strong><br><em>Báo cáo tài chính thường niên sẽ được phân phát tới tất cả cổ đông vào tuần tới.</em>"
   },
   {
     "id": 47,
@@ -706,7 +706,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "storing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số nhiều <code>All employee records</code> (tất cả hồ sơ nhân viên) nhận hành động lưu trữ ở Hiện tại đơn nên chia cấu trúc bị động: 'are + V3/ed' → chọn <code>are stored</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are stored</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả hồ sơ nhân viên được lưu trữ trong cơ sở dữ liệu bảo mật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số nhiều <code>All employee records</code> (tất cả hồ sơ nhân viên) nhận hành động lưu trữ ở Hiện tại đơn nên chia cấu trúc bị động: 'are + V3/ed' → chọn <code>are stored</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are stored</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are storing</code> (HTTD: đang lưu trữ)<br>&nbsp;&nbsp;– <code>storing</code> (V-ing: lưu trữ)<br><br><strong>Dịch câu:</strong><br><em>Tất cả hồ sơ nhân viên được lưu trữ trong cơ sở dữ liệu bảo mật.</em>"
   },
   {
     "id": 48,
@@ -721,7 +721,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "dispatch"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of the month</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been dispatched</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước cuối tháng, tất cả lô hàng dịp lễ sẽ được chuyển đi xong tới các trung tâm khu vực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of the month</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been dispatched</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>shipped</code> (V-ed/pp: vận chuyển)<br>&nbsp;&nbsp;– <code>have dispatched</code> (HTHT: đã điều gửi)<br><br><strong>Dịch câu:</strong><br><em>Trước cuối tháng, tất cả lô hàng dịp lễ sẽ được chuyển đi xong tới các trung tâm khu vực.</em>"
   },
   {
     "id": 49,
@@ -736,7 +736,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "specializing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bẫy kinh điển! <code>specialize in</code> luôn dùng <strong>chủ động</strong> (<code>be specialized</code> sai trong cấu trúc này) → chọn <strong>specializes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kho trung tâm chuyên về vận chuyển máy móc công nghiệp quá khổ trên toàn thế giới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bẫy kinh điển! <code>specialize in</code> luôn dùng <strong>chủ động</strong> (<code>be specialized</code> sai trong cấu trúc này) → chọn <strong>specializes</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is specialized</code> (HT bị động: được chuyên về)<br>&nbsp;&nbsp;– <code>specialized in</code> (V-ed: chuyên về)<br>&nbsp;&nbsp;– <code>specializing</code> (V-ing: chuyên về)<br><br><strong>Dịch câu:</strong><br><em>Kho trung tâm chuyên về vận chuyển máy móc công nghiệp quá khổ trên toàn thế giới.</em>"
   },
   {
     "id": 50,
@@ -751,7 +751,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "reprints"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>get + sth + V3/ed</code> → chọn <strong>reprinted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trưởng phòng nhân sự đã cho in lại toàn bộ tài liệu hội nhập trước khi nhân viên mới tới thứ Hai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>get + sth + V3/ed</code> → chọn <strong>reprinted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reprinting</code> (V-ing: in lại)<br>&nbsp;&nbsp;– <code>reprints</code> (V-s/es: in lại)<br><br><strong>Dịch câu:</strong><br><em>Trưởng phòng nhân sự đã cho in lại toàn bộ tài liệu hội nhập trước khi nhân viên mới tới thứ Hai.</em>"
   },
   {
     "id": 51,
@@ -766,7 +766,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have refunded"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>All catering deposits</code> + không có tân ngữ sau chỗ trống → chia <strong>bị động</strong> → chọn <strong>are refunded</strong>.<br><br><strong>Dịch câu:</strong><br><em>Toàn bộ tiền đặt cọc tiệc được hoàn lại trong vòng năm ngày làm việc nếu sự kiện hủy sớm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>All catering deposits</code> + không có tân ngữ sau chỗ trống → chia <strong>bị động</strong> → chọn <strong>are refunded</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>refunding</code> (V-ing: hoàn tiền)<br>&nbsp;&nbsp;– <code>have refunded</code> (HTHT: đã hoàn tiền)<br><br><strong>Dịch câu:</strong><br><em>Toàn bộ tiền đặt cọc tiệc được hoàn lại trong vòng năm ngày làm việc nếu sự kiện hủy sớm.</em>"
   },
   {
     "id": 52,
@@ -781,7 +781,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be shipped"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + chủ ngữ vật <code>Your online order</code> → chọn <strong>be shipped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đơn hàng trực tuyến của bạn sẽ được gửi đi trong vòng hai ngày làm việc sau khi thanh toán hoàn tất.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + chủ ngữ vật <code>Your online order</code> → chọn <strong>be shipped</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>shipping</code> (V-ing: vận chuyển)<br><br><strong>Dịch câu:</strong><br><em>Đơn hàng trực tuyến của bạn sẽ được gửi đi trong vòng hai ngày làm việc sau khi thanh toán hoàn tất.</em>"
   },
   {
     "id": 53,
@@ -796,7 +796,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "organizes"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>Last night's</code> + cụm tác nhân <code>by volunteers</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was organized</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đêm tiệc gây quỹ tối qua hoàn toàn được tổ chức bởi các tình nguyện viên từ trung tâm cộng đồng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>Last night's</code> + cụm tác nhân <code>by volunteers</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was organized</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is organizing</code> (HTTD: đang tổ chức)<br>&nbsp;&nbsp;– <code>organizes</code> (V-s/es: tổ chức)<br><br><strong>Dịch câu:</strong><br><em>Đêm tiệc gây quỹ tối qua hoàn toàn được tổ chức bởi các tình nguyện viên từ trung tâm cộng đồng.</em>"
   },
   {
     "id": 54,
@@ -811,7 +811,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is being repaired"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang sửa tạm thời trong <code>this month</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being repaired</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì cầu phía bắc đang được sửa chữa trong tháng này nên xe buýt đi vòng đường ven sông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang sửa tạm thời trong <code>this month</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being repaired</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>repairs</code> (V-s/es: sửa chữa)<br>&nbsp;&nbsp;– <code>is repairing</code> (HTTD: đang sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Vì cầu phía bắc đang được sửa chữa trong tháng này nên xe buýt đi vòng đường ven sông.</em>"
   },
   {
     "id": 55,
@@ -826,7 +826,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "setted"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be set to V</code> (được ấn định bắt đầu) → chọn <strong>is set</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bài phát biểu chính của hội nghị được ấn định bắt đầu đúng 9 giờ 30 sáng tại Hội trường B.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be set to V</code> (được ấn định bắt đầu) → chọn <strong>is set</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sets</code> (V-s/es: đặt, thiết lập)<br>&nbsp;&nbsp;– <code>setting</code> (V-ing: đặt, thiết lập)<br>&nbsp;&nbsp;– <code>setted</code> (dạng sai (V-ed/pp của set vẫn là set))<br><br><strong>Dịch câu:</strong><br><em>Bài phát biểu chính của hội nghị được ấn định bắt đầu đúng 9 giờ 30 sáng tại Hội trường B.</em>"
   },
   {
     "id": 56,
@@ -841,7 +841,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "lasted"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>last</code> (kéo dài) là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động <strong>lasted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cuộc họp điều hành đã kéo dài hơn dự kiến do các câu hỏi về ngân sách.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>last</code> (kéo dài) là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động <strong>lasted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was lasted</code> (QK bị động: đã được kéo dài)<br>&nbsp;&nbsp;– <code>is lasted</code> (HT bị động: được kéo dài)<br>&nbsp;&nbsp;– <code>been lasted</code> (V-pp bị động sai (nội ĐT): đã được kéo dài)<br><br><strong>Dịch câu:</strong><br><em>Cuộc họp điều hành đã kéo dài hơn dự kiến do các câu hỏi về ngân sách.</em>"
   },
   {
     "id": 57,
@@ -856,7 +856,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "approving"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc bị động <code>need to be + V3</code> (<code>by the structural engineer</code>) → chọn <strong>be approved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản vẽ phác thảo cần được kỹ sư kết cấu phê duyệt trước khi đào móng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc bị động <code>need to be + V3</code> (<code>by the structural engineer</code>) → chọn <strong>be approved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>approving</code> (V-ing: phê duyệt)<br><br><strong>Dịch câu:</strong><br><em>Bản vẽ phác thảo cần được kỹ sư kết cấu phê duyệt trước khi đào móng.</em>"
   },
   {
     "id": 58,
@@ -871,7 +871,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was sent"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>last week</code> + chủ ngữ vật <code>The overdue invoice</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was sent</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hóa đơn quá hạn đã được gửi hai lần tuần trước trước khi Phòng Tài chính chuyển cấp xử lý.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>last week</code> + chủ ngữ vật <code>The overdue invoice</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was sent</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sends</code> (V-s/es: gửi)<br>&nbsp;&nbsp;– <code>sending</code> (V-ing: gửi)<br><br><strong>Dịch câu:</strong><br><em>Hóa đơn quá hạn đã được gửi hai lần tuần trước trước khi Phòng Tài chính chuyển cấp xử lý.</em>"
   },
   {
     "id": 59,
@@ -886,7 +886,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have sent"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc <code>By the close of business Friday</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been sent</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước giờ tan làm thứ Sáu, tất cả khoản hoàn tiền sẽ được gửi xong tới người mua bị ảnh hưởng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc <code>By the close of business Friday</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been sent</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>send</code> (V: gửi)<br>&nbsp;&nbsp;– <code>have sent</code> (HTHT: đã gửi)<br><br><strong>Dịch câu:</strong><br><em>Trước giờ tan làm thứ Sáu, tất cả khoản hoàn tiền sẽ được gửi xong tới người mua bị ảnh hưởng.</em>"
   },
   {
     "id": 60,
@@ -901,7 +901,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "has broadcast"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Quá khứ phân từ bất quy tắc của <code>broadcast</code> vẫn là <code>broadcast</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was broadcast</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bài phát biểu chính đã được phát sóng trực tiếp tới mười hai văn phòng nước ngoài không hề mất tiếng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Quá khứ phân từ bất quy tắc của <code>broadcast</code> vẫn là <code>broadcast</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was broadcast</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>broadcasts</code> (V-s/es: phát sóng)<br>&nbsp;&nbsp;– <code>broadcasting</code> (V-ing: phát sóng)<br>&nbsp;&nbsp;– <code>has broadcast</code> (HTHT: đã phát sóng)<br><br><strong>Dịch câu:</strong><br><em>Bài phát biểu chính đã được phát sóng trực tiếp tới mười hai văn phòng nước ngoài không hề mất tiếng.</em>"
   },
   {
     "id": 61,
@@ -916,7 +916,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "will have been completed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc 'By the end of + thời gian tương lai' kết hợp bị động của chủ ngữ chỉ vật <code>project</code> (dự án được hoàn thành) yêu cầu chia bị động ở Tương lai hoàn thành: 'will have been + V3/ed' → chọn <code>will have been completed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will have been completed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Dự án cải tạo tòa nhà sẽ được hoàn thành trước cuối năm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc 'By the end of + thời gian tương lai' kết hợp bị động của chủ ngữ chỉ vật <code>project</code> (dự án được hoàn thành) yêu cầu chia bị động ở Tương lai hoàn thành: 'will have been + V3/ed' → chọn <code>will have been completed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will have been completed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will complete</code> (TLĐ: sẽ hoàn thành)<br>&nbsp;&nbsp;– <code>has completed</code> (HTHT: đã hoàn thành)<br><br><strong>Dịch câu:</strong><br><em>Dự án cải tạo tòa nhà sẽ được hoàn thành trước cuối năm nay.</em>"
   },
   {
     "id": 62,
@@ -931,7 +931,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "locating"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định chỉ vị trí <code>be located + địa điểm</code> → chọn <strong>is located</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng khám trung tâm của chúng tôi nằm cách ga tàu điện Central hai dãy nhà về phía tây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định chỉ vị trí <code>be located + địa điểm</code> → chọn <strong>is located</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>locates</code> (V-s/es: tọa lạc)<br>&nbsp;&nbsp;– <code>locating</code> (V-ing: tọa lạc)<br><br><strong>Dịch câu:</strong><br><em>Phòng khám trung tâm của chúng tôi nằm cách ga tàu điện Central hai dãy nhà về phía tây.</em>"
   },
   {
     "id": 63,
@@ -946,7 +946,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be reviewed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>recommend that + S + be + V3/ed</code> → chọn <strong>be reviewed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám đốc tài chính khuyến nghị tất cả hồ sơ thầu phải được hai kiểm toán viên xem xét độc lập.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>recommend that + S + be + V3/ed</code> → chọn <strong>be reviewed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviewing</code> (V-ing: xem xét)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc tài chính khuyến nghị tất cả hồ sơ thầu phải được hai kiểm toán viên xem xét độc lập.</em>"
   },
   {
     "id": 64,
@@ -961,7 +961,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be included"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp phía sau <code>three concise checklists</code> → bắt buộc dùng <strong>chủ động</strong> → chọn <strong>includes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sổ tay chào mừng sửa đổi của chúng tôi bao gồm ba danh sách kiểm tra ngắn gọn cho nhân viên mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp phía sau <code>three concise checklists</code> → bắt buộc dùng <strong>chủ động</strong> → chọn <strong>includes</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is included</code> (HT bị động: được bao gồm)<br>&nbsp;&nbsp;– <code>was included</code> (QK bị động: đã được bao gồm)<br>&nbsp;&nbsp;– <code>be included</code> (bị động nguyên mẫu: được bao gồm)<br><br><strong>Dịch câu:</strong><br><em>Sổ tay chào mừng sửa đổi của chúng tôi bao gồm ba danh sách kiểm tra ngắn gọn cho nhân viên mới.</em>"
   },
   {
     "id": 65,
@@ -976,7 +976,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be sent"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ khuyết thiếu <code>should</code> ở thể bị động (các hồ sơ nên được gửi đi) yêu cầu cấu trúc: 'should + be + V3/ed' → chọn <code>be sent</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">be sent</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả hồ sơ ứng tuyển nên được gửi trực tiếp đến giám đốc nhân sự.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ khuyết thiếu <code>should</code> ở thể bị động (các hồ sơ nên được gửi đi) yêu cầu cấu trúc: 'should + be + V3/ed' → chọn <code>be sent</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">be sent</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>send</code> (V: gửi)<br>&nbsp;&nbsp;– <code>sending</code> (V-ing: gửi)<br><br><strong>Dịch câu:</strong><br><em>Tất cả hồ sơ ứng tuyển nên được gửi trực tiếp đến giám đốc nhân sự.</em>"
   },
   {
     "id": 66,
@@ -991,7 +991,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is creating"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu quá khứ <code>yesterday</code> kết hợp với chủ ngữ chỉ vật số ít <code>The promotional video</code> (video quảng cáo được tạo ra) yêu cầu bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was created</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was created</strong>.<br><br><strong>Dịch câu:</strong><br><em>Video quảng cáo đã được tạo ra bởi nhóm tiếp thị vào ngày hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu quá khứ <code>yesterday</code> kết hợp với chủ ngữ chỉ vật số ít <code>The promotional video</code> (video quảng cáo được tạo ra) yêu cầu bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was created</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was created</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has created</code> (HTHT: đã tạo ra)<br>&nbsp;&nbsp;– <code>is creating</code> (HTTD: đang tạo ra)<br><br><strong>Dịch câu:</strong><br><em>Video quảng cáo đã được tạo ra bởi nhóm tiếp thị vào ngày hôm qua.</em>"
   },
   {
     "id": 67,
@@ -1006,7 +1006,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "carry"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động bị động đang diễn ra khi <code>rang</code> xảy ra → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being carried</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi chuông báo cháy reo, các khay đồ ăn cuối cùng đang được bưng vào phòng tiệc chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động bị động đang diễn ra khi <code>rang</code> xảy ra → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being carried</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are carried</code> (HT bị động: được mang, thực hiện)<br>&nbsp;&nbsp;– <code>carry</code> (V: mang, thực hiện)<br><br><strong>Dịch câu:</strong><br><em>Khi chuông báo cháy reo, các khay đồ ăn cuối cùng đang được bưng vào phòng tiệc chính.</em>"
   },
   {
     "id": 68,
@@ -1021,7 +1021,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "prohibiting"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be prohibited from + V-ing</code> (bị cấm làm gì) → chọn <strong>are prohibited</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên bị cấm chia sẻ mã nguồn độc quyền lên kho đám mây cá nhân.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be prohibited from + V-ing</code> (bị cấm làm gì) → chọn <strong>are prohibited</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>prohibits</code> (V-s/es: cấm)<br>&nbsp;&nbsp;– <code>prohibiting</code> (V-ing: cấm)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên bị cấm chia sẻ mã nguồn độc quyền lên kho đám mây cá nhân.</em>"
   },
   {
     "id": 69,
@@ -1036,7 +1036,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "of"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be concerned about</code> (lo ngại về) → chọn <strong>about</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một vài thành viên hội đồng vẫn lo ngại về phí bảo hiểm vận tải biển tăng cao.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be concerned about</code> (lo ngại về) → chọn <strong>about</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>at</code> (prep: tại)<br>&nbsp;&nbsp;– <code>in</code> (prep: trong)<br>&nbsp;&nbsp;– <code>of</code> (prep: của)<br><br><strong>Dịch câu:</strong><br><em>Một vài thành viên hội đồng vẫn lo ngại về phí bảo hiểm vận tải biển tăng cao.</em>"
   },
   {
     "id": 70,
@@ -1051,7 +1051,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "resolved"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>three critical login bugs</code> → chia <strong>chủ động</strong> → chọn <strong>resolved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội phần mềm đã khắc phục ba lỗi đăng nhập nghiêm trọng trong buổi gỡ lỗi qua đêm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>three critical login bugs</code> → chia <strong>chủ động</strong> → chọn <strong>resolved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were resolved</code> (QK bị động: đã được giải quyết)<br>&nbsp;&nbsp;– <code>are resolved</code> (HT bị động: được giải quyết)<br>&nbsp;&nbsp;– <code>have been resolved</code> (HTHT bị động: đã được giải quyết)<br><br><strong>Dịch câu:</strong><br><em>Đội phần mềm đã khắc phục ba lỗi đăng nhập nghiêm trọng trong buổi gỡ lỗi qua đêm.</em>"
   },
   {
     "id": 71,
@@ -1066,7 +1066,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "exchange"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>can</code> + chủ ngữ vật → chọn <strong>be exchanged</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ hộp mực in lỗi nào đều có thể được đổi miễn phí trong vòng chín mươi ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>can</code> + chủ ngữ vật → chọn <strong>be exchanged</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>exchanging</code> (V-ing: trao đổi)<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ hộp mực in lỗi nào đều có thể được đổi miễn phí trong vòng chín mươi ngày.</em>"
   },
   {
     "id": 72,
@@ -1081,7 +1081,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "scan"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật số nhiều <code>All incoming courier parcels</code> + quy trình định kỳ → chia <strong>bị động hiện tại đơn</strong> → <strong>are scanned</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả bưu kiện chuyển phát đến đều được quét tại bàn bảo vệ tầng trệt trước khi giao.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật số nhiều <code>All incoming courier parcels</code> + quy trình định kỳ → chia <strong>bị động hiện tại đơn</strong> → <strong>are scanned</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>scanning</code> (V-ing: quét)<br><br><strong>Dịch câu:</strong><br><em>Tất cả bưu kiện chuyển phát đến đều được quét tại bàn bảo vệ tầng trệt trước khi giao.</em>"
   },
   {
     "id": 73,
@@ -1096,7 +1096,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "hold"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang diễn ra khi <code>forced everyone downstairs</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being held</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hai buổi phỏng vấn ứng viên đang được tổ chức thì diễn tập báo cháy buộc mọi người xuống tầng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang diễn ra khi <code>forced everyone downstairs</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being held</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are held</code> (HT bị động: được tổ chức, giữ)<br>&nbsp;&nbsp;– <code>hold</code> (V: tổ chức, giữ)<br><br><strong>Dịch câu:</strong><br><em>Hai buổi phỏng vấn ứng viên đang được tổ chức thì diễn tập báo cháy buộc mọi người xuống tầng.</em>"
   },
   {
     "id": 74,
@@ -1111,7 +1111,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is not approving"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>yet</code> + tác nhân <code>by the municipal planning office</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>has not been approved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giấy phép quy hoạch sửa đổi vẫn chưa được văn phòng quy hoạch thành phố phê duyệt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>yet</code> + tác nhân <code>by the municipal planning office</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>has not been approved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>did not approve</code> (QK phủ định: đã không phê duyệt)<br>&nbsp;&nbsp;– <code>has not approved</code> (HTHT phủ định: đã không phê duyệt)<br>&nbsp;&nbsp;– <code>is not approving</code> (HTTD phủ định: không phê duyệt)<br><br><strong>Dịch câu:</strong><br><em>Giấy phép quy hoạch sửa đổi vẫn chưa được văn phòng quy hoạch thành phố phê duyệt.</em>"
   },
   {
     "id": 75,
@@ -1126,7 +1126,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been disappeared"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>disappear</code> (biến mất) là <strong>nội động từ</strong> — không bao giờ chia bị động! → chọn chủ động <strong>disappeared</strong>.<br><br><strong>Dịch câu:</strong><br><em>Độ trễ mạng nhỏ đã biến mất hoàn toàn ngay khi chúng tôi lắp đặt bộ định tuyến cáp quang.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>disappear</code> (biến mất) là <strong>nội động từ</strong> — không bao giờ chia bị động! → chọn chủ động <strong>disappeared</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was disappeared</code> (QK bị động: đã được biến mất)<br>&nbsp;&nbsp;– <code>is disappeared</code> (HT bị động: được biến mất)<br>&nbsp;&nbsp;– <code>been disappeared</code> (V-pp bị động sai (nội ĐT): đã được biến mất)<br><br><strong>Dịch câu:</strong><br><em>Độ trễ mạng nhỏ đã biến mất hoàn toàn ngay khi chúng tôi lắp đặt bộ định tuyến cáp quang.</em>"
   },
   {
     "id": 76,
@@ -1141,7 +1141,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "accepting"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>might</code> + chủ ngữ vật <code>Unopened printer toner</code> → chọn <strong>be accepted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hộp mực in chưa mở nắp có thể được chấp nhận đổi phiếu mua hàng trong vòng sáu mươi ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>might</code> + chủ ngữ vật <code>Unopened printer toner</code> → chọn <strong>be accepted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>accepting</code> (V-ing: chấp nhận)<br><br><strong>Dịch câu:</strong><br><em>Hộp mực in chưa mở nắp có thể được chấp nhận đổi phiếu mua hàng trong vòng sáu mươi ngày.</em>"
   },
   {
     "id": 77,
@@ -1156,7 +1156,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "are stored"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Sensitive customer records</code> + quy định thường xuyên → chia <strong>bị động hiện tại đơn</strong> → <strong>are stored</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hồ sơ khách hàng nhạy cảm được lưu trữ nghiêm ngặt trong kho đám mây mã hóa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Sensitive customer records</code> + quy định thường xuyên → chia <strong>bị động hiện tại đơn</strong> → <strong>are stored</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>storing</code> (V-ing: lưu trữ)<br><br><strong>Dịch câu:</strong><br><em>Hồ sơ khách hàng nhạy cảm được lưu trữ nghiêm ngặt trong kho đám mây mã hóa.</em>"
   },
   {
     "id": 78,
@@ -1171,7 +1171,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "replaced"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước hành động quá khứ <code>entered Room 5</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been replaced</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các tấm đèn lỗi đã được thay trước đó ngay cả trước khi thanh tra bước vào Phòng 5.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước hành động quá khứ <code>entered Room 5</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been replaced</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have replaced</code> (HTHT: đã thay thế)<br>&nbsp;&nbsp;– <code>are replacing</code> (HTTD: đang thay thế)<br><br><strong>Dịch câu:</strong><br><em>Các tấm đèn lỗi đã được thay trước đó ngay cả trước khi thanh tra bước vào Phòng 5.</em>"
   },
   {
     "id": 79,
@@ -1186,7 +1186,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "named"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be named to V</code> (được chỉ định) → chọn <strong>was named</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Rivera đã được chỉ định dẫn dắt sáng kiến mở rộng xuyên biên giới quý tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be named to V</code> (được chỉ định) → chọn <strong>was named</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>names</code> (V-s/es: đặt tên, chỉ định)<br>&nbsp;&nbsp;– <code>naming</code> (V-ing: đặt tên, chỉ định)<br><br><strong>Dịch câu:</strong><br><em>Bà Rivera đã được chỉ định dẫn dắt sáng kiến mở rộng xuyên biên giới quý tới.</em>"
   },
   {
     "id": 80,
@@ -1201,7 +1201,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "saving"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>nightly</code> + chủ ngữ vật <code>Backup copies</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are saved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản sao lưu của kho thiết kế được lưu hàng đêm vào ổ băng lưu trữ ngoài trụ sở.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>nightly</code> + chủ ngữ vật <code>Backup copies</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are saved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>saving</code> (V-ing: lưu, tiết kiệm)<br><br><strong>Dịch câu:</strong><br><em>Bản sao lưu của kho thiết kế được lưu hàng đêm vào ổ băng lưu trữ ngoài trụ sở.</em>"
   },
   {
     "id": 81,
@@ -1216,7 +1216,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is scheduled"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be scheduled to V</code> (được lên lịch) → chọn <strong>is scheduled</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bữa trưa trao giải cuối cùng được lên lịch diễn ra vào thứ Bảy, ngày 12 tháng 10.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be scheduled to V</code> (được lên lịch) → chọn <strong>is scheduled</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>schedules</code> (V-s/es: lên lịch)<br>&nbsp;&nbsp;– <code>scheduling</code> (V-ing: lên lịch)<br><br><strong>Dịch câu:</strong><br><em>Bữa trưa trao giải cuối cùng được lên lịch diễn ra vào thứ Bảy, ngày 12 tháng 10.</em>"
   },
   {
     "id": 82,
@@ -1231,7 +1231,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "replaces"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>replaced</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận bảo trì đã cho thay mới bộ lọc không khí ở mọi tầng văn phòng cuối tuần qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>replaced</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>replacing</code> (V-ing: thay thế)<br>&nbsp;&nbsp;– <code>replaces</code> (V-s/es: thay thế)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận bảo trì đã cho thay mới bộ lọc không khí ở mọi tầng văn phòng cuối tuần qua.</em>"
   },
   {
     "id": 83,
@@ -1246,7 +1246,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been arrived"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>arrive</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động <strong>arrived</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kiện hàng đã tới bến nhận sớm hơn hai giờ so với lịch trình.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>arrive</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động <strong>arrived</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was arrived</code> (QK bị động: đã được đến nơi)<br>&nbsp;&nbsp;– <code>is arrived</code> (HT bị động: được đến nơi)<br>&nbsp;&nbsp;– <code>been arrived</code> (V-pp bị động sai (nội ĐT): đã được đến nơi)<br><br><strong>Dịch câu:</strong><br><em>Kiện hàng đã tới bến nhận sớm hơn hai giờ so với lịch trình.</em>"
   },
   {
     "id": 84,
@@ -1261,7 +1261,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "presenting"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu tương lai <code>at the next meeting</code> kết hợp với chủ ngữ chỉ vật <code>strategy</code> (chiến lược được trình bày) yêu cầu bị động ở Tương lai đơn → chọn <code>will be presented</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will be presented</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chiến lược tiếp thị sẽ được trình bày bởi giám đốc tại cuộc họp tiếp theo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu tương lai <code>at the next meeting</code> kết hợp với chủ ngữ chỉ vật <code>strategy</code> (chiến lược được trình bày) yêu cầu bị động ở Tương lai đơn → chọn <code>will be presented</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will be presented</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>presents</code> (V-s/es: trình bày)<br>&nbsp;&nbsp;– <code>presenting</code> (V-ing: trình bày)<br><br><strong>Dịch câu:</strong><br><em>Chiến lược tiếp thị sẽ được trình bày bởi giám đốc tại cuộc họp tiếp theo.</em>"
   },
   {
     "id": 85,
@@ -1276,7 +1276,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc chỉ trạng thái bị động ở Hiện tại đơn đứng sau liên từ <code>that</code>: <code>the door is locked</code> (cửa được khóa) → chọn động từ to be <code>is</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">is</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đảm bảo rằng cửa được khóa trước khi bạn rời đi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc chỉ trạng thái bị động ở Hiện tại đơn đứng sau liên từ <code>that</code>: <code>the door is locked</code> (cửa được khóa) → chọn động từ to be <code>is</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">is</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>will</code> (modal: sẽ)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đảm bảo rằng cửa được khóa trước khi bạn rời đi.</em>"
   },
   {
     "id": 86,
@@ -1291,7 +1291,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is being updated"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>at the moment</code> + chủ ngữ vật <code>our online payment portal</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being updated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Xin lưu ý cổng thanh toán trực tuyến của chúng tôi hiện đang được cập nhật bảo mật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>at the moment</code> + chủ ngữ vật <code>our online payment portal</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being updated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>updates</code> (V-s/es: cập nhật)<br>&nbsp;&nbsp;– <code>is updating</code> (HTTD: đang cập nhật)<br><br><strong>Dịch câu:</strong><br><em>Xin lưu ý cổng thanh toán trực tuyến của chúng tôi hiện đang được cập nhật bảo mật.</em>"
   },
   {
     "id": 87,
@@ -1306,7 +1306,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "distribute"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>so far today</code> + chủ ngữ vật <code>Over 2,000 reusable tote bags</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been distributed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hơn 2.000 túi vải tái sử dụng đã được phát cho người tham dự sự kiện tính đến hôm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>so far today</code> + chủ ngữ vật <code>Over 2,000 reusable tote bags</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been distributed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have distributed</code> (HTHT: đã phân phối)<br>&nbsp;&nbsp;– <code>had distributed</code> (QKHT: đã phân phối)<br><br><strong>Dịch câu:</strong><br><em>Hơn 2.000 túi vải tái sử dụng đã được phát cho người tham dự sự kiện tính đến hôm nay.</em>"
   },
   {
     "id": 88,
@@ -1321,7 +1321,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "given"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>demand that + S + be + V3</code> → chọn <strong>be given</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng yêu cầu phải gửi thông báo bằng văn bản ba mươi ngày trước khi chấm dứt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>demand that + S + be + V3</code> → chọn <strong>be given</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>gives</code> (V-s/es: đưa, trao)<br>&nbsp;&nbsp;– <code>giving</code> (V-ing: đưa, trao)<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng yêu cầu phải gửi thông báo bằng văn bản ba mươi ngày trước khi chấm dứt.</em>"
   },
   {
     "id": 89,
@@ -1336,7 +1336,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "consisted of"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>consist of</code> (bao gồm) <strong>không bao giờ chia bị động</strong> → chọn chủ động <strong>consists</strong>.<br><br><strong>Dịch câu:</strong><br><em>Gói đào tạo hàng tháng của chúng tôi bao gồm bốn buổi hội thảo trực tiếp và một sách bài tập.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>consist of</code> (bao gồm) <strong>không bao giờ chia bị động</strong> → chọn chủ động <strong>consists</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is consisted</code> (HT bị động: được gồm có)<br>&nbsp;&nbsp;– <code>was consisted</code> (QK bị động: đã được gồm có)<br>&nbsp;&nbsp;– <code>consisted of</code> (V-ed: bao gồm)<br><br><strong>Dịch câu:</strong><br><em>Gói đào tạo hàng tháng của chúng tôi bao gồm bốn buổi hội thảo trực tiếp và một sách bài tập.</em>"
   },
   {
     "id": 90,
@@ -1351,7 +1351,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "reviewing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>must</code> + chủ ngữ vật <code>The regional training budget</code> → chọn <strong>be reviewed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngân sách đào tạo khu vực phải được rà soát kỹ lưỡng trước khi thuê diễn giả bên ngoài.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>must</code> + chủ ngữ vật <code>The regional training budget</code> → chọn <strong>be reviewed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviewing</code> (V-ing: xem xét)<br><br><strong>Dịch câu:</strong><br><em>Ngân sách đào tạo khu vực phải được rà soát kỹ lưỡng trước khi thuê diễn giả bên ngoài.</em>"
   },
   {
     "id": 91,
@@ -1366,7 +1366,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was built"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm quá khứ <code>in 1928</code> + chủ ngữ vật <code>The downtown theater</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was built</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhà hát trung tâm được xây dựng vào năm 1928 và được phục dựng cẩn thận qua hai mùa đông gần đây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm quá khứ <code>in 1928</code> + chủ ngữ vật <code>The downtown theater</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was built</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>builds</code> (V-s/es: xây dựng)<br>&nbsp;&nbsp;– <code>is building</code> (HTTD: đang xây dựng)<br><br><strong>Dịch câu:</strong><br><em>Nhà hát trung tâm được xây dựng vào năm 1928 và được phục dựng cẩn thận qua hai mùa đông gần đây.</em>"
   },
   {
     "id": 92,
@@ -1381,7 +1381,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "has translated"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>At present</code> + chủ ngữ vật → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being translated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, sổ tay khách hàng đa ngôn ngữ đang được dịch sang tiếng Tây Ban Nha và tiếng Việt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>At present</code> + chủ ngữ vật → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being translated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>translates</code> (V-s/es: dịch)<br>&nbsp;&nbsp;– <code>has translated</code> (HTHT: đã dịch)<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, sổ tay khách hàng đa ngôn ngữ đang được dịch sang tiếng Tây Ban Nha và tiếng Việt.</em>"
   },
   {
     "id": 93,
@@ -1396,7 +1396,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "pay"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước hành động quá khứ <code>requested</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been paid</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả hóa đơn tiệc đã được thanh toán xong trước khi giám đốc khu vực yêu cầu bản tóm tắt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước hành động quá khứ <code>requested</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been paid</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have paid</code> (HTHT: đã thanh toán)<br>&nbsp;&nbsp;– <code>pay</code> (V: thanh toán)<br><br><strong>Dịch câu:</strong><br><em>Tất cả hóa đơn tiệc đã được thanh toán xong trước khi giám đốc khu vực yêu cầu bản tóm tắt.</em>"
   },
   {
     "id": 94,
@@ -1411,7 +1411,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "knowing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be known for</code> (nổi tiếng vì) → chọn <strong>is known</strong>.<br><br><strong>Dịch câu:</strong><br><em>Xưởng thiết kế của chúng tôi nổi tiếng nhờ biến các văn phòng nhỏ thành không gian sáng sủa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be known for</code> (nổi tiếng vì) → chọn <strong>is known</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>knows</code> (V-s/es: biết)<br>&nbsp;&nbsp;– <code>knew</code> (V-ed/pp: biết)<br>&nbsp;&nbsp;– <code>knowing</code> (V-ing: biết)<br><br><strong>Dịch câu:</strong><br><em>Xưởng thiết kế của chúng tôi nổi tiếng nhờ biến các văn phòng nhỏ thành không gian sáng sủa.</em>"
   },
   {
     "id": 95,
@@ -1426,7 +1426,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been belonged"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>belong to</code> là <strong>nội động từ</strong> (không bao giờ chia bị động!) → chọn chủ động <strong>belong</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những chiếc đèn bàn bằng đồng cổ đó thuộc về giám tuyển sáng lập của bảo tàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>belong to</code> là <strong>nội động từ</strong> (không bao giờ chia bị động!) → chọn chủ động <strong>belong</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are belonged</code> (HT bị động: được thuộc về)<br>&nbsp;&nbsp;– <code>were belonged</code> (QK bị động: đã được thuộc về)<br>&nbsp;&nbsp;– <code>been belonged</code> (V-pp bị động sai (nội ĐT): đã được thuộc về)<br><br><strong>Dịch câu:</strong><br><em>Những chiếc đèn bàn bằng đồng cổ đó thuộc về giám tuyển sáng lập của bảo tàng.</em>"
   },
   {
     "id": 96,
@@ -1441,7 +1441,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "wearing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc bị động <code>have to be + V3</code> → chọn <strong>be worn</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kính bảo hộ phải luôn được đeo bên trong xưởng cắt kim loại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc bị động <code>have to be + V3</code> → chọn <strong>be worn</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>wear</code> (V: mặc, đeo)<br>&nbsp;&nbsp;– <code>wearing</code> (V-ing: mặc, đeo)<br><br><strong>Dịch câu:</strong><br><em>Kính bảo hộ phải luôn được đeo bên trong xưởng cắt kim loại.</em>"
   },
   {
     "id": 97,
@@ -1456,7 +1456,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "repairing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ máy móc <code>The malfunctioning espresso machine</code> + <code>within two hours of...</code> (đã qua) → chia <strong>bị động quá khứ đơn</strong> → <strong>was repaired</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy pha cà phê hỏng đã được sửa xong trong vòng hai giờ sau khi gửi yêu cầu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ máy móc <code>The malfunctioning espresso machine</code> + <code>within two hours of...</code> (đã qua) → chia <strong>bị động quá khứ đơn</strong> → <strong>was repaired</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>repairs</code> (V-s/es: sửa chữa)<br>&nbsp;&nbsp;– <code>repairing</code> (V-ing: sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Máy pha cà phê hỏng đã được sửa xong trong vòng hai giờ sau khi gửi yêu cầu.</em>"
   },
   {
     "id": 98,
@@ -1471,7 +1471,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have been submitted"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since ... opened last month</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been submitted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hơn năm mươi ý tưởng thiết kế đã được gửi về kể từ khi cuộc thi logo mở tháng trước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since ... opened last month</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been submitted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have submitted</code> (HTHT: đã nộp)<br><br><strong>Dịch câu:</strong><br><em>Hơn năm mươi ý tưởng thiết kế đã được gửi về kể từ khi cuộc thi logo mở tháng trước.</em>"
   },
   {
     "id": 99,
@@ -1486,7 +1486,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "makes"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be made with</code> (được làm bằng) → chọn <strong>is made</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chiếc ghế công thái học này được làm bằng lưới thoáng khí nhằm tăng sự thoải mái mùa hè.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be made with</code> (được làm bằng) → chọn <strong>is made</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>making</code> (V-ing: làm, tạo ra)<br>&nbsp;&nbsp;– <code>makes</code> (V-s/es: làm, tạo ra)<br><br><strong>Dịch câu:</strong><br><em>Chiếc ghế công thái học này được làm bằng lưới thoáng khí nhằm tăng sự thoải mái mùa hè.</em>"
   },
   {
     "id": 100,
@@ -1501,7 +1501,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was appointed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>yesterday's</code> + nghĩa bị động 'được bổ nhiệm' → chia <strong>bị động quá khứ đơn</strong> → <strong>was appointed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Patel đã được bổ nhiệm làm chủ tịch hội đồng đạo đức trong cuộc bầu cử thường niên hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>yesterday's</code> + nghĩa bị động 'được bổ nhiệm' → chia <strong>bị động quá khứ đơn</strong> → <strong>was appointed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>appoints</code> (V-s/es: bổ nhiệm)<br>&nbsp;&nbsp;– <code>appointing</code> (V-ing: bổ nhiệm)<br><br><strong>Dịch câu:</strong><br><em>Bà Patel đã được bổ nhiệm làm chủ tịch hội đồng đạo đức trong cuộc bầu cử thường niên hôm qua.</em>"
   },
   {
     "id": 101,
@@ -1516,7 +1516,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "approved"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc câu giả định ở thể bị động sau động từ <code>requested</code>: 'request + that + S + be + V3/ed' → chọn <code>be approved</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">be approved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người giám sát đã yêu cầu rằng ngân sách phải được phê duyệt bởi ban giám đốc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc câu giả định ở thể bị động sau động từ <code>requested</code>: 'request + that + S + be + V3/ed' → chọn <code>be approved</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">be approved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>approves</code> (V-s/es: phê duyệt)<br>&nbsp;&nbsp;– <code>approving</code> (V-ing: phê duyệt)<br><br><strong>Dịch câu:</strong><br><em>Người giám sát đã yêu cầu rằng ngân sách phải được phê duyệt bởi ban giám đốc.</em>"
   },
   {
     "id": 102,
@@ -1531,7 +1531,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "prepared"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>an encrypted backup drive</code> sau chỗ trống → chia <strong>chủ động</strong> → chọn <strong>prepared</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư cao cấp đã chuẩn bị một ổ sao lưu mã hóa trước đợt cập nhật máy chủ thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>an encrypted backup drive</code> sau chỗ trống → chia <strong>chủ động</strong> → chọn <strong>prepared</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were prepared</code> (QK bị động: đã được chuẩn bị)<br>&nbsp;&nbsp;– <code>are prepared</code> (HT bị động: được chuẩn bị)<br>&nbsp;&nbsp;– <code>have been prepared</code> (HTHT bị động: đã được chuẩn bị)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư cao cấp đã chuẩn bị một ổ sao lưu mã hóa trước đợt cập nhật máy chủ thứ Sáu.</em>"
   },
   {
     "id": 103,
@@ -1546,7 +1546,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "approving"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật <code>reports</code> không tự thực hiện hành động phê duyệt, đi kèm động từ khuyết thiếu <code>must</code> → cần chia cấu trúc bị động: <code>must be + phân từ hai</code>.<br>- Chọn cấu trúc bị động <strong class=\"hl-vocab\">be approved</strong> (được phê duyệt).<br><br><strong>Dịch câu:</strong><br><em>Tất cả các báo cáo chi phí của công ty phải được trưởng bộ phận phê duyệt trước thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật <code>reports</code> không tự thực hiện hành động phê duyệt, đi kèm động từ khuyết thiếu <code>must</code> → cần chia cấu trúc bị động: <code>must be + phân từ hai</code>.<br>- Chọn cấu trúc bị động <strong class=\"hl-vocab\">be approved</strong> (được phê duyệt).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>approving</code> (V-ing: phê duyệt)<br><br><strong>Dịch câu:</strong><br><em>Tất cả các báo cáo chi phí của công ty phải được trưởng bộ phận phê duyệt trước thứ Sáu.</em>"
   },
   {
     "id": 104,
@@ -1561,7 +1561,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is appointing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>last week</code> kết hợp với chủ ngữ chỉ người số ít nhận tác động <code>A new marketing director</code> (giám đốc tiếp thị mới được bổ nhiệm) yêu cầu bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was appointed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was appointed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một giám đốc tiếp thị mới đã được bổ nhiệm bởi ban giám đốc vào tuần trước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>last week</code> kết hợp với chủ ngữ chỉ người số ít nhận tác động <code>A new marketing director</code> (giám đốc tiếp thị mới được bổ nhiệm) yêu cầu bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was appointed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was appointed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has appointed</code> (HTHT: đã bổ nhiệm)<br>&nbsp;&nbsp;– <code>is appointing</code> (HTTD: đang bổ nhiệm)<br><br><strong>Dịch câu:</strong><br><em>Một giám đốc tiếp thị mới đã được bổ nhiệm bởi ban giám đốc vào tuần trước.</em>"
   },
   {
     "id": 105,
@@ -1576,7 +1576,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "were installing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian hiện tại <code>this week</code> + chủ ngữ vật → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being installed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ba trạm sạc bổ sung đang được lắp đặt bên ngoài Tòa nhà C tuần này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian hiện tại <code>this week</code> + chủ ngữ vật → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being installed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were installing</code> (QKTD: đang lắp đặt)<br><br><strong>Dịch câu:</strong><br><em>Ba trạm sạc bổ sung đang được lắp đặt bên ngoài Tòa nhà C tuần này.</em>"
   },
   {
     "id": 106,
@@ -1591,7 +1591,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "issue"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since Monday morning</code> + tác nhân <code>by the finance desk</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been issued</strong>.<br><br><strong>Dịch câu:</strong><br><em>Toàn bộ phiếu đi lại còn lại đã được bộ phận tài chính phát hành từ sáng thứ Hai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since Monday morning</code> + tác nhân <code>by the finance desk</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been issued</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have issued</code> (HTHT: đã phát hành)<br><br><strong>Dịch câu:</strong><br><em>Toàn bộ phiếu đi lại còn lại đã được bộ phận tài chính phát hành từ sáng thứ Hai.</em>"
   },
   {
     "id": 107,
@@ -1606,7 +1606,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "are expected"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be expected to V</code> (được kỳ vọng/dự kiến) → chọn <strong>are expected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Biên lợi nhuận quý dự kiến sẽ tăng nhẹ sau khi biểu giá năng lượng giảm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be expected to V</code> (được kỳ vọng/dự kiến) → chọn <strong>are expected</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>expecting</code> (V-ing: mong đợi)<br><br><strong>Dịch câu:</strong><br><em>Biên lợi nhuận quý dự kiến sẽ tăng nhẹ sau khi biểu giá năng lượng giảm.</em>"
   },
   {
     "id": 108,
@@ -1621,7 +1621,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been appeared"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>appear</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động <strong>appeared</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những vết trầy sơn nhỏ đã xuất hiện gần cửa sau trong lúc di chuyển đồ đạc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>appear</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động <strong>appeared</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were appeared</code> (QK bị động: đã được xuất hiện)<br>&nbsp;&nbsp;– <code>are appeared</code> (HT bị động: được xuất hiện)<br>&nbsp;&nbsp;– <code>been appeared</code> (V-pp bị động sai (nội ĐT): đã được xuất hiện)<br><br><strong>Dịch câu:</strong><br><em>Những vết trầy sơn nhỏ đã xuất hiện gần cửa sau trong lúc di chuyển đồ đạc.</em>"
   },
   {
     "id": 109,
@@ -1636,7 +1636,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "notifying"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>notify sb of sth</code> chuyển sang bị động: <code>sb will be notified of sth</code> → chọn <strong>be notified</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi người tham dự hội thảo sẽ được thông báo về việc đổi phòng qua tin nhắn SMS tức thời.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>notify sb of sth</code> chuyển sang bị động: <code>sb will be notified of sth</code> → chọn <strong>be notified</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>notifying</code> (V-ing: thông báo)<br><br><strong>Dịch câu:</strong><br><em>Mọi người tham dự hội thảo sẽ được thông báo về việc đổi phòng qua tin nhắn SMS tức thời.</em>"
   },
   {
     "id": 110,
@@ -1651,7 +1651,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is deactivated"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Every hotel key card</code> (tự bị vô hiệu hóa) + quy trình hàng ngày → chia <strong>bị động hiện tại đơn</strong> → <strong>is deactivated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi thẻ khóa khách sạn đều tự động bị vô hiệu hóa lúc 11 giờ sáng ngày trả phòng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Every hotel key card</code> (tự bị vô hiệu hóa) + quy trình hàng ngày → chia <strong>bị động hiện tại đơn</strong> → <strong>is deactivated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>deactivates</code> (V-s/es: vô hiệu hóa)<br>&nbsp;&nbsp;– <code>deactivating</code> (V-ing: vô hiệu hóa)<br><br><strong>Dịch câu:</strong><br><em>Mỗi thẻ khóa khách sạn đều tự động bị vô hiệu hóa lúc 11 giờ sáng ngày trả phòng.</em>"
   },
   {
     "id": 111,
@@ -1666,7 +1666,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "drilling"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả nguyên nhân đang xảy ra hôm nay (<code>today</code>) → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being drilled</strong>.<br><br><strong>Dịch câu:</strong><br><em>Độ ồn tăng cao vì các cột bê tông đang được khoan trên tầng hai hôm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả nguyên nhân đang xảy ra hôm nay (<code>today</code>) → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being drilled</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>drilling</code> (V-ing: khoan, diễn tập)<br><br><strong>Dịch câu:</strong><br><em>Độ ồn tăng cao vì các cột bê tông đang được khoan trên tầng hai hôm nay.</em>"
   },
   {
     "id": 112,
@@ -1681,7 +1681,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have been converted"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>Over the past decade</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been converted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, hai nhà ga lịch sử đã được chuyển đổi thành bảo tàng nghệ thuật hiện đại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>Over the past decade</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been converted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have converted</code> (HTHT: đã chuyển đổi)<br>&nbsp;&nbsp;– <code>are converting</code> (HTTD: đang chuyển đổi)<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, hai nhà ga lịch sử đã được chuyển đổi thành bảo tàng nghệ thuật hiện đại.</em>"
   },
   {
     "id": 113,
@@ -1696,7 +1696,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "appoint"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc bị động <code>be appointed to V</code> (được bổ nhiệm để) → chọn <strong>were appointed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả hai giám đốc khu vực đều được bổ nhiệm tham gia ban chỉ đạo phát triển bền vững.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc bị động <code>be appointed to V</code> (được bổ nhiệm để) → chọn <strong>were appointed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>appointing</code> (V-ing: bổ nhiệm)<br><br><strong>Dịch câu:</strong><br><em>Cả hai giám đốc khu vực đều được bổ nhiệm tham gia ban chỉ đạo phát triển bền vững.</em>"
   },
   {
     "id": 114,
@@ -1711,7 +1711,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "verifies"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>get + sth + V3/ed</code> → chọn <strong>verified</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hành khách nên kiểm tra xác nhận thị thực từ sớm trước khi đặt vé không hoàn tiền.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>get + sth + V3/ed</code> → chọn <strong>verified</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>verify</code> (V: xác minh)<br>&nbsp;&nbsp;– <code>verifying</code> (V-ing: xác minh)<br>&nbsp;&nbsp;– <code>verifies</code> (V-s/es: xác minh)<br><br><strong>Dịch câu:</strong><br><em>Hành khách nên kiểm tra xác nhận thị thực từ sớm trước khi đặt vé không hoàn tiền.</em>"
   },
   {
     "id": 115,
@@ -1726,7 +1726,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be sent"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will soon</code> + chủ ngữ vật → chọn <strong>be sent</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sổ tay đi lại cập nhật sẽ sớm được gửi thẳng tới hộp thư mọi nhân viên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will soon</code> + chủ ngữ vật → chọn <strong>be sent</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>send</code> (V: gửi)<br>&nbsp;&nbsp;– <code>sending</code> (V-ing: gửi)<br><br><strong>Dịch câu:</strong><br><em>Sổ tay đi lại cập nhật sẽ sớm được gửi thẳng tới hộp thư mọi nhân viên.</em>"
   },
   {
     "id": 116,
@@ -1741,7 +1741,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "accepting"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Discount codes</code> + chính sách hiện hành → chia <strong>bị động hiện tại đơn</strong> → <strong>are accepted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mã giảm giá chỉ được chấp nhận cho hàng nguyên giá trừ khi có quy định rõ khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Discount codes</code> + chính sách hiện hành → chia <strong>bị động hiện tại đơn</strong> → <strong>are accepted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>accepting</code> (V-ing: chấp nhận)<br><br><strong>Dịch câu:</strong><br><em>Mã giảm giá chỉ được chấp nhận cho hàng nguyên giá trừ khi có quy định rõ khác.</em>"
   },
   {
     "id": 117,
@@ -1756,7 +1756,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "has placed"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>By the time + HTĐ, S + will have been + V3</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been placed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào lúc khách làm thủ tục nhận phòng, mỗi giỏ quà chào mừng sẽ được đặt sẵn trong phòng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>By the time + HTĐ, S + will have been + V3</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been placed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>places</code> (V-s/es: đặt)<br>&nbsp;&nbsp;– <code>has placed</code> (HTHT: đã đặt)<br><br><strong>Dịch câu:</strong><br><em>Vào lúc khách làm thủ tục nhận phòng, mỗi giỏ quà chào mừng sẽ được đặt sẵn trong phòng.</em>"
   },
   {
     "id": 118,
@@ -1771,7 +1771,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "confirming"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>confirmed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông ấy đã cho xác nhận lại lịch trình đi lại hai lần để không lỡ chuyến phà sáng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>confirmed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>confirms</code> (V-s/es: xác nhận)<br>&nbsp;&nbsp;– <code>confirming</code> (V-ing: xác nhận)<br><br><strong>Dịch câu:</strong><br><em>Ông ấy đã cho xác nhận lại lịch trình đi lại hai lần để không lỡ chuyến phà sáng.</em>"
   },
   {
     "id": 119,
@@ -1786,7 +1786,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have caught"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Several packaging errors</code> + không có tân ngữ → chia <strong>bị động quá khứ đơn</strong> → <strong>were caught</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một vài lỗi đóng gói đã được phát hiện trước khi xe giao hàng rời kho.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Several packaging errors</code> + không có tân ngữ → chia <strong>bị động quá khứ đơn</strong> → <strong>were caught</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are catching</code> (HTTD: đang bắt kịp)<br>&nbsp;&nbsp;– <code>have caught</code> (HTHT: đã bắt kịp)<br><br><strong>Dịch câu:</strong><br><em>Một vài lỗi đóng gói đã được phát hiện trước khi xe giao hàng rời kho.</em>"
   },
   {
     "id": 120,
@@ -1801,7 +1801,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "posting"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>every Friday afternoon</code> + chủ ngữ vật <code>Our weekly menu</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>is posted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thực đơn hàng tuần của chúng tôi được đăng lên mạng mỗi chiều thứ Sáu để khách đặt cơm trước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>every Friday afternoon</code> + chủ ngữ vật <code>Our weekly menu</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>is posted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>posts</code> (V-s/es: đăng tải)<br>&nbsp;&nbsp;– <code>posting</code> (V-ing: đăng tải)<br><br><strong>Dịch câu:</strong><br><em>Thực đơn hàng tuần của chúng tôi được đăng lên mạng mỗi chiều thứ Sáu để khách đặt cơm trước.</em>"
   },
   {
     "id": 121,
@@ -1816,7 +1816,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "discussing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Không có tân ngữ sau chỗ trống + chủ ngữ vật <code>The annual budget summary</code> → chia <strong>bị động</strong> → chọn <strong>was discussed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản tóm tắt ngân sách năm đã được thảo luận ngắn gọn đầu buổi họp toàn thể thứ Ba.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Không có tân ngữ sau chỗ trống + chủ ngữ vật <code>The annual budget summary</code> → chia <strong>bị động</strong> → chọn <strong>was discussed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is discussing</code> (HTTD: đang thảo luận)<br>&nbsp;&nbsp;– <code>discussing</code> (V-ing: thảo luận)<br><br><strong>Dịch câu:</strong><br><em>Bản tóm tắt ngân sách năm đã được thảo luận ngắn gọn đầu buổi họp toàn thể thứ Ba.</em>"
   },
   {
     "id": 122,
@@ -1831,7 +1831,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "storing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ khuyết thiếu <code>must</code> + chủ ngữ vật không có tân ngữ → chia <strong>bị động với khuyết thiếu</strong> (<code>be + V3</code>) → <strong>be stored</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả hóa đơn mật phải được cất trong ngăn kéo thép có khóa qua đêm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ khuyết thiếu <code>must</code> + chủ ngữ vật không có tân ngữ → chia <strong>bị động với khuyết thiếu</strong> (<code>be + V3</code>) → <strong>be stored</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>storing</code> (V-ing: lưu trữ)<br><br><strong>Dịch câu:</strong><br><em>Tất cả hóa đơn mật phải được cất trong ngăn kéo thép có khóa qua đêm.</em>"
   },
   {
     "id": 123,
@@ -1846,7 +1846,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "delivering"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu quá khứ <code>yesterday</code> kết hợp với chủ ngữ chỉ vật số ít <code>The shipment</code> (lô hàng được giao) yêu cầu bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was delivered</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was delivered</strong>.<br><br><strong>Dịch câu:</strong><br><em>Lô hàng đã được giao đến kho bởi công ty hậu cần vào ngày hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu quá khứ <code>yesterday</code> kết hợp với chủ ngữ chỉ vật số ít <code>The shipment</code> (lô hàng được giao) yêu cầu bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was delivered</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was delivered</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is delivered</code> (HT bị động: được giao hàng)<br>&nbsp;&nbsp;– <code>delivering</code> (V-ing: giao hàng)<br><br><strong>Dịch câu:</strong><br><em>Lô hàng đã được giao đến kho bởi công ty hậu cần vào ngày hôm qua.</em>"
   },
   {
     "id": 124,
@@ -1861,7 +1861,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "were being sorted"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề nền quá khứ sau <code>As ... entered</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being sorted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi bà Cho bước vào phòng in, các quyển catalogue sửa đổi đang được phân loại để đóng gáy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề nền quá khứ sau <code>As ... entered</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>were being sorted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are sorting</code> (HTTD: đang phân loại)<br><br><strong>Dịch câu:</strong><br><em>Khi bà Cho bước vào phòng in, các quyển catalogue sửa đổi đang được phân loại để đóng gáy.</em>"
   },
   {
     "id": 125,
@@ -1876,7 +1876,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "signs"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước mốc quá khứ <code>By the time ... landed</code> + chủ ngữ vật → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been signed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào lúc tổng giám đốc hạ cánh ở London, hợp đồng địa điểm đã được ký xong.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước mốc quá khứ <code>By the time ... landed</code> + chủ ngữ vật → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been signed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has been signed</code> (HTHT bị động: đã được ký tên)<br>&nbsp;&nbsp;– <code>signs</code> (V-s/es: ký tên)<br><br><strong>Dịch câu:</strong><br><em>Vào lúc tổng giám đốc hạ cánh ở London, hợp đồng địa điểm đã được ký xong.</em>"
   },
   {
     "id": 126,
@@ -1891,7 +1891,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "obligating"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be obligated to V</code> (có nghĩa vụ) → chọn <strong>is obligated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi trợ lý phòng thí nghiệm có nghĩa vụ tuân thủ quy trình xử lý hóa chất không ngoại lệ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be obligated to V</code> (có nghĩa vụ) → chọn <strong>is obligated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>obligates</code> (V-s/es: bắt buộc)<br>&nbsp;&nbsp;– <code>obligating</code> (V-ing: bắt buộc)<br><br><strong>Dịch câu:</strong><br><em>Mỗi trợ lý phòng thí nghiệm có nghĩa vụ tuân thủ quy trình xử lý hóa chất không ngoại lệ.</em>"
   },
   {
     "id": 127,
@@ -1906,7 +1906,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "cleans"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + O (vật) + V3/ed</code> → chọn <strong>cleaned</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta cần nhờ người lau cửa kính sảnh trước khi các nhà đầu tư tới thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + O (vật) + V3/ed</code> → chọn <strong>cleaned</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>cleaning</code> (V-ing: dọn dẹp)<br>&nbsp;&nbsp;– <code>cleans</code> (V-s/es: dọn dẹp)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta cần nhờ người lau cửa kính sảnh trước khi các nhà đầu tư tới thứ Sáu.</em>"
   },
   {
     "id": 128,
@@ -1921,7 +1921,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "leaving"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>should not</code> + chủ ngữ vật <code>Personal laptops</code> → chọn <strong>be left</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy tính xách tay cá nhân không nên bị bỏ mặc không người trông ở phòng chờ sân bay mở.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>should not</code> + chủ ngữ vật <code>Personal laptops</code> → chọn <strong>be left</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>leave</code> (V: rời đi)<br>&nbsp;&nbsp;– <code>leaving</code> (V-ing: rời đi)<br><br><strong>Dịch câu:</strong><br><em>Máy tính xách tay cá nhân không nên bị bỏ mặc không người trông ở phòng chờ sân bay mở.</em>"
   },
   {
     "id": 129,
@@ -1936,7 +1936,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have selected"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Three promising finalists</code> chịu tác động 'được chọn' + không có tân ngữ phía sau → chia <strong>bị động quá khứ đơn</strong> → <strong>were selected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ba ứng viên chung khảo triển vọng đã được chọn vào vòng phỏng vấn hội đồng chiều thứ Năm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>Three promising finalists</code> chịu tác động 'được chọn' + không có tân ngữ phía sau → chia <strong>bị động quá khứ đơn</strong> → <strong>were selected</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are selecting</code> (HTTD: đang lựa chọn)<br>&nbsp;&nbsp;– <code>have selected</code> (HTHT: đã lựa chọn)<br><br><strong>Dịch câu:</strong><br><em>Ba ứng viên chung khảo triển vọng đã được chọn vào vòng phỏng vấn hội đồng chiều thứ Năm.</em>"
   },
   {
     "id": 130,
@@ -1951,7 +1951,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was being set up"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>While</code> song song quá khứ <code>arranged</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>was being set up</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong khi sân khấu họp báo đang được dựng ngoài trời, tình nguyện viên sắp xếp ghế dự phòng bên trong.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>While</code> song song quá khứ <code>arranged</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>was being set up</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sets up</code> (V-s: thiết lập)<br>&nbsp;&nbsp;– <code>setting up</code> (V-ing: thiết lập)<br><br><strong>Dịch câu:</strong><br><em>Trong khi sân khấu họp báo đang được dựng ngoài trời, tình nguyện viên sắp xếp ghế dự phòng bên trong.</em>"
   },
   {
     "id": 131,
@@ -1966,7 +1966,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "install"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc <code>By noon tomorrow</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been installed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước trưa mai, tất cả micro diễn giả sẽ được lắp đặt xong tại Hội trường A và B.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc <code>By noon tomorrow</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been installed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has installed</code> (HTHT: đã lắp đặt)<br><br><strong>Dịch câu:</strong><br><em>Trước trưa mai, tất cả micro diễn giả sẽ được lắp đặt xong tại Hội trường A và B.</em>"
   },
   {
     "id": 132,
@@ -1981,7 +1981,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "projecting"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be projected to V</code> (được dự báo/dự kiến) → chọn <strong>is projected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tuyến đường sắt mới dự kiến sẽ mở cửa sớm hơn kế hoạch vào mùa thu tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be projected to V</code> (được dự báo/dự kiến) → chọn <strong>is projected</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>projects</code> (V-s/es: dự báo)<br>&nbsp;&nbsp;– <code>projecting</code> (V-ing: dự báo)<br><br><strong>Dịch câu:</strong><br><em>Tuyến đường sắt mới dự kiến sẽ mở cửa sớm hơn kế hoạch vào mùa thu tới.</em>"
   },
   {
     "id": 133,
@@ -1996,7 +1996,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "by"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be surprised by / at</code> (ngạc nhiên trước điều gì) → chọn <strong>by</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết khách mời đều bất ngờ vui vẻ trước phòng chờ sân thượng rộng rãi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be surprised by / at</code> (ngạc nhiên trước điều gì) → chọn <strong>by</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>of</code> (prep: của)<br>&nbsp;&nbsp;– <code>to</code> (prep: đến/cho)<br>&nbsp;&nbsp;– <code>from</code> (prep: từ)<br><br><strong>Dịch câu:</strong><br><em>Hầu hết khách mời đều bất ngờ vui vẻ trước phòng chờ sân thượng rộng rãi.</em>"
   },
   {
     "id": 134,
@@ -2011,7 +2011,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been verified"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>every candidate's references</code> → chia <strong>chủ động</strong> → chọn <strong>verify</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người giám sát nhân sự xác minh người tham chiếu của từng ứng viên trước khi gửi thư mời cuối.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>every candidate's references</code> → chia <strong>chủ động</strong> → chọn <strong>verify</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are verified</code> (HT bị động: được xác minh)<br>&nbsp;&nbsp;– <code>were verified</code> (QK bị động: đã được xác minh)<br>&nbsp;&nbsp;– <code>been verified</code> (V-pp bị động sai (nội ĐT): đã được xác minh)<br><br><strong>Dịch câu:</strong><br><em>Người giám sát nhân sự xác minh người tham chiếu của từng ứng viên trước khi gửi thư mời cuối.</em>"
   },
   {
     "id": 135,
@@ -2026,7 +2026,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "were planted"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>last spring's</code> + chủ ngữ vật số nhiều <code>Over 300 trees</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>were planted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hơn 300 cây xanh đã được trồng dọc lối đi ven cảng trong đợt phủ xanh mùa xuân năm ngoái.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>last spring's</code> + chủ ngữ vật số nhiều <code>Over 300 trees</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>were planted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>planting</code> (V-ing: trồng)<br><br><strong>Dịch câu:</strong><br><em>Hơn 300 cây xanh đã được trồng dọc lối đi ven cảng trong đợt phủ xanh mùa xuân năm ngoái.</em>"
   },
   {
     "id": 136,
@@ -2041,7 +2041,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "return"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kết quả tính đến hiện tại + chủ ngữ vật <code>All overdue library items</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been returned</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả sách quá hạn thư viện đều đã được trả lại sau thông báo nhắc qua email tuần trước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kết quả tính đến hiện tại + chủ ngữ vật <code>All overdue library items</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been returned</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have returned</code> (HTHT: đã quay lại, hoàn trả)<br><br><strong>Dịch câu:</strong><br><em>Tất cả sách quá hạn thư viện đều đã được trả lại sau thông báo nhắc qua email tuần trước.</em>"
   },
   {
     "id": 137,
@@ -2056,7 +2056,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "at"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be dedicated to + V-ing</code> (tận tâm với) → chọn <strong>to</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trung tâm chăm sóc khách hàng tận tâm giải quyết nhanh các vấn đề giao hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be dedicated to + V-ing</code> (tận tâm với) → chọn <strong>to</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>with</code> (prep: với)<br>&nbsp;&nbsp;– <code>by</code> (prep: bởi)<br><br><strong>Dịch câu:</strong><br><em>Trung tâm chăm sóc khách hàng tận tâm giải quyết nhanh các vấn đề giao hàng.</em>"
   },
   {
     "id": 138,
@@ -2071,7 +2071,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been posted"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>three glowing reviews</code> → chia <strong>chủ động</strong> → chọn <strong>posted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Điều phối viên tiếp thị đã đăng ba đánh giá tích cực lên trang đặt chỗ hôm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>three glowing reviews</code> → chia <strong>chủ động</strong> → chọn <strong>posted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was posted</code> (QK bị động: đã được đăng tải)<br>&nbsp;&nbsp;– <code>is posted</code> (HT bị động: được đăng tải)<br>&nbsp;&nbsp;– <code>been posted</code> (V-pp bị động sai (nội ĐT): đã được đăng tải)<br><br><strong>Dịch câu:</strong><br><em>Điều phối viên tiếp thị đã đăng ba đánh giá tích cực lên trang đặt chỗ hôm nay.</em>"
   },
   {
     "id": 139,
@@ -2086,7 +2086,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "bringing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>should</code> + chủ ngữ vật → chọn <strong>be brought</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không nên mang đồ ăn bên ngoài vào trong phòng thu cách âm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>should</code> + chủ ngữ vật → chọn <strong>be brought</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>bring</code> (V: mang lại)<br>&nbsp;&nbsp;– <code>bringing</code> (V-ing: mang lại)<br><br><strong>Dịch câu:</strong><br><em>Không nên mang đồ ăn bên ngoài vào trong phòng thu cách âm.</em>"
   },
   {
     "id": 140,
@@ -2101,7 +2101,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was packed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>The ceramic shipment</code> chịu tác động 'được đóng gói' → chia <strong>bị động quá khứ đơn</strong> → <strong>was packed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Lô hàng gốm sứ đã được đóng gói cẩn thận bằng xốp tái chế trước khi xuất khẩu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>The ceramic shipment</code> chịu tác động 'được đóng gói' → chia <strong>bị động quá khứ đơn</strong> → <strong>was packed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>packs</code> (V-s/es: đóng gói)<br>&nbsp;&nbsp;– <code>packing</code> (V-ing: đóng gói)<br><br><strong>Dịch câu:</strong><br><em>Lô hàng gốm sứ đã được đóng gói cẩn thận bằng xốp tái chế trước khi xuất khẩu.</em>"
   },
   {
     "id": 141,
@@ -2116,7 +2116,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "emailing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + chủ ngữ vật <code>An updated seating chart</code> → chọn <strong>be emailed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sơ đồ chỗ ngồi cập nhật sẽ được gửi email tới khách đăng ký trước hai mươi bốn giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + chủ ngữ vật <code>An updated seating chart</code> → chọn <strong>be emailed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>emailing</code> (V-ing: gửi email)<br><br><strong>Dịch câu:</strong><br><em>Sơ đồ chỗ ngồi cập nhật sẽ được gửi email tới khách đăng ký trước hai mươi bốn giờ.</em>"
   },
   {
     "id": 142,
@@ -2131,7 +2131,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "handled"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số nhiều <code>All customer complaints</code> (các khiếu nại của khách hàng) nhận hành động xử lý làm quy tắc thường lệ ở Hiện tại đơn nên chia bị động: 'are + V3/ed' → chọn <code>are handled</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are handled</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả các khiếu nại của khách hàng được xử lý bởi bộ phận dịch vụ của chúng tôi trong vòng hai mươi tư giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số nhiều <code>All customer complaints</code> (các khiếu nại của khách hàng) nhận hành động xử lý làm quy tắc thường lệ ở Hiện tại đơn nên chia bị động: 'are + V3/ed' → chọn <code>are handled</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are handled</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>handling</code> (V-ing: xử lý)<br><br><strong>Dịch câu:</strong><br><em>Tất cả các khiếu nại của khách hàng được xử lý bởi bộ phận dịch vụ của chúng tôi trong vòng hai mươi tư giờ.</em>"
   },
   {
     "id": 143,
@@ -2146,7 +2146,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "reviewing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>right now</code> + tác nhân <code>by a senior claims specialist</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being reviewed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Yêu cầu bảo hành của bạn hiện đang được một chuyên viên cao cấp tại trung tâm Dallas xem xét.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>right now</code> + tác nhân <code>by a senior claims specialist</code> → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>is being reviewed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviews</code> (V-s/es: xem xét)<br>&nbsp;&nbsp;– <code>reviewing</code> (V-ing: xem xét)<br><br><strong>Dịch câu:</strong><br><em>Yêu cầu bảo hành của bạn hiện đang được một chuyên viên cao cấp tại trung tâm Dallas xem xét.</em>"
   },
   {
     "id": 144,
@@ -2161,7 +2161,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have been replaced"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>recently</code> + chủ ngữ vật <code>Several safety valves</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been replaced</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một vài van an toàn ở tầng ba gần đây đã được thay mới sau đợt kiểm tra định kỳ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>recently</code> + chủ ngữ vật <code>Several safety valves</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been replaced</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have replaced</code> (HTHT: đã thay thế)<br>&nbsp;&nbsp;– <code>are replacing</code> (HTTD: đang thay thế)<br><br><strong>Dịch câu:</strong><br><em>Một vài van an toàn ở tầng ba gần đây đã được thay mới sau đợt kiểm tra định kỳ.</em>"
   },
   {
     "id": 145,
@@ -2176,7 +2176,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "encouraging"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be encouraged to V</code> (được khuyến khích) → chọn <strong>are encouraged</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thực tập sinh bán hàng được khuyến khích tham gia ít nhất một cuộc gọi khách thật mỗi tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be encouraged to V</code> (được khuyến khích) → chọn <strong>are encouraged</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>encourages</code> (V-s/es: khuyến khích)<br>&nbsp;&nbsp;– <code>encouraging</code> (V-ing: khuyến khích)<br><br><strong>Dịch câu:</strong><br><em>Thực tập sinh bán hàng được khuyến khích tham gia ít nhất một cuộc gọi khách thật mỗi tuần.</em>"
   },
   {
     "id": 146,
@@ -2191,7 +2191,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "upgrades"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>get + O (vật) + V3/ed</code> → chọn <strong>upgraded</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Park đã mang laptop công ty đi nâng cấp tại trung tâm sửa chữa ủy quyền ở trung tâm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>get + O (vật) + V3/ed</code> → chọn <strong>upgraded</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>upgrading</code> (V-ing: nâng cấp)<br>&nbsp;&nbsp;– <code>upgrades</code> (V-s/es: nâng cấp)<br><br><strong>Dịch câu:</strong><br><em>Ông Park đã mang laptop công ty đi nâng cấp tại trung tâm sửa chữa ủy quyền ở trung tâm.</em>"
   },
   {
     "id": 147,
@@ -2206,7 +2206,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been contained"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>a USB cable...</code> → chia <strong>chủ động</strong> → chọn <strong>contains</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi bộ sản phẩm cơ bản chứa một cáp USB, sách hướng dẫn và túi bảo vệ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>a USB cable...</code> → chia <strong>chủ động</strong> → chọn <strong>contains</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was contained</code> (QK bị động: đã được chứa đựng)<br>&nbsp;&nbsp;– <code>is contained</code> (HT bị động: được chứa đựng)<br>&nbsp;&nbsp;– <code>been contained</code> (V-pp bị động sai (nội ĐT): đã được chứa đựng)<br><br><strong>Dịch câu:</strong><br><em>Mỗi bộ sản phẩm cơ bản chứa một cáp USB, sách hướng dẫn và túi bảo vệ.</em>"
   },
   {
     "id": 148,
@@ -2221,7 +2221,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "are issued"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Complimentary transit vouchers</code> + <code>to guests</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are issued</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phiếu đi lại miễn phí được phát cho những khách lưu trú từ ba đêm trở lên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Complimentary transit vouchers</code> + <code>to guests</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are issued</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>issuing</code> (V-ing: phát hành)<br><br><strong>Dịch câu:</strong><br><em>Phiếu đi lại miễn phí được phát cho những khách lưu trú từ ba đêm trở lên.</em>"
   },
   {
     "id": 149,
@@ -2236,7 +2236,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have hired"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian hiện tại <code>this week</code> + nghĩa bị động → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being hired</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên thời vụ bổ sung đang được tuyển trong tuần này để xử lý lượng hàng trả dịp lễ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian hiện tại <code>this week</code> + nghĩa bị động → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being hired</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have hired</code> (HTHT: đã thuê, tuyển)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên thời vụ bổ sung đang được tuyển trong tuần này để xử lý lượng hàng trả dịp lễ.</em>"
   },
   {
     "id": 150,
@@ -2251,7 +2251,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "checks"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xảy ra trước mốc quá khứ <code>before Friday's announcement</code> + <code>by Legal</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been checked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản nháp thông cáo báo chí đã được Pháp chế kiểm tra hai lần trước thông báo thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xảy ra trước mốc quá khứ <code>before Friday's announcement</code> + <code>by Legal</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been checked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has checked</code> (HTHT: đã kiểm tra)<br>&nbsp;&nbsp;– <code>checks</code> (V-s/es: kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Bản nháp thông cáo báo chí đã được Pháp chế kiểm tra hai lần trước thông báo thứ Sáu.</em>"
   },
   {
     "id": 151,
@@ -2266,7 +2266,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "asking"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be asked to V</code> (được yêu cầu) → chọn <strong>are asked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách đến muộn được yêu cầu chờ tại sảnh ngoài cho tới khi dứt tiếng vỗ tay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be asked to V</code> (được yêu cầu) → chọn <strong>are asked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>asks</code> (V-s/es: hỏi, yêu cầu)<br>&nbsp;&nbsp;– <code>asking</code> (V-ing: hỏi, yêu cầu)<br><br><strong>Dịch câu:</strong><br><em>Khách đến muộn được yêu cầu chờ tại sảnh ngoài cho tới khi dứt tiếng vỗ tay.</em>"
   },
   {
     "id": 152,
@@ -2281,7 +2281,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be kept"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>It is vital that + S + be + V3</code> → chọn <strong>be kept</strong>.<br><br><strong>Dịch câu:</strong><br><em>Điều sống còn là mọi lối thoát hiểm phải luôn được giữ mở khóa trong giờ làm việc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động <code>It is vital that + S + be + V3</code> → chọn <strong>be kept</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>stays</code> (V-s/es: ở lại)<br>&nbsp;&nbsp;– <code>staying</code> (V-ing: ở lại)<br>&nbsp;&nbsp;– <code>stayed</code> (V-ed/pp: ở lại)<br><br><strong>Dịch câu:</strong><br><em>Điều sống còn là mọi lối thoát hiểm phải luôn được giữ mở khóa trong giờ làm việc.</em>"
   },
   {
     "id": 153,
@@ -2296,7 +2296,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "were unlocking"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Emergency stairwell doors</code> + dấu hiệu <code>whenever</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are unlocked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các cửa cầu thang thoát hiểm tự động được mở khóa mỗi khi đầu báo khói kích hoạt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Emergency stairwell doors</code> + dấu hiệu <code>whenever</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are unlocked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>unlocking</code> (V-ing: mở khóa)<br>&nbsp;&nbsp;– <code>have unlocked</code> (HTHT: đã mở khóa)<br>&nbsp;&nbsp;– <code>were unlocking</code> (QKTD: đang mở khóa)<br><br><strong>Dịch câu:</strong><br><em>Các cửa cầu thang thoát hiểm tự động được mở khóa mỗi khi đầu báo khói kích hoạt.</em>"
   },
   {
     "id": 154,
@@ -2311,7 +2311,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be renewed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>may</code> + chủ ngữ vật <code>Parking permits</code> → chọn <strong>be renewed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giấy phép đỗ xe có thể được gia hạn trực tuyến bằng cách tải ảnh đăng ký xe.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>may</code> + chủ ngữ vật <code>Parking permits</code> → chọn <strong>be renewed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>renewing</code> (V-ing: gia hạn)<br><br><strong>Dịch câu:</strong><br><em>Giấy phép đỗ xe có thể được gia hạn trực tuyến bằng cách tải ảnh đăng ký xe.</em>"
   },
   {
     "id": 155,
@@ -2326,7 +2326,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "have canceled"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xảy ra trước mốc quá khứ <code>Before the merger finalized</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been canceled</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi vụ sáp nhập chốt xong, các giấy phép phần mềm trùng lặp đã bị hủy ở cả hai công ty.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xảy ra trước mốc quá khứ <code>Before the merger finalized</code> → chia <strong>bị động quá khứ hoàn thành</strong> → <strong>had been canceled</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have canceled</code> (HTHT: đã hủy bỏ)<br><br><strong>Dịch câu:</strong><br><em>Trước khi vụ sáp nhập chốt xong, các giấy phép phần mềm trùng lặp đã bị hủy ở cả hai công ty.</em>"
   },
   {
     "id": 156,
@@ -2341,7 +2341,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "shared"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động phủ định <code>not be + V3</code> → chọn <strong>be shared</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quản lý yêu cầu bảng tính mật không được chia sẻ ra ngoài Phòng Tài chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu giả định bị động phủ định <code>not be + V3</code> → chọn <strong>be shared</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>shares</code> (V-s/es: chia sẻ)<br>&nbsp;&nbsp;– <code>sharing</code> (V-ing: chia sẻ)<br><br><strong>Dịch câu:</strong><br><em>Quản lý yêu cầu bảng tính mật không được chia sẻ ra ngoài Phòng Tài chính.</em>"
   },
   {
     "id": 157,
@@ -2356,7 +2356,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "has existed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>exist</code> (tồn tại) là <strong>nội động từ</strong> không chia bị động → chọn chủ động <strong>has existed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trụ sở chính của chúng tôi đã tồn tại gần bờ sông từ khi tòa tháp ban đầu mở cửa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>exist</code> (tồn tại) là <strong>nội động từ</strong> không chia bị động → chọn chủ động <strong>has existed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has been existed</code> (HTHT bị động: đã được tồn tại)<br>&nbsp;&nbsp;– <code>is existed</code> (HT bị động: được tồn tại)<br>&nbsp;&nbsp;– <code>was existed</code> (QK bị động: đã được tồn tại)<br><br><strong>Dịch câu:</strong><br><em>Trụ sở chính của chúng tôi đã tồn tại gần bờ sông từ khi tòa tháp ban đầu mở cửa.</em>"
   },
   {
     "id": 158,
@@ -2371,7 +2371,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "viewing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>can easily</code> + chủ ngữ vật → chọn <strong>be viewed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quyền lợi thành viên thường niên có thể dễ dàng được xem qua mục ưu đãi trên di động.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>can easily</code> + chủ ngữ vật → chọn <strong>be viewed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>viewing</code> (V-ing: xem)<br><br><strong>Dịch câu:</strong><br><em>Quyền lợi thành viên thường niên có thể dễ dàng được xem qua mục ưu đãi trên di động.</em>"
   },
   {
     "id": 159,
@@ -2386,7 +2386,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "inspecting"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Quy trình thường xuyên + chủ ngữ vật <code>All returned garments</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are inspected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi trang phục đổi trả đều được kiểm tra kỹ lỗi trước khi đưa lại lên giá treo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Quy trình thường xuyên + chủ ngữ vật <code>All returned garments</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are inspected</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>inspecting</code> (V-ing: kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Mọi trang phục đổi trả đều được kiểm tra kỹ lỗi trước khi đưa lại lên giá treo.</em>"
   },
   {
     "id": 160,
@@ -2401,7 +2401,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "calculating"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Parking fees</code> + cơ chế tự động → chia <strong>bị động hiện tại đơn</strong> → <strong>are calculated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phí đỗ xe được tính tự động thông qua camera nhận diện biển số ở cổng ra phía bắc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>Parking fees</code> + cơ chế tự động → chia <strong>bị động hiện tại đơn</strong> → <strong>are calculated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>calculating</code> (V-ing: tính toán)<br><br><strong>Dịch câu:</strong><br><em>Phí đỗ xe được tính tự động thông qua camera nhận diện biển số ở cổng ra phía bắc.</em>"
   },
   {
     "id": 161,
@@ -2416,7 +2416,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "altering"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số ít <code>The conference schedule</code> (lịch trình hội nghị được thay đổi) và sự việc xảy ra trong quá khứ nên chia bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was altered</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was altered</strong>.<br><br><strong>Dịch câu:</strong><br><em>Lịch trình hội nghị đã được thay đổi vì sự gián đoạn đi lại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số ít <code>The conference schedule</code> (lịch trình hội nghị được thay đổi) và sự việc xảy ra trong quá khứ nên chia bị động ở Quá khứ đơn: 'was + V3/ed' → chọn <code>was altered</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">was altered</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has altered</code> (HTHT: đã thay đổi)<br>&nbsp;&nbsp;– <code>altering</code> (V-ing: thay đổi)<br><br><strong>Dịch câu:</strong><br><em>Lịch trình hội nghị đã được thay đổi vì sự gián đoạn đi lại.</em>"
   },
   {
     "id": 162,
@@ -2431,7 +2431,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "are being mounted"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>during today's afternoon shift</code> + chủ ngữ vật → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being mounted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các tấm tiêu âm mới đang được gắn dọc tường phía tây phòng thu trong ca chiều nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>during today's afternoon shift</code> + chủ ngữ vật → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being mounted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are mounting</code> (HTTD: đang gắn, lắp)<br><br><strong>Dịch câu:</strong><br><em>Các tấm tiêu âm mới đang được gắn dọc tường phía tây phòng thu trong ca chiều nay.</em>"
   },
   {
     "id": 163,
@@ -2446,7 +2446,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "migrates"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By next Thursday</code> + chủ ngữ vật → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been migrated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước thứ Năm tới, mọi máy trạm để bàn sẽ được chuyển xong sang mạng mã hóa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By next Thursday</code> + chủ ngữ vật → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been migrated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has migrated</code> (HTHT: đã chuyển đổi hệ thống)<br>&nbsp;&nbsp;– <code>migrates</code> (V-s/es: chuyển đổi hệ thống)<br><br><strong>Dịch câu:</strong><br><em>Trước thứ Năm tới, mọi máy trạm để bàn sẽ được chuyển xong sang mạng mã hóa.</em>"
   },
   {
     "id": 164,
@@ -2461,7 +2461,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "design"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số nhiều <code>The database security measures</code> (các biện pháp an ninh cơ sở dữ liệu) nhận hành động thiết kế ở hiện tại đơn nên chia bị động: 'are + V3/ed' → chọn <code>are designed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are designed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các biện pháp an ninh cơ sở dữ liệu được thiết kế để bảo vệ thông tin người dùng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ chỉ vật số nhiều <code>The database security measures</code> (các biện pháp an ninh cơ sở dữ liệu) nhận hành động thiết kế ở hiện tại đơn nên chia bị động: 'are + V3/ed' → chọn <code>are designed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are designed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are designing</code> (HTTD: đang thiết kế)<br><br><strong>Dịch câu:</strong><br><em>Các biện pháp an ninh cơ sở dữ liệu được thiết kế để bảo vệ thông tin người dùng.</em>"
   },
   {
     "id": 165,
@@ -2476,7 +2476,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "into"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định đi với giới từ riêng: <code>be impressed with</code> (ấn tượng với) → chọn <strong>with</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người tham dự hội nghị rất ấn tượng với phần minh họa của diễn giả chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định đi với giới từ riêng: <code>be impressed with</code> (ấn tượng với) → chọn <strong>with</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>from</code> (prep: từ)<br>&nbsp;&nbsp;– <code>of</code> (prep: của)<br>&nbsp;&nbsp;– <code>into</code> (prep: vào)<br><br><strong>Dịch câu:</strong><br><em>Người tham dự hội nghị rất ấn tượng với phần minh họa của diễn giả chính.</em>"
   },
   {
     "id": 166,
@@ -2491,7 +2491,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "occurring"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>occur</code> là <strong>nội động từ</strong> (không bao giờ chia bị động!) → chọn chủ động <strong>occur</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sự chậm trễ vận chuyển bất ngờ xảy ra mỗi khi sương mù dày làm đình trệ giao thông cảng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>occur</code> là <strong>nội động từ</strong> (không bao giờ chia bị động!) → chọn chủ động <strong>occur</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are occurred</code> (HT bị động: được xảy ra)<br>&nbsp;&nbsp;– <code>were occurred</code> (QK bị động: đã được xảy ra)<br>&nbsp;&nbsp;– <code>occurring</code> (V-ing: xảy ra)<br><br><strong>Dịch câu:</strong><br><em>Sự chậm trễ vận chuyển bất ngờ xảy ra mỗi khi sương mù dày làm đình trệ giao thông cảng.</em>"
   },
   {
     "id": 167,
@@ -2506,7 +2506,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "handling"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>should</code> + chủ ngữ vật <code>Hazardous laboratory solvents</code> → chọn <strong>be handled</strong>.<br><br><strong>Dịch câu:</strong><br><em>Dung môi phòng thí nghiệm nguy hại nên được xử lý nghiêm ngặt theo quy định an toàn liên bang.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>should</code> + chủ ngữ vật <code>Hazardous laboratory solvents</code> → chọn <strong>be handled</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>handling</code> (V-ing: xử lý)<br><br><strong>Dịch câu:</strong><br><em>Dung môi phòng thí nghiệm nguy hại nên được xử lý nghiêm ngặt theo quy định an toàn liên bang.</em>"
   },
   {
     "id": 168,
@@ -2521,7 +2521,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was being edited"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang biên tập thì <code>ran out</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>was being edited</strong>.<br><br><strong>Dịch câu:</strong><br><em>Video phát biểu chính cuối cùng đang được biên tập thì pin laptop bất ngờ cạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang biên tập thì <code>ran out</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>was being edited</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is editing</code> (HTTD: đang chỉnh sửa)<br>&nbsp;&nbsp;– <code>edits</code> (V-s/es: chỉnh sửa)<br><br><strong>Dịch câu:</strong><br><em>Video phát biểu chính cuối cùng đang được biên tập thì pin laptop bất ngờ cạn.</em>"
   },
   {
     "id": 169,
@@ -2536,7 +2536,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "retire"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since Ms. Nguyen assumed...</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been retired</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một vài chính sách lỗi thời đã được bãi bỏ kể từ khi bà Nguyễn tiếp quản hồi tháng Ba.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since Ms. Nguyen assumed...</code> + chủ ngữ vật → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>have been retired</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have retired</code> (HTHT: đã nghỉ hưu)<br><br><strong>Dịch câu:</strong><br><em>Một vài chính sách lỗi thời đã được bãi bỏ kể từ khi bà Nguyễn tiếp quản hồi tháng Ba.</em>"
   },
   {
     "id": 170,
@@ -2551,7 +2551,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is equipped"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be equipped with</code> (được trang bị) → chọn <strong>is equipped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khán phòng phát biểu chính được trang bị tai nghe phiên dịch song song.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be equipped with</code> (được trang bị) → chọn <strong>is equipped</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>equips</code> (V-s/es: trang bị)<br>&nbsp;&nbsp;– <code>equipping</code> (V-ing: trang bị)<br><br><strong>Dịch câu:</strong><br><em>Khán phòng phát biểu chính được trang bị tai nghe phiên dịch song song.</em>"
   },
   {
     "id": 171,
@@ -2566,7 +2566,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "to"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be crowded with</code> (đông đúc) → chọn <strong>with</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các cửa hàng bán lẻ của chúng tôi đông nghịt khách mua sớm trong đợt giảm giá thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be crowded with</code> (đông đúc) → chọn <strong>with</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>by</code> (prep: bởi)<br>&nbsp;&nbsp;– <code>at</code> (prep: tại)<br>&nbsp;&nbsp;– <code>to</code> (prep: đến/cho)<br><br><strong>Dịch câu:</strong><br><em>Các cửa hàng bán lẻ của chúng tôi đông nghịt khách mua sớm trong đợt giảm giá thứ Sáu.</em>"
   },
   {
     "id": 172,
@@ -2581,7 +2581,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "remaining"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>remain</code> là <strong>nội động từ / động từ nối</strong> (không chia bị động!) → chọn chủ động <strong>remains</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng đọc phía đông của thư viện vẫn mở cửa đến 9 giờ tối các ngày trong tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>remain</code> là <strong>nội động từ / động từ nối</strong> (không chia bị động!) → chọn chủ động <strong>remains</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is remained</code> (HT bị động: được vẫn còn)<br>&nbsp;&nbsp;– <code>was remained</code> (QK bị động: đã được vẫn còn)<br>&nbsp;&nbsp;– <code>remaining</code> (V-ing: vẫn còn)<br><br><strong>Dịch câu:</strong><br><em>Phòng đọc phía đông của thư viện vẫn mở cửa đến 9 giờ tối các ngày trong tuần.</em>"
   },
   {
     "id": 173,
@@ -2596,7 +2596,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "confirming"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + tác nhân <code>by the CFO</code> → chọn <strong>be confirmed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Con số thưởng cuối cùng sẽ được giám đốc tài chính xác nhận sau khi chốt sổ cuối năm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + tác nhân <code>by the CFO</code> → chọn <strong>be confirmed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>confirming</code> (V-ing: xác nhận)<br><br><strong>Dịch câu:</strong><br><em>Con số thưởng cuối cùng sẽ được giám đốc tài chính xác nhận sau khi chốt sổ cuối năm.</em>"
   },
   {
     "id": 174,
@@ -2611,7 +2611,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "was chosen"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm tác nhân <code>by a panel of five international judges</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was chosen</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản vẽ kiến trúc đoạt giải đã được hội đồng gồm năm giám khảo quốc tế lựa chọn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm tác nhân <code>by a panel of five international judges</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was chosen</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is choosing</code> (HTTD: đang lựa chọn)<br>&nbsp;&nbsp;– <code>chooses</code> (V-s/es: lựa chọn)<br><br><strong>Dịch câu:</strong><br><em>Bản vẽ kiến trúc đoạt giải đã được hội đồng gồm năm giám khảo quốc tế lựa chọn.</em>"
   },
   {
     "id": 175,
@@ -2626,7 +2626,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "expecting"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be expected of sb</code> (được kỳ vọng từ ai) → chọn <strong>is expected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Việc tuân thủ nghiêm ngặt sổ tay an toàn cập nhật được kỳ vọng ở mọi nhà thầu phòng thí nghiệm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động <code>be expected of sb</code> (được kỳ vọng từ ai) → chọn <strong>is expected</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>expects</code> (V-s/es: mong đợi)<br>&nbsp;&nbsp;– <code>expecting</code> (V-ing: mong đợi)<br><br><strong>Dịch câu:</strong><br><em>Việc tuân thủ nghiêm ngặt sổ tay an toàn cập nhật được kỳ vọng ở mọi nhà thầu phòng thí nghiệm.</em>"
   },
   {
     "id": 176,
@@ -2641,7 +2641,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "displaying"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>The revised transit map</code> + không có tân ngữ sau chỗ trống → chia <strong>bị động</strong> → chọn <strong>is displayed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản đồ giao thông sửa đổi được trưng bày trực tiếp trên bảng thông báo sân ga.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>The revised transit map</code> + không có tân ngữ sau chỗ trống → chia <strong>bị động</strong> → chọn <strong>is displayed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>displays</code> (V-s/es: trưng bày)<br>&nbsp;&nbsp;– <code>displaying</code> (V-ing: trưng bày)<br><br><strong>Dịch câu:</strong><br><em>Bản đồ giao thông sửa đổi được trưng bày trực tiếp trên bảng thông báo sân ga.</em>"
   },
   {
     "id": 177,
@@ -2656,7 +2656,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "fixing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>must</code> + chủ ngữ vật <code>The broken handrail</code> → chọn <strong>be fixed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tay vịn bị gãy phải được sửa ngay lập tức để ngăn chấn thương ở cầu thang.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>must</code> + chủ ngữ vật <code>The broken handrail</code> → chọn <strong>be fixed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>fixing</code> (V-ing: sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Tay vịn bị gãy phải được sửa ngay lập tức để ngăn chấn thương ở cầu thang.</em>"
   },
   {
     "id": 178,
@@ -2671,7 +2671,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is issuing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>yesterday afternoon</code> + chủ ngữ vật <code>The merger press release</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was issued</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thông cáo báo chí về vụ sáp nhập được phát hành ngay sau giờ đóng cửa giao dịch chiều qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>yesterday afternoon</code> + chủ ngữ vật <code>The merger press release</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was issued</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>issues</code> (V-s/es: phát hành)<br>&nbsp;&nbsp;– <code>is issuing</code> (HTTD: đang phát hành)<br><br><strong>Dịch câu:</strong><br><em>Thông cáo báo chí về vụ sáp nhập được phát hành ngay sau giờ đóng cửa giao dịch chiều qua.</em>"
   },
   {
     "id": 179,
@@ -2686,7 +2686,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "receive"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>a modest housing stipend</code> → chia <strong>chủ động</strong> → chọn <strong>receive</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả thực tập sinh mùa vụ đều nhận được khoản phụ cấp nhà ở nhỏ trong học kỳ hè.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp <code>a modest housing stipend</code> → chia <strong>chủ động</strong> → chọn <strong>receive</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>been received</code> (V-pp bị động sai (nội ĐT): đã được nhận được)<br>&nbsp;&nbsp;– <code>are received</code> (HT bị động: được nhận được)<br>&nbsp;&nbsp;– <code>were received</code> (QK bị động: đã được nhận được)<br><br><strong>Dịch câu:</strong><br><em>Tất cả thực tập sinh mùa vụ đều nhận được khoản phụ cấp nhà ở nhỏ trong học kỳ hè.</em>"
   },
   {
     "id": 180,
@@ -2701,7 +2701,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "distributing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>earlier this week</code> + chủ ngữ vật <code>A revised seating diagram</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was distributed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sơ đồ chỗ ngồi sửa đổi đã được gửi email cho tất cả đơn vị triển lãm đầu tuần này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>earlier this week</code> + chủ ngữ vật <code>A revised seating diagram</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was distributed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>distributes</code> (V-s/es: phân phối)<br>&nbsp;&nbsp;– <code>distributing</code> (V-ing: phân phối)<br><br><strong>Dịch câu:</strong><br><em>Sơ đồ chỗ ngồi sửa đổi đã được gửi email cho tất cả đơn vị triển lãm đầu tuần này.</em>"
   },
   {
     "id": 181,
@@ -2716,7 +2716,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "updated"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>at the moment</code> kết hợp với chủ ngữ chỉ vật số ít <code>The server network</code> (mạng máy chủ đang được cập nhật) yêu cầu chia bị động ở Hiện tại tiếp diễn: 'is being + V3/ed' → chọn <code>is being updated</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">is being updated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mạng máy chủ đang được cập nhật bởi bộ phận công nghệ thông tin vào lúc này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>at the moment</code> kết hợp với chủ ngữ chỉ vật số ít <code>The server network</code> (mạng máy chủ đang được cập nhật) yêu cầu chia bị động ở Hiện tại tiếp diễn: 'is being + V3/ed' → chọn <code>is being updated</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">is being updated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>updates</code> (V-s/es: cập nhật)<br>&nbsp;&nbsp;– <code>is updating</code> (HTTD: đang cập nhật)<br><br><strong>Dịch câu:</strong><br><em>Mạng máy chủ đang được cập nhật bởi bộ phận công nghệ thông tin vào lúc này.</em>"
   },
   {
     "id": 182,
@@ -2731,7 +2731,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is filing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>so far this quarter</code> + chủ ngữ <code>No formal complaint</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>has been filed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chưa có khiếu nại chính thức nào được nộp về dịch vụ giao hàng tính đến nay trong quý này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>so far this quarter</code> + chủ ngữ <code>No formal complaint</code> → chia <strong>bị động hiện tại hoàn thành</strong> → <strong>has been filed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has filed</code> (HTHT: đã nộp, lưu hồ sơ)<br>&nbsp;&nbsp;– <code>is filing</code> (HTTD: đang nộp, lưu hồ sơ)<br><br><strong>Dịch câu:</strong><br><em>Chưa có khiếu nại chính thức nào được nộp về dịch vụ giao hàng tính đến nay trong quý này.</em>"
   },
   {
     "id": 183,
@@ -2761,7 +2761,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "with"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be pleased with</code> (hài lòng với) → chọn <strong>with</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả quản lý khu vực đều hài lòng với tỷ lệ gia hạn mạnh mẽ trong quý tư.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm bị động cố định <code>be pleased with</code> (hài lòng với) → chọn <strong>with</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>in</code> (prep: trong)<br>&nbsp;&nbsp;– <code>at</code> (prep: tại)<br>&nbsp;&nbsp;– <code>about</code> (prep: về)<br><br><strong>Dịch câu:</strong><br><em>Tất cả quản lý khu vực đều hài lòng với tỷ lệ gia hạn mạnh mẽ trong quý tư.</em>"
   },
   {
     "id": 185,
@@ -2776,7 +2776,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been launched"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp phía sau <code>an ambitious mentorship initiative</code> → bắt buộc chia <strong>chủ động</strong> → chọn <strong>launched</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám đốc khu vực đã khởi xướng một chương trình cố vấn đầy tham vọng cho chi nhánh Tokyo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Có tân ngữ trực tiếp phía sau <code>an ambitious mentorship initiative</code> → bắt buộc chia <strong>chủ động</strong> → chọn <strong>launched</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was launched</code> (QK bị động: đã được ra mắt)<br>&nbsp;&nbsp;– <code>is launched</code> (HT bị động: được ra mắt)<br>&nbsp;&nbsp;– <code>been launched</code> (V-pp bị động sai (nội ĐT): đã được ra mắt)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc khu vực đã khởi xướng một chương trình cố vấn đầy tham vọng cho chi nhánh Tokyo.</em>"
   },
   {
     "id": 186,
@@ -2791,7 +2791,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "be obtained"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>can</code> + chủ ngữ vật <code>Replacement access badges</code> → chọn <strong>be obtained</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thẻ ra vào thay thế có thể được nhận tại bàn bảo vệ sảnh trước trong giờ hành chính các ngày trong tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>can</code> + chủ ngữ vật <code>Replacement access badges</code> → chọn <strong>be obtained</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>obtaining</code> (V-ing: đạt được)<br><br><strong>Dịch câu:</strong><br><em>Thẻ ra vào thay thế có thể được nhận tại bàn bảo vệ sảnh trước trong giờ hành chính các ngày trong tuần.</em>"
   },
   {
     "id": 187,
@@ -2806,7 +2806,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "conducting"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm chỉ tần suất <code>every six months</code> kết hợp với chủ ngữ chỉ vật số ít <code>session</code> (buổi đào tạo được tiến hành) ở Hiện tại đơn yêu cầu chia bị động: 'is + V3/ed' → chọn <code>is conducted</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">is conducted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Buổi đào tạo an toàn cho nhân viên được tiến hành sáu tháng một lần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm chỉ tần suất <code>every six months</code> kết hợp với chủ ngữ chỉ vật số ít <code>session</code> (buổi đào tạo được tiến hành) ở Hiện tại đơn yêu cầu chia bị động: 'is + V3/ed' → chọn <code>is conducted</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">is conducted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>conducts</code> (V-s/es: tiến hành)<br>&nbsp;&nbsp;– <code>conducting</code> (V-ing: tiến hành)<br><br><strong>Dịch câu:</strong><br><em>Buổi đào tạo an toàn cho nhân viên được tiến hành sáu tháng một lần.</em>"
   },
   {
     "id": 188,
@@ -2821,7 +2821,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "will have been converted"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm tương lai <code>By 2029</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been converted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến năm 2029, toàn bộ hồ sơ giấy nhân viên sẽ được chuyển đổi xong sang hồ sơ số.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm tương lai <code>By 2029</code> → chia <strong>bị động tương lai hoàn thành</strong> → <strong>will have been converted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>scanned</code> (V-ed/pp: quét)<br>&nbsp;&nbsp;– <code>has scanned</code> (HTHT: đã quét)<br>&nbsp;&nbsp;– <code>scan</code> (V: quét)<br><br><strong>Dịch câu:</strong><br><em>Tính đến năm 2029, toàn bộ hồ sơ giấy nhân viên sẽ được chuyển đổi xong sang hồ sơ số.</em>"
   },
   {
     "id": 189,
@@ -2836,7 +2836,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "advising"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be advised to V</code> (được khuyên nên) → chọn <strong>are advised</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ứng viên được khuyên nên đính kèm hai người tham chiếu là cấp trên trực tiếp gần đây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be advised to V</code> (được khuyên nên) → chọn <strong>are advised</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>advising</code> (V-ing: khuyên)<br><br><strong>Dịch câu:</strong><br><em>Ứng viên được khuyên nên đính kèm hai người tham chiếu là cấp trên trực tiếp gần đây.</em>"
   },
   {
     "id": 190,
@@ -2851,7 +2851,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "tests"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>tested</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước đêm tiệc, bà Cho đã nhờ đội âm thanh kiểm tra micro bục phát biểu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thể sai khiến bị động <code>have + sth + V3/ed</code> → chọn <strong>tested</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>testing</code> (V-ing: kiểm tra)<br>&nbsp;&nbsp;– <code>tests</code> (V-s/es: kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Trước đêm tiệc, bà Cho đã nhờ đội âm thanh kiểm tra micro bục phát biểu.</em>"
   },
   {
     "id": 191,
@@ -2866,7 +2866,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "fell"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>fall</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động quá khứ đơn <strong>fell</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giá vải bán buôn đã giảm mạnh sau đợt thu hoạch bông mùa thu bị hụt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• <code>fall</code> là <strong>nội động từ</strong> (không chia bị động!) → chọn chủ động quá khứ đơn <strong>fell</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were fallen</code> (QK bị động: đã được giảm, rơi)<br>&nbsp;&nbsp;– <code>are fallen</code> (HT bị động: được giảm, rơi)<br>&nbsp;&nbsp;– <code>have been fallen</code> (HTHT bị động: đã được giảm, rơi)<br><br><strong>Dịch câu:</strong><br><em>Giá vải bán buôn đã giảm mạnh sau đợt thu hoạch bông mùa thu bị hụt.</em>"
   },
   {
     "id": 192,
@@ -2881,7 +2881,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "including"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>must</code> + chủ ngữ vật → chọn <strong>be included</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giấy bảo hành phải được đính kèm cùng mọi yêu cầu sửa chữa gửi đến.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>must</code> + chủ ngữ vật → chọn <strong>be included</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>including</code> (V-ing: bao gồm)<br><br><strong>Dịch câu:</strong><br><em>Giấy bảo hành phải được đính kèm cùng mọi yêu cầu sửa chữa gửi đến.</em>"
   },
   {
     "id": 193,
@@ -2896,7 +2896,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "baking"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu định kỳ <code>every morning</code> + chủ ngữ vật <code>Fresh pastries</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are baked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bánh ngọt tươi được nướng mỗi sáng tại tiệm bánh chủ lực trên phố Maple.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu định kỳ <code>every morning</code> + chủ ngữ vật <code>Fresh pastries</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are baked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>baking</code> (V-ing: nướng)<br><br><strong>Dịch câu:</strong><br><em>Bánh ngọt tươi được nướng mỗi sáng tại tiệm bánh chủ lực trên phố Maple.</em>"
   },
   {
     "id": 194,
@@ -2911,7 +2911,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "repairs"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bị ngắt bởi <code>when ... stopped by yesterday</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>was being repaired</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy lạnh hỏng đang được sửa chữa thì giám đốc khu vực ghé qua hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bị ngắt bởi <code>when ... stopped by yesterday</code> → chia <strong>bị động quá khứ tiếp diễn</strong> → <strong>was being repaired</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is repaired</code> (HT bị động: được sửa chữa)<br>&nbsp;&nbsp;– <code>repairs</code> (V-s/es: sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Máy lạnh hỏng đang được sửa chữa thì giám đốc khu vực ghé qua hôm qua.</em>"
   },
   {
     "id": 195,
@@ -2926,7 +2926,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "is bathed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be bathed in</code> (ngập tràn trong ánh sáng) → chọn <strong>is bathed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vườn tượng của bảo tàng ngập tràn ánh đèn năng lượng mặt trời dịu nhẹ sau khi mặt trời lặn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>be bathed in</code> (ngập tràn trong ánh sáng) → chọn <strong>is bathed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>bathes</code> (V-s/es: tắm rửa)<br>&nbsp;&nbsp;– <code>bathing</code> (V-ing: tắm rửa)<br><br><strong>Dịch câu:</strong><br><em>Vườn tượng của bảo tàng ngập tràn ánh đèn năng lượng mặt trời dịu nhẹ sau khi mặt trời lặn.</em>"
   },
   {
     "id": 196,
@@ -2941,7 +2941,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "been increased"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Không có tác nhân, <code>increase</code> nội động từ ('tăng lên') → chia <strong>chủ động</strong> quá khứ đơn → chọn <strong>increased</strong>.<br><br><strong>Dịch câu:</strong><br><em>Doanh số trà hữu cơ đã tăng đều đặn suốt quý mùa hè.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Không có tác nhân, <code>increase</code> nội động từ ('tăng lên') → chia <strong>chủ động</strong> quá khứ đơn → chọn <strong>increased</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>were increased</code> (QK bị động: đã được tăng lên)<br>&nbsp;&nbsp;– <code>are increased</code> (HT bị động: được tăng lên)<br>&nbsp;&nbsp;– <code>been increased</code> (V-pp bị động sai (nội ĐT): đã được tăng lên)<br><br><strong>Dịch câu:</strong><br><em>Doanh số trà hữu cơ đã tăng đều đặn suốt quý mùa hè.</em>"
   },
   {
     "id": 197,
@@ -2956,7 +2956,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "issue"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + <code>to accredited journalists</code> → chọn <strong>be issued</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thẻ báo chí sẽ được phát cho các nhà báo được công nhận từ 8 giờ sáng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> + <code>to accredited journalists</code> → chọn <strong>be issued</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>issuing</code> (V-ing: phát hành)<br><br><strong>Dịch câu:</strong><br><em>Thẻ báo chí sẽ được phát cho các nhà báo được công nhận từ 8 giờ sáng.</em>"
   },
   {
     "id": 198,
@@ -2971,7 +2971,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "conducting"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>each November</code> + tác nhân <code>by department supervisors</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are conducted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đánh giá hiệu suất nhân viên hàng năm được tiến hành mỗi tháng 11 bởi trưởng bộ phận.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>each November</code> + tác nhân <code>by department supervisors</code> → chia <strong>bị động hiện tại đơn</strong> → <strong>are conducted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>conducting</code> (V-ing: tiến hành)<br><br><strong>Dịch câu:</strong><br><em>Đánh giá hiệu suất nhân viên hàng năm được tiến hành mỗi tháng 11 bởi trưởng bộ phận.</em>"
   },
   {
     "id": 199,
@@ -2986,7 +2986,7 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "refreshing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kế hoạch đang triển khai mùa xuân này (<code>this spring</code>) → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being refreshed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Toàn bộ biển hiệu chi nhánh khu vực đang được làm mới mùa xuân này theo logo công ty mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kế hoạch đang triển khai mùa xuân này (<code>this spring</code>) → chia <strong>bị động hiện tại tiếp diễn</strong> → <strong>are being refreshed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>refreshing</code> (V-ing: làm mới)<br><br><strong>Dịch câu:</strong><br><em>Toàn bộ biển hiệu chi nhánh khu vực đang được làm mới mùa xuân này theo logo công ty mới.</em>"
   },
   {
     "id": 200,
@@ -3001,6 +3001,6 @@ window.TOEIC_GRAMMAR_BANKS[6] = [
       "D": "duplicating"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>The shipment invoice</code> + <code>by mistake</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was duplicated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hóa đơn lô hàng đã bị lập trùng hai lần do nhầm lẫn trong đợt thanh toán hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ vật <code>The shipment invoice</code> + <code>by mistake</code> → chia <strong>bị động quá khứ đơn</strong> → <strong>was duplicated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>duplicates</code> (V-s/es: sao trùng)<br>&nbsp;&nbsp;– <code>duplicating</code> (V-ing: sao trùng)<br><br><strong>Dịch câu:</strong><br><em>Hóa đơn lô hàng đã bị lập trùng hai lần do nhầm lẫn trong đợt thanh toán hôm qua.</em>"
   }
 ];

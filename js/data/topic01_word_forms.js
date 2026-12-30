@@ -75,7 +75,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "alternatives"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau từ hạn định <code>all</code> nên chỗ trống cần điền một danh từ số nhiều hoặc danh từ không đếm được. <code>alternatives</code> (các lựa chọn thay thế) là danh từ số nhiều phù hợp ngữ nghĩa.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">alternatives</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi đưa ra quyết định, chúng ta nên cân nhắc tất cả các phương án thay thế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau từ hạn định <code>all</code> nên chỗ trống cần điền một danh từ số nhiều hoặc danh từ không đếm được. <code>alternatives</code> (các lựa chọn thay thế) là danh từ số nhiều phù hợp ngữ nghĩa.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">alternatives</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>alternated</code> (v-ed: đã luân phiên)<br>&nbsp;&nbsp;– <code>alternate</code> (adj/v: luân phiên, thay thế)<br>&nbsp;&nbsp;– <code>alternatively</code> (adv: hoặc là, mặt khác)<br><br><strong>Dịch câu:</strong><br><em>Trước khi đưa ra quyết định, chúng ta nên cân nhắc tất cả các phương án thay thế.</em>"
   },
   {
     "id": 6,
@@ -90,7 +90,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "excellence"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước cụm danh từ <code>working condition</code> → cần một tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">excellent</strong> (xuất sắc, tốt).<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải đảm bảo rằng tất cả máy móc đều được bảo dưỡng ở điều kiện hoạt động tốt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước cụm danh từ <code>working condition</code> → cần một tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">excellent</strong> (xuất sắc, tốt).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>excellently</code> (adv: xuất sắc)<br>&nbsp;&nbsp;– <code>excellence</code> (n: sự xuất sắc)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải đảm bảo rằng tất cả máy móc đều được bảo dưỡng ở điều kiện hoạt động tốt.</em>"
   },
   {
     "id": 7,
@@ -105,7 +105,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "smoothly"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ hành động <code>runs</code> để bổ nghĩa cho hành động đó nên vị trí trống cần điền trạng từ. <code>smoothly</code> là trạng từ chỉ sự trơn tru, mượt mà.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">smoothly</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chương trình phần mềm mới chạy một cách trơn tru trên hệ điều hành đã được cập nhật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ hành động <code>runs</code> để bổ nghĩa cho hành động đó nên vị trí trống cần điền trạng từ. <code>smoothly</code> là trạng từ chỉ sự trơn tru, mượt mà.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">smoothly</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>smoother</code> (adj comp: trơn tru hơn)<br>&nbsp;&nbsp;– <code>smoothness</code> (n: sự trơn tru)<br><br><strong>Dịch câu:</strong><br><em>Chương trình phần mềm mới chạy một cách trơn tru trên hệ điều hành đã được cập nhật.</em>"
   },
   {
     "id": 8,
@@ -135,7 +135,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "pleased"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ sở hữu <code>her</code> và làm tân ngữ cho động từ <code>expressed</code> nên cần điền một danh từ. <code>pleasure</code> là danh từ chỉ sự hài lòng, niềm vui thích.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">pleasure</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người giám sát đã bày tỏ sự hài lòng của mình với các kết quả của dự án.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ sở hữu <code>her</code> và làm tân ngữ cho động từ <code>expressed</code> nên cần điền một danh từ. <code>pleasure</code> là danh từ chỉ sự hài lòng, niềm vui thích.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">pleasure</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>please</code> (v: làm hài lòng)<br>&nbsp;&nbsp;– <code>pleasant</code> (adj: dễ chịu)<br>&nbsp;&nbsp;– <code>pleased</code> (adj: hài lòng)<br><br><strong>Dịch câu:</strong><br><em>Người giám sát đã bày tỏ sự hài lòng của mình với các kết quả của dự án.</em>"
   },
   {
     "id": 10,
@@ -150,7 +150,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "respected"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và trước giới từ <code>of</code> nên vị trí trống cần điền một danh từ. <code>respect</code> là danh từ chỉ sự tôn trọng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">respect</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người quản lý mới đã nhận được sự tôn trọng của tất cả các thành viên trong nhóm của cô ấy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và trước giới từ <code>of</code> nên vị trí trống cần điền một danh từ. <code>respect</code> là danh từ chỉ sự tôn trọng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">respect</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>respectfully</code> (adv: một cách tôn trọng)<br>&nbsp;&nbsp;– <code>respectful</code> (adj: lễ phép)<br>&nbsp;&nbsp;– <code>respected</code> (adj: được kính trọng)<br><br><strong>Dịch câu:</strong><br><em>Người quản lý mới đã nhận được sự tôn trọng của tất cả các thành viên trong nhóm của cô ấy.</em>"
   },
   {
     "id": 11,
@@ -165,7 +165,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "clarify"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ hành động <code>speak</code> để bổ nghĩa cho cách thức nói nên cần điền trạng từ. <code>clearly</code> là trạng từ chỉ sự rõ ràng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">clearly</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nói một cách rõ ràng trong suốt buổi chuyên đề để mọi người có thể nghe thấy bạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ hành động <code>speak</code> để bổ nghĩa cho cách thức nói nên cần điền trạng từ. <code>clearly</code> là trạng từ chỉ sự rõ ràng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">clearly</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>clearness</code> (n: sự rõ ràng)<br>&nbsp;&nbsp;– <code>clarify</code> (v: làm rõ)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nói một cách rõ ràng trong suốt buổi chuyên đề để mọi người có thể nghe thấy bạn.</em>"
   },
   {
     "id": 12,
@@ -210,7 +210,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "compact"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau động từ liên kết <code>is</code> và trạng từ <code>fully</code> → cần điền một tính từ.<br>- Cấu trúc: <code>be compatible with something</code> (tương thích với cái gì).<br>- Chọn tính từ <strong class=\"hl-vocab\">compatible</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phần mềm mới hoàn toàn tương thích với tất cả các hệ điều hành lớn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau động từ liên kết <code>is</code> và trạng từ <code>fully</code> → cần điền một tính từ.<br>- Cấu trúc: <code>be compatible with something</code> (tương thích với cái gì).<br>- Chọn tính từ <strong class=\"hl-vocab\">compatible</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>compatibility</code> (n: tính tương thích)<br>&nbsp;&nbsp;– <code>compatibly</code> (adv: tương thích)<br>&nbsp;&nbsp;– <code>compact</code> (adj: nhỏ gọn)<br><br><strong>Dịch câu:</strong><br><em>Phần mềm mới hoàn toàn tương thích với tất cả các hệ điều hành lớn.</em>"
   },
   {
     "id": 15,
@@ -270,7 +270,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "efficacious"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>work</code> → cần một trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">efficiently</strong> (một cách hiệu quả).<br><br><strong>Dịch câu:</strong><br><em>Các hướng dẫn mới được thiết kế để giúp nhân viên làm việc hiệu quả hơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>work</code> → cần một trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">efficiently</strong> (một cách hiệu quả).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>efficiency</code> (n: hiệu suất)<br>&nbsp;&nbsp;– <code>efficacious</code> (adj: hữu hiệu)<br><br><strong>Dịch câu:</strong><br><em>Các hướng dẫn mới được thiết kế để giúp nhân viên làm việc hiệu quả hơn.</em>"
   },
   {
     "id": 19,
@@ -360,7 +360,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "attended"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ sở hữu <code>your</code> nên vị trí trống cần điền một danh từ. Ở đây <code>attendance</code> (sự tham dự) phù hợp ngữ cảnh hơn danh từ chỉ người <code>attendant</code> (người phục vụ).<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">attendance</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng xác nhận sự tham dự của bạn bằng cách trả lời email này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ sở hữu <code>your</code> nên vị trí trống cần điền một danh từ. Ở đây <code>attendance</code> (sự tham dự) phù hợp ngữ cảnh hơn danh từ chỉ người <code>attendant</code> (người phục vụ).<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">attendance</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>attended</code> (v-ed: đã tham dự)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng xác nhận sự tham dự của bạn bằng cách trả lời email này.</em>"
   },
   {
     "id": 25,
@@ -390,7 +390,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "remarked"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước tính từ <code>detailed</code> để bổ nghĩa cho tính từ đó nên cần điền trạng từ. <code>remarkably</code> là trạng từ chỉ mức độ đáng kể, đặc biệt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">remarkably</strong>.<br><br><strong>Dịch câu:</strong><br><em>Báo cáo tài chính chi tiết một cách đáng ngạc nhiên và dễ hiểu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước tính từ <code>detailed</code> để bổ nghĩa cho tính từ đó nên cần điền trạng từ. <code>remarkably</code> là trạng từ chỉ mức độ đáng kể, đặc biệt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">remarkably</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>remarkable</code> (adj: đáng chú ý)<br>&nbsp;&nbsp;– <code>remarked</code> (v-ed: đã nhận xét)<br><br><strong>Dịch câu:</strong><br><em>Báo cáo tài chính chi tiết một cách đáng ngạc nhiên và dễ hiểu.</em>"
   },
   {
     "id": 27,
@@ -420,7 +420,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "efficacious"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ <code>office</code> để làm tân ngữ bổ nghĩa cho động từ <code>improve</code> nên cần điền danh từ. <code>efficiency</code> là danh từ chỉ hiệu suất hoặc hiệu quả làm việc.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">efficiency</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hệ thống mới được phát triển để nâng cao hiệu suất làm việc của văn phòng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ <code>office</code> để làm tân ngữ bổ nghĩa cho động từ <code>improve</code> nên cần điền danh từ. <code>efficiency</code> là danh từ chỉ hiệu suất hoặc hiệu quả làm việc.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">efficiency</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>efficient</code> (adj: hiệu quả)<br>&nbsp;&nbsp;– <code>efficiently</code> (adv: một cách hiệu quả)<br>&nbsp;&nbsp;– <code>efficacious</code> (adj: hữu hiệu)<br><br><strong>Dịch câu:</strong><br><em>Hệ thống mới được phát triển để nâng cao hiệu suất làm việc của văn phòng.</em>"
   },
   {
     "id": 29,
@@ -435,7 +435,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "referring"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ <code>professional</code> và đứng ở vị trí tân ngữ → cần danh từ số nhiều (do có lượng từ <code>at least two</code>).<br>- Chọn danh từ <strong class=\"hl-vocab\">references</strong> (người/thư tham chiếu, chứng nhận).<br><br><strong>Dịch câu:</strong><br><em>Ứng viên phải cung cấp ít nhất hai người tham chiếu chuyên môn cùng với sơ yếu lý lịch của họ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ <code>professional</code> và đứng ở vị trí tân ngữ → cần danh từ số nhiều (do có lượng từ <code>at least two</code>).<br>- Chọn danh từ <strong class=\"hl-vocab\">references</strong> (người/thư tham chiếu, chứng nhận).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>referred</code> (v-ed: đã giới thiệu/nhắc đến)<br>&nbsp;&nbsp;– <code>refers</code> (v: tham khảo, đề cập)<br>&nbsp;&nbsp;– <code>referring</code> (v-ing: nhắc đến)<br><br><strong>Dịch câu:</strong><br><em>Ứng viên phải cung cấp ít nhất hai người tham chiếu chuyên môn cùng với sơ yếu lý lịch của họ.</em>"
   },
   {
     "id": 30,
@@ -450,7 +450,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "effectual"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc động từ liên kết: <code>become + adjective</code> (trở nên như thế nào).<br>- Cụm từ cố định: <code>become effective</code> (có hiệu lực). Chọn tính từ <strong class=\"hl-vocab\">effective</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chính sách mới sẽ bắt đầu có hiệu lực từ sáng thứ Hai tuần tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc động từ liên kết: <code>become + adjective</code> (trở nên như thế nào).<br>- Cụm từ cố định: <code>become effective</code> (có hiệu lực). Chọn tính từ <strong class=\"hl-vocab\">effective</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>effectively</code> (adv: hiệu quả)<br>&nbsp;&nbsp;– <code>effectual</code> (adj: có hiệu lực)<br><br><strong>Dịch câu:</strong><br><em>Chính sách mới sẽ bắt đầu có hiệu lực từ sáng thứ Hai tuần tới.</em>"
   },
   {
     "id": 31,
@@ -480,7 +480,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "documentary"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ <code>additional</code> và làm tân ngữ của động từ <code>requested</code> nên cần điền một danh từ. Danh từ số nhiều <code>documents</code> (các tài liệu) phù hợp ngữ cảnh.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">documents</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận pháp lý đã yêu cầu các tài liệu bổ sung để hoàn tất hợp đồng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ <code>additional</code> và làm tân ngữ của động từ <code>requested</code> nên cần điền một danh từ. Danh từ số nhiều <code>documents</code> (các tài liệu) phù hợp ngữ cảnh.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">documents</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>documenting</code> (v-ing: ghi chép)<br>&nbsp;&nbsp;– <code>documentary</code> (n/adj: phim tài liệu)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận pháp lý đã yêu cầu các tài liệu bổ sung để hoàn tất hợp đồng.</em>"
   },
   {
     "id": 33,
@@ -495,7 +495,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "valuing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>contribution</code> và sau tính từ sở hữu <code>their</code> → cần một tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">valuable</strong> (có giá trị).<br><br><strong>Dịch câu:</strong><br><em>Giám đốc nhân sự đã ca ngợi cả nhóm vì sự đóng góp có giá trị của họ cho dự án.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>contribution</code> và sau tính từ sở hữu <code>their</code> → cần một tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">valuable</strong> (có giá trị).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>valuably</code> (adv: quý giá)<br>&nbsp;&nbsp;– <code>value</code> (n/v: giá trị; coi trọng)<br>&nbsp;&nbsp;– <code>valuing</code> (v-ing: đánh giá cao)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc nhân sự đã ca ngợi cả nhóm vì sự đóng góp có giá trị của họ cho dự án.</em>"
   },
   {
     "id": 34,
@@ -510,7 +510,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "properly"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>operate</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">properly</strong> (một cách chính xác/hoạt động tốt).<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên đang kiểm tra các thiết bị điều hòa để đảm bảo chúng hoạt động tốt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>operate</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">properly</strong> (một cách chính xác/hoạt động tốt).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>properness</code> (n: tính đúng đắn)<br>&nbsp;&nbsp;– <code>propriety</code> (n: sự đúng mực)<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên đang kiểm tra các thiết bị điều hòa để đảm bảo chúng hoạt động tốt.</em>"
   },
   {
     "id": 35,
@@ -557,7 +557,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "cautiously"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>handle</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">cautiously</strong> (một cách cẩn trọng).<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên phòng thí nghiệm phải xử lý tất cả các hóa chất một cách cẩn trọng để ngăn ngừa tai nạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>handle</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">cautiously</strong> (một cách cẩn trọng).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>cautiousness</code> (n: tính thận trọng)<br>&nbsp;&nbsp;– <code>caution</code> (n/v: sự thận trọng; cảnh báo)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên phòng thí nghiệm phải xử lý tất cả các hóa chất một cách cẩn trọng để ngăn ngừa tai nạn.</em>"
   },
   {
     "id": 38,
@@ -602,7 +602,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "brevity"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>speech</code> để bổ nghĩa cho danh từ đó nên vị trí trống cần điền một tính từ. <code>brief</code> là tính từ chỉ sự ngắn gọn.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">brief</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám đốc tiếp thị đã phát biểu một bài thuyết trình ngắn gọn tại buổi chuyên đề thường niên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>speech</code> để bổ nghĩa cho danh từ đó nên vị trí trống cần điền một tính từ. <code>brief</code> là tính từ chỉ sự ngắn gọn.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">brief</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>briefly</code> (adv: ngắn gọn)<br>&nbsp;&nbsp;– <code>briefing</code> (n: buổi họp phổ biến)<br>&nbsp;&nbsp;– <code>brevity</code> (n: sự ngắn gọn)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc tiếp thị đã phát biểu một bài thuyết trình ngắn gọn tại buổi chuyên đề thường niên.</em>"
   },
   {
     "id": 41,
@@ -647,7 +647,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "retiring"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và tính từ <code>sudden</code> làm chủ ngữ cho câu nên cần điền danh từ. <code>retirement</code> là danh từ chỉ sự nghỉ hưu.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">retirement</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sự nghỉ hưu đột ngột của Giám đốc điều hành đã làm ngạc nhiên toàn bộ cộng đồng doanh nghiệp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và tính từ <code>sudden</code> làm chủ ngữ cho câu nên cần điền danh từ. <code>retirement</code> là danh từ chỉ sự nghỉ hưu.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">retirement</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>retired</code> (adj/v-ed: đã nghỉ hưu)<br>&nbsp;&nbsp;– <code>retiring</code> (adj/v-ing: sắp nghỉ hưu; rụt rè)<br><br><strong>Dịch câu:</strong><br><em>Sự nghỉ hưu đột ngột của Giám đốc điều hành đã làm ngạc nhiên toàn bộ cộng đồng doanh nghiệp.</em>"
   },
   {
     "id": 44,
@@ -707,7 +707,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "regulatory"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ bổ nghĩa <code>safety</code> làm tân ngữ cho động từ <code>follow</code> nên cần điền danh từ. Danh từ số nhiều <code>regulations</code> (các quy định) phù hợp ngữ cảnh.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">regulations</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải tuân thủ nghiêm ngặt các quy định an toàn trong phòng thí nghiệm hóa chất.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ bổ nghĩa <code>safety</code> làm tân ngữ cho động từ <code>follow</code> nên cần điền danh từ. Danh từ số nhiều <code>regulations</code> (các quy định) phù hợp ngữ cảnh.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">regulations</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>regulate</code> (v: điều tiết, quy định)<br>&nbsp;&nbsp;– <code>regulators</code> (n: cơ quan quản lý)<br>&nbsp;&nbsp;– <code>regulatory</code> (adj: thuộc quy định)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải tuân thủ nghiêm ngặt các quy định an toàn trong phòng thí nghiệm hóa chất.</em>"
   },
   {
     "id": 48,
@@ -752,7 +752,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "director"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>was</code> và phân từ 2 <code>involved</code> để bổ nghĩa cho mức độ tham gia nên cần điền trạng từ. <code>directly</code> là trạng từ chỉ sự trực tiếp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">directly</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám đốc điều hành đã tham gia một cách trực tiếp vào các cuộc đàm phán hợp đồng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>was</code> và phân từ 2 <code>involved</code> để bổ nghĩa cho mức độ tham gia nên cần điền trạng từ. <code>directly</code> là trạng từ chỉ sự trực tiếp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">directly</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>direction</code> (n: phương hướng, chỉ dẫn)<br>&nbsp;&nbsp;– <code>director</code> (n: giám đốc)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc điều hành đã tham gia một cách trực tiếp vào các cuộc đàm phán hợp đồng.</em>"
   },
   {
     "id": 51,
@@ -767,7 +767,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "proposed"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và đứng trước giới từ <code>to</code> làm tân ngữ cho động từ <code>approved</code> → cần một danh từ.<br>- Chọn danh từ <strong class=\"hl-vocab\">proposal</strong> (bản đề xuất).<br><br><strong>Dịch câu:</strong><br><em>Ban giám đốc đã thông qua bản đề xuất mở rộng hoạt động sang châu Âu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và đứng trước giới từ <code>to</code> làm tân ngữ cho động từ <code>approved</code> → cần một danh từ.<br>- Chọn danh từ <strong class=\"hl-vocab\">proposal</strong> (bản đề xuất).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>propose</code> (v: đề xuất)<br>&nbsp;&nbsp;– <code>proposing</code> (v-ing: đề xuất)<br>&nbsp;&nbsp;– <code>proposed</code> (v-ed/adj: được đề xuất)<br><br><strong>Dịch câu:</strong><br><em>Ban giám đốc đã thông qua bản đề xuất mở rộng hoạt động sang châu Âu.</em>"
   },
   {
     "id": 52,
@@ -812,7 +812,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "increasing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau từ chỉ mục đích <code>to</code> → cần điền động từ nguyên mẫu (V-bare).<br>- Chọn động từ nguyên mẫu <strong class=\"hl-vocab\">increase</strong> (tăng lên).<br><br><strong>Dịch câu:</strong><br><em>Công ty sẽ mua thêm máy móc để tăng năng suất sản xuất tại nhà máy chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau từ chỉ mục đích <code>to</code> → cần điền động từ nguyên mẫu (V-bare).<br>- Chọn động từ nguyên mẫu <strong class=\"hl-vocab\">increase</strong> (tăng lên).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>increases</code> (v/n: tăng lên)<br>&nbsp;&nbsp;– <code>increased</code> (v-ed/adj: đã tăng)<br>&nbsp;&nbsp;– <code>increasing</code> (v-ing/adj: đang tăng)<br><br><strong>Dịch câu:</strong><br><em>Công ty sẽ mua thêm máy móc để tăng năng suất sản xuất tại nhà máy chính.</em>"
   },
   {
     "id": 55,
@@ -827,7 +827,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "satisfied"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ <code>client</code> để tạo thành cụm danh từ làm tân ngữ của câu, chỗ trống cần điền một danh từ. <code>satisfaction</code> là danh từ chỉ sự hài lòng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">satisfaction</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận dịch vụ khách hàng coi trọng sự hài lòng của khách hàng hơn tất cả những thứ khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ <code>client</code> để tạo thành cụm danh từ làm tân ngữ của câu, chỗ trống cần điền một danh từ. <code>satisfaction</code> là danh từ chỉ sự hài lòng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">satisfaction</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>satisfactory</code> (adj: đạt yêu cầu)<br>&nbsp;&nbsp;– <code>satisfy</code> (v: làm hài lòng)<br>&nbsp;&nbsp;– <code>satisfied</code> (adj: hài lòng)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận dịch vụ khách hàng coi trọng sự hài lòng của khách hàng hơn tất cả những thứ khác.</em>"
   },
   {
     "id": 56,
@@ -858,7 +858,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "though"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>inspect</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">thoroughly</strong> (một cách cẩn thận/kỹ lưỡng).<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải kiểm tra kỹ lưỡng tất cả các lô hàng sắp tới để phát hiện các hư hỏng tiềm ẩn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>inspect</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">thoroughly</strong> (một cách cẩn thận/kỹ lưỡng).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>thoroughness</code> (n: sự kỹ lưỡng)<br>&nbsp;&nbsp;– <code>though</code> (conj/adv: mặc dù)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải kiểm tra kỹ lưỡng tất cả các lô hàng sắp tới để phát hiện các hư hỏng tiềm ẩn.</em>"
   },
   {
     "id": 58,
@@ -888,7 +888,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "mind"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc tính từ đi kèm giới từ: <code>be mindful of something</code> (lưu ý/chú ý đến cái gì) → chọn tính từ <code>mindful</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">mindful</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải lưu ý đến các quy định trước khi ra mắt sản phẩm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc tính từ đi kèm giới từ: <code>be mindful of something</code> (lưu ý/chú ý đến cái gì) → chọn tính từ <code>mindful</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">mindful</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>mindfully</code> (adv: lưu tâm)<br>&nbsp;&nbsp;– <code>mindfulness</code> (n: sự chánh niệm)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta phải lưu ý đến các quy định trước khi ra mắt sản phẩm.</em>"
   },
   {
     "id": 60,
@@ -933,7 +933,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "explained"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau mạo từ <code>a</code> và tính từ <code>brief</code> (ngắn gọn) → cần điền một danh từ để tạo thành cụm danh từ.<br>- Chọn danh từ <strong class=\"hl-vocab\">explanation</strong> (sự giải thích).<br><br><strong>Dịch câu:</strong><br><em>Người quản lý đã đưa ra lời giải thích ngắn gọn về các hướng dẫn dự án mới trong suốt cuộc họp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau mạo từ <code>a</code> và tính từ <code>brief</code> (ngắn gọn) → cần điền một danh từ để tạo thành cụm danh từ.<br>- Chọn danh từ <strong class=\"hl-vocab\">explanation</strong> (sự giải thích).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>explain</code> (v: giải thích)<br>&nbsp;&nbsp;– <code>explanatory</code> (adj: mang tính giải thích)<br>&nbsp;&nbsp;– <code>explained</code> (v-ed: đã giải thích)<br><br><strong>Dịch câu:</strong><br><em>Người quản lý đã đưa ra lời giải thích ngắn gọn về các hướng dẫn dự án mới trong suốt cuộc họp.</em>"
   },
   {
     "id": 63,
@@ -994,7 +994,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "canceled"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau mạo từ <code>the</code> và trước giới từ <code>of</code> → cần điền một danh từ.<br>- Chọn danh từ <strong class=\"hl-vocab\">cancellation</strong> (sự hủy bỏ).<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi xin lỗi vì bất kỳ sự bất tiện nào gây ra bởi việc hủy bỏ hội nghị khu vực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau mạo từ <code>the</code> và trước giới từ <code>of</code> → cần điền một danh từ.<br>- Chọn danh từ <strong class=\"hl-vocab\">cancellation</strong> (sự hủy bỏ).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>canceling</code> (v-ing: đang hủy)<br>&nbsp;&nbsp;– <code>canceled</code> (v-ed: đã hủy)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi xin lỗi vì bất kỳ sự bất tiện nào gây ra bởi việc hủy bỏ hội nghị khu vực.</em>"
   },
   {
     "id": 67,
@@ -1024,7 +1024,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "helplessly"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ to be <code>was</code> nên chỗ trống cần điền một tính từ bổ nghĩa cho người. <code>helpful</code> là tính từ chỉ sự hữu ích, hay giúp đỡ.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">helpful</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm hỗ trợ kỹ thuật đã rất có ích trong việc giải quyết sự cố.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ to be <code>was</code> nên chỗ trống cần điền một tính từ bổ nghĩa cho người. <code>helpful</code> là tính từ chỉ sự hữu ích, hay giúp đỡ.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">helpful</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>helpfully</code> (adv: hữu ích)<br>&nbsp;&nbsp;– <code>helplessly</code> (adv: bất lực)<br><br><strong>Dịch câu:</strong><br><em>Nhóm hỗ trợ kỹ thuật đã rất có ích trong việc giải quyết sự cố.</em>"
   },
   {
     "id": 69,
@@ -1114,7 +1114,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "notify"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau trợ động từ <code>will</code> và trước tân ngữ người <code>all ticket holders</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>notify</strong> (thông báo cho ai).<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi sẽ thông báo ngay lập tức cho tất cả người giữ vé nếu buổi hòa nhạc ngoài trời bị hoãn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau trợ động từ <code>will</code> và trước tân ngữ người <code>all ticket holders</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>notify</strong> (thông báo cho ai).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>notice</code> (n/v: thông báo; nhận thấy)<br>&nbsp;&nbsp;– <code>notification</code> (n: sự thông báo)<br>&nbsp;&nbsp;– <code>notifiable</code> (adj: cần khai báo)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi sẽ thông báo ngay lập tức cho tất cả người giữ vé nếu buổi hòa nhạc ngoài trời bị hoãn.</em>"
   },
   {
     "id": 75,
@@ -1129,7 +1129,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "impressively"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ liên kết <code>was</code> để mô tả cảm xúc của con người (bị ấn tượng bởi cái gì) nên chọn phân từ đóng vai trò tính từ đuôi <code>-ed</code> → <code>impressed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">impressed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trưởng nhóm đã bị ấn tượng với hiệu suất làm việc xuất sắc của nhân viên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ liên kết <code>was</code> để mô tả cảm xúc của con người (bị ấn tượng bởi cái gì) nên chọn phân từ đóng vai trò tính từ đuôi <code>-ed</code> → <code>impressed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">impressed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>impressive</code> (adj: ấn tượng)<br>&nbsp;&nbsp;– <code>impressively</code> (adv: ấn tượng)<br><br><strong>Dịch câu:</strong><br><em>Trưởng nhóm đã bị ấn tượng với hiệu suất làm việc xuất sắc của nhân viên.</em>"
   },
   {
     "id": 76,
@@ -1144,7 +1144,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "extremist"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước tính từ <code>pleased</code> để bổ nghĩa cho tính từ đó nên cần điền trạng từ chỉ mức độ. <code>extremely</code> là trạng từ chỉ mức độ cực kỳ.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">extremely</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Chang cực kỳ hài lòng với các kết quả doanh số hàng quý.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước tính từ <code>pleased</code> để bổ nghĩa cho tính từ đó nên cần điền trạng từ chỉ mức độ. <code>extremely</code> là trạng từ chỉ mức độ cực kỳ.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">extremely</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>extremity</code> (n: mức tột cùng)<br>&nbsp;&nbsp;– <code>extremist</code> (n: kẻ cực đoan)<br><br><strong>Dịch câu:</strong><br><em>Ông Chang cực kỳ hài lòng với các kết quả doanh số hàng quý.</em>"
   },
   {
     "id": 77,
@@ -1174,7 +1174,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "receivable"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau cụm từ <code>travel expense</code> làm tân ngữ cho động từ <code>submit</code> nên cần danh từ. Ở đây ta chọn danh từ số nhiều <code>receipts</code> (các hóa đơn) để chỉ chung các chứng từ cần nộp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">receipts</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nộp các biên lai chi phí đi lại của bạn trước cuối tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau cụm từ <code>travel expense</code> làm tân ngữ cho động từ <code>submit</code> nên cần danh từ. Ở đây ta chọn danh từ số nhiều <code>receipts</code> (các hóa đơn) để chỉ chung các chứng từ cần nộp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">receipts</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>receive</code> (v: nhận được)<br>&nbsp;&nbsp;– <code>receivable</code> (adj: phải thu)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nộp các biên lai chi phí đi lại của bạn trước cuối tuần.</em>"
   },
   {
     "id": 79,
@@ -1189,7 +1189,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "maintained"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Sau giới từ <code>for</code> (ở đây thuộc cấu trúc <code>be responsible for</code>) cần điền một danh động từ (V-ing) hoặc danh từ.<br>- Vì phía sau chỗ trống có tân ngữ <code>the office database</code> → chọn danh động từ <strong class=\"hl-vocab\">maintaining</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trợ lý mới tuyển dụng chịu trách nhiệm duy trì cơ sở dữ liệu của văn phòng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Sau giới từ <code>for</code> (ở đây thuộc cấu trúc <code>be responsible for</code>) cần điền một danh động từ (V-ing) hoặc danh từ.<br>- Vì phía sau chỗ trống có tân ngữ <code>the office database</code> → chọn danh động từ <strong class=\"hl-vocab\">maintaining</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>maintenance</code> (n: sự bảo trì)<br>&nbsp;&nbsp;– <code>maintained</code> (v-ed: được bảo trì)<br><br><strong>Dịch câu:</strong><br><em>Trợ lý mới tuyển dụng chịu trách nhiệm duy trì cơ sở dữ liệu của văn phòng.</em>"
   },
   {
     "id": 80,
@@ -1204,7 +1204,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "thorough"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>analysis</code> và sau mạo từ <code>a</code> → cần điền một tính từ bổ nghĩa cho danh từ.<br>- Chọn tính từ <strong class=\"hl-vocab\">thorough</strong> (kỹ lưỡng, chi tiết, thấu đáo).<br><br><strong>Dịch câu:</strong><br><em>Nhóm nghiên cứu đã thực hiện một phân tích kỹ lưỡng về các xu hướng thị trường tiêu dùng trước khi ra mắt sản phẩm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>analysis</code> và sau mạo từ <code>a</code> → cần điền một tính từ bổ nghĩa cho danh từ.<br>- Chọn tính từ <strong class=\"hl-vocab\">thorough</strong> (kỹ lưỡng, chi tiết, thấu đáo).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>though</code> (conj/adv: mặc dù)<br>&nbsp;&nbsp;– <code>thoroughly</code> (adv: kỹ lưỡng)<br>&nbsp;&nbsp;– <code>thoroughness</code> (n: sự kỹ lưỡng)<br><br><strong>Dịch câu:</strong><br><em>Nhóm nghiên cứu đã thực hiện một phân tích kỹ lưỡng về các xu hướng thị trường tiêu dùng trước khi ra mắt sản phẩm.</em>"
   },
   {
     "id": 81,
@@ -1219,7 +1219,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "professionalize"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau giới từ <code>with</code> và tính từ <code>great</code> → cần điền một danh từ để tạo thành trạng từ chỉ cách thức.<br>- Chọn danh từ chỉ phẩm chất <strong class=\"hl-vocab\">professionalism</strong> (sự chuyên nghiệp).<br><br><strong>Dịch câu:</strong><br><em>Đại diện dịch vụ khách hàng đã giải quyết khiếu nại với sự chuyên nghiệp và kiên nhẫn tuyệt vời.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau giới từ <code>with</code> và tính từ <code>great</code> → cần điền một danh từ để tạo thành trạng từ chỉ cách thức.<br>- Chọn danh từ chỉ phẩm chất <strong class=\"hl-vocab\">professionalism</strong> (sự chuyên nghiệp).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>professionally</code> (adv: chuyên nghiệp)<br>&nbsp;&nbsp;– <code>professionalize</code> (v: chuyên nghiệp hóa)<br><br><strong>Dịch câu:</strong><br><em>Đại diện dịch vụ khách hàng đã giải quyết khiếu nại với sự chuyên nghiệp và kiên nhẫn tuyệt vời.</em>"
   },
   {
     "id": 82,
@@ -1310,7 +1310,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "beneficial"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ to be <code>was</code> bổ nghĩa cho chủ ngữ <code>session</code> nên chỗ trống cần điền một tính từ. <code>beneficial</code> là tính từ chỉ sự có lợi, ích lợi.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">beneficial</strong>.<br><br><strong>Dịch câu:</strong><br><em>Buổi đào tạo rất có ích cho tất cả các nhân viên mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ to be <code>was</code> bổ nghĩa cho chủ ngữ <code>session</code> nên chỗ trống cần điền một tính từ. <code>beneficial</code> là tính từ chỉ sự có lợi, ích lợi.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">beneficial</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>benefit</code> (n/v: lợi ích; hưởng lợi)<br>&nbsp;&nbsp;– <code>beneficially</code> (adv: có lợi)<br>&nbsp;&nbsp;– <code>benefiting</code> (v-ing: đang hưởng lợi)<br><br><strong>Dịch câu:</strong><br><em>Buổi đào tạo rất có ích cho tất cả các nhân viên mới.</em>"
   },
   {
     "id": 88,
@@ -1340,7 +1340,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "demonstrate"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ khuyết thiếu <code>must</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>demonstrate</strong> (trình bày/minh họa).<br><br><strong>Dịch câu:</strong><br><em>Mỗi ứng viên phải trình bày một bài giới thiệu sản phẩm dài năm phút trong buổi phỏng vấn cuối.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ khuyết thiếu <code>must</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>demonstrate</strong> (trình bày/minh họa).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>demonstration</code> (n: buổi minh họa, chứng minh)<br>&nbsp;&nbsp;– <code>demonstrative</code> (adj: biểu cảm, minh họa)<br>&nbsp;&nbsp;– <code>demonstratively</code> (adv: biểu cảm)<br><br><strong>Dịch câu:</strong><br><em>Mỗi ứng viên phải trình bày một bài giới thiệu sản phẩm dài năm phút trong buổi phỏng vấn cuối.</em>"
   },
   {
     "id": 90,
@@ -1355,7 +1355,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "committing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ <code>strong</code> và trước giới từ <code>to</code> làm tân ngữ cho động từ <code>has</code> → cần danh từ.<br>- Cấu trúc cam kết thực hiện việc gì: <code>commitment to something</code>. Chọn danh từ <strong class=\"hl-vocab\">commitment</strong> (sự cam kết).<br><br><strong>Dịch câu:</strong><br><em>Công ty có cam kết mạnh mẽ đối với trách nhiệm xã hội của doanh nghiệp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ <code>strong</code> và trước giới từ <code>to</code> làm tân ngữ cho động từ <code>has</code> → cần danh từ.<br>- Cấu trúc cam kết thực hiện việc gì: <code>commitment to something</code>. Chọn danh từ <strong class=\"hl-vocab\">commitment</strong> (sự cam kết).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>committed</code> (adj/v-ed: tận tâm, cam kết)<br>&nbsp;&nbsp;– <code>committing</code> (v-ing: đang cam kết)<br><br><strong>Dịch câu:</strong><br><em>Công ty có cam kết mạnh mẽ đối với trách nhiệm xã hội của doanh nghiệp.</em>"
   },
   {
     "id": 91,
@@ -1400,7 +1400,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "standardize"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>hope to + V₀</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>standardize</strong> (chuẩn hóa).<br><br><strong>Dịch câu:</strong><br><em>Phòng đào tạo hy vọng sẽ chuẩn hóa quy trình hội nhập nhân viên mới trên tất cả chi nhánh.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>hope to + V₀</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>standardize</strong> (chuẩn hóa).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>standardized</code> (adj/v-ed: được chuẩn hóa)<br>&nbsp;&nbsp;– <code>standardization</code> (n: sự chuẩn hóa)<br><br><strong>Dịch câu:</strong><br><em>Phòng đào tạo hy vọng sẽ chuẩn hóa quy trình hội nhập nhân viên mới trên tất cả chi nhánh.</em>"
   },
   {
     "id": 94,
@@ -1430,7 +1430,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "regulate"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng cuối câu để bổ nghĩa cho hành động <code>check</code> nên vị trí trống cần điền trạng từ chỉ tần suất. <code>regularly</code> là trạng từ chỉ sự thường xuyên.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">regularly</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên của chúng tôi sẽ kiểm tra mạng máy chủ một cách thường xuyên để ngăn ngừa sự cố.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng cuối câu để bổ nghĩa cho hành động <code>check</code> nên vị trí trống cần điền trạng từ chỉ tần suất. <code>regularly</code> là trạng từ chỉ sự thường xuyên.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">regularly</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>regularity</code> (n: tính đều đặn)<br>&nbsp;&nbsp;– <code>regulate</code> (v: điều tiết, quy định)<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên của chúng tôi sẽ kiểm tra mạng máy chủ một cách thường xuyên để ngăn ngừa sự cố.</em>"
   },
   {
     "id": 96,
@@ -1460,7 +1460,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "qualified"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau giới từ <code>with</code> và tính từ <code>matching</code> để làm tân ngữ nên cần điền một danh từ. Danh từ số nhiều <code>qualifications</code> (các bằng cấp, phẩm chất) phù hợp ngữ cảnh.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">qualifications</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ những ứng viên có các bằng cấp phù hợp mới được mời tham dự phỏng vấn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau giới từ <code>with</code> và tính từ <code>matching</code> để làm tân ngữ nên cần điền một danh từ. Danh từ số nhiều <code>qualifications</code> (các bằng cấp, phẩm chất) phù hợp ngữ cảnh.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">qualifications</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>qualify</code> (v: đủ điều kiện)<br>&nbsp;&nbsp;– <code>qualified</code> (adj: đủ tiêu chuẩn)<br><br><strong>Dịch câu:</strong><br><em>Chỉ những ứng viên có các bằng cấp phù hợp mới được mời tham dự phỏng vấn.</em>"
   },
   {
     "id": 98,
@@ -1475,7 +1475,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "attraction"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau trạng từ <code>visually</code> và liên động từ <code>were</code> để bổ nghĩa cho chủ ngữ <code>slides</code> nên cần điền tính từ. <code>attractive</code> là tính từ chỉ sự hấp dẫn, đẹp mắt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">attractive</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các trang thuyết trình trông rất đẹp mắt và thu hút sự chú ý của mọi người.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau trạng từ <code>visually</code> và liên động từ <code>were</code> để bổ nghĩa cho chủ ngữ <code>slides</code> nên cần điền tính từ. <code>attractive</code> là tính từ chỉ sự hấp dẫn, đẹp mắt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">attractive</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>attractively</code> (adv: một cách hấp dẫn)<br>&nbsp;&nbsp;– <code>attraction</code> (n: sức hút, điểm thu hút)<br><br><strong>Dịch câu:</strong><br><em>Các trang thuyết trình trông rất đẹp mắt và thu hút sự chú ý của mọi người.</em>"
   },
   {
     "id": 99,
@@ -1505,7 +1505,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "sincere"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>gratitude</code> và sau tính từ sở hữu <code>her</code> → cần một tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">sincere</strong> (chân thành).<br><br><strong>Dịch câu:</strong><br><em>Giám đốc điều hành đã bày tỏ lòng biết ơn chân thành của mình tới tất cả các nhân viên vì sự làm việc chăm chỉ của họ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>gratitude</code> và sau tính từ sở hữu <code>her</code> → cần một tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">sincere</strong> (chân thành).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sincereness</code> (n: sự chân thành)<br>&nbsp;&nbsp;– <code>sincerely</code> (adv: chân thành)<br>&nbsp;&nbsp;– <code>sincerity</code> (n: lòng chân thành)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc điều hành đã bày tỏ lòng biết ơn chân thành của mình tới tất cả các nhân viên vì sự làm việc chăm chỉ của họ.</em>"
   },
   {
     "id": 101,
@@ -1520,7 +1520,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "approvingly"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Vị trí trống đứng sau động từ hành động <code>received</code> và làm tân ngữ trực tiếp của câu nên cần điền một danh từ. <code>approval</code> là danh từ chỉ sự phê duyệt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">approval</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Kim đã nhận được sự phê duyệt từ người giám sát của mình liên quan đến hội nghị.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Vị trí trống đứng sau động từ hành động <code>received</code> và làm tân ngữ trực tiếp của câu nên cần điền một danh từ. <code>approval</code> là danh từ chỉ sự phê duyệt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">approval</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>approve</code> (v: phê duyệt)<br>&nbsp;&nbsp;– <code>approved</code> (v-ed/adj: được phê duyệt)<br>&nbsp;&nbsp;– <code>approvingly</code> (adv: tán thành)<br><br><strong>Dịch câu:</strong><br><em>Ông Kim đã nhận được sự phê duyệt từ người giám sát của mình liên quan đến hội nghị.</em>"
   },
   {
     "id": 102,
@@ -1550,7 +1550,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "temporize"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng giữa trợ động từ dạng bị động <code>was</code> và quá khứ phân từ V3/ed <code>delayed</code> → cần điền một trạng từ bổ nghĩa cho động từ bị động.<br>- Chọn trạng từ <strong class=\"hl-vocab\">temporarily</strong> (tạm thời).<br><br><strong>Dịch câu:</strong><br><em>Do sự cố kỹ thuật, việc giao các lô hàng đã bị trì hoãn tạm thời.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng giữa trợ động từ dạng bị động <code>was</code> và quá khứ phân từ V3/ed <code>delayed</code> → cần điền một trạng từ bổ nghĩa cho động từ bị động.<br>- Chọn trạng từ <strong class=\"hl-vocab\">temporarily</strong> (tạm thời).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>temporary</code> (adj: tạm thời)<br>&nbsp;&nbsp;– <code>temporariness</code> (n: tính tạm thời)<br>&nbsp;&nbsp;– <code>temporize</code> (v: trì hoãn)<br><br><strong>Dịch câu:</strong><br><em>Do sự cố kỹ thuật, việc giao các lô hàng đã bị trì hoãn tạm thời.</em>"
   },
   {
     "id": 104,
@@ -1565,7 +1565,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "approving"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau từ chỉ mục đích <code>to</code> (trong cấu trúc <code>decide to</code>) → cần điền một động từ nguyên mẫu (V-bare).<br>- Chọn động từ nguyên mẫu <strong class=\"hl-vocab\">approve</strong> (phê duyệt).<br><br><strong>Dịch câu:</strong><br><em>Ban giám đốc đã quyết định phê duyệt việc mở rộng chi nhánh nước ngoài vào năm tài chính tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau từ chỉ mục đích <code>to</code> (trong cấu trúc <code>decide to</code>) → cần điền một động từ nguyên mẫu (V-bare).<br>- Chọn động từ nguyên mẫu <strong class=\"hl-vocab\">approve</strong> (phê duyệt).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>approval</code> (n: sự phê duyệt)<br>&nbsp;&nbsp;– <code>approved</code> (v-ed/adj: được phê duyệt)<br>&nbsp;&nbsp;– <code>approving</code> (v-ing/adj: tán thành)<br><br><strong>Dịch câu:</strong><br><em>Ban giám đốc đã quyết định phê duyệt việc mở rộng chi nhánh nước ngoài vào năm tài chính tới.</em>"
   },
   {
     "id": 105,
@@ -1580,7 +1580,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "inquiring"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ bổ nghĩa lượng từ <code>all</code> đóng vai trò làm tân ngữ cho động từ <code>handles</code> → cần danh từ đếm được số nhiều để chỉ nhiều thắc mắc thỉnh cầu từ nhân viên.<br>- Chọn danh từ số nhiều <strong class=\"hl-vocab\">inquiries</strong> (các câu hỏi/thắc mắc).<br><br><strong>Dịch câu:</strong><br><em>Bộ phận nhân sự giải quyết tất cả các thắc mắc liên quan đến bảng lương.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau tính từ bổ nghĩa lượng từ <code>all</code> đóng vai trò làm tân ngữ cho động từ <code>handles</code> → cần danh từ đếm được số nhiều để chỉ nhiều thắc mắc thỉnh cầu từ nhân viên.<br>- Chọn danh từ số nhiều <strong class=\"hl-vocab\">inquiries</strong> (các câu hỏi/thắc mắc).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>inquire</code> (v: hỏi thăm, tìm hiểu)<br>&nbsp;&nbsp;– <code>inquirers</code> (n: người hỏi)<br>&nbsp;&nbsp;– <code>inquiring</code> (v-ing/adj: tò mò, hỏi thăm)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận nhân sự giải quyết tất cả các thắc mắc liên quan đến bảng lương.</em>"
   },
   {
     "id": 106,
@@ -1595,7 +1595,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "financed"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>reports</code> → cần tính từ bổ nghĩa.<br>- Chọn <strong class=\"hl-vocab\">financial</strong> (thuộc về tài chính).<br><br><strong>Dịch câu:</strong><br><em>Giám đốc điều hành sẽ trình bày các báo cáo tài chính hàng năm tại cuộc họp cổ đông vào ngày mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>reports</code> → cần tính từ bổ nghĩa.<br>- Chọn <strong class=\"hl-vocab\">financial</strong> (thuộc về tài chính).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>finance</code> (n/v: tài chính; cấp vốn)<br>&nbsp;&nbsp;– <code>financially</code> (adv: về tài chính)<br>&nbsp;&nbsp;– <code>financed</code> (v-ed: được cấp vốn)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc điều hành sẽ trình bày các báo cáo tài chính hàng năm tại cuộc họp cổ đông vào ngày mai.</em>"
   },
   {
     "id": 107,
@@ -1610,7 +1610,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "accurately"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>was</code> và phân từ 2 <code>estimated</code> để bổ nghĩa cho hành động nên cần điền một trạng từ. <code>inaccurately</code> là trạng từ chỉ sự không chính xác.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">inaccurately</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngân sách đã được ước tính một cách không chính xác vì dữ liệu không đầy đủ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>was</code> và phân từ 2 <code>estimated</code> để bổ nghĩa cho hành động nên cần điền một trạng từ. <code>inaccurately</code> là trạng từ chỉ sự không chính xác.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">inaccurately</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>inaccuracy</code> (n: sự thiếu chính xác)<br><br><strong>Dịch câu:</strong><br><em>Ngân sách đã được ước tính một cách không chính xác vì dữ liệu không đầy đủ.</em>"
   },
   {
     "id": 108,
@@ -1625,7 +1625,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "restorer"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>to</code> chỉ mục đích và trước tân ngữ <code>power</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>restore</strong> (khôi phục).<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã làm việc xuyên đêm để khôi phục nguồn điện cho các tầng văn phòng bị ảnh hưởng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>to</code> chỉ mục đích và trước tân ngữ <code>power</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>restore</strong> (khôi phục).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>restoration</code> (n: sự khôi phục)<br>&nbsp;&nbsp;– <code>restorative</code> (adj: có tính phục hồi)<br>&nbsp;&nbsp;– <code>restorer</code> (n: người phục chế)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã làm việc xuyên đêm để khôi phục nguồn điện cho các tầng văn phòng bị ảnh hưởng.</em>"
   },
   {
     "id": 109,
@@ -1640,7 +1640,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "informative"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau trạng từ chỉ mức độ <code>very</code> và động từ to be <code>was</code> nên chỗ trống cần điền một tính từ bổ nghĩa cho vật. <code>informative</code> là tính từ chỉ tính hữu ích, chứa nhiều thông tin.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">informative</strong>.<br><br><strong>Dịch câu:</strong><br><em>Buổi trình diễn sản phẩm rất hữu ích và nhiều thông tin đối với các khách hàng tiềm năng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau trạng từ chỉ mức độ <code>very</code> và động từ to be <code>was</code> nên chỗ trống cần điền một tính từ bổ nghĩa cho vật. <code>informative</code> là tính từ chỉ tính hữu ích, chứa nhiều thông tin.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">informative</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>informatively</code> (adv: giàu thông tin)<br>&nbsp;&nbsp;– <code>information</code> (n: thông tin)<br><br><strong>Dịch câu:</strong><br><em>Buổi trình diễn sản phẩm rất hữu ích và nhiều thông tin đối với các khách hàng tiềm năng.</em>"
   },
   {
     "id": 110,
@@ -1685,7 +1685,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "specification"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> và trước <code>each party's duties</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>specify</strong> (nêu rõ/quy định cụ thể).<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng sửa đổi sẽ nêu rõ nghĩa vụ của mỗi bên liên quan đến các tài liệu mật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> và trước <code>each party's duties</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>specify</strong> (nêu rõ/quy định cụ thể).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>specific</code> (adj: cụ thể)<br>&nbsp;&nbsp;– <code>specifically</code> (adv: cụ thể là)<br>&nbsp;&nbsp;– <code>specification</code> (n: thông số kỹ thuật)<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng sửa đổi sẽ nêu rõ nghĩa vụ của mỗi bên liên quan đến các tài liệu mật.</em>"
   },
   {
     "id": 113,
@@ -1745,7 +1745,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "authorization"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>a</code> và tính từ <code>leading</code> bổ nghĩa cho danh từ chỉ người làm vị ngữ nên cần điền danh từ. <code>authority</code> ở đây mang nghĩa là một chuyên gia/học giả uy tín.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">authority</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Aris là một chuyên gia hàng đầu trong lĩnh vực năng lượng tái tạo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>a</code> và tính từ <code>leading</code> bổ nghĩa cho danh từ chỉ người làm vị ngữ nên cần điền danh từ. <code>authority</code> ở đây mang nghĩa là một chuyên gia/học giả uy tín.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">authority</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>authoritative</code> (adj: có thẩm quyền, uy tín)<br>&nbsp;&nbsp;– <code>authorize</code> (v: ủy quyền, cho phép)<br>&nbsp;&nbsp;– <code>authorization</code> (n: sự ủy quyền)<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Aris là một chuyên gia hàng đầu trong lĩnh vực năng lượng tái tạo.</em>"
   },
   {
     "id": 117,
@@ -1760,7 +1760,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "election"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ liên kết <code>are</code> và trước giới từ <code>for</code> → cần điền một tính từ.<br>- Cấu trúc quen thuộc: <code>be eligible for something / to do something</code> (đủ điều kiện, đủ tư cách nhận cái gì).<br>- Chọn tính từ <strong class=\"hl-vocab\">eligible</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách hàng mua từ ba sản phẩm trở lên sẽ đủ điều kiện được giảm giá mười phần trăm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ liên kết <code>are</code> và trước giới từ <code>for</code> → cần điền một tính từ.<br>- Cấu trúc quen thuộc: <code>be eligible for something / to do something</code> (đủ điều kiện, đủ tư cách nhận cái gì).<br>- Chọn tính từ <strong class=\"hl-vocab\">eligible</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>eligibility</code> (n: tư cách đủ điều kiện)<br>&nbsp;&nbsp;– <code>eligibly</code> (adv: đủ điều kiện)<br>&nbsp;&nbsp;– <code>election</code> (n: cuộc bầu cử)<br><br><strong>Dịch câu:</strong><br><em>Khách hàng mua từ ba sản phẩm trở lên sẽ đủ điều kiện được giảm giá mười phần trăm.</em>"
   },
   {
     "id": 118,
@@ -1775,7 +1775,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "conveniently"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>is</code> và phân từ 2 <code>located</code> để tạo thành cụm chỉ vị trí nên cần trạng từ bổ nghĩa. <code>conveniently</code> là trạng từ chỉ sự thuận tiện.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">conveniently</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tòa nhà văn phòng được tọa lạc một cách thuận tiện ở gần ga tàu điện ngầm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>is</code> và phân từ 2 <code>located</code> để tạo thành cụm chỉ vị trí nên cần trạng từ bổ nghĩa. <code>conveniently</code> là trạng từ chỉ sự thuận tiện.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">conveniently</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>convening</code> (v-ing: triệu tập)<br>&nbsp;&nbsp;– <code>convenience</code> (n: sự tiện lợi)<br><br><strong>Dịch câu:</strong><br><em>Tòa nhà văn phòng được tọa lạc một cách thuận tiện ở gần ga tàu điện ngầm.</em>"
   },
   {
     "id": 119,
@@ -1820,7 +1820,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "suitability"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>candidate</code> và sau mạo từ <code>a</code> để bổ nghĩa cho danh từ nên cần điền một tính từ. <code>suitable</code> là tính từ chỉ sự phù hợp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">suitable</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang tìm kiếm một ứng viên phù hợp để điền vào vị trí quản lý.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>candidate</code> và sau mạo từ <code>a</code> để bổ nghĩa cho danh từ nên cần điền một tính từ. <code>suitable</code> là tính từ chỉ sự phù hợp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">suitable</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>suitably</code> (adv: một cách phù hợp)<br>&nbsp;&nbsp;– <code>suitability</code> (n: sự phù hợp)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang tìm kiếm một ứng viên phù hợp để điền vào vị trí quản lý.</em>"
   },
   {
     "id": 122,
@@ -1835,7 +1835,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "recentness"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước động từ hành động <code>announced</code> để chỉ thời gian xảy ra hành động nên cần điền trạng từ. <code>recently</code> là trạng từ chỉ sự gần đây.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">recently</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty gần đây đã thông báo về việc ra mắt dòng sản phẩm mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước động từ hành động <code>announced</code> để chỉ thời gian xảy ra hành động nên cần điền trạng từ. <code>recently</code> là trạng từ chỉ sự gần đây.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">recently</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>recency</code> (n: tính gần đây)<br>&nbsp;&nbsp;– <code>recentness</code> (n: tính mới đây)<br><br><strong>Dịch câu:</strong><br><em>Công ty gần đây đã thông báo về việc ra mắt dòng sản phẩm mới.</em>"
   },
   {
     "id": 123,
@@ -1865,7 +1865,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "confidentiality"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ số nhiều <code>documents</code> để bổ nghĩa nên chỗ trống cần điền một tính từ. <code>confidential</code> là tính từ chỉ tính bảo mật.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">confidential</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng giữ tất cả các tài liệu bảo mật trong tủ có khóa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ số nhiều <code>documents</code> để bổ nghĩa nên chỗ trống cần điền một tính từ. <code>confidential</code> là tính từ chỉ tính bảo mật.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">confidential</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>confidence</code> (n: sự tự tin)<br>&nbsp;&nbsp;– <code>confidentially</code> (adv: một cách bí mật)<br>&nbsp;&nbsp;– <code>confidentiality</code> (n: tính bảo mật)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng giữ tất cả các tài liệu bảo mật trong tủ có khóa.</em>"
   },
   {
     "id": 125,
@@ -1880,7 +1880,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "specialist"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>an</code> và tính từ <code>experienced</code> làm bổ ngữ chỉ người nên cần điền danh từ chỉ người ở số ít. <code>specialist</code> là danh từ chỉ chuyên gia.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">specialist</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta cần thuê một chuyên gia có kinh nghiệm để dẫn dắt chiến dịch tiếp thị.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>an</code> và tính từ <code>experienced</code> làm bổ ngữ chỉ người nên cần điền danh từ chỉ người ở số ít. <code>specialist</code> là danh từ chỉ chuyên gia.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">specialist</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>specialized</code> (adj: chuyên biệt)<br>&nbsp;&nbsp;– <code>specialty</code> (n: chuyên môn)<br>&nbsp;&nbsp;– <code>specialize</code> (v: chuyên về)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta cần thuê một chuyên gia có kinh nghiệm để dẫn dắt chiến dịch tiếp thị.</em>"
   },
   {
     "id": 126,
@@ -1895,7 +1895,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "completing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa trợ động từ bị động <code>will be</code> và động từ phân từ hai <code>installed</code> → cần một trạng từ bổ nghĩa.<br>- Chọn trạng từ <strong class=\"hl-vocab\">completely</strong> (hoàn toàn).<br><br><strong>Dịch câu:</strong><br><em>Hệ thống an ninh mới sẽ được lắp đặt hoàn toàn trong toàn bộ tòa nhà vào cuối tuần tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa trợ động từ bị động <code>will be</code> và động từ phân từ hai <code>installed</code> → cần một trạng từ bổ nghĩa.<br>- Chọn trạng từ <strong class=\"hl-vocab\">completely</strong> (hoàn toàn).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>completeness</code> (n: sự đầy đủ)<br>&nbsp;&nbsp;– <code>completing</code> (v-ing: đang hoàn thành)<br><br><strong>Dịch câu:</strong><br><em>Hệ thống an ninh mới sẽ được lắp đặt hoàn toàn trong toàn bộ tòa nhà vào cuối tuần tới.</em>"
   },
   {
     "id": 127,
@@ -1910,7 +1910,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "reactivation"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ khuyết thiếu <code>can</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>reactivate</strong> (kích hoạt lại).<br><br><strong>Dịch câu:</strong><br><em>Bộ phận CNTT của chúng tôi có thể kích hoạt lại mật khẩu bị quên trong vòng mười phút sau khi xác minh.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ khuyết thiếu <code>can</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>reactivate</strong> (kích hoạt lại).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>activation</code> (n: sự kích hoạt)<br>&nbsp;&nbsp;– <code>reactive</code> (adj: phản ứng lại)<br>&nbsp;&nbsp;– <code>reactivation</code> (n: sự kích hoạt lại)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận CNTT của chúng tôi có thể kích hoạt lại mật khẩu bị quên trong vòng mười phút sau khi xác minh.</em>"
   },
   {
     "id": 128,
@@ -1925,7 +1925,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "optimism"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ liên kết <code>remains</code> (vẫn như thế nào) nên chỗ trống cần điền một tính từ. <code>optimistic</code> là tính từ chỉ sự lạc quan.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">optimistic</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người quản lý mới vẫn lạc quan về việc đạt được mục tiêu hàng quý.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ liên kết <code>remains</code> (vẫn như thế nào) nên chỗ trống cần điền một tính từ. <code>optimistic</code> là tính từ chỉ sự lạc quan.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">optimistic</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>optimistically</code> (adv: một cách lạc quan)<br>&nbsp;&nbsp;– <code>optimism</code> (n: sự lạc quan)<br><br><strong>Dịch câu:</strong><br><em>Người quản lý mới vẫn lạc quan về việc đạt được mục tiêu hàng quý.</em>"
   },
   {
     "id": 129,
@@ -1940,7 +1940,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "invoicing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>date</code> để bổ nghĩa và tạo thành cụm danh từ kép thông dụng trong thương mại: <code>invoice date</code> (ngày ghi trên hóa đơn).<br>- Chọn danh từ <strong class=\"hl-vocab\">invoice</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng quy định rằng thanh toán phải được thực hiện trong vòng ba mươi ngày kể từ ngày ghi trên hóa đơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>date</code> để bổ nghĩa và tạo thành cụm danh từ kép thông dụng trong thương mại: <code>invoice date</code> (ngày ghi trên hóa đơn).<br>- Chọn danh từ <strong class=\"hl-vocab\">invoice</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>invoices</code> (n/v: các hóa đơn)<br>&nbsp;&nbsp;– <code>invoiced</code> (v-ed: đã xuất hóa đơn)<br>&nbsp;&nbsp;– <code>invoicing</code> (n/v-ing: việc lập hóa đơn)<br><br><strong>Dịch câu:</strong><br><em>Hợp đồng quy định rằng thanh toán phải được thực hiện trong vòng ba mươi ngày kể từ ngày ghi trên hóa đơn.</em>"
   },
   {
     "id": 130,
@@ -1955,7 +1955,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "timer"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>completion</code> và sau mạo từ <code>the</code> → cần tính từ bổ nghĩa.<br>- Chọn tính từ đuôi -ly đặc biệt <strong class=\"hl-vocab\">timely</strong> (kịp thời, đúng lúc).<br><br><strong>Dịch câu:</strong><br><em>Quản lý hài lòng với việc hoàn thành kịp thời việc kiểm kê kho hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>completion</code> và sau mạo từ <code>the</code> → cần tính từ bổ nghĩa.<br>- Chọn tính từ đuôi -ly đặc biệt <strong class=\"hl-vocab\">timely</strong> (kịp thời, đúng lúc).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>timeliness</code> (n: sự kịp thời)<br>&nbsp;&nbsp;– <code>timer</code> (n: bộ hẹn giờ)<br><br><strong>Dịch câu:</strong><br><em>Quản lý hài lòng với việc hoàn thành kịp thời việc kiểm kê kho hàng.</em>"
   },
   {
     "id": 131,
@@ -2015,7 +2015,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "animated"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>was</code> và phân từ 2 <code>approved</code> để bổ nghĩa cho hành động được thông qua đồng thuận nên cần trạng từ. <code>unanimously</code> là trạng từ chỉ sự nhất trí, đồng lòng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">unanimously</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đề xuất đã được chấp thuận một cách nhất trí bởi tất cả các thành viên ủy ban.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa động từ <code>was</code> và phân từ 2 <code>approved</code> để bổ nghĩa cho hành động được thông qua đồng thuận nên cần trạng từ. <code>unanimously</code> là trạng từ chỉ sự nhất trí, đồng lòng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">unanimously</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>unanimity</code> (n: sự nhất trí)<br>&nbsp;&nbsp;– <code>animated</code> (adj: sinh động, hoạt hình)<br><br><strong>Dịch câu:</strong><br><em>Đề xuất đã được chấp thuận một cách nhất trí bởi tất cả các thành viên ủy ban.</em>"
   },
   {
     "id": 135,
@@ -2030,7 +2030,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "locally"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và trước cụm giới từ <code>of the annual conference</code> làm chủ ngữ nên cần điền một danh từ. <code>location</code> là danh từ chỉ địa điểm.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">location</strong>.<br><br><strong>Dịch câu:</strong><br><em>Địa điểm của hội nghị thường niên sẽ được công bố vào ngày mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>the</code> và trước cụm giới từ <code>of the annual conference</code> làm chủ ngữ nên cần điền một danh từ. <code>location</code> là danh từ chỉ địa điểm.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">location</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>local</code> (adj: địa phương)<br>&nbsp;&nbsp;– <code>locate</code> (v: định vị, đặt vị trí)<br>&nbsp;&nbsp;– <code>locally</code> (adv: tại địa phương)<br><br><strong>Dịch câu:</strong><br><em>Địa điểm của hội nghị thường niên sẽ được công bố vào ngày mai.</em>"
   },
   {
     "id": 136,
@@ -2045,7 +2045,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "initialize"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>results</code> → cần tính từ bổ nghĩa.<br>- Chọn <strong class=\"hl-vocab\">initial</strong> (ban đầu).<br><br><strong>Dịch câu:</strong><br><em>Giám đốc tiếp thị hài lòng với kết quả ban đầu của chiến dịch quảng cáo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>results</code> → cần tính từ bổ nghĩa.<br>- Chọn <strong class=\"hl-vocab\">initial</strong> (ban đầu).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>initially</code> (adv: ban đầu)<br>&nbsp;&nbsp;– <code>initiation</code> (n: sự khởi xướng)<br>&nbsp;&nbsp;– <code>initialize</code> (v: khởi tạo)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc tiếp thị hài lòng với kết quả ban đầu của chiến dịch quảng cáo.</em>"
   },
   {
     "id": 137,
@@ -2075,7 +2075,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "revise"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>intend to + V₀</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>revise</strong> (chỉnh sửa/cập nhật).<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý dự định chỉnh sửa sổ tay an toàn sau đợt kiểm tra tháng tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>intend to + V₀</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>revise</strong> (chỉnh sửa/cập nhật).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>revision</code> (n: bản sửa đổi)<br>&nbsp;&nbsp;– <code>revisable</code> (adj: có thể sửa đổi)<br>&nbsp;&nbsp;– <code>revised</code> (v-ed/adj: đã sửa đổi)<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý dự định chỉnh sửa sổ tay an toàn sau đợt kiểm tra tháng tới.</em>"
   },
   {
     "id": 139,
@@ -2120,7 +2120,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "sharpen"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ chính <code>has increased</code> để bổ nghĩa cho chiều hướng tăng nên cần điền một trạng từ. <code>sharply</code> là trạng từ chỉ sự đột ngột/mạnh mẽ.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">sharply</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giá nguyên liệu thô đã tăng một cách mạnh mẽ trong năm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ chính <code>has increased</code> để bổ nghĩa cho chiều hướng tăng nên cần điền một trạng từ. <code>sharply</code> là trạng từ chỉ sự đột ngột/mạnh mẽ.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">sharply</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sharpness</code> (n: độ sắc nét)<br>&nbsp;&nbsp;– <code>sharpen</code> (v: làm sắc, mài giũa)<br><br><strong>Dịch câu:</strong><br><em>Giá nguyên liệu thô đã tăng một cách mạnh mẽ trong năm qua.</em>"
   },
   {
     "id": 142,
@@ -2150,7 +2150,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "practice"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ to be <code>was</code> để làm vị ngữ bổ nghĩa cho chủ ngữ <code>design</code> nên cần điền một tính từ. <code>impractical</code> là tính từ chỉ sự không thực tế.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">impractical</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thiết kế dự án ban đầu không thực tế do các giới hạn về ngân sách.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau động từ to be <code>was</code> để làm vị ngữ bổ nghĩa cho chủ ngữ <code>design</code> nên cần điền một tính từ. <code>impractical</code> là tính từ chỉ sự không thực tế.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">impractical</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>impractically</code> (adv: không thực tế)<br>&nbsp;&nbsp;– <code>impracticability</code> (n: tính không khả thi)<br>&nbsp;&nbsp;– <code>practice</code> (n/v: thực hành, thông lệ)<br><br><strong>Dịch câu:</strong><br><em>Thiết kế dự án ban đầu không thực tế do các giới hạn về ngân sách.</em>"
   },
   {
     "id": 144,
@@ -2165,7 +2165,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "grown"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>a</code> và tính từ <code>significant</code> nên vị trí này cần điền một danh từ. <code>growth</code> là danh từ chỉ sự tăng trưởng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">growth</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty đã nhận thấy một sự tăng trưởng đáng kể về doanh số bán hàng trong quý này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>a</code> và tính từ <code>significant</code> nên vị trí này cần điền một danh từ. <code>growth</code> là danh từ chỉ sự tăng trưởng.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">growth</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>growing</code> (v-ing/adj: đang phát triển)<br>&nbsp;&nbsp;– <code>grown</code> (v-pp: đã lớn)<br><br><strong>Dịch câu:</strong><br><em>Công ty đã nhận thấy một sự tăng trưởng đáng kể về doanh số bán hàng trong quý này.</em>"
   },
   {
     "id": 145,
@@ -2195,7 +2195,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "utilize"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu mệnh lệnh bắt đầu bằng <code>Please + V₀</code> → cần <strong>động từ nguyên mẫu</strong> → chọn <strong>utilize</strong> (sử dụng/tận dụng).<br><br><strong>Dịch câu:</strong><br><em>Vui lòng sử dụng danh sách kiểm tra đính kèm để đảm bảo không bỏ sót bước kiểm định nào.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu mệnh lệnh bắt đầu bằng <code>Please + V₀</code> → cần <strong>động từ nguyên mẫu</strong> → chọn <strong>utilize</strong> (sử dụng/tận dụng).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>utilization</code> (n: sự tận dụng)<br>&nbsp;&nbsp;– <code>utilizable</code> (adj: có thể sử dụng)<br>&nbsp;&nbsp;– <code>utility</code> (n: tiện ích)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng sử dụng danh sách kiểm tra đính kèm để đảm bảo không bỏ sót bước kiểm định nào.</em>"
   },
   {
     "id": 147,
@@ -2210,7 +2210,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "necessitate"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc chủ ngữ giả: 'It is + tính từ + to-V' (Thật là... để làm việc gì) → chỗ trống cần điền tính từ <code>necessary</code> (cần thiết).<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">necessary</strong>.<br><br><strong>Dịch câu:</strong><br><em>Việc kiểm tra tất cả các hóa đơn trước khi thực hiện bất kỳ khoản thanh toán nào là cần thiết.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc chủ ngữ giả: 'It is + tính từ + to-V' (Thật là... để làm việc gì) → chỗ trống cần điền tính từ <code>necessary</code> (cần thiết).<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">necessary</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>necessity</code> (n: sự cần thiết)<br>&nbsp;&nbsp;– <code>necessarily</code> (adv: nhất thiết)<br>&nbsp;&nbsp;– <code>necessitate</code> (v: đòi hỏi)<br><br><strong>Dịch câu:</strong><br><em>Việc kiểm tra tất cả các hóa đơn trước khi thực hiện bất kỳ khoản thanh toán nào là cần thiết.</em>"
   },
   {
     "id": 148,
@@ -2255,7 +2255,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "succeed"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa trợ động từ <code>has</code> và phân từ hai <code>completed</code> → cần trạng từ.<br>- Chọn <strong class=\"hl-vocab\">successfully</strong> (một cách thành công/tốt đẹp).<br><br><strong>Dịch câu:</strong><br><em>Ủy ban kỹ thuật đã hoàn thành tốt đẹp việc kiểm tra an toàn của nhà máy sản xuất.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa trợ động từ <code>has</code> và phân từ hai <code>completed</code> → cần trạng từ.<br>- Chọn <strong class=\"hl-vocab\">successfully</strong> (một cách thành công/tốt đẹp).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>succeed</code> (v: thành công)<br><br><strong>Dịch câu:</strong><br><em>Ủy ban kỹ thuật đã hoàn thành tốt đẹp việc kiểm tra an toàn của nhà máy sản xuất.</em>"
   },
   {
     "id": 151,
@@ -2330,7 +2330,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "departing"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ <code>accounts</code> để tạo thành cụm danh từ: <code>accounts department</code> (phòng kế toán).<br>- Chọn danh từ <strong class=\"hl-vocab\">department</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nộp báo cáo chi phí đi lại của bạn trực tiếp cho phòng kế toán để được hoàn tiền.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau danh từ <code>accounts</code> để tạo thành cụm danh từ: <code>accounts department</code> (phòng kế toán).<br>- Chọn danh từ <strong class=\"hl-vocab\">department</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>departed</code> (v-ed: đã khởi hành)<br>&nbsp;&nbsp;– <code>departing</code> (v-ing: đang khởi hành)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nộp báo cáo chi phí đi lại của bạn trực tiếp cho phòng kế toán để được hoàn tiền.</em>"
   },
   {
     "id": 156,
@@ -2375,7 +2375,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "enable"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> theo cấu trúc <code>enable + O + to V</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>enable</strong> (giúp/cho phép).<br><br><strong>Dịch câu:</strong><br><em>Việc mở rộng danh mục trực tuyến sẽ giúp chúng tôi tiếp cận khách hàng trẻ trên toàn thế giới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> theo cấu trúc <code>enable + O + to V</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>enable</strong> (giúp/cho phép).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>ably</code> (adv: một cách khéo léo)<br>&nbsp;&nbsp;– <code>ability</code> (n: khả năng)<br><br><strong>Dịch câu:</strong><br><em>Việc mở rộng danh mục trực tuyến sẽ giúp chúng tôi tiếp cận khách hàng trẻ trên toàn thế giới.</em>"
   },
   {
     "id": 159,
@@ -2390,7 +2390,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "sign"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>increase</code> và sau mạo từ <code>a</code> → cần tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">significant</strong> (đáng kể).<br><br><strong>Dịch câu:</strong><br><em>Công ty đã thấy doanh số bán hàng trực tuyến tăng đáng kể trong quý vừa qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>increase</code> và sau mạo từ <code>a</code> → cần tính từ bổ nghĩa.<br>- Chọn tính từ <strong class=\"hl-vocab\">significant</strong> (đáng kể).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>significantly</code> (adv: đáng kể)<br>&nbsp;&nbsp;– <code>significance</code> (n: tầm quan trọng)<br><br><strong>Dịch câu:</strong><br><em>Công ty đã thấy doanh số bán hàng trực tuyến tăng đáng kể trong quý vừa qua.</em>"
   },
   {
     "id": 160,
@@ -2435,7 +2435,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "economize"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau từ chỉ mức độ so sánh <code>more</code> và đứng trước danh từ <code>way</code> nên vị trí trống cần điền tính từ. <code>economical</code> là tính từ chỉ tính tiết kiệm.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">economical</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng ta cần tìm một cách tiết kiệm hơn để sản xuất các bộ phận này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau từ chỉ mức độ so sánh <code>more</code> và đứng trước danh từ <code>way</code> nên vị trí trống cần điền tính từ. <code>economical</code> là tính từ chỉ tính tiết kiệm.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">economical</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>economy</code> (n: nền kinh tế)<br>&nbsp;&nbsp;– <code>economically</code> (adv: về mặt kinh tế / tiết kiệm)<br>&nbsp;&nbsp;– <code>economize</code> (v: tiết kiệm)<br><br><strong>Dịch câu:</strong><br><em>Chúng ta cần tìm một cách tiết kiệm hơn để sản xuất các bộ phận này.</em>"
   },
   {
     "id": 163,
@@ -2480,7 +2480,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "quickness"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau và bổ nghĩa cho động từ thường quá khứ <code>resolved</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">quickly</strong> (một cách nhanh chóng).<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ kỹ thuật đã giải quyết sự cố hệ thống một cách nhanh chóng sau khi sự cố mất điện xảy ra.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau và bổ nghĩa cho động từ thường quá khứ <code>resolved</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">quickly</strong> (một cách nhanh chóng).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>quicken</code> (v: đẩy nhanh)<br>&nbsp;&nbsp;– <code>quickness</code> (n: sự nhanh nhẹn)<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ kỹ thuật đã giải quyết sự cố hệ thống một cách nhanh chóng sau khi sự cố mất điện xảy ra.</em>"
   },
   {
     "id": 166,
@@ -2495,7 +2495,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "confidential"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc tính từ đi kèm giới từ: <code>be confident of something</code> (tự tin về điều gì) → chọn tính từ <code>confident</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">confident</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người quản lý đã tự tin về khả năng hoàn thành đúng hạn của cả nhóm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc tính từ đi kèm giới từ: <code>be confident of something</code> (tự tin về điều gì) → chọn tính từ <code>confident</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">confident</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>confidence</code> (n: sự tự tin)<br>&nbsp;&nbsp;– <code>confidently</code> (adv: tự tin)<br>&nbsp;&nbsp;– <code>confidential</code> (adj: bảo mật)<br><br><strong>Dịch câu:</strong><br><em>Người quản lý đã tự tin về khả năng hoàn thành đúng hạn của cả nhóm.</em>"
   },
   {
     "id": 167,
@@ -2525,7 +2525,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "broad"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>range</code> và sau mạo từ <code>a</code> để bổ nghĩa nên chỗ trống cần điền một tính từ. <code>broad</code> là tính từ chỉ sự rộng rãi/phong phú.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">broad</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty chúng tôi cung cấp một loạt các dịch vụ phong phú để đáp ứng nhu cầu của khách hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>range</code> và sau mạo từ <code>a</code> để bổ nghĩa nên chỗ trống cần điền một tính từ. <code>broad</code> là tính từ chỉ sự rộng rãi/phong phú.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">broad</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>broadly</code> (adv: rộng rãi)<br>&nbsp;&nbsp;– <code>broaden</code> (v: mở rộng)<br>&nbsp;&nbsp;– <code>breadth</code> (n: bề rộng, phạm vi)<br><br><strong>Dịch câu:</strong><br><em>Công ty chúng tôi cung cấp một loạt các dịch vụ phong phú để đáp ứng nhu cầu của khách hàng.</em>"
   },
   {
     "id": 169,
@@ -2540,7 +2540,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "profession"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>handle</code> ở cuối câu → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">professionally</strong> (một cách chuyên nghiệp).<br><br><strong>Dịch câu:</strong><br><em>Các đại diện dịch vụ khách hàng được đào tạo để giải quyết các khiếu nại một cách chuyên nghiệp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Bổ nghĩa cho động từ thường <code>handle</code> ở cuối câu → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">professionally</strong> (một cách chuyên nghiệp).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>professionalism</code> (n: tính chuyên nghiệp)<br><br><strong>Dịch câu:</strong><br><em>Các đại diện dịch vụ khách hàng được đào tạo để giải quyết các khiếu nại một cách chuyên nghiệp.</em>"
   },
   {
     "id": 170,
@@ -2555,7 +2555,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "estimator"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>help + O</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>estimate</strong> (ước tính).<br><br><strong>Dịch câu:</strong><br><em>Công cụ lập lịch mới giúp các trưởng phòng ước tính số giờ làm thêm chính xác hơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>help + O</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>estimate</strong> (ước tính).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>estimation</code> (n: sự ước tính)<br>&nbsp;&nbsp;– <code>estimable</code> (adj: đáng kính, ước tính được)<br>&nbsp;&nbsp;– <code>estimator</code> (n: người ước tính)<br><br><strong>Dịch câu:</strong><br><em>Công cụ lập lịch mới giúp các trưởng phòng ước tính số giờ làm thêm chính xác hơn.</em>"
   },
   {
     "id": 171,
@@ -2646,7 +2646,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "mutualize"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước tính từ <code>beneficial</code> (có lợi) → cần điền một trạng từ để bổ nghĩa cho tính từ đó.<br>- Chọn trạng từ <strong class=\"hl-vocab\">mutually</strong> (lẫn nhau, đôi bên).<br><br><strong>Dịch câu:</strong><br><em>Các thành viên ban quản trị đã đồng ý rằng vụ sáp nhập được đề xuất có lợi cho cả hai công ty.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước tính từ <code>beneficial</code> (có lợi) → cần điền một trạng từ để bổ nghĩa cho tính từ đó.<br>- Chọn trạng từ <strong class=\"hl-vocab\">mutually</strong> (lẫn nhau, đôi bên).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>mutuality</code> (n: tính tương hỗ)<br>&nbsp;&nbsp;– <code>mutualize</code> (v: hỗ trợ lẫn nhau)<br><br><strong>Dịch câu:</strong><br><em>Các thành viên ban quản trị đã đồng ý rằng vụ sáp nhập được đề xuất có lợi cho cả hai công ty.</em>"
   },
   {
     "id": 177,
@@ -2661,7 +2661,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "preserve"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>These waterproof labels</code> cần một <strong>động từ chính</strong> chia số nhiều → chọn <strong>preserve</strong> (giữ gìn/bảo toàn).<br><br><strong>Dịch câu:</strong><br><em>Những nhãn chống thấm nước này bảo toàn thông tin vận chuyển ngay cả trong điều kiện kho ẩm ướt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ số nhiều <code>These waterproof labels</code> cần một <strong>động từ chính</strong> chia số nhiều → chọn <strong>preserve</strong> (giữ gìn/bảo toàn).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>preservation</code> (n: sự bảo tồn)<br>&nbsp;&nbsp;– <code>preservative</code> (n: chất bảo quản)<br>&nbsp;&nbsp;– <code>preservable</code> (adj: có thể bảo quản)<br><br><strong>Dịch câu:</strong><br><em>Những nhãn chống thấm nước này bảo toàn thông tin vận chuyển ngay cả trong điều kiện kho ẩm ướt.</em>"
   },
   {
     "id": 178,
@@ -2721,7 +2721,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "reliance"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc với động từ make: 'make + tân ngữ + tính từ' (làm cho cái gì trở nên thế nào) → chọn tính từ <code>reliable</code> (đáng tin cậy).<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">reliable</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản cập nhật phần mềm đã làm cho hệ thống cơ sở dữ liệu trở nên đáng tin cậy hơn nhiều.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc với động từ make: 'make + tân ngữ + tính từ' (làm cho cái gì trở nên thế nào) → chọn tính từ <code>reliable</code> (đáng tin cậy).<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">reliable</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>rely</code> (v: dựa vào)<br>&nbsp;&nbsp;– <code>reliably</code> (adv: đáng tin cậy)<br>&nbsp;&nbsp;– <code>reliance</code> (n: sự phụ thuộc/tin cậy)<br><br><strong>Dịch câu:</strong><br><em>Bản cập nhật phần mềm đã làm cho hệ thống cơ sở dữ liệu trở nên đáng tin cậy hơn nhiều.</em>"
   },
   {
     "id": 182,
@@ -2736,7 +2736,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "contributed"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>a</code> và tính từ <code>major</code> nên chỗ trống cần điền một danh từ số ít. <code>contribution</code> là danh từ chỉ sự đóng góp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">contribution</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm của chúng tôi đã có một sự đóng góp lớn cho dự án vũ trụ quốc tế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau mạo từ <code>a</code> và tính từ <code>major</code> nên chỗ trống cần điền một danh từ số ít. <code>contribution</code> là danh từ chỉ sự đóng góp.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">contribution</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>contribute</code> (v: đóng góp)<br>&nbsp;&nbsp;– <code>contributing</code> (v-ing/adj: đóng góp)<br>&nbsp;&nbsp;– <code>contributed</code> (v-ed: đã đóng góp)<br><br><strong>Dịch câu:</strong><br><em>Nhóm của chúng tôi đã có một sự đóng góp lớn cho dự án vũ trụ quốc tế.</em>"
   },
   {
     "id": 183,
@@ -2781,7 +2781,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "updating"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau <code>to</code> chỉ mục đích → cần động từ nguyên mẫu (V_bare).<br>- Chọn <strong class=\"hl-vocab\">update</strong> (cập nhật).<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đăng nhập vào cổng thông tin nhân viên để cập nhật thông tin liên hệ của bạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau <code>to</code> chỉ mục đích → cần động từ nguyên mẫu (V_bare).<br>- Chọn <strong class=\"hl-vocab\">update</strong> (cập nhật).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>updates</code> (n/v: các bản cập nhật)<br>&nbsp;&nbsp;– <code>updated</code> (v-ed/adj: được cập nhật)<br>&nbsp;&nbsp;– <code>updating</code> (v-ing: đang cập nhật)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đăng nhập vào cổng thông tin nhân viên để cập nhật thông tin liên hệ của bạn.</em>"
   },
   {
     "id": 186,
@@ -2811,7 +2811,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "extension"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>experience</code> (kinh nghiệm) và sau tính từ sở hữu <code>her</code> → cần điền một tính từ bổ nghĩa cho danh từ.<br>- Chọn tính từ <strong class=\"hl-vocab\">extensive</strong> (sâu rộng, phong phú).<br><br><strong>Dịch câu:</strong><br><em>Cô Cho đã được bổ nhiệm làm giám đốc mới nhờ kinh nghiệm sâu rộng trong lĩnh vực nhân sự.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>experience</code> (kinh nghiệm) và sau tính từ sở hữu <code>her</code> → cần điền một tính từ bổ nghĩa cho danh từ.<br>- Chọn tính từ <strong class=\"hl-vocab\">extensive</strong> (sâu rộng, phong phú).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>extend</code> (v: gia hạn, mở rộng)<br>&nbsp;&nbsp;– <code>extensively</code> (adv: rộng rãi, sâu rộng)<br>&nbsp;&nbsp;– <code>extension</code> (n: sự gia hạn, máy nhánh)<br><br><strong>Dịch câu:</strong><br><em>Cô Cho đã được bổ nhiệm làm giám đốc mới nhờ kinh nghiệm sâu rộng trong lĩnh vực nhân sự.</em>"
   },
   {
     "id": 188,
@@ -2826,7 +2826,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "enthusiast"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau và bổ nghĩa cho động từ thường quá khứ <code>spoke</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">enthusiastically</strong> (một cách nhiệt tình/hăng hái).<br><br><strong>Dịch câu:</strong><br><em>Giám đốc đã nói chuyện đầy nhiệt huyết về sự thành công của vụ sáp nhập gần đây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng sau và bổ nghĩa cho động từ thường quá khứ <code>spoke</code> → cần trạng từ.<br>- Chọn trạng từ <strong class=\"hl-vocab\">enthusiastically</strong> (một cách nhiệt tình/hăng hái).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>enthusiasm</code> (n: sự nhiệt tình)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc đã nói chuyện đầy nhiệt huyết về sự thành công của vụ sáp nhập gần đây.</em>"
   },
   {
     "id": 189,
@@ -2856,7 +2856,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "consist"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc đi kèm giới từ: <code>be consistent with something</code> (nhất quán/phù hợp với cái gì) → chọn tính từ <code>consistent</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">consistent</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thiết kế được đề xuất là nhất quán với bản sắc thương hiệu của công ty.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc đi kèm giới từ: <code>be consistent with something</code> (nhất quán/phù hợp với cái gì) → chọn tính từ <code>consistent</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">consistent</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>consistency</code> (n: tính nhất quán)<br>&nbsp;&nbsp;– <code>consistently</code> (adv: nhất quán, đều đặn)<br><br><strong>Dịch câu:</strong><br><em>Thiết kế được đề xuất là nhất quán với bản sắc thương hiệu của công ty.</em>"
   },
   {
     "id": 191,
@@ -2871,7 +2871,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "creativity"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>flyer</code> và sau trạng từ <code>very</code> nên vị trí trống cần điền một tính từ bổ nghĩa. <code>creative</code> là tính từ chỉ tính sáng tạo.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">creative</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm tiếp thị đã thiết kế một tờ rơi quảng cáo rất sáng tạo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>flyer</code> và sau trạng từ <code>very</code> nên vị trí trống cần điền một tính từ bổ nghĩa. <code>creative</code> là tính từ chỉ tính sáng tạo.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">creative</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>create</code> (v: tạo ra)<br>&nbsp;&nbsp;– <code>creatively</code> (adv: sáng tạo)<br>&nbsp;&nbsp;– <code>creativity</code> (n: sự sáng tạo)<br><br><strong>Dịch câu:</strong><br><em>Nhóm tiếp thị đã thiết kế một tờ rơi quảng cáo rất sáng tạo.</em>"
   },
   {
     "id": 192,
@@ -2886,7 +2886,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "strictly"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa trợ động từ bị động <code>must be</code> và động từ phân từ 2 <code>followed</code> để bổ nghĩa cho hành động bị động nên cần điền trạng từ. <code>strictly</code> là trạng từ chỉ sự nghiêm ngặt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">strictly</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các quy định an toàn phải được tuân thủ một cách nghiêm ngặt bởi tất cả nhân viên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng giữa trợ động từ bị động <code>must be</code> và động từ phân từ 2 <code>followed</code> để bổ nghĩa cho hành động bị động nên cần điền trạng từ. <code>strictly</code> là trạng từ chỉ sự nghiêm ngặt.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">strictly</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>stricter</code> (adj comp: nghiêm hơn)<br>&nbsp;&nbsp;– <code>strictness</code> (n: sự nghiêm khắc)<br><br><strong>Dịch câu:</strong><br><em>Các quy định an toàn phải được tuân thủ một cách nghiêm ngặt bởi tất cả nhân viên.</em>"
   },
   {
     "id": 193,
@@ -2901,7 +2901,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "evaluation"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> và trước mệnh đề danh ngữ <code>whether...</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>evaluate</strong> (đánh giá).<br><br><strong>Dịch câu:</strong><br><em>Ủy ban kiểm toán sẽ đánh giá xem ngân sách đề xuất có đáp ứng hướng dẫn của công ty hay không.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> và trước mệnh đề danh ngữ <code>whether...</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>evaluate</strong> (đánh giá).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>evaluative</code> (adj: mang tính đánh giá)<br>&nbsp;&nbsp;– <code>evaluator</code> (n: người đánh giá)<br>&nbsp;&nbsp;– <code>evaluation</code> (n: sự đánh giá)<br><br><strong>Dịch câu:</strong><br><em>Ủy ban kiểm toán sẽ đánh giá xem ngân sách đề xuất có đáp ứng hướng dẫn của công ty hay không.</em>"
   },
   {
     "id": 194,
@@ -2931,7 +2931,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "promptly"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau một mệnh đề hoàn chỉnh (S + V + O: <code>submit their travel expense reports</code>) → cần điền một trạng từ để bổ nghĩa cho hành động nộp báo cáo.<br>- Chọn trạng từ <strong class=\"hl-vocab\">promptly</strong> (nhanh chóng, ngay lập tức).<br><br><strong>Dịch câu:</strong><br><em>Nhân viên được khuyến khích nộp báo cáo chi phí công tác nhanh chóng để đảm bảo việc hoàn tiền diễn ra mau lẹ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng sau một mệnh đề hoàn chỉnh (S + V + O: <code>submit their travel expense reports</code>) → cần điền một trạng từ để bổ nghĩa cho hành động nộp báo cáo.<br>- Chọn trạng từ <strong class=\"hl-vocab\">promptly</strong> (nhanh chóng, ngay lập tức).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>promptitude</code> (n: sự mau lẹ)<br>&nbsp;&nbsp;– <code>promptness</code> (n: sự đúng giờ/kịp thời)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên được khuyến khích nộp báo cáo chi phí công tác nhanh chóng để đảm bảo việc hoàn tiền diễn ra mau lẹ.</em>"
   },
   {
     "id": 196,
@@ -2991,7 +2991,7 @@ window.TOEIC_GRAMMAR_BANKS[1] = [
       "D": "alleviated"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> và trước tân ngữ <code>congestion</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>alleviate</strong> (làm giảm bớt).<br><br><strong>Dịch câu:</strong><br><em>Việc bổ sung thêm xe đưa đón sẽ làm giảm tình trạng tắc nghẽn quanh trung tâm hội nghị.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>will</code> và trước tân ngữ <code>congestion</code> cần một <strong>động từ nguyên mẫu</strong> → chọn <strong>alleviate</strong> (làm giảm bớt).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>alleviation</code> (n: sự giảm bớt)<br>&nbsp;&nbsp;– <code>alleviative</code> (adj: có tính làm dịu)<br>&nbsp;&nbsp;– <code>alleviated</code> (v-ed/adj: được làm giảm bớt)<br><br><strong>Dịch câu:</strong><br><em>Việc bổ sung thêm xe đưa đón sẽ làm giảm tình trạng tắc nghẽn quanh trung tâm hội nghị.</em>"
   },
   {
     "id": 200,

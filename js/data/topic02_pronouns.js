@@ -30,7 +30,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "neither"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đi với <code>two promising accountants</code> và nghĩa khẳng định 'cả hai đều có kinh nghiệm' (<code>had</code>) → chọn đại từ bất định <strong>both</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Kim đã phỏng vấn hai kế toán triển vọng và cả hai đều có kinh nghiệm kiểm toán dày dặn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đi với <code>two promising accountants</code> và nghĩa khẳng định 'cả hai đều có kinh nghiệm' (<code>had</code>) → chọn đại từ bất định <strong>both</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br>&nbsp;&nbsp;– <code>either</code> (det/pron: một trong hai)<br>&nbsp;&nbsp;– <code>neither</code> (det/pron: không cái nào trong hai)<br><br><strong>Dịch câu:</strong><br><em>Bà Kim đã phỏng vấn hai kế toán triển vọng và cả hai đều có kinh nghiệm kiểm toán dày dặn.</em>"
   },
   {
     "id": 3,
@@ -75,7 +75,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "one"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>those + V-ing</code> (rút gọn của <code>those who arrive</code> = những người đến) → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Xe đưa đón miễn phí sẽ được bố trí cho những người đến nhà ga trước 8 giờ sáng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>those + V-ing</code> (rút gọn của <code>those who arrive</code> = những người đến) → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>one</code> (pron/det: một (người/cái))<br><br><strong>Dịch câu:</strong><br><em>Xe đưa đón miễn phí sẽ được bố trí cho những người đến nhà ga trước 8 giờ sáng.</em>"
   },
   {
     "id": 6,
@@ -105,7 +105,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>not</code> không có danh từ theo sau, đối chiếu sở hữu với <code>David's</code> ('không phải của cô ấy') → chọn đại từ sở hữu <strong>hers</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bìa hồ sơ màu xanh trên bàn họp là của David, không phải của cô ấy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>not</code> không có danh từ theo sau, đối chiếu sở hữu với <code>David's</code> ('không phải của cô ấy') → chọn đại từ sở hữu <strong>hers</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Bìa hồ sơ màu xanh trên bàn họp là của David, không phải của cô ấy.</em>"
   },
   {
     "id": 8,
@@ -120,7 +120,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "another"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động hai chiều 'lẫn nhau' giữa các đồng nghiệp → chọn đại từ tương hỗ <strong>each other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong buổi đánh giá chéo, các đồng nghiệp đã đóng góp ý kiến xây dựng cho nhau.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động hai chiều 'lẫn nhau' giữa các đồng nghiệp → chọn đại từ tương hỗ <strong>each other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Trong buổi đánh giá chéo, các đồng nghiệp đã đóng góp ý kiến xây dựng cho nhau.</em>"
   },
   {
     "id": 9,
@@ -165,7 +165,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "one"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>the inquiries</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng chuyển các thắc mắc từ người mua châu Âu cho Sarah và những thắc mắc từ châu Á cho Ken.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>the inquiries</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>one</code> (pron/det: một (người/cái))<br><br><strong>Dịch câu:</strong><br><em>Vui lòng chuyển các thắc mắc từ người mua châu Âu cho Sarah và những thắc mắc từ châu Á cho Ken.</em>"
   },
   {
     "id": 12,
@@ -195,7 +195,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ours"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ thay cho <code>our department</code> (<code>but ______ finished...</code>) → chọn đại từ sở hữu <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả hai phòng ban đều đạt mục tiêu, nhưng phòng của chúng tôi hoàn thành sớm hơn kế hoạch ba tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ thay cho <code>our department</code> (<code>but ______ finished...</code>) → chọn đại từ sở hữu <strong>ours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Cả hai phòng ban đều đạt mục tiêu, nhưng phòng của chúng tôi hoàn thành sớm hơn kế hoạch ba tuần.</em>"
   },
   {
     "id": 14,
@@ -240,7 +240,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "They"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho cả một thông tin/sự việc đã nhắc đến trước đó và đi với động từ số ít <code>was</code> → chọn đại từ chỉ định <strong>That</strong>.<br><br><strong>Dịch câu:</strong><br><em>Điều đó đã được xác nhận ngày hôm qua khi nhà cung cấp gửi biên nhận giao hàng đã ký.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho cả một thông tin/sự việc đã nhắc đến trước đó và đi với động từ số ít <code>was</code> → chọn đại từ chỉ định <strong>That</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Those</code> (chỉ định: những cái đó (số nhiều))<br>&nbsp;&nbsp;– <code>These</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>They</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Điều đó đã được xác nhận ngày hôm qua khi nhà cung cấp gửi biên nhận giao hàng đã ký.</em>"
   },
   {
     "id": 17,
@@ -270,7 +270,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "other"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khi có 2 bản/2 đối tượng xác định ('một bản... và bản còn lại...') → chọn đại từ <strong>the other</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một bản hợp đồng chuyển cho Bộ phận Pháp chế, và bản còn lại nên được lưu tại Phòng Tài chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khi có 2 bản/2 đối tượng xác định ('một bản... và bản còn lại...') → chọn đại từ <strong>the other</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Một bản hợp đồng chuyển cho Bộ phận Pháp chế, và bản còn lại nên được lưu tại Phòng Tài chính.</em>"
   },
   {
     "id": 19,
@@ -300,7 +300,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "someone"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ phủ định <code>Without</code> chỉ người ('không có ai sẵn lòng ghi biên bản') → dùng <strong>someone</strong> (tránh phủ định kép với <code>nobody</code>).<br><br><strong>Dịch câu:</strong><br><em>Vì không có ai sẵn lòng ghi biên bản nên ủy ban đã đồng ý hoãn cuộc bỏ phiếu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ phủ định <code>Without</code> chỉ người ('không có ai sẵn lòng ghi biên bản') → dùng <strong>someone</strong> (tránh phủ định kép với <code>nobody</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>everything</code> (pron: mọi thứ)<br>&nbsp;&nbsp;– <code>nothing</code> (pron: không có gì)<br><br><strong>Dịch câu:</strong><br><em>Vì không có ai sẵn lòng ghi biên bản nên ủy ban đã đồng ý hoãn cuộc bỏ phiếu.</em>"
   },
   {
     "id": 21,
@@ -315,7 +315,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Both"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh báo không có nguyên mẫu nào đạt yêu cầu độ bền nghiêm ngặt → chọn đại từ bất định <strong>None</strong> (<code>None of...</code>).<br><br><strong>Dịch câu:</strong><br><em>Không có nguyên mẫu nào được nộp đáp ứng yêu cầu độ bền nghiêm ngặt của bộ phận đảm bảo chất lượng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh báo không có nguyên mẫu nào đạt yêu cầu độ bền nghiêm ngặt → chọn đại từ bất định <strong>None</strong> (<code>None of...</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Either</code> (det/pron: một trong hai)<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Không có nguyên mẫu nào được nộp đáp ứng yêu cầu độ bền nghiêm ngặt của bộ phận đảm bảo chất lượng.</em>"
   },
   {
     "id": 22,
@@ -360,7 +360,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc so sánh <code>that of</code> thay thế cho danh từ không đếm được/số ít <code>The durability</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Độ bền của nhôm tái chế sánh ngang với độ bền của kim loại mới khai thác trong hầu hết thử nghiệm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc so sánh <code>that of</code> thay thế cho danh từ không đếm được/số ít <code>The durability</code> → chọn đại từ chỉ định <strong>that</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>those</code> (chỉ định: những cái đó (số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Độ bền của nhôm tái chế sánh ngang với độ bền của kim loại mới khai thác trong hầu hết thử nghiệm.</em>"
   },
   {
     "id": 25,
@@ -390,7 +390,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng làm chủ ngữ thay cho <code>your laptop battery</code> (không có danh từ phía sau) → cần đại từ sở hữu → chọn <strong>yours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Pin máy tính xách tay của tôi dùng được sáu giờ, trong khi pin của bạn có thể chạy gần mười giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng làm chủ ngữ thay cho <code>your laptop battery</code> (không có danh từ phía sau) → cần đại từ sở hữu → chọn <strong>yours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Pin máy tính xách tay của tôi dùng được sáu giờ, trong khi pin của bạn có thể chạy gần mười giờ.</em>"
   },
   {
     "id": 27,
@@ -450,7 +450,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "those"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>those + V-ing</code> (= những người cần...) → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỗ ngồi ưu tiên được dành riêng cho những người cần lối đi xe lăn trong lễ khai mạc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>those + V-ing</code> (= những người cần...) → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Chỗ ngồi ưu tiên được dành riêng cho những người cần lối đi xe lăn trong lễ khai mạc.</em>"
   },
   {
     "id": 31,
@@ -465,7 +465,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>for</code> cần đại từ tân ngữ (<code>for Ms. Ali and him</code>) → chọn <strong>him</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ban tổ chức hội thảo đã đặt riêng hàng ghế đầu cho bà Ali và ông ấy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>for</code> cần đại từ tân ngữ (<code>for Ms. Ali and him</code>) → chọn <strong>him</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <code>his</code> (tính từ SH/đại từ SH: của anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Ban tổ chức hội thảo đã đặt riêng hàng ghế đầu cho bà Ali và ông ấy.</em>"
   },
   {
     "id": 32,
@@ -480,7 +480,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>is</code> không có danh từ theo sau → chọn đại từ sở hữu <strong>yours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không có tập hồ sơ nào trên kệ này là của bạn; vui lòng kiểm tra tủ lưu trữ trên tầng hai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>is</code> không có danh từ theo sau → chọn đại từ sở hữu <strong>yours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Không có tập hồ sơ nào trên kệ này là của bạn; vui lòng kiểm tra tủ lưu trữ trên tầng hai.</em>"
   },
   {
     "id": 33,
@@ -510,7 +510,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "nothing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Liên từ đối lập <code>yet</code> sau <code>searched the entire archive folder</code> → nghĩa 'không tìm thấy gì' → chọn đại từ bất định <strong>nothing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi đã tìm khắp thư mục lưu trữ nhưng chẳng thấy gì khớp với số hóa đơn 8842.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Liên từ đối lập <code>yet</code> sau <code>searched the entire archive folder</code> → nghĩa 'không tìm thấy gì' → chọn đại từ bất định <strong>nothing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>everything</code> (pron: mọi thứ)<br>&nbsp;&nbsp;– <code>something</code> (pron: điều gì đó)<br>&nbsp;&nbsp;– <code>anything</code> (pron: bất cứ điều gì)<br><br><strong>Dịch câu:</strong><br><em>Tôi đã tìm khắp thư mục lưu trữ nhưng chẳng thấy gì khớp với số hóa đơn 8842.</em>"
   },
   {
     "id": 35,
@@ -540,7 +540,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>Our shipping fees</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phí vận chuyển của chúng tôi tới Canada vẫn thấp hơn nhiều so với phí tới các điểm đến châu Âu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>Our shipping fees</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Phí vận chuyển của chúng tôi tới Canada vẫn thấp hơn nhiều so với phí tới các điểm đến châu Âu.</em>"
   },
   {
     "id": 37,
@@ -570,7 +570,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "something"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Ms. Davis or ______</code> chỉ 'hoặc một ai đó' trong câu khẳng định → chọn đại từ bất định <strong>someone</strong> (tự nhiên hơn <code>anyone</code> trong lời dặn cụ thể).<br><br><strong>Dịch câu:</strong><br><em>Vui lòng liên hệ trực tiếp với bà Davis hoặc ai đó nếu bạn không thể dự bữa tối với khách hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Ms. Davis or ______</code> chỉ 'hoặc một ai đó' trong câu khẳng định → chọn đại từ bất định <strong>someone</strong> (tự nhiên hơn <code>anyone</code> trong lời dặn cụ thể).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>nobody</code> (pron: không ai)<br>&nbsp;&nbsp;– <code>something</code> (pron: điều gì đó)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng liên hệ trực tiếp với bà Davis hoặc ai đó nếu bạn không thể dự bữa tối với khách hàng.</em>"
   },
   {
     "id": 39,
@@ -645,7 +645,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "its"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>the serial numbers</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng kiểm tra xem số sê-ri trên hộp có khớp với các số sê-ri in bên trong sách hướng dẫn không.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>the serial numbers</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>its</code> (tính từ SH: của nó)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng kiểm tra xem số sê-ri trên hộp có khớp với các số sê-ri in bên trong sách hướng dẫn không.</em>"
   },
   {
     "id": 44,
@@ -660,7 +660,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "us"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau ngoại động từ <code>notify</code> làm tân ngữ trực tiếp → chọn đại từ tân ngữ <strong>us</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng thông báo ngay cho chúng tôi nếu lô hàng gặp bất kỳ chậm trễ nào khi thông quan.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau ngoại động từ <code>notify</code> làm tân ngữ trực tiếp → chọn đại từ tân ngữ <strong>us</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>our</code> (tính từ SH: của chúng tôi)<br>&nbsp;&nbsp;– <code>ourselves</code> (phản thân: chính chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng thông báo ngay cho chúng tôi nếu lô hàng gặp bất kỳ chậm trễ nào khi thông quan.</em>"
   },
   {
     "id": 45,
@@ -675,7 +675,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "our"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>reading</code> không có danh từ đi kèm, mang nghĩa 'bản đề xuất của chúng tôi' → chọn đại từ sở hữu <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Nguyễn đã xem lại đề xuất của phòng mình trước khi đọc đề xuất của chúng tôi từ đội bán hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>reading</code> không có danh từ đi kèm, mang nghĩa 'bản đề xuất của chúng tôi' → chọn đại từ sở hữu <strong>ours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Bà Nguyễn đã xem lại đề xuất của phòng mình trước khi đọc đề xuất của chúng tôi từ đội bán hàng.</em>"
   },
   {
     "id": 46,
@@ -705,7 +705,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "the other"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả hành động tương hỗ qua lại giữa các nhóm ('lẫn nhau') → chọn đại từ tương hỗ <strong>one another</strong> (tương đương <code>each other</code>).<br><br><strong>Dịch câu:</strong><br><em>Hai đội thiết kế đã phối hợp chặt chẽ và thường xuyên chia sẻ mẫu với nhau.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả hành động tương hỗ qua lại giữa các nhóm ('lẫn nhau') → chọn đại từ tương hỗ <strong>one another</strong> (tương đương <code>each other</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Hai đội thiết kế đã phối hợp chặt chẽ và thường xuyên chia sẻ mẫu với nhau.</em>"
   },
   {
     "id": 48,
@@ -735,7 +735,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "its"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>terms</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Điều khoản bảo hành của chúng tôi hào phóng hơn những điều khoản thường thấy của các hãng thiết bị đối thủ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>terms</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>its</code> (tính từ SH: của nó)<br><br><strong>Dịch câu:</strong><br><em>Điều khoản bảo hành của chúng tôi hào phóng hơn những điều khoản thường thấy của các hãng thiết bị đối thủ.</em>"
   },
   {
     "id": 50,
@@ -750,7 +750,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>simplify</code> cần đại từ tân ngữ số nhiều thay cho <code>These draft slides</code> → chọn <strong>them</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các trang trình chiếu nháp này trông hơi rối, bạn có thể đơn giản hóa chúng trước khi gửi khách hàng được không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>simplify</code> cần đại từ tân ngữ số nhiều thay cho <code>These draft slides</code> → chọn <strong>them</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Các trang trình chiếu nháp này trông hơi rối, bạn có thể đơn giản hóa chúng trước khi gửi khách hàng được không?</em>"
   },
   {
     "id": 51,
@@ -765,7 +765,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ thay cho <code>your signature</code> → chọn đại từ sở hữu <strong>yours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chữ ký của tôi nằm ở trang hai, và chữ ký của bạn nên đặt ngay bên cạnh ngày tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ thay cho <code>your signature</code> → chọn đại từ sở hữu <strong>yours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Chữ ký của tôi nằm ở trang hai, và chữ ký của bạn nên đặt ngay bên cạnh ngày tháng.</em>"
   },
   {
     "id": 52,
@@ -795,7 +795,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Something"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nội dung cảnh báo an toàn kho hàng: 'Không được để bất cứ thứ gì không có người trông coi' → chọn đại từ bất định <strong>Nothing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không được để bất kỳ vật gì không có người trông coi gần bến bốc hàng trong giờ dỡ hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nội dung cảnh báo an toàn kho hàng: 'Không được để bất cứ thứ gì không có người trông coi' → chọn đại từ bất định <strong>Nothing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Anything</code> (pron: bất cứ điều gì)<br>&nbsp;&nbsp;– <code>Everything</code> (pron: mọi thứ)<br>&nbsp;&nbsp;– <code>Something</code> (pron: điều gì đó)<br><br><strong>Dịch câu:</strong><br><em>Không được để bất kỳ vật gì không có người trông coi gần bến bốc hàng trong giờ dỡ hàng.</em>"
   },
   {
     "id": 54,
@@ -825,7 +825,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Each"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Those interested</code> (= <code>Those who are interested</code>, những người quan tâm) → chọn đại từ chỉ định <strong>Those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những ai quan tâm đến việc làm tình nguyện viên tại hội chợ sách nên đăng ký với bà Green.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Those interested</code> (= <code>Those who are interested</code>, những người quan tâm) → chọn đại từ chỉ định <strong>Those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>This</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>That</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>Each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Những ai quan tâm đến việc làm tình nguyện viên tại hội chợ sách nên đăng ký với bà Green.</em>"
   },
   {
     "id": 56,
@@ -855,7 +855,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "others"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đối chiếu kinh điển <code>Some ... while others ...</code> → chọn đại từ bất định <strong>others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một số nhân viên thích làm việc từ xa, trong khi những người khác lại thích cộng tác tại văn phòng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đối chiếu kinh điển <code>Some ... while others ...</code> → chọn đại từ bất định <strong>others</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br><br><strong>Dịch câu:</strong><br><em>Một số nhân viên thích làm việc từ xa, trong khi những người khác lại thích cộng tác tại văn phòng.</em>"
   },
   {
     "id": 58,
@@ -885,7 +885,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh chính chủ ngữ <code>The technicians</code> tự lắp đặt → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã tự mình lắp đặt hệ thống cáp thay vì thuê nhà thầu bên ngoài.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh chính chủ ngữ <code>The technicians</code> tự lắp đặt → chọn đại từ phản thân <strong>themselves</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã tự mình lắp đặt hệ thống cáp thay vì thuê nhà thầu bên ngoài.</em>"
   },
   {
     "id": 60,
@@ -915,7 +915,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "she"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ trùng với chủ ngữ <code>Ms. Alvarez</code> (tự giới thiệu bản thân) → chọn đại từ phản thân <strong>herself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Alvarez đã tự giới thiệu ngắn gọn trước khi trình bày lộ trình mở rộng thị trường.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ trùng với chủ ngữ <code>Ms. Alvarez</code> (tự giới thiệu bản thân) → chọn đại từ phản thân <strong>herself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Bà Alvarez đã tự giới thiệu ngắn gọn trước khi trình bày lộ trình mở rộng thị trường.</em>"
   },
   {
     "id": 62,
@@ -930,7 +930,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "those"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>those holding</code> (= những người sở hữu) → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các mức giảm giá đặc biệt chỉ áp dụng riêng cho những người có thẻ sinh viên hợp lệ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>those holding</code> (= những người sở hữu) → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Các mức giảm giá đặc biệt chỉ áp dụng riêng cho những người có thẻ sinh viên hợp lệ.</em>"
   },
   {
     "id": 63,
@@ -961,7 +961,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "he"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>bring</code> thay cho <code>his name tag</code> (không lặp lại danh từ) → chọn đại từ sở hữu <strong>his</strong> (<code>his</code> vừa là tính từ sở hữu vừa là đại từ sở hữu).<br><br><strong>Dịch câu:</strong><br><em>Tất cả người tham dự đều quên thẻ tên trừ ông Grant, người đã nhớ mang thẻ của mình.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>bring</code> thay cho <code>his name tag</code> (không lặp lại danh từ) → chọn đại từ sở hữu <strong>his</strong> (<code>his</code> vừa là tính từ sở hữu vừa là đại từ sở hữu).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Tất cả người tham dự đều quên thẻ tên trừ ông Grant, người đã nhớ mang thẻ của mình.</em>"
   },
   {
     "id": 65,
@@ -991,7 +991,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "nothing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Vế sau chỉ rõ lỗi thật nằm ở đầu chuyển HDMI → tức 'không có gì sai' ở dây cáp → chọn đại từ bất định <strong>nothing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Không có vấn đề gì với dây cáp máy chiếu cả; lỗi thực chất nằm ở bộ chuyển đổi HDMI.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Vế sau chỉ rõ lỗi thật nằm ở đầu chuyển HDMI → tức 'không có gì sai' ở dây cáp → chọn đại từ bất định <strong>nothing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>anything</code> (pron: bất cứ điều gì)<br>&nbsp;&nbsp;– <code>everything</code> (pron: mọi thứ)<br>&nbsp;&nbsp;– <code>something</code> (pron: điều gì đó)<br><br><strong>Dịch câu:</strong><br><em>Không có vấn đề gì với dây cáp máy chiếu cả; lỗi thực chất nằm ở bộ chuyển đổi HDMI.</em>"
   },
   {
     "id": 67,
@@ -1022,7 +1022,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay cho danh từ số ít <code>design philosophy</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Triết lý thiết kế của bà Cho khá giống với triết lý của người cố vấn lâu năm tại xưởng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay cho danh từ số ít <code>design philosophy</code> → chọn đại từ chỉ định <strong>that</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>those</code> (chỉ định: những cái đó (số nhiều))<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Triết lý thiết kế của bà Cho khá giống với triết lý của người cố vấn lâu năm tại xưởng.</em>"
   },
   {
     "id": 69,
@@ -1037,7 +1037,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>sent</code> làm tân ngữ gián tiếp (<code>send sb sth</code>) thay cho <code>Mr. Patel</code> → chọn đại từ tân ngữ <strong>him</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Patel lỡ buổi họp giao ban thứ Hai nên trợ lý đã gửi cho ông bản tóm tắt các đầu việc cần làm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>sent</code> làm tân ngữ gián tiếp (<code>send sb sth</code>) thay cho <code>Mr. Patel</code> → chọn đại từ tân ngữ <strong>him</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>his</code> (tính từ SH/đại từ SH: của anh ấy)<br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Ông Patel lỡ buổi họp giao ban thứ Hai nên trợ lý đã gửi cho ông bản tóm tắt các đầu việc cần làm.</em>"
   },
   {
     "id": 70,
@@ -1052,7 +1052,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ours"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc <code>suppliers of + đại từ sở hữu</code> → chọn <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một vài nhà cung cấp cũ của chúng tôi đã được mời quay lại đấu thầu hợp đồng cải tạo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc <code>suppliers of + đại từ sở hữu</code> → chọn <strong>ours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Một vài nhà cung cấp cũ của chúng tôi đã được mời quay lại đấu thầu hợp đồng cải tạo.</em>"
   },
   {
     "id": 71,
@@ -1067,7 +1067,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>swift response</code> → cần tính từ sở hữu thay cho <code>the engineers</code> → chọn <strong>their</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Novak cảm ơn các kỹ sư vì phản ứng nhanh nhạy của họ trong sự cố mất điện tối qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>swift response</code> → cần tính từ sở hữu thay cho <code>the engineers</code> → chọn <strong>their</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Bà Novak cảm ơn các kỹ sư vì phản ứng nhanh nhạy của họ trong sự cố mất điện tối qua.</em>"
   },
   {
     "id": 72,
@@ -1082,7 +1082,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "another"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đối chiếu 'chỉ một ứng viên đậu; những người khác không đạt' (chưa xác định số lượng tổng) → chọn đại từ bất định <strong>others</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chỉ có một ứng viên vượt qua bài kiểm tra lập trình; những người khác không đạt điểm tối thiểu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đối chiếu 'chỉ một ứng viên đậu; những người khác không đạt' (chưa xác định số lượng tổng) → chọn đại từ bất định <strong>others</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>the other</code> (cái còn lại (trong 2))<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Chỉ có một ứng viên vượt qua bài kiểm tra lập trình; những người khác không đạt điểm tối thiểu.</em>"
   },
   {
     "id": 73,
@@ -1097,7 +1097,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước động từ <code>agreed</code> trong mệnh đề độc lập thứ hai, thay cho <code>The regional sales leads</code> (ngôi thứ ba số nhiều) → chọn đại từ chủ ngữ <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các trưởng nhóm bán hàng khu vực đã họp sáng nay và họ đồng ý điều chỉnh mô hình giá quý 4.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước động từ <code>agreed</code> trong mệnh đề độc lập thứ hai, thay cho <code>The regional sales leads</code> (ngôi thứ ba số nhiều) → chọn đại từ chủ ngữ <strong>they</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Các trưởng nhóm bán hàng khu vực đã họp sáng nay và họ đồng ý điều chỉnh mô hình giá quý 4.</em>"
   },
   {
     "id": 74,
@@ -1112,7 +1112,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ours"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ gián tiếp trùng với chủ ngữ <code>We</code> (tự cho bản thân thêm hai tuần) → chọn đại từ phản thân <strong>ourselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi tự cho mình thêm hai tuần để chạy kiểm thử chất lượng kỹ lưỡng trước khi ra mắt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ gián tiếp trùng với chủ ngữ <code>We</code> (tự cho bản thân thêm hai tuần) → chọn đại từ phản thân <strong>ourselves</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi tự cho mình thêm hai tuần để chạy kiểm thử chất lượng kỹ lưỡng trước khi ra mắt.</em>"
   },
   {
     "id": 75,
@@ -1127,7 +1127,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>couriered</code> cần đại từ tân ngữ số ít thay cho <code>a copy of the contract</code> → chọn <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Weber yêu cầu một bản sao hợp đồng và Bộ phận Pháp chế đã chuyển phát nó thẳng đến khách sạn của ông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>couriered</code> cần đại từ tân ngữ số ít thay cho <code>a copy of the contract</code> → chọn <strong>it</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>its</code> (tính từ SH: của nó)<br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Ông Weber yêu cầu một bản sao hợp đồng và Bộ phận Pháp chế đã chuyển phát nó thẳng đến khách sạn của ông.</em>"
   },
   {
     "id": 76,
@@ -1142,7 +1142,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>groundbreaking research</code> → cần tính từ sở hữu → chọn <strong>his</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Osei được kính trọng rộng rãi nhờ nghiên cứu đột phá của ông trong lĩnh vực nông nghiệp bền vững.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>groundbreaking research</code> → cần tính từ sở hữu → chọn <strong>his</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Osei được kính trọng rộng rãi nhờ nghiên cứu đột phá của ông trong lĩnh vực nông nghiệp bền vững.</em>"
   },
   {
     "id": 77,
@@ -1157,7 +1157,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "everything"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề tường thuật câu hỏi nghi vấn (<code>asked if...</code>) → chọn đại từ bất định <strong>anybody</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trưởng bộ phận CNTT hỏi liệu sáng nay có ai gặp tình trạng đăng nhập chậm không.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề tường thuật câu hỏi nghi vấn (<code>asked if...</code>) → chọn đại từ bất định <strong>anybody</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>no one</code> (pron: không ai)<br>&nbsp;&nbsp;– <code>nothing</code> (pron: không có gì)<br>&nbsp;&nbsp;– <code>everything</code> (pron: mọi thứ)<br><br><strong>Dịch câu:</strong><br><em>Trưởng bộ phận CNTT hỏi liệu sáng nay có ai gặp tình trạng đăng nhập chậm không.</em>"
   },
   {
     "id": 78,
@@ -1172,7 +1172,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "she"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>because</code> và trước <code>was</code> cần đại từ chủ ngữ số ít thay cho <code>Dr. Lindholm</code> → chọn <strong>she</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Lindholm đã từ chối lời mời tư vấn vì bà đã cam kết tham gia một nghiên cứu khác.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>because</code> và trước <code>was</code> cần đại từ chủ ngữ số ít thay cho <code>Dr. Lindholm</code> → chọn <strong>she</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>her</code> (O/tính từ SH: cô ấy; của cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br>&nbsp;&nbsp;– <code>hers</code> (đại từ SH: của cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Lindholm đã từ chối lời mời tư vấn vì bà đã cam kết tham gia một nghiên cứu khác.</em>"
   },
   {
     "id": 79,
@@ -1202,7 +1202,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "your"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>travel arrangements</code> → cần tính từ sở hữu → chọn <strong>your</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi chốt kế hoạch đi lại của bạn, vui lòng xác nhận giá khách sạn với phòng kế toán.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>travel arrangements</code> → cần tính từ sở hữu → chọn <strong>your</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Trước khi chốt kế hoạch đi lại của bạn, vui lòng xác nhận giá khách sạn với phòng kế toán.</em>"
   },
   {
     "id": 81,
@@ -1217,7 +1217,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Them"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đi với động từ số ít <code>has been</code> và chỉ quý hiện tại/gần đây → chọn đại từ chỉ định <strong>This</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đây là quý tài chính sinh lời cao nhất trong lịch sử hai mươi năm của công ty.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đi với động từ số ít <code>has been</code> và chỉ quý hiện tại/gần đây → chọn đại từ chỉ định <strong>This</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>These</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>Those</code> (chỉ định: những cái đó (số nhiều))<br>&nbsp;&nbsp;– <code>Them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Đây là quý tài chính sinh lời cao nhất trong lịch sử hai mươi năm của công ty.</em>"
   },
   {
     "id": 82,
@@ -1247,7 +1247,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ourselves"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong phép so sánh <code>larger than ______</code> thay cho <code>our delivery fleet</code> → cần đại từ sở hữu → chọn <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội xe giao hàng của công ty bên cạnh lớn hơn rõ rệt so với đội xe của chúng tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong phép so sánh <code>larger than ______</code> thay cho <code>our delivery fleet</code> → cần đại từ sở hữu → chọn <strong>ours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>ourselves</code> (phản thân: chính chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Đội xe giao hàng của công ty bên cạnh lớn hơn rõ rệt so với đội xe của chúng tôi.</em>"
   },
   {
     "id": 84,
@@ -1262,7 +1262,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước cụm danh từ <code>weekly progress reports</code> (các báo cáo tiến độ hàng tuần) → cần một tính từ sở hữu.<br>- Chủ ngữ là <code>the team</code> (danh từ tập hợp chỉ nhóm người), nộp báo cáo của họ → chọn tính từ sở hữu <strong class=\"hl-vocab\">their</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka đã yêu cầu cả nhóm nộp các báo cáo tiến độ hàng tuần của họ trước chiều thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước cụm danh từ <code>weekly progress reports</code> (các báo cáo tiến độ hàng tuần) → cần một tính từ sở hữu.<br>- Chủ ngữ là <code>the team</code> (danh từ tập hợp chỉ nhóm người), nộp báo cáo của họ → chọn tính từ sở hữu <strong class=\"hl-vocab\">their</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>themselves</code> (phản thân: chính họ)<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka đã yêu cầu cả nhóm nộp các báo cáo tiến độ hàng tuần của họ trước chiều thứ Sáu.</em>"
   },
   {
     "id": 85,
@@ -1307,7 +1307,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "myself"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>by oneself</code> (= alone, tự một mình) với chủ ngữ <code>I</code> → chọn đại từ phản thân <strong>myself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi thích tự mình rà soát các phép tính thuế phức tạp trong một phòng họp yên tĩnh.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>by oneself</code> (= alone, tự một mình) với chủ ngữ <code>I</code> → chọn đại từ phản thân <strong>myself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>me</code> (O: tôi)<br>&nbsp;&nbsp;– <code>mine</code> (đại từ SH: của tôi)<br><br><strong>Dịch câu:</strong><br><em>Tôi thích tự mình rà soát các phép tính thuế phức tạp trong một phòng họp yên tĩnh.</em>"
   },
   {
     "id": 88,
@@ -1322,7 +1322,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng giữa cụm động từ tách rời <code>hands ______ out</code> làm tân ngữ thay cho <code>extra visitor badges</code> → chọn đại từ tân ngữ <strong>them</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quầy lễ tân giữ sẵn thẻ khách dự phòng và phát chúng ra trong các hội nghị lớn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng giữa cụm động từ tách rời <code>hands ______ out</code> làm tân ngữ thay cho <code>extra visitor badges</code> → chọn đại từ tân ngữ <strong>them</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Quầy lễ tân giữ sẵn thẻ khách dự phòng và phát chúng ra trong các hội nghị lớn.</em>"
   },
   {
     "id": 89,
@@ -1337,7 +1337,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "they"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>is officially</code> không có danh từ đi kèm → chọn đại từ sở hữu <strong>theirs</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giấy phép đỗ xe này khớp với danh sách ở sảnh nên vị trí đặt trước chính thức là của họ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>is officially</code> không có danh từ đi kèm → chọn đại từ sở hữu <strong>theirs</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Giấy phép đỗ xe này khớp với danh sách ở sảnh nên vị trí đặt trước chính thức là của họ.</em>"
   },
   {
     "id": 90,
@@ -1352,7 +1352,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "your"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ <code>password</code> → cần tính từ sở hữu → chọn <strong>your</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nhớ cập nhật mật khẩu của bạn chín mươi ngày một lần để tuân thủ chính sách bảo mật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ <code>password</code> → cần tính từ sở hữu → chọn <strong>your</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng nhớ cập nhật mật khẩu của bạn chín mươi ngày một lần để tuân thủ chính sách bảo mật.</em>"
   },
   {
     "id": 91,
@@ -1367,7 +1367,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Many"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>Each of + N số nhiều + V số ít</code> (đề cập từng người một) → chọn đại từ bất định <strong>Each</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi thí sinh lọt vào vòng chung kết sẽ nhận được thư mời nhận việc chính thức vào cuối tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>Each of + N số nhiều + V số ít</code> (đề cập từng người một) → chọn đại từ bất định <strong>Each</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Mỗi thí sinh lọt vào vòng chung kết sẽ nhận được thư mời nhận việc chính thức vào cuối tuần.</em>"
   },
   {
     "id": 92,
@@ -1382,7 +1382,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>Before</code> và trước động từ số ít <code>signs</code> cần đại từ chủ ngữ số ít thay cho <code>the tenant</code> → chọn <strong>she</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi bà ấy ký hợp đồng thuê nhà, người thuê phải nộp giấy tờ chứng minh công việc hiện tại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>Before</code> và trước động từ số ít <code>signs</code> cần đại từ chủ ngữ số ít thay cho <code>the tenant</code> → chọn <strong>she</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>her</code> (O/tính từ SH: cô ấy; của cô ấy)<br>&nbsp;&nbsp;– <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Trước khi bà ấy ký hợp đồng thuê nhà, người thuê phải nộp giấy tờ chứng minh công việc hiện tại.</em>"
   },
   {
     "id": 93,
@@ -1397,7 +1397,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>to</code> chỉ lại chính <code>participants</code> → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong buổi hội thảo, người tham dự thực hành thuyết trình sản phẩm cho chính mình trước máy quay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>to</code> chỉ lại chính <code>participants</code> → chọn đại từ phản thân <strong>themselves</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Trong buổi hội thảo, người tham dự thực hành thuyết trình sản phẩm cho chính mình trước máy quay.</em>"
   },
   {
     "id": 94,
@@ -1412,7 +1412,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho 1 đề xuất cụ thể (số ít) từ <code>submitted by BrightPath</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong số các đề xuất được xem xét, đề xuất do BrightPath nộp đạt điểm kỹ thuật cao nhất.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bổ nghĩa cho 1 đề xuất cụ thể (số ít) từ <code>submitted by BrightPath</code> → chọn đại từ chỉ định <strong>that</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Trong số các đề xuất được xem xét, đề xuất do BrightPath nộp đạt điểm kỹ thuật cao nhất.</em>"
   },
   {
     "id": 95,
@@ -1427,7 +1427,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>identification badges</code> → cần tính từ sở hữu thay cho <code>Employees</code> → chọn <strong>their</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên phải đeo thẻ định danh của mình ở nơi dễ thấy mỗi khi bước vào khu vực hạn chế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>identification badges</code> → cần tính từ sở hữu thay cho <code>Employees</code> → chọn <strong>their</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên phải đeo thẻ định danh của mình ở nơi dễ thấy mỗi khi bước vào khu vực hạn chế.</em>"
   },
   {
     "id": 96,
@@ -1442,7 +1442,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "several"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>is</code> → chỉ có <strong>either</strong> (một trong hai) hợp ngữ pháp với <code>of them is</code>.<br><br><strong>Dịch câu:</strong><br><em>Hai thực tập sinh đã ứng tuyển vị trí chuyên viên phân tích, và một trong hai bạn biết song ngữ tiếng Nhật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>is</code> → chỉ có <strong>either</strong> (một trong hai) hợp ngữ pháp với <code>of them is</code>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Hai thực tập sinh đã ứng tuyển vị trí chuyên viên phân tích, và một trong hai bạn biết song ngữ tiếng Nhật.</em>"
   },
   {
     "id": 97,
@@ -1457,7 +1457,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>that</code> và trước <code>might raise</code> cần đại từ chủ ngữ số nhiều thay cho <code>Our suppliers</code> → chọn <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các nhà cung cấp của chúng tôi cảnh báo rằng họ có thể tăng cước vận chuyển nếu giá nhiên liệu tiếp tục leo thang.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>that</code> và trước <code>might raise</code> cần đại từ chủ ngữ số nhiều thay cho <code>Our suppliers</code> → chọn <strong>they</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Các nhà cung cấp của chúng tôi cảnh báo rằng họ có thể tăng cước vận chuyển nếu giá nhiên liệu tiếp tục leo thang.</em>"
   },
   {
     "id": 98,
@@ -1472,7 +1472,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "itself"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>pride oneself on + V-ing</code> (tự hào về) → chọn đại từ phản thân <strong>itself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận bảo hành tự hào vì luôn giải quyết yêu cầu trong vòng bốn mươi tám giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>pride oneself on + V-ing</code> (tự hào về) → chọn đại từ phản thân <strong>itself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>it's</code> (viết tắt: it is / it has)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận bảo hành tự hào vì luôn giải quyết yêu cầu trong vòng bốn mươi tám giờ.</em>"
   },
   {
     "id": 99,
@@ -1487,7 +1487,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc <code>urge + O + to V</code> thay cho <code>employees</code> (số nhiều) → chọn đại từ tân ngữ <strong>them</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi nhân viên đều nhận được sổ tay cập nhật và người giám sát thúc giục họ đọc Mục 4.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc <code>urge + O + to V</code> thay cho <code>employees</code> (số nhiều) → chọn đại từ tân ngữ <strong>them</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Mỗi nhân viên đều nhận được sổ tay cập nhật và người giám sát thúc giục họ đọc Mục 4.</em>"
   },
   {
     "id": 100,
@@ -1502,7 +1502,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "No one"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nghĩa khẩn cấp: 'Phải làm gì đó ngay lập tức để sửa ống nước bị rò' → chọn đại từ bất định <strong>Something</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phải làm gì đó ngay lập tức để sửa đường ống rò rỉ phía trên các tủ máy chủ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nghĩa khẩn cấp: 'Phải làm gì đó ngay lập tức để sửa ống nước bị rò' → chọn đại từ bất định <strong>Something</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Nothing</code> (pron: không có gì)<br>&nbsp;&nbsp;– <code>Anyone</code> (pron: bất kỳ ai)<br>&nbsp;&nbsp;– <code>No one</code> (pron: không ai)<br><br><strong>Dịch câu:</strong><br><em>Phải làm gì đó ngay lập tức để sửa đường ống rò rỉ phía trên các tủ máy chủ.</em>"
   },
   {
     "id": 101,
@@ -1517,7 +1517,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "me"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng ngay sau giới từ <code>to</code> → cần một đại từ tân ngữ → chọn <strong>me</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả báo giá nhà cung cấp đã chỉnh sửa phải được gửi trực tiếp cho tôi trước 5 giờ chiều mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng ngay sau giới từ <code>to</code> → cần một đại từ tân ngữ → chọn <strong>me</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>mine</code> (đại từ SH: của tôi)<br>&nbsp;&nbsp;– <code>my</code> (tính từ SH: của tôi)<br><br><strong>Dịch câu:</strong><br><em>Tất cả báo giá nhà cung cấp đã chỉnh sửa phải được gửi trực tiếp cho tôi trước 5 giờ chiều mai.</em>"
   },
   {
     "id": 102,
@@ -1532,7 +1532,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "your"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>be</code> không có danh từ theo sau, mang nghĩa 'cái ô của bạn' → chọn đại từ sở hữu <strong>yours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chiếc ô gần cửa sảnh không phải của tôi; tôi nghĩ hẳn nó là của bạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>be</code> không có danh từ theo sau, mang nghĩa 'cái ô của bạn' → chọn đại từ sở hữu <strong>yours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Chiếc ô gần cửa sảnh không phải của tôi; tôi nghĩ hẳn nó là của bạn.</em>"
   },
   {
     "id": 103,
@@ -1547,7 +1547,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ourselves"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>products</code> → cần điền một tính từ sở hữu để bổ nghĩa.<br>- Chọn tính từ sở hữu <strong class=\"hl-vocab\">our</strong> (của chúng tôi).<br><br><strong>Dịch câu:</strong><br><em>Bộ phận tiếp thị đã phát triển một chiến lược mới để quảng bá sản phẩm của chúng tôi trực tuyến.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chỗ trống đứng trước danh từ <code>products</code> → cần điền một tính từ sở hữu để bổ nghĩa.<br>- Chọn tính từ sở hữu <strong class=\"hl-vocab\">our</strong> (của chúng tôi).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>ours</code> (đại từ SH: của chúng tôi)<br>&nbsp;&nbsp;– <code>ourselves</code> (phản thân: chính chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận tiếp thị đã phát triển một chiến lược mới để quảng bá sản phẩm của chúng tôi trực tuyến.</em>"
   },
   {
     "id": 104,
@@ -1578,7 +1578,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>that</code> bắt đầu một mệnh đề mới, đứng trước động từ <code>covers</code> cần một đại từ chủ ngữ thay cho danh từ số ít <code>the warranty claim</code> → chọn <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Navarro đã xem xét yêu cầu bảo hành và xác nhận rằng nó bao gồm cả hư hỏng màn hình do tai nạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>that</code> bắt đầu một mệnh đề mới, đứng trước động từ <code>covers</code> cần một đại từ chủ ngữ thay cho danh từ số ít <code>the warranty claim</code> → chọn <strong>it</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>its</code> (tính từ SH: của nó)<br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Ông Navarro đã xem xét yêu cầu bảo hành và xác nhận rằng nó bao gồm cả hư hỏng màn hình do tai nạn.</em>"
   },
   {
     "id": 106,
@@ -1593,7 +1593,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ đều là <code>All committee members</code> (tự nhắc nhở chính mình) → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả thành viên ủy ban đều tự nhắc mình tránh tiết lộ các chi tiết bảo mật về thương vụ sáp nhập.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ đều là <code>All committee members</code> (tự nhắc nhở chính mình) → chọn đại từ phản thân <strong>themselves</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Tất cả thành viên ủy ban đều tự nhắc mình tránh tiết lộ các chi tiết bảo mật về thương vụ sáp nhập.</em>"
   },
   {
     "id": 107,
@@ -1608,7 +1608,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay thế cho danh từ số ít <code>The salary range</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mức lương của lập trình viên cao cấp vượt xa mức lương của kỹ sư phần mềm mới vào nghề.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay thế cho danh từ số ít <code>The salary range</code> → chọn đại từ chỉ định <strong>that</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>those</code> (chỉ định: những cái đó (số nhiều))<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Mức lương của lập trình viên cao cấp vượt xa mức lương của kỹ sư phần mềm mới vào nghề.</em>"
   },
   {
     "id": 108,
@@ -1623,7 +1623,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>submit</code> thay cho <code>his reimbursement form</code> → chọn đại từ sở hữu <strong>his</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quản lý ký phiếu hoàn tiền của mình trước rồi nhờ ông Tanaka nộp phiếu của ông ấy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>submit</code> thay cho <code>his reimbursement form</code> → chọn đại từ sở hữu <strong>his</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Quản lý ký phiếu hoàn tiền của mình trước rồi nhờ ông Tanaka nộp phiếu của ông ấy.</em>"
   },
   {
     "id": 109,
@@ -1638,7 +1638,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "itself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>largest flagship café</code> → cần tính từ sở hữu thay cho <code>the bakery</code> → chọn <strong>its</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau khi mở rộng sang châu Âu, tiệm bánh đã khai trương quán cà phê chủ lực lớn nhất của mình tại Vienna.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>largest flagship café</code> → cần tính từ sở hữu thay cho <code>the bakery</code> → chọn <strong>its</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>it's</code> (viết tắt: it is / it has)<br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br><br><strong>Dịch câu:</strong><br><em>Sau khi mở rộng sang châu Âu, tiệm bánh đã khai trương quán cà phê chủ lực lớn nhất của mình tại Vienna.</em>"
   },
   {
     "id": 110,
@@ -1653,7 +1653,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "many"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong mệnh đề điều kiện đảo ngữ <code>Should ______ require...</code> (nếu bất kỳ ai cần...) → chọn đại từ bất định <strong>anyone</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu ai cần hỗ trợ tìm phòng hội thảo, nhân viên luôn túc trực tại sảnh.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong mệnh đề điều kiện đảo ngữ <code>Should ______ require...</code> (nếu bất kỳ ai cần...) → chọn đại từ bất định <strong>anyone</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>someone</code> (pron: ai đó)<br>&nbsp;&nbsp;– <code>many</code> (det: nhiều (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Nếu ai cần hỗ trợ tìm phòng hội thảo, nhân viên luôn túc trực tại sảnh.</em>"
   },
   {
     "id": 111,
@@ -1668,7 +1668,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "we"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Since</code> và trước động từ <code>moved</code> cần đại từ chủ ngữ thay cho <code>our design team</code> (nhắc tới phía công ty của người nói) → chọn <strong>we</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi chúng tôi chuyển vào trụ sở trung tâm, đội ngũ thiết kế đã tăng gấp đôi quy mô.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Since</code> và trước động từ <code>moved</code> cần đại từ chủ ngữ thay cho <code>our design team</code> (nhắc tới phía công ty của người nói) → chọn <strong>we</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>ours</code> (đại từ SH: của chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi chúng tôi chuyển vào trụ sở trung tâm, đội ngũ thiết kế đã tăng gấp đôi quy mô.</em>"
   },
   {
     "id": 112,
@@ -1683,7 +1683,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "she"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>by oneself</code> (= tự mình, không cần ai giúp) → chọn đại từ phản thân <strong>herself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Tanaka đã tự mình giải quyết xong toàn bộ tranh chấp giấy tờ hải quan.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>by oneself</code> (= tự mình, không cần ai giúp) → chọn đại từ phản thân <strong>herself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Bà Tanaka đã tự mình giải quyết xong toàn bộ tranh chấp giấy tờ hải quan.</em>"
   },
   {
     "id": 113,
@@ -1698,7 +1698,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "those"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>minor expenses</code> đứng trước <code>exceeding</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quản lý có thể duyệt các khoản chi nhỏ, nhưng những khoản vượt 500 đô la cần cấp điều hành ký duyệt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>minor expenses</code> đứng trước <code>exceeding</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Quản lý có thể duyệt các khoản chi nhỏ, nhưng những khoản vượt 500 đô la cần cấp điều hành ký duyệt.</em>"
   },
   {
     "id": 114,
@@ -1713,7 +1713,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>thank</code> cần đại từ tân ngữ (<code>thank you for...</code>) → chọn <strong>you</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi trân trọng phản hồi nhanh chóng của bạn và cảm ơn bạn đã lựa chọn Crestview Logistics.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>thank</code> cần đại từ tân ngữ (<code>thank you for...</code>) → chọn <strong>you</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>your</code> (tính từ SH: của bạn)<br>&nbsp;&nbsp;– <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi trân trọng phản hồi nhanh chóng của bạn và cảm ơn bạn đã lựa chọn Crestview Logistics.</em>"
   },
   {
     "id": 115,
@@ -1728,7 +1728,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ours"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>downtown showroom</code> → cần tính từ sở hữu → chọn <strong>our</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi tự hào thông báo rằng phòng trưng bày trung tâm của chúng tôi đã giành giải thưởng kiến trúc quốc gia.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>downtown showroom</code> → cần tính từ sở hữu → chọn <strong>our</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>ours</code> (đại từ SH: của chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi tự hào thông báo rằng phòng trưng bày trung tâm của chúng tôi đã giành giải thưởng kiến trúc quốc gia.</em>"
   },
   {
     "id": 116,
@@ -1743,7 +1743,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "each"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả 'cảm ơn tất cả mọi người đã tình nguyện' → chọn đại từ bất định <strong>everyone</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý cảm ơn tất cả mọi người đã tình nguyện làm thêm giờ trong đợt kiểm kê kho.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả 'cảm ơn tất cả mọi người đã tình nguyện' → chọn đại từ bất định <strong>everyone</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>anyone</code> (pron: bất kỳ ai)<br>&nbsp;&nbsp;– <code>nobody</code> (pron: không ai)<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý cảm ơn tất cả mọi người đã tình nguyện làm thêm giờ trong đợt kiểm kê kho.</em>"
   },
   {
     "id": 117,
@@ -1758,7 +1758,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>As soon as</code> và trước động từ số ít <code>receives</code> cần đại từ chủ ngữ thay cho bộ phận pháp chế <code>Legal</code> (danh từ tập hợp số ít) → chọn <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngay khi nhận được biểu mẫu bảo mật đã ký, Bộ phận Pháp chế sẽ gửi bản dự thảo hợp đồng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>As soon as</code> và trước động từ số ít <code>receives</code> cần đại từ chủ ngữ thay cho bộ phận pháp chế <code>Legal</code> (danh từ tập hợp số ít) → chọn <strong>it</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>its</code> (tính từ SH: của nó)<br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Ngay khi nhận được biểu mẫu bảo mật đã ký, Bộ phận Pháp chế sẽ gửi bản dự thảo hợp đồng.</em>"
   },
   {
     "id": 118,
@@ -1773,7 +1773,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ trùng chủ ngữ <code>the server</code> → chọn đại từ phản thân <strong>itself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau sự cố tăng áp điện, máy chủ đã tự động khởi động lại mà không cần quản trị viên hỗ trợ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ trùng chủ ngữ <code>the server</code> → chọn đại từ phản thân <strong>itself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Sau sự cố tăng áp điện, máy chủ đã tự động khởi động lại mà không cần quản trị viên hỗ trợ.</em>"
   },
   {
     "id": 119,
@@ -1788,7 +1788,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>joined</code> cần đại từ tân ngữ thay cho <code>the audience</code> (chỉ các khán giả) → chọn <strong>them</strong>.<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính đã gây ấn tượng với khán giả và sau đó cùng họ dùng bữa trưa thân mật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>joined</code> cần đại từ tân ngữ thay cho <code>the audience</code> (chỉ các khán giả) → chọn <strong>them</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính đã gây ấn tượng với khán giả và sau đó cùng họ dùng bữa trưa thân mật.</em>"
   },
   {
     "id": 120,
@@ -1818,7 +1818,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>a colleague of + đại từ sở hữu</code> → chọn <strong>hers</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một đồng nghiệp của cô ấy sẽ thay mặt giám đốc tham dự triển lãm thương mại ở Frankfurt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>a colleague of + đại từ sở hữu</code> → chọn <strong>hers</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Một đồng nghiệp của cô ấy sẽ thay mặt giám đốc tham dự triển lãm thương mại ở Frankfurt.</em>"
   },
   {
     "id": 122,
@@ -1833,7 +1833,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "they"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước cụm danh từ <code>vacation requests</code> → cần tính từ sở hữu.<br>- Chọn <strong class=\"hl-vocab\">their</strong> (của họ) để chỉ các yêu cầu của nhân viên.<br><br><strong>Dịch câu:</strong><br><em>Tất cả nhân viên nên nộp các yêu cầu nghỉ phép của họ cho phòng nhân sự trước ít nhất hai tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước cụm danh từ <code>vacation requests</code> → cần tính từ sở hữu.<br>- Chọn <strong class=\"hl-vocab\">their</strong> (của họ) để chỉ các yêu cầu của nhân viên.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>themselves</code> (phản thân: chính họ)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Tất cả nhân viên nên nộp các yêu cầu nghỉ phép của họ cho phòng nhân sự trước ít nhất hai tuần.</em>"
   },
   {
     "id": 123,
@@ -1863,7 +1863,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "they"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng đầu mệnh đề phụ sau <code>Although</code> và làm chủ ngữ cho <code>arrived</code> → cần đại từ chủ ngữ số nhiều thay cho <code>both interns</code> → chọn <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mặc dù họ đến buổi định hướng muộn, cả hai thực tập sinh vẫn hoàn thành bảng kiểm an toàn đúng hạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng đầu mệnh đề phụ sau <code>Although</code> và làm chủ ngữ cho <code>arrived</code> → cần đại từ chủ ngữ số nhiều thay cho <code>both interns</code> → chọn <strong>they</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>themselves</code> (phản thân: chính họ)<br><br><strong>Dịch câu:</strong><br><em>Mặc dù họ đến buổi định hướng muộn, cả hai thực tập sinh vẫn hoàn thành bảng kiểm an toàn đúng hạn.</em>"
   },
   {
     "id": 125,
@@ -1878,7 +1878,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "he"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ nhấn mạnh đứng ngay sau chủ ngữ <code>The CEO</code> ('chính tổng giám đốc') → chọn đại từ phản thân <strong>himself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chính tổng giám đốc đã chào hỏi từng người nhận giải ở hậu trường sau khi buổi lễ kết thúc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ nhấn mạnh đứng ngay sau chủ ngữ <code>The CEO</code> ('chính tổng giám đốc') → chọn đại từ phản thân <strong>himself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>his</code> (tính từ SH/đại từ SH: của anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Chính tổng giám đốc đã chào hỏi từng người nhận giải ở hậu trường sau khi buổi lễ kết thúc.</em>"
   },
   {
     "id": 126,
@@ -1908,7 +1908,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "us"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau ngoại động từ <code>contact</code> làm tân ngữ trực tiếp → cần đại từ tân ngữ → chọn <strong>us</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu bạn có câu hỏi liên quan đến hóa đơn, vui lòng liên hệ với chúng tôi theo số máy lẻ 402.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau ngoại động từ <code>contact</code> làm tân ngữ trực tiếp → cần đại từ tân ngữ → chọn <strong>us</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>our</code> (tính từ SH: của chúng tôi)<br>&nbsp;&nbsp;– <code>ours</code> (đại từ SH: của chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Nếu bạn có câu hỏi liên quan đến hóa đơn, vui lòng liên hệ với chúng tôi theo số máy lẻ 402.</em>"
   },
   {
     "id": 128,
@@ -1923,7 +1923,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ <code>departure</code> → cần tính từ sở hữu thay cho <code>Mr. Lindstrom</code> → chọn <strong>his</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Lindstrom đã hoãn chuyến khởi hành của mình để có thể gặp trực tiếp các nhà cung cấp ghé thăm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ <code>departure</code> → cần tính từ sở hữu thay cho <code>Mr. Lindstrom</code> → chọn <strong>his</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Ông Lindstrom đã hoãn chuyến khởi hành của mình để có thể gặp trực tiếp các nhà cung cấp ghé thăm.</em>"
   },
   {
     "id": 129,
@@ -1953,7 +1953,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "It"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc chỉ thời gian <code>It takes + thời gian + to V</code> dùng chủ ngữ giả → chọn đại từ chủ ngữ <strong>It</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mất khoảng bốn mươi phút để đến sân bay khi đi bằng xe buýt đưa đón tốc hành.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc chỉ thời gian <code>It takes + thời gian + to V</code> dùng chủ ngữ giả → chọn đại từ chủ ngữ <strong>It</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>That</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>Itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <code>Its</code> (tính từ SH: của nó)<br><br><strong>Dịch câu:</strong><br><em>Mất khoảng bốn mươi phút để đến sân bay khi đi bằng xe buýt đưa đón tốc hành.</em>"
   },
   {
     "id": 131,
@@ -1968,7 +1968,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ <code>position oneself as</code> với chủ ngữ <code>Our hotel</code> → chọn đại từ phản thân <strong>itself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách sạn của chúng tôi tự hào định vị mình là địa điểm hội nghị thân thiện môi trường nhất khu vực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ <code>position oneself as</code> với chủ ngữ <code>Our hotel</code> → chọn đại từ phản thân <strong>itself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>it's</code> (viết tắt: it is / it has)<br><br><strong>Dịch câu:</strong><br><em>Khách sạn của chúng tôi tự hào định vị mình là địa điểm hội nghị thân thiện môi trường nhất khu vực.</em>"
   },
   {
     "id": 132,
@@ -1983,7 +1983,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>the procedures</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Thanh tra an toàn khen ngợi các quy trình áp dụng tại Nhà máy B, đặc biệt là quy trình xử lý tràn hóa chất.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>the procedures</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>it</code> (S/O: nó)<br><br><strong>Dịch câu:</strong><br><em>Thanh tra an toàn khen ngợi các quy trình áp dụng tại Nhà máy B, đặc biệt là quy trình xử lý tràn hóa chất.</em>"
   },
   {
     "id": 133,
@@ -1998,7 +1998,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "her"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>shadow</code> (theo học việc) làm tân ngữ thay cho <code>Ms. Tan</code> → chọn đại từ tân ngữ <strong>her</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì bà Tan sắp chuyển ra nước ngoài, phòng nhân sự phân công người thay thế theo học việc cùng bà cả tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>shadow</code> (theo học việc) làm tân ngữ thay cho <code>Ms. Tan</code> → chọn đại từ tân ngữ <strong>her</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Vì bà Tan sắp chuyển ra nước ngoài, phòng nhân sự phân công người thay thế theo học việc cùng bà cả tuần.</em>"
   },
   {
     "id": 134,
@@ -2013,7 +2013,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "myself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ cho mệnh đề sau <code>though</code>, thay cho <code>my booth</code> → chọn đại từ sở hữu <strong>mine</strong>.<br><br><strong>Dịch câu:</strong><br><em>Gian hàng của bạn hôm nay thu hút lượng khách ổn định, dù gian hàng của tôi phát được nhiều tờ rơi hơn một chút.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ cho mệnh đề sau <code>though</code>, thay cho <code>my booth</code> → chọn đại từ sở hữu <strong>mine</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>me</code> (O: tôi)<br>&nbsp;&nbsp;– <code>myself</code> (phản thân: chính tôi)<br><br><strong>Dịch câu:</strong><br><em>Gian hàng của bạn hôm nay thu hút lượng khách ổn định, dù gian hàng của tôi phát được nhiều tờ rơi hơn một chút.</em>"
   },
   {
     "id": 135,
@@ -2028,7 +2028,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "everything"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>wait for sb to V</code> (chờ ai đó xác nhận) → chọn đại từ bất định <strong>someone</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hãy chờ ai đó xác nhận trọng lượng lô hàng trước khi in nhãn giao hàng cuối cùng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>wait for sb to V</code> (chờ ai đó xác nhận) → chọn đại từ bất định <strong>someone</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>no one</code> (pron: không ai)<br>&nbsp;&nbsp;– <code>nothing</code> (pron: không có gì)<br>&nbsp;&nbsp;– <code>everything</code> (pron: mọi thứ)<br><br><strong>Dịch câu:</strong><br><em>Hãy chờ ai đó xác nhận trọng lượng lô hàng trước khi in nhãn giao hàng cuối cùng.</em>"
   },
   {
     "id": 136,
@@ -2043,7 +2043,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "I"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nằm ở vị trí chủ ngữ sau <code>Neither ... nor ______</code> trước <code>was informed</code> → cần đại từ chủ ngữ <strong>I</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cả điều phối viên lẫn tôi đều không được thông báo về sự thay đổi đột ngột địa điểm tổ chức.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nằm ở vị trí chủ ngữ sau <code>Neither ... nor ______</code> trước <code>was informed</code> → cần đại từ chủ ngữ <strong>I</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>my</code> (tính từ SH: của tôi)<br>&nbsp;&nbsp;– <code>mine</code> (đại từ SH: của tôi)<br><br><strong>Dịch câu:</strong><br><em>Cả điều phối viên lẫn tôi đều không được thông báo về sự thay đổi đột ngột địa điểm tổ chức.</em>"
   },
   {
     "id": 137,
@@ -2058,7 +2058,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay cho danh từ số ít <code>The flavor profile</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hương vị của loại cà phê rang đơn nguồn này đậm đà hơn hương vị của các loại pha trộn thông thường.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay cho danh từ số ít <code>The flavor profile</code> → chọn đại từ chỉ định <strong>that</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>those</code> (chỉ định: những cái đó (số nhiều))<br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Hương vị của loại cà phê rang đơn nguồn này đậm đà hơn hương vị của các loại pha trộn thông thường.</em>"
   },
   {
     "id": 138,
@@ -2073,7 +2073,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ourselves"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong cấu trúc <code>take + O + thời gian + to V</code> → cần đại từ tân ngữ <strong>us</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu không có sự hướng dẫn tận tình từ các chuyên viên cao cấp, chúng tôi sẽ mất nhiều thời gian hơn để thành thạo phần mềm này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong cấu trúc <code>take + O + thời gian + to V</code> → cần đại từ tân ngữ <strong>us</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>our</code> (tính từ SH: của chúng tôi)<br>&nbsp;&nbsp;– <code>ourselves</code> (phản thân: chính chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Nếu không có sự hướng dẫn tận tình từ các chuyên viên cao cấp, chúng tôi sẽ mất nhiều thời gian hơn để thành thạo phần mềm này.</em>"
   },
   {
     "id": 139,
@@ -2088,7 +2088,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng trước danh động từ <code>attending</code> (<code>possessive + V-ing</code>) → cần tính từ sở hữu → chọn <strong>her</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Kim rất vui khi biết việc bà tham dự hội nghị thượng đỉnh đã được phê duyệt toàn bộ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống đứng trước danh động từ <code>attending</code> (<code>possessive + V-ing</code>) → cần tính từ sở hữu → chọn <strong>her</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Bà Kim rất vui khi biết việc bà tham dự hội nghị thượng đỉnh đã được phê duyệt toàn bộ.</em>"
   },
   {
     "id": 140,
@@ -2103,7 +2103,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "another"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tương hỗ 'tin tưởng lẫn nhau' → chọn đại từ tương hỗ <strong>one another</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau vụ sáp nhập, nhân viên từ cả hai văn phòng dần học cách tin tưởng lẫn nhau.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tương hỗ 'tin tưởng lẫn nhau' → chọn đại từ tương hỗ <strong>one another</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br><br><strong>Dịch câu:</strong><br><em>Sau vụ sáp nhập, nhân viên từ cả hai văn phòng dần học cách tin tưởng lẫn nhau.</em>"
   },
   {
     "id": 141,
@@ -2118,7 +2118,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ourselves"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước cụm danh từ <code>latest product line</code> → cần tính từ sở hữu.<br>- Chọn <strong class=\"hl-vocab\">our</strong> (của chúng tôi).<br><br><strong>Dịch câu:</strong><br><em>Nhóm tiếp thị đang phát triển một chiến dịch mới để quảng bá dòng sản phẩm mới nhất của chúng tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước cụm danh từ <code>latest product line</code> → cần tính từ sở hữu.<br>- Chọn <strong class=\"hl-vocab\">our</strong> (của chúng tôi).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>ourselves</code> (phản thân: chính chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Nhóm tiếp thị đang phát triển một chiến dịch mới để quảng bá dòng sản phẩm mới nhất của chúng tôi.</em>"
   },
   {
     "id": 142,
@@ -2133,7 +2133,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "no one"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong câu hỏi nghi vấn mang nghĩa 'có ai đó không', dùng <strong>anyone</strong>.<br><br><strong>Dịch câu:</strong><br><em>Có ai nhìn thấy hợp đồng thuê đã ký để ở quầy lễ tân không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong câu hỏi nghi vấn mang nghĩa 'có ai đó không', dùng <strong>anyone</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>someone</code> (pron: ai đó)<br>&nbsp;&nbsp;– <code>everyone</code> (pron: mọi người)<br>&nbsp;&nbsp;– <code>no one</code> (pron: không ai)<br><br><strong>Dịch câu:</strong><br><em>Có ai nhìn thấy hợp đồng thuê đã ký để ở quầy lễ tân không?</em>"
   },
   {
     "id": 143,
@@ -2148,7 +2148,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "she"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm động từ <code>will answer</code> làm chủ ngữ cho mệnh đề chính → cần đại từ chủ ngữ thay cho <code>Ms. Kagawa</code> → chọn <strong>she</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau khi bà Kagawa trình bày ngân sách quý, bà sẽ trả lời các câu hỏi từ cổ đông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm động từ <code>will answer</code> làm chủ ngữ cho mệnh đề chính → cần đại từ chủ ngữ thay cho <code>Ms. Kagawa</code> → chọn <strong>she</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>her</code> (O/tính từ SH: cô ấy; của cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br>&nbsp;&nbsp;– <code>hers</code> (đại từ SH: của cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Sau khi bà Kagawa trình bày ngân sách quý, bà sẽ trả lời các câu hỏi từ cổ đông.</em>"
   },
   {
     "id": 144,
@@ -2163,7 +2163,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "hers"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc giới từ đi kèm đại từ phản thân chỉ việc tự mình thực hiện hành động không cần trợ giúp: <code>by + đại từ phản thân</code>.<br>- Chọn đại từ phản thân <strong class=\"hl-vocab\">herself</strong> (tự bản thân cô ấy).<br><br><strong>Dịch câu:</strong><br><em>Cô Vance tự mình hoàn thành báo cáo ngân sách hàng năm mà không cần bất kỳ sự trợ giúp nào.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc giới từ đi kèm đại từ phản thân chỉ việc tự mình thực hiện hành động không cần trợ giúp: <code>by + đại từ phản thân</code>.<br>- Chọn đại từ phản thân <strong class=\"hl-vocab\">herself</strong> (tự bản thân cô ấy).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Cô Vance tự mình hoàn thành báo cáo ngân sách hàng năm mà không cần bất kỳ sự trợ giúp nào.</em>"
   },
   {
     "id": 145,
@@ -2178,7 +2178,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Them"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm kinh điển TOEIC <code>those who + V</code> (những người mà...) → chọn đại từ chỉ định <strong>Those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những ai muốn tham gia giải chạy từ thiện phải đăng ký trực tuyến trước ngày 10 tháng 5.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm kinh điển TOEIC <code>those who + V</code> (những người mà...) → chọn đại từ chỉ định <strong>Those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>That</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>This</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>Them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Những ai muốn tham gia giải chạy từ thiện phải đăng ký trực tuyến trước ngày 10 tháng 5.</em>"
   },
   {
     "id": 146,
@@ -2193,7 +2193,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>forwarded</code> làm tân ngữ trực tiếp thay cho <code>the brochure</code> (số ít) → chọn đại từ tân ngữ <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Park hoàn thành bản nháp tờ rơi sớm và chuyển tiếp nó cho giám đốc tiếp thị.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>forwarded</code> làm tân ngữ trực tiếp thay cho <code>the brochure</code> (số ít) → chọn đại từ tân ngữ <strong>it</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>its</code> (tính từ SH: của nó)<br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Ông Park hoàn thành bản nháp tờ rơi sớm và chuyển tiếp nó cho giám đốc tiếp thị.</em>"
   },
   {
     "id": 147,
@@ -2208,7 +2208,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "themselves"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>on</code> không có danh từ theo sau → cần đại từ sở hữu thay cho <code>their own storage</code> → chọn <strong>theirs</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mặc dù văn phòng chúng tôi dùng lưu trữ đám mây, một vài chi nhánh khu vực vẫn dựa vào hệ thống của họ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>on</code> không có danh từ theo sau → cần đại từ sở hữu thay cho <code>their own storage</code> → chọn <strong>theirs</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>themselves</code> (phản thân: chính họ)<br><br><strong>Dịch câu:</strong><br><em>Mặc dù văn phòng chúng tôi dùng lưu trữ đám mây, một vài chi nhánh khu vực vẫn dựa vào hệ thống của họ.</em>"
   },
   {
     "id": 148,
@@ -2223,7 +2223,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "others"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>has received</code> → cần đại từ bất định số ít → chọn <strong>everyone</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng kiểm tra xem mọi người trong phòng hội nghị đã nhận được tập chương trình bản in chưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>has received</code> → cần đại từ bất định số ít → chọn <strong>everyone</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>others</code> (pron: những cái/người khác)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng kiểm tra xem mọi người trong phòng hội nghị đã nhận được tập chương trình bản in chưa.</em>"
   },
   {
     "id": 149,
@@ -2238,7 +2238,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>because</code> và trước <code>did not match</code> cần đại từ chủ ngữ số ít thay cho <code>the invoice total</code> → chọn <strong>it</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kiểm toán viên đặt câu hỏi về tổng số tiền hóa đơn vì nó không khớp với đơn đặt hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>because</code> và trước <code>did not match</code> cần đại từ chủ ngữ số ít thay cho <code>the invoice total</code> → chọn <strong>it</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>its</code> (tính từ SH: của nó)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Các kiểm toán viên đặt câu hỏi về tổng số tiền hóa đơn vì nó không khớp với đơn đặt hàng.</em>"
   },
   {
     "id": 150,
@@ -2253,7 +2253,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ours"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ trùng nhau (<code>We ... ourselves</code>) → chọn đại từ phản thân <strong>ourselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi tự hào chúc mừng chính mình vì đã hoàn tất việc chuyển đổi hệ thống ERP sớm hơn kế hoạch.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ trùng nhau (<code>We ... ourselves</code>) → chọn đại từ phản thân <strong>ourselves</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi tự hào chúc mừng chính mình vì đã hoàn tất việc chuyển đổi hệ thống ERP sớm hơn kế hoạch.</em>"
   },
   {
     "id": 151,
@@ -2268,7 +2268,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "those"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>receipts</code> đứng trước <code>submitted</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi khoản hoàn công tác phí đều cần hóa đơn gốc; những hóa đơn nộp thiếu chứng từ sẽ bị từ chối.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>receipts</code> đứng trước <code>submitted</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Mọi khoản hoàn công tác phí đều cần hóa đơn gốc; những hóa đơn nộp thiếu chứng từ sẽ bị từ chối.</em>"
   },
   {
     "id": 152,
@@ -2283,7 +2283,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "itself"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>returns</code> cần đại từ tân ngữ số ít thay cho sản phẩm/thiết bị được bảo hành (ngầm hiểu số ít) → chọn <strong>it</strong> (không dùng <code>its</code> hay <code>itself</code>).<br><br><strong>Dịch câu:</strong><br><em>Chính sách bảo hành chỉ áp dụng nếu chủ sở hữu ban đầu gửi trả nó kèm hóa đơn mua hàng có ghi ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>returns</code> cần đại từ tân ngữ số ít thay cho sản phẩm/thiết bị được bảo hành (ngầm hiểu số ít) → chọn <strong>it</strong> (không dùng <code>its</code> hay <code>itself</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Chính sách bảo hành chỉ áp dụng nếu chủ sở hữu ban đầu gửi trả nó kèm hóa đơn mua hàng có ghi ngày.</em>"
   },
   {
     "id": 153,
@@ -2298,7 +2298,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ cho mệnh đề sau <code>while</code>, thay cho <code>their presentation</code> → chọn đại từ sở hữu <strong>theirs</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bài thuyết trình của nhóm chúng tôi kéo dài hai mươi phút, trong khi bài của họ lố gần nửa tiếng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng làm chủ ngữ cho mệnh đề sau <code>while</code>, thay cho <code>their presentation</code> → chọn đại từ sở hữu <strong>theirs</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Bài thuyết trình của nhóm chúng tôi kéo dài hai mươi phút, trong khi bài của họ lố gần nửa tiếng.</em>"
   },
   {
     "id": 154,
@@ -2313,7 +2313,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>ongoing loyalty</code> → cần tính từ sở hữu → chọn <strong>your</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi chân thành cảm ơn sự gắn bó lâu dài của quý khách và mời quý khách xem trước bộ sưu tập mùa thu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>ongoing loyalty</code> → cần tính từ sở hữu → chọn <strong>your</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yours</code> (đại từ SH: của bạn)<br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi chân thành cảm ơn sự gắn bó lâu dài của quý khách và mời quý khách xem trước bộ sưu tập mùa thu.</em>"
   },
   {
     "id": 155,
@@ -2343,7 +2343,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "they"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>those who + V</code> (những người đã hoàn thành...) → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chứng chỉ sẽ được gửi qua bưu điện sớm cho những ai đã hoàn thành đủ mười hai giờ hội thảo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm cố định <code>those who + V</code> (những người đã hoàn thành...) → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Chứng chỉ sẽ được gửi qua bưu điện sớm cho những ai đã hoàn thành đủ mười hai giờ hội thảo.</em>"
   },
   {
     "id": 157,
@@ -2358,7 +2358,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>an investor of + đại từ sở hữu</code> → chọn <strong>theirs</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một nhà đầu tư lâu năm của họ đã đề nghị tài trợ cho hội thảo năng lượng sạch sắp tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>an investor of + đại từ sở hữu</code> → chọn <strong>theirs</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Một nhà đầu tư lâu năm của họ đã đề nghị tài trợ cho hội thảo năng lượng sạch sắp tới.</em>"
   },
   {
     "id": 158,
@@ -2373,7 +2373,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "itself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>total weight</code> → cần tính từ sở hữu thay cho <code>oversize luggage</code> (danh từ không đếm được số ít) → chọn <strong>its</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hành khách ký gửi hành lý quá khổ nên kiểm tra tổng trọng lượng của nó trước khi tới Nhà ga 2.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>total weight</code> → cần tính từ sở hữu thay cho <code>oversize luggage</code> (danh từ không đếm được số ít) → chọn <strong>its</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>it's</code> (viết tắt: it is / it has)<br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br><br><strong>Dịch câu:</strong><br><em>Hành khách ký gửi hành lý quá khổ nên kiểm tra tổng trọng lượng của nó trước khi tới Nhà ga 2.</em>"
   },
   {
     "id": 159,
@@ -2388,7 +2388,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "nobody"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ <code>it</code> phía sau thay cho vật vô tri → cần đại từ bất định chỉ vật trong câu điều kiện → chọn <strong>anything</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu có bất kỳ thứ gì từ nhà in chuyển đến trước trưa, vui lòng đặt nó ở Phòng 3B.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đại từ <code>it</code> phía sau thay cho vật vô tri → cần đại từ bất định chỉ vật trong câu điều kiện → chọn <strong>anything</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>everyone</code> (pron: mọi người)<br>&nbsp;&nbsp;– <code>someone</code> (pron: ai đó)<br>&nbsp;&nbsp;– <code>nobody</code> (pron: không ai)<br><br><strong>Dịch câu:</strong><br><em>Nếu có bất kỳ thứ gì từ nhà in chuyển đến trước trưa, vui lòng đặt nó ở Phòng 3B.</em>"
   },
   {
     "id": 160,
@@ -2403,7 +2403,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "anyone"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>depends on</code> chỉ toàn bộ kế hoạch ra mắt → chọn đại từ bất định <strong>everything</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chưa ai biết ngày ra mắt chính xác vì mọi thứ đều phụ thuộc vào phê duyệt cuối cùng từ cơ quan quản lý.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Động từ số ít <code>depends on</code> chỉ toàn bộ kế hoạch ra mắt → chọn đại từ bất định <strong>everything</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>someone</code> (pron: ai đó)<br>&nbsp;&nbsp;– <code>everyone</code> (pron: mọi người)<br>&nbsp;&nbsp;– <code>anyone</code> (pron: bất kỳ ai)<br><br><strong>Dịch câu:</strong><br><em>Chưa ai biết ngày ra mắt chính xác vì mọi thứ đều phụ thuộc vào phê duyệt cuối cùng từ cơ quan quản lý.</em>"
   },
   {
     "id": 161,
@@ -2418,7 +2418,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "no one"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh mạng sập → 'không ai có thể truy cập' → chọn đại từ bất định phủ định <strong>no one</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì mạng bị sập nên không ai có thể truy cập ổ đĩa dùng chung suốt một giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh mạng sập → 'không ai có thể truy cập' → chọn đại từ bất định phủ định <strong>no one</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>everyone</code> (pron: mọi người)<br>&nbsp;&nbsp;– <code>someone</code> (pron: ai đó)<br>&nbsp;&nbsp;– <code>anyone</code> (pron: bất kỳ ai)<br><br><strong>Dịch câu:</strong><br><em>Vì mạng bị sập nên không ai có thể truy cập ổ đĩa dùng chung suốt một giờ.</em>"
   },
   {
     "id": 162,
@@ -2433,7 +2433,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "their"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>that</code> và trước <code>should unload</code> cần đại từ chủ ngữ số nhiều thay cho <code>the delivery drivers</code> → chọn <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng báo với các tài xế giao hàng rằng họ nên dỡ tất cả thùng hàng tại lối vào phía sau.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>that</code> và trước <code>should unload</code> cần đại từ chủ ngữ số nhiều thay cho <code>the delivery drivers</code> → chọn <strong>they</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>themselves</code> (phản thân: chính họ)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng báo với các tài xế giao hàng rằng họ nên dỡ tất cả thùng hàng tại lối vào phía sau.</em>"
   },
   {
     "id": 163,
@@ -2448,7 +2448,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "she"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống nhấn mạnh ngay sau chủ ngữ <code>The operations director</code> ('chính giám đốc vận hành') → chọn đại từ phản thân <strong>herself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chính giám đốc vận hành đã kiểm tra từng van an toàn trước khi mở cửa lại nhà máy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chỗ trống nhấn mạnh ngay sau chủ ngữ <code>The operations director</code> ('chính giám đốc vận hành') → chọn đại từ phản thân <strong>herself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Chính giám đốc vận hành đã kiểm tra từng van an toàn trước khi mở cửa lại nhà máy.</em>"
   },
   {
     "id": 164,
@@ -2463,7 +2463,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "these"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Phép so sánh thay thế cho danh từ số nhiều <code>The acoustics</code> (hệ thống âm thanh) → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chất lượng âm thanh ở Hội trường A vượt trội rõ rệt so với âm thanh ở tòa nhà phụ cũ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Phép so sánh thay thế cho danh từ số nhiều <code>The acoustics</code> (hệ thống âm thanh) → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Chất lượng âm thanh ở Hội trường A vượt trội rõ rệt so với âm thanh ở tòa nhà phụ cũ.</em>"
   },
   {
     "id": 165,
@@ -2478,7 +2478,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "themselves"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>invited</code> làm tân ngữ trực tiếp thay cho <code>three finalists</code> → chọn đại từ tân ngữ <strong>them</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ủy ban đã chọn ba ứng viên chung khảo và mời họ quay lại tham gia bài kiểm tra thực hành.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau động từ <code>invited</code> làm tân ngữ trực tiếp thay cho <code>three finalists</code> → chọn đại từ tân ngữ <strong>them</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>themselves</code> (phản thân: chính họ)<br><br><strong>Dịch câu:</strong><br><em>Ủy ban đã chọn ba ứng viên chung khảo và mời họ quay lại tham gia bài kiểm tra thực hành.</em>"
   },
   {
     "id": 166,
@@ -2493,7 +2493,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "we"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>a client of + đại từ sở hữu</code> → chọn <strong>ours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một khách hàng lâu năm của chúng tôi đã giới thiệu Horizon Consulting cho công ty khởi nghiệp hậu cần mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>a client of + đại từ sở hữu</code> → chọn <strong>ours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>us</code> (O: chúng tôi)<br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Một khách hàng lâu năm của chúng tôi đã giới thiệu Horizon Consulting cho công ty khởi nghiệp hậu cần mới.</em>"
   },
   {
     "id": 167,
@@ -2508,7 +2508,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>schedule</code> (lịch trình) → cần tính từ sở hữu bổ nghĩa.<br>- Chọn tính từ sở hữu <strong class=\"hl-vocab\">his</strong> (của anh ấy/của mình).<br><br><strong>Dịch câu:</strong><br><em>Mỗi nhân viên nên kiểm tra lịch làm việc của mình để xác nhận các ca trực được phân công.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Đứng trước danh từ <code>schedule</code> (lịch trình) → cần tính từ sở hữu bổ nghĩa.<br>- Chọn tính từ sở hữu <strong class=\"hl-vocab\">his</strong> (của anh ấy/của mình).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Mỗi nhân viên nên kiểm tra lịch làm việc của mình để xác nhận các ca trực được phân công.</em>"
   },
   {
     "id": 168,
@@ -2523,7 +2523,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "he"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Even though</code> và trước <code>had</code> cần đại từ chủ ngữ thay cho <code>Mr. Okafor</code> → chọn <strong>he</strong>.<br><br><strong>Dịch câu:</strong><br><em>Dù chỉ có kinh nghiệm hạn chế, ông Okafor vẫn xử lý bài thuyết trình chính rất trôi chảy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Even though</code> và trước <code>had</code> cần đại từ chủ ngữ thay cho <code>Mr. Okafor</code> → chọn <strong>he</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>his</code> (tính từ SH/đại từ SH: của anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Dù chỉ có kinh nghiệm hạn chế, ông Okafor vẫn xử lý bài thuyết trình chính rất trôi chảy.</em>"
   },
   {
     "id": 169,
@@ -2538,7 +2538,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ trùng nhau (<code>The printer ... itself</code>) → chọn đại từ phản thân <strong>itself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Máy in không thể tự sửa chính nó khi kẹt giấy làm kích hoạt mã lỗi bên trong.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ và tân ngữ trùng nhau (<code>The printer ... itself</code>) → chọn đại từ phản thân <strong>itself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>it's</code> (viết tắt: it is / it has)<br><br><strong>Dịch câu:</strong><br><em>Máy in không thể tự sửa chính nó khi kẹt giấy làm kích hoạt mã lỗi bên trong.</em>"
   },
   {
     "id": 170,
@@ -2553,7 +2553,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "them"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay thế cho danh từ không đếm được <code>The energy efficiency</code> → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hiệu suất năng lượng của máy bơm nhiệt mới vượt trội hơn bất kỳ mẫu nào bán năm ngoái.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>that of</code> thay thế cho danh từ không đếm được <code>The energy efficiency</code> → chọn đại từ chỉ định <strong>that</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>those</code> (chỉ định: những cái đó (số nhiều))<br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Hiệu suất năng lượng của máy bơm nhiệt mới vượt trội hơn bất kỳ mẫu nào bán năm ngoái.</em>"
   },
   {
     "id": 171,
@@ -2568,7 +2568,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "ours"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>praised</code> cần đại từ tân ngữ thay cho <code>all staff</code> (nhóm người nói thuộc về) → chọn <strong>us</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quản lý mong tất cả nhân viên tham dự buổi họp toàn thể và khen ngợi chúng tôi vì đã đến sớm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau động từ <code>praised</code> cần đại từ tân ngữ thay cho <code>all staff</code> (nhóm người nói thuộc về) → chọn <strong>us</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>we</code> (S: chúng tôi)<br>&nbsp;&nbsp;– <code>our</code> (tính từ SH: của chúng tôi)<br>&nbsp;&nbsp;– <code>ours</code> (đại từ SH: của chúng tôi)<br><br><strong>Dịch câu:</strong><br><em>Quản lý mong tất cả nhân viên tham dự buổi họp toàn thể và khen ngợi chúng tôi vì đã đến sớm.</em>"
   },
   {
     "id": 172,
@@ -2583,7 +2583,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "mine"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>borrow</code> thay cho <code>my security pass</code> → cần đại từ sở hữu → chọn <strong>mine</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì bạn đã làm thất lạc thẻ ra vào rồi, cứ mượn tạm thẻ của tôi đến thứ Sáu nhé.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>borrow</code> thay cho <code>my security pass</code> → cần đại từ sở hữu → chọn <strong>mine</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>me</code> (O: tôi)<br>&nbsp;&nbsp;– <code>myself</code> (phản thân: chính tôi)<br><br><strong>Dịch câu:</strong><br><em>Vì bạn đã làm thất lạc thẻ ra vào rồi, cứ mượn tạm thẻ của tôi đến thứ Sáu nhé.</em>"
   },
   {
     "id": 173,
@@ -2598,7 +2598,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>patient scheduling software</code> → cần tính từ sở hữu thay cho <code>The hospital</code> → chọn <strong>its</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bệnh viện đã nâng cấp phần mềm đặt lịch khám của mình để rút ngắn thời gian chờ điện thoại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>patient scheduling software</code> → cần tính từ sở hữu thay cho <code>The hospital</code> → chọn <strong>its</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <code>it's</code> (viết tắt: it is / it has)<br><br><strong>Dịch câu:</strong><br><em>Bệnh viện đã nâng cấp phần mềm đặt lịch khám của mình để rút ngắn thời gian chờ điện thoại.</em>"
   },
   {
     "id": 174,
@@ -2613,7 +2613,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "each"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau tính từ <code>the lighter</code> thay cho danh từ số ít <code>sample</code> đã nhắc trước → chọn đại từ thay thế <strong>one</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mẫu màu xanh trông hơi tối, vậy chúng ta xem mẫu sáng màu hơn ở kệ trên cùng được không?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau tính từ <code>the lighter</code> thay cho danh từ số ít <code>sample</code> đã nhắc trước → chọn đại từ thay thế <strong>one</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br>&nbsp;&nbsp;– <code>other</code> (det: khác (+ N số nhiều / KĐĐ))<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Mẫu màu xanh trông hơi tối, vậy chúng ta xem mẫu sáng màu hơn ở kệ trên cùng được không?</em>"
   },
   {
     "id": 175,
@@ -2628,7 +2628,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "they"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh ngay sau chủ ngữ số nhiều <code>The regional managers</code> → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chính các quản lý khu vực đã yêu cầu một lịch đào tạo sửa đổi cho quý ba.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh ngay sau chủ ngữ số nhiều <code>The regional managers</code> → chọn đại từ phản thân <strong>themselves</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Chính các quản lý khu vực đã yêu cầu một lịch đào tạo sửa đổi cho quý ba.</em>"
   },
   {
     "id": 176,
@@ -2643,7 +2643,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "those"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>sales figures</code> đi với động từ số nhiều <code>show</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>So với số liệu doanh số tháng trước, số liệu của tháng Sáu cho thấy mức tăng đáng kể mười hai phần trăm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>sales figures</code> đi với động từ số nhiều <code>show</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>it</code> (S/O: nó)<br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br><br><strong>Dịch câu:</strong><br><em>So với số liệu doanh số tháng trước, số liệu của tháng Sáu cho thấy mức tăng đáng kể mười hai phần trăm.</em>"
   },
   {
     "id": 177,
@@ -2658,7 +2658,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "yourself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>is</code> không có danh từ đi kèm, mang nghĩa 'giấy tờ của bạn' → chọn đại từ sở hữu <strong>yours</strong>.<br><br><strong>Dịch câu:</strong><br><em>Biên lai đi lại của cô ấy đã được quét hôm qua nên giấy tờ duy nhất còn thiếu là của bạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>is</code> không có danh từ đi kèm, mang nghĩa 'giấy tờ của bạn' → chọn đại từ sở hữu <strong>yours</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>yourself</code> (phản thân: chính bạn)<br><br><strong>Dịch câu:</strong><br><em>Biên lai đi lại của cô ấy đã được quét hôm qua nên giấy tờ duy nhất còn thiếu là của bạn.</em>"
   },
   {
     "id": 178,
@@ -2673,7 +2673,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "his"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>prior review</code> → cần tính từ sở hữu → chọn <strong>his</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cố vấn pháp lý của chúng tôi cảnh báo không nên nộp bất kỳ biểu mẫu nào khi chưa có sự xem xét trước của ông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>prior review</code> → cần tính từ sở hữu → chọn <strong>his</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Cố vấn pháp lý của chúng tôi cảnh báo không nên nộp bất kỳ biểu mẫu nào khi chưa có sự xem xét trước của ông.</em>"
   },
   {
     "id": 179,
@@ -2703,7 +2703,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "another"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>envelopes</code> sau tính từ <code>the white</code> → chọn đại từ thay thế <strong>ones</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những phong bì màu xanh chứa hóa đơn; vui lòng phân loại những phong bì trắng vào thư mục thuế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>envelopes</code> sau tính từ <code>the white</code> → chọn đại từ thay thế <strong>ones</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>other</code> (det: khác (+ N số nhiều / KĐĐ))<br>&nbsp;&nbsp;– <code>another</code> (det/pron: một cái khác (số ít))<br><br><strong>Dịch câu:</strong><br><em>Những phong bì màu xanh chứa hóa đơn; vui lòng phân loại những phong bì trắng vào thư mục thuế.</em>"
   },
   {
     "id": 181,
@@ -2718,7 +2718,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "theirs"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau liên từ <code>Because</code> và trước động từ <code>failed</code> cần đại từ chủ ngữ thay cho <code>the older warehouse boilers</code> → chọn <strong>they</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì chúng không đáp ứng được tiêu chuẩn năng lượng, các nồi hơi cũ trong kho sẽ được thay thế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau liên từ <code>Because</code> và trước động từ <code>failed</code> cần đại từ chủ ngữ thay cho <code>the older warehouse boilers</code> → chọn <strong>they</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>theirs</code> (đại từ SH: của họ)<br><br><strong>Dịch câu:</strong><br><em>Vì chúng không đáp ứng được tiêu chuẩn năng lượng, các nồi hơi cũ trong kho sẽ được thay thế.</em>"
   },
   {
     "id": 182,
@@ -2733,7 +2733,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "him"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng cuối câu nhấn mạnh hành động do chính chủ ngữ <code>Mr. Cho</code> tự thực hiện → chọn đại từ phản thân <strong>himself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì trợ lý nghỉ phép nên ông Cho đã tự mình định dạng toàn bộ bộ slide báo cáo quý.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng cuối câu nhấn mạnh hành động do chính chủ ngữ <code>Mr. Cho</code> tự thực hiện → chọn đại từ phản thân <strong>himself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br>&nbsp;&nbsp;– <code>his</code> (tính từ SH/đại từ SH: của anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Vì trợ lý nghỉ phép nên ông Cho đã tự mình định dạng toàn bộ bộ slide báo cáo quý.</em>"
   },
   {
     "id": 183,
@@ -2748,7 +2748,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "that"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số ít <code>Our monthly subscription rate</code> trong so sánh → chọn đại từ chỉ định <strong>that</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mức phí đăng ký hàng tháng của chúng tôi thấp hơn đáng kể so với mức phí của các nền tảng đối thủ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số ít <code>Our monthly subscription rate</code> trong so sánh → chọn đại từ chỉ định <strong>that</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>those</code> (chỉ định: những cái đó (số nhiều))<br>&nbsp;&nbsp;– <code>these</code> (chỉ định: những cái này (số nhiều))<br>&nbsp;&nbsp;– <code>them</code> (O: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Mức phí đăng ký hàng tháng của chúng tôi thấp hơn đáng kể so với mức phí của các nền tảng đối thủ.</em>"
   },
   {
     "id": 184,
@@ -2763,7 +2763,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "myself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>between</code> luôn dùng đại từ tân ngữ (<code>between A and me</code>) → chọn <strong>me</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi cuộc thảo luận về giá bảo mật nên được giữ kín tuyệt đối giữa ông Silva và tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>between</code> luôn dùng đại từ tân ngữ (<code>between A and me</code>) → chọn <strong>me</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>my</code> (tính từ SH: của tôi)<br>&nbsp;&nbsp;– <code>myself</code> (phản thân: chính tôi)<br><br><strong>Dịch câu:</strong><br><em>Mọi cuộc thảo luận về giá bảo mật nên được giữ kín tuyệt đối giữa ông Silva và tôi.</em>"
   },
   {
     "id": 185,
@@ -2778,7 +2778,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "myself"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>in</code> không có danh từ theo sau → cần đại từ sở hữu nghĩa là 'báo cáo của tôi' → chọn <strong>mine</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng so sánh số liệu quý trong báo cáo của bà Sato với các số liệu trong báo cáo của tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau giới từ <code>in</code> không có danh từ theo sau → cần đại từ sở hữu nghĩa là 'báo cáo của tôi' → chọn <strong>mine</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>my</code> (tính từ SH: của tôi)<br>&nbsp;&nbsp;– <code>me</code> (O: tôi)<br>&nbsp;&nbsp;– <code>myself</code> (phản thân: chính tôi)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng so sánh số liệu quý trong báo cáo của bà Sato với các số liệu trong báo cáo của tôi.</em>"
   },
   {
     "id": 186,
@@ -2808,7 +2808,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Few"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đi với động từ số ít <code>receives</code> và chỉ bất kỳ người nào → chọn đại từ bất định <strong>Anyone</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ ai mang cốc tái sử dụng đến quán cà phê đều được giảm năm mươi xu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đi với động từ số ít <code>receives</code> và chỉ bất kỳ người nào → chọn đại từ bất định <strong>Anyone</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Several</code> (det/pron: một vài (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Few</code> (det: rất ít (+ N đếm được số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ ai mang cốc tái sử dụng đến quán cà phê đều được giảm năm mươi xu.</em>"
   },
   {
     "id": 188,
@@ -2823,7 +2823,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "they"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động quay lại tác động lên chính <code>the interns</code> (làm việc quá sức) → chọn đại từ phản thân <strong>themselves</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Osei nhắc nhở các thực tập sinh đừng tự làm mình kiệt sức trong tuần lễ giao hàng cao điểm dịp lễ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động quay lại tác động lên chính <code>the interns</code> (làm việc quá sức) → chọn đại từ phản thân <strong>themselves</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br><br><strong>Dịch câu:</strong><br><em>Ông Osei nhắc nhở các thực tập sinh đừng tự làm mình kiệt sức trong tuần lễ giao hàng cao điểm dịp lễ.</em>"
   },
   {
     "id": 189,
@@ -2838,7 +2838,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "It"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đi với động từ số nhiều <code>are</code> và danh từ số nhiều <code>the revised blueprints</code> → chọn đại từ chỉ định <strong>These</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đây là những bản vẽ đã được chỉnh sửa mà hội đồng quy hoạch thành phố phê duyệt đầu tuần này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đi với động từ số nhiều <code>are</code> và danh từ số nhiều <code>the revised blueprints</code> → chọn đại từ chỉ định <strong>These</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>This</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>That</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>It</code> (S/O: nó)<br><br><strong>Dịch câu:</strong><br><em>Đây là những bản vẽ đã được chỉnh sửa mà hội đồng quy hoạch thành phố phê duyệt đầu tuần này.</em>"
   },
   {
     "id": 190,
@@ -2853,7 +2853,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "themselves"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau ngoại động từ <code>greet</code> cần đại từ tân ngữ thay cho <code>clients</code> → chọn <strong>them</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi khách hàng ghé phòng trưng bày, các chuyên viên chào đón họ nồng nhiệt bằng cà phê miễn phí.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau ngoại động từ <code>greet</code> cần đại từ tân ngữ thay cho <code>clients</code> → chọn <strong>them</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>they</code> (S: họ, chúng)<br>&nbsp;&nbsp;– <code>their</code> (tính từ SH: của họ)<br>&nbsp;&nbsp;– <code>themselves</code> (phản thân: chính họ)<br><br><strong>Dịch câu:</strong><br><em>Khi khách hàng ghé phòng trưng bày, các chuyên viên chào đón họ nồng nhiệt bằng cà phê miễn phí.</em>"
   },
   {
     "id": 191,
@@ -2868,7 +2868,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "his"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>prefers</code> thay cho <code>his office</code> → cần đại từ sở hữu → chọn <strong>his</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Patel thích văn phòng gần thang máy, còn ông Choi thích văn phòng của mình cạnh cửa sổ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng sau <code>prefers</code> thay cho <code>his office</code> → cần đại từ sở hữu → chọn <strong>his</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br>&nbsp;&nbsp;– <code>he</code> (S: anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Bà Patel thích văn phòng gần thang máy, còn ông Choi thích văn phòng của mình cạnh cửa sổ.</em>"
   },
   {
     "id": 192,
@@ -2883,7 +2883,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "herself"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ <code>itinerary</code> → cần tính từ sở hữu thay cho <code>Ms. Sato</code> → chọn <strong>her</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi đi Tokyo, bà Sato đã gửi lại lịch trình của mình cho trợ lý điều hành.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước danh từ <code>itinerary</code> → cần tính từ sở hữu thay cho <code>Ms. Sato</code> → chọn <strong>her</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>she</code> (S: cô ấy)<br>&nbsp;&nbsp;– <code>hers</code> (đại từ SH: của cô ấy)<br>&nbsp;&nbsp;– <code>herself</code> (phản thân: chính cô ấy)<br><br><strong>Dịch câu:</strong><br><em>Trước khi đi Tokyo, bà Sato đã gửi lại lịch trình của mình cho trợ lý điều hành.</em>"
   },
   {
     "id": 193,
@@ -2898,7 +2898,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "each"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>binders</code> sau tính từ <code>the plastic</code> → chọn đại từ thay thế <strong>ones</strong>.<br><br><strong>Dịch câu:</strong><br><em>Những bìa hồ sơ bằng da này bền, trong khi loại bằng nhựa thường nứt chỉ sau vài tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>binders</code> sau tính từ <code>the plastic</code> → chọn đại từ thay thế <strong>ones</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>other</code> (det: khác (+ N số nhiều / KĐĐ))<br>&nbsp;&nbsp;– <code>each</code> (det/pron: mỗi (+ N số ít))<br><br><strong>Dịch câu:</strong><br><em>Những bìa hồ sơ bằng da này bền, trong khi loại bằng nhựa thường nứt chỉ sau vài tháng.</em>"
   },
   {
     "id": 194,
@@ -2913,7 +2913,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "I"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nằm trong cụm chủ ngữ kép <code>Ms. Delgado and ______</code> đứng trước <code>will co-host</code> → phải dùng đại từ chủ ngữ <strong>I</strong> (không dùng <code>me</code>).<br><br><strong>Dịch câu:</strong><br><em>Bà Delgado và tôi sẽ đồng tổ chức hội thảo trực tuyến vào thứ Năm tới về năng suất làm việc nhóm từ xa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nằm trong cụm chủ ngữ kép <code>Ms. Delgado and ______</code> đứng trước <code>will co-host</code> → phải dùng đại từ chủ ngữ <strong>I</strong> (không dùng <code>me</code>).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>my</code> (tính từ SH: của tôi)<br>&nbsp;&nbsp;– <code>myself</code> (phản thân: chính tôi)<br><br><strong>Dịch câu:</strong><br><em>Bà Delgado và tôi sẽ đồng tổ chức hội thảo trực tuyến vào thứ Năm tới về năng suất làm việc nhóm từ xa.</em>"
   },
   {
     "id": 195,
@@ -2928,7 +2928,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "it"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>comfortable chairs</code> → chọn đại từ chỉ định <strong>those</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khu vực lễ tân có những chiếc ghế êm ái tương tự loại ghế được sử dụng trong phòng chờ VIP.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thay thế cho danh từ số nhiều <code>comfortable chairs</code> → chọn đại từ chỉ định <strong>those</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>this</code> (chỉ định: cái này (số ít))<br>&nbsp;&nbsp;– <code>that</code> (chỉ định/QH: cái đó; người/vật mà)<br>&nbsp;&nbsp;– <code>it</code> (S/O: nó)<br><br><strong>Dịch câu:</strong><br><em>Khu vực lễ tân có những chiếc ghế êm ái tương tự loại ghế được sử dụng trong phòng chờ VIP.</em>"
   },
   {
     "id": 196,
@@ -2943,7 +2943,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "himself"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>a supervisor of + đại từ sở hữu</code> → chọn <strong>his</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một người giám sát cũ của anh ấy đã đóng vai trò người tham chiếu chuyên môn trong quá trình tuyển dụng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Theo cấu trúc sở hữu kép <code>a supervisor of + đại từ sở hữu</code> → chọn <strong>his</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>him</code> (O: anh ấy)<br>&nbsp;&nbsp;– <code>himself</code> (phản thân: chính anh ấy)<br><br><strong>Dịch câu:</strong><br><em>Một người giám sát cũ của anh ấy đã đóng vai trò người tham chiếu chuyên môn trong quá trình tuyển dụng.</em>"
   },
   {
     "id": 197,
@@ -2958,7 +2958,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "its"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>innovative approach</code> → cần tính từ sở hữu thay cho <code>The startup</code> → chọn <strong>its</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty khởi nghiệp thu hút được vốn đầu tư mạo hiểm nhờ cách tiếp cận sáng tạo của mình đối với tái chế đô thị.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước cụm danh từ <code>innovative approach</code> → cần tính từ sở hữu thay cho <code>The startup</code> → chọn <strong>its</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>itself</code> (phản thân: chính nó)<br>&nbsp;&nbsp;– <code>it's</code> (viết tắt: it is / it has)<br><br><strong>Dịch câu:</strong><br><em>Công ty khởi nghiệp thu hút được vốn đầu tư mạo hiểm nhờ cách tiếp cận sáng tạo của mình đối với tái chế đô thị.</em>"
   },
   {
     "id": 198,
@@ -2973,7 +2973,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "someone"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ của <code>reviewed</code> chỉ tất cả hồ sơ/thông tin đã nộp → chọn đại từ bất định <strong>everything</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem xét mọi thứ được nộp cho đến nay và sẽ công bố danh sách rút gọn vào ngày mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tân ngữ của <code>reviewed</code> chỉ tất cả hồ sơ/thông tin đã nộp → chọn đại từ bất định <strong>everything</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>anyone</code> (pron: bất kỳ ai)<br>&nbsp;&nbsp;– <code>no one</code> (pron: không ai)<br>&nbsp;&nbsp;– <code>someone</code> (pron: ai đó)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xem xét mọi thứ được nộp cho đến nay và sẽ công bố danh sách rút gọn vào ngày mai.</em>"
   },
   {
     "id": 199,
@@ -2988,7 +2988,7 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "mine"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ <code>I</code> tự làm mình bị khóa tài khoản → chọn đại từ phản thân <strong>myself</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi đã tự khóa mình khỏi cổng kế toán sau khi nhập sai mật mã ba lần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Chủ ngữ <code>I</code> tự làm mình bị khóa tài khoản → chọn đại từ phản thân <strong>myself</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>me</code> (O: tôi)<br>&nbsp;&nbsp;– <code>mine</code> (đại từ SH: của tôi)<br><br><strong>Dịch câu:</strong><br><em>Tôi đã tự khóa mình khỏi cổng kế toán sau khi nhập sai mật mã ba lần.</em>"
   },
   {
     "id": 200,
@@ -3003,6 +3003,6 @@ window.TOEIC_GRAMMAR_BANKS[2] = [
       "D": "Anybody"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh mở rộng cho mọi cá nhân ('bất kỳ ai cũng có thể gửi bản thiết kế') đi với <code>can</code> → chọn đại từ bất định <strong>Anybody</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ ai cũng có thể gửi ý tưởng thiết kế, miễn là nó tuân thủ quy chuẩn màu sắc thương hiệu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Ngữ cảnh mở rộng cho mọi cá nhân ('bất kỳ ai cũng có thể gửi bản thiết kế') đi với <code>can</code> → chọn đại từ bất định <strong>Anybody</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>Few</code> (det: rất ít (+ N đếm được số nhiều))<br>&nbsp;&nbsp;– <code>Both</code> (det/pron: cả hai (+ N số nhiều))<br>&nbsp;&nbsp;– <code>Several</code> (det/pron: một vài (+ N số nhiều))<br><br><strong>Dịch câu:</strong><br><em>Bất kỳ ai cũng có thể gửi ý tưởng thiết kế, miễn là nó tuân thủ quy chuẩn màu sắc thương hiệu.</em>"
   }
 ];

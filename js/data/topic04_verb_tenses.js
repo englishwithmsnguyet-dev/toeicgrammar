@@ -15,7 +15,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "relocated"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Trạng từ thời gian <code>last month</code> (tháng trước) yêu cầu động từ chính chia ở thì Quá khứ đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>relocated</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">relocated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty đã chuyển trụ sở chính của mình đến Chicago vào tháng trước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Trạng từ thời gian <code>last month</code> (tháng trước) yêu cầu động từ chính chia ở thì Quá khứ đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>relocated</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">relocated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>relocates</code> (V-s/es: chuyển địa điểm)<br>&nbsp;&nbsp;– <code>relocating</code> (V-ing: chuyển địa điểm)<br>&nbsp;&nbsp;– <code>will relocate</code> (TLĐ: sẽ chuyển địa điểm)<br><br><strong>Dịch câu:</strong><br><em>Công ty đã chuyển trụ sở chính của mình đến Chicago vào tháng trước.</em>"
   },
   {
     "id": 2,
@@ -61,7 +61,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is serving"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>since + mốc thời gian</code> (kể từ năm 2020) yêu cầu động từ chính chia ở thì Hiện tại hoàn thành <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>has served</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">has served</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Watson đã phục vụ với tư cách là giám đốc khu vực kể từ năm 2020.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dấu hiệu <code>since + mốc thời gian</code> (kể từ năm 2020) yêu cầu động từ chính chia ở thì Hiện tại hoàn thành <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>has served</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">has served</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>serves</code> (V-s/es: phục vụ)<br>&nbsp;&nbsp;– <code>is serving</code> (HTTD: đang phục vụ)<br><br><strong>Dịch câu:</strong><br><em>Bà Watson đã phục vụ với tư cách là giám đốc khu vực kể từ năm 2020.</em>"
   },
   {
     "id": 5,
@@ -121,7 +121,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "were attending"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm cụ thể trong quá khứ <code>At 3:00 P.M. yesterday</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were attending</strong>.<br><br><strong>Dịch câu:</strong><br><em>Lúc 3 giờ chiều hôm qua, tất cả nhân viên bán hàng đang tham dự hội thảo định giá hàng năm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm cụ thể trong quá khứ <code>At 3:00 P.M. yesterday</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were attending</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>attended</code> (V-ed/pp: tham dự)<br>&nbsp;&nbsp;– <code>have attended</code> (HTHT: đã tham dự)<br><br><strong>Dịch câu:</strong><br><em>Lúc 3 giờ chiều hôm qua, tất cả nhân viên bán hàng đang tham dự hội thảo định giá hàng năm.</em>"
   },
   {
     "id": 9,
@@ -151,7 +151,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will take"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>rarely</code> (hiếm khi) → chia <strong>thì hiện tại đơn</strong> → <strong>takes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Park hiếm khi đi công tác nước ngoài trừ khi có cuộc đàm phán hợp đồng lớn cần ông có mặt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>rarely</code> (hiếm khi) → chia <strong>thì hiện tại đơn</strong> → <strong>takes</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>took</code> (V-ed/pp: lấy, nhận)<br>&nbsp;&nbsp;– <code>is taking</code> (HTTD: đang lấy, nhận)<br>&nbsp;&nbsp;– <code>will take</code> (TLĐ: sẽ lấy, nhận)<br><br><strong>Dịch câu:</strong><br><em>Ông Park hiếm khi đi công tác nước ngoài trừ khi có cuộc đàm phán hợp đồng lớn cần ông có mặt.</em>"
   },
   {
     "id": 11,
@@ -166,7 +166,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "were"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước động từ nguyên mẫu <code>notify</code> chỉ hành động sắp làm → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên của chúng tôi sẽ thông báo cho các tài khoản bị ảnh hưởng trước khi nâng cấp hệ thống qua đêm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trước động từ nguyên mẫu <code>notify</code> chỉ hành động sắp làm → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are</code> (HT số nhiều: thì, là, ở)<br>&nbsp;&nbsp;– <code>have</code> (HT số nhiều: có)<br>&nbsp;&nbsp;– <code>were</code> (QK số nhiều: đã)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên của chúng tôi sẽ thông báo cho các tài khoản bị ảnh hưởng trước khi nâng cấp hệ thống qua đêm.</em>"
   },
   {
     "id": 12,
@@ -196,7 +196,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "grows"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xu hướng đang biến đổi rõ rệt trong hiện tại (<code>rapidly ... this year</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is growing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhu cầu về xe đạp điện đang tăng nhanh tại các thành phố lớn trong năm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xu hướng đang biến đổi rõ rệt trong hiện tại (<code>rapidly ... this year</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is growing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>grew</code> (V-ed/pp: tăng trưởng)<br>&nbsp;&nbsp;– <code>had grown</code> (QKHT: đã tăng trưởng)<br>&nbsp;&nbsp;– <code>grows</code> (V-s/es: tăng trưởng)<br><br><strong>Dịch câu:</strong><br><em>Nhu cầu về xe đạp điện đang tăng nhanh tại các thành phố lớn trong năm nay.</em>"
   },
   {
     "id": 14,
@@ -211,7 +211,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mã hết hạn trước khi <code>opened the email</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi tôi mở email thì mã giảm giá đặt phòng đã hết hạn rồi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mã hết hạn trước khi <code>opened the email</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br><br><strong>Dịch câu:</strong><br><em>Khi tôi mở email thì mã giảm giá đặt phòng đã hết hạn rồi.</em>"
   },
   {
     "id": 15,
@@ -226,7 +226,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will lead"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nêu lý do đang diễn ra ở quá khứ (<code>couldn't answer ... earlier</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was leading</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi không thể nghe máy lúc nãy vì tôi đang chủ trì buổi kiểm tra an toàn buổi sáng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nêu lý do đang diễn ra ở quá khứ (<code>couldn't answer ... earlier</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was leading</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have led</code> (HTHT: đã dẫn dắt)<br>&nbsp;&nbsp;– <code>will lead</code> (TLĐ: sẽ dẫn dắt)<br><br><strong>Dịch câu:</strong><br><em>Tôi không thể nghe máy lúc nãy vì tôi đang chủ trì buổi kiểm tra an toàn buổi sáng.</em>"
   },
   {
     "id": 16,
@@ -271,7 +271,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "were"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>over the last six months</code> + chủ ngữ số nhiều → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhiều nhà cung cấp khu vực đã tăng cước vận chuyển trong sáu tháng qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>over the last six months</code> + chủ ngữ số nhiều → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are</code> (HT số nhiều: thì, là, ở)<br>&nbsp;&nbsp;– <code>will</code> (modal: sẽ)<br>&nbsp;&nbsp;– <code>were</code> (QK số nhiều: đã)<br><br><strong>Dịch câu:</strong><br><em>Nhiều nhà cung cấp khu vực đã tăng cước vận chuyển trong sáu tháng qua.</em>"
   },
   {
     "id": 19,
@@ -286,7 +286,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "checks"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang tiến hành hôm nay trước khi in → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is checking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Biên tập viên đang kiểm tra bản dàn trang cuối trước khi gửi nhà in hôm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang tiến hành hôm nay trước khi in → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is checking</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>checked</code> (V-ed/pp: kiểm tra)<br>&nbsp;&nbsp;– <code>had checked</code> (QKHT: đã kiểm tra)<br>&nbsp;&nbsp;– <code>checks</code> (V-s/es: kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Biên tập viên đang kiểm tra bản dàn trang cuối trước khi gửi nhà in hôm nay.</em>"
   },
   {
     "id": 20,
@@ -316,7 +316,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "handles"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>normally</code> + chủ ngữ số ít <code>Our customer helpline</code> → chia <strong>thì hiện tại đơn</strong> → <strong>handles</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đường dây nóng khách hàng của chúng tôi thường xử lý các thắc mắc trong vòng bốn giờ làm việc các ngày trong tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>normally</code> + chủ ngữ số ít <code>Our customer helpline</code> → chia <strong>thì hiện tại đơn</strong> → <strong>handles</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>handled</code> (V-ed/pp: xử lý)<br>&nbsp;&nbsp;– <code>is handling</code> (HTTD: đang xử lý)<br>&nbsp;&nbsp;– <code>will handle</code> (TLĐ: sẽ xử lý)<br><br><strong>Dịch câu:</strong><br><em>Đường dây nóng khách hàng của chúng tôi thường xử lý các thắc mắc trong vòng bốn giờ làm việc các ngày trong tuần.</em>"
   },
   {
     "id": 22,
@@ -331,7 +331,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "distributing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian tương lai <code>next Monday</code> → chia <strong>thì tương lai đơn</strong> → <strong>will distribute</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng nhân sự sẽ phát tài liệu phúc lợi cập nhật cho toàn bộ nhân viên vào thứ Hai tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian tương lai <code>next Monday</code> → chia <strong>thì tương lai đơn</strong> → <strong>will distribute</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>distributed</code> (V-ed/pp: phân phối)<br>&nbsp;&nbsp;– <code>has distributed</code> (HTHT: đã phân phối)<br>&nbsp;&nbsp;– <code>distributing</code> (V-ing: phân phối)<br><br><strong>Dịch câu:</strong><br><em>Phòng nhân sự sẽ phát tài liệu phúc lợi cập nhật cho toàn bộ nhân viên vào thứ Hai tới.</em>"
   },
   {
     "id": 23,
@@ -361,7 +361,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has replaced"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đang diễn ra <code>Right now</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is replacing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngay lúc này, bộ phận CNTT đang thay thế một số máy chủ cũ bằng hệ thống đám mây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đang diễn ra <code>Right now</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is replacing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>replaces</code> (V-s/es: thay thế)<br>&nbsp;&nbsp;– <code>replaced</code> (V-ed/pp: thay thế)<br>&nbsp;&nbsp;– <code>has replaced</code> (HTHT: đã thay thế)<br><br><strong>Dịch câu:</strong><br><em>Ngay lúc này, bộ phận CNTT đang thay thế một số máy chủ cũ bằng hệ thống đám mây.</em>"
   },
   {
     "id": 25,
@@ -376,7 +376,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Until last month's audit</code> (tính đến trước mốc quá khứ) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cho tới đợt kiểm toán tháng trước, nhà kho chưa từng ghi nhận sai lệch tồn kho nào.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Until last month's audit</code> (tính đến trước mốc quá khứ) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Cho tới đợt kiểm toán tháng trước, nhà kho chưa từng ghi nhận sai lệch tồn kho nào.</em>"
   },
   {
     "id": 26,
@@ -391,7 +391,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will have migrated"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By noon tomorrow</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have migrated</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước trưa mai, bộ phận CNTT sẽ chuyển xong mọi tài khoản nhân viên sang máy chủ mã hóa mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By noon tomorrow</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have migrated</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>migrates</code> (V-s/es: chuyển đổi hệ thống)<br>&nbsp;&nbsp;– <code>has migrated</code> (HTHT: đã chuyển đổi hệ thống)<br><br><strong>Dịch câu:</strong><br><em>Trước trưa mai, bộ phận CNTT sẽ chuyển xong mọi tài khoản nhân viên sang máy chủ mã hóa mới.</em>"
   },
   {
     "id": 27,
@@ -406,7 +406,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will call"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang xảy ra bị gián đoạn bởi <code>abruptly restarted</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was calling</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Alvarez đang gọi cho một khách hàng quốc tế thì máy tính xách tay đột ngột khởi động lại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang xảy ra bị gián đoạn bởi <code>abruptly restarted</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was calling</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>calls</code> (V-s/es: gọi điện)<br>&nbsp;&nbsp;– <code>has called</code> (HTHT: đã gọi điện)<br>&nbsp;&nbsp;– <code>will call</code> (TLĐ: sẽ gọi điện)<br><br><strong>Dịch câu:</strong><br><em>Bà Alvarez đang gọi cho một khách hàng quốc tế thì máy tính xách tay đột ngột khởi động lại.</em>"
   },
   {
     "id": 28,
@@ -421,7 +421,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will test"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>non-stop for the past six hours</code> nhấn mạnh tính liên tục → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been testing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư đã kiểm thử bộ biến tần năng lượng mặt trời liên tục suốt sáu giờ qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>non-stop for the past six hours</code> nhấn mạnh tính liên tục → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been testing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>tested</code> (V-ed/pp: kiểm tra)<br>&nbsp;&nbsp;– <code>will test</code> (TLĐ: sẽ kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư đã kiểm thử bộ biến tần năng lượng mặt trời liên tục suốt sáu giờ qua.</em>"
   },
   {
     "id": 29,
@@ -436,7 +436,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "dispatching"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm từ chỉ thời gian quá khứ <code>yesterday afternoon</code> (chiều hôm qua) yêu cầu chia ở thì Quá khứ đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>dispatched</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">dispatched</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm hậu cần đã gửi lô hàng đi vào chiều hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm từ chỉ thời gian quá khứ <code>yesterday afternoon</code> (chiều hôm qua) yêu cầu chia ở thì Quá khứ đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>dispatched</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">dispatched</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>dispatches</code> (V-s/es: điều gửi)<br>&nbsp;&nbsp;– <code>will dispatch</code> (TLĐ: sẽ điều gửi)<br>&nbsp;&nbsp;– <code>dispatching</code> (V-ing: điều gửi)<br><br><strong>Dịch câu:</strong><br><em>Nhóm hậu cần đã gửi lô hàng đi vào chiều hôm qua.</em>"
   },
   {
     "id": 30,
@@ -451,7 +451,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc tương lai <code>starting on the first day of next quarter</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bảng giá sửa đổi sẽ có hiệu lực kể từ ngày đầu tiên của quý tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc tương lai <code>starting on the first day of next quarter</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br><br><strong>Dịch câu:</strong><br><em>Bảng giá sửa đổi sẽ có hiệu lực kể từ ngày đầu tiên của quý tới.</em>"
   },
   {
     "id": 31,
@@ -466,7 +466,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>already</code> + hệ quả hiện tại (<code>can start Monday</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tổng giám đốc của chúng tôi đã ký thỏa thuận nhà cung cấp rồi nên sản xuất có thể bắt đầu thứ Hai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>already</code> + hệ quả hiện tại (<code>can start Monday</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>had</code> (QK: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Tổng giám đốc của chúng tôi đã ký thỏa thuận nhà cung cấp rồi nên sản xuất có thể bắt đầu thứ Hai.</em>"
   },
   {
     "id": 32,
@@ -481,7 +481,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had worked"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng thái tạm thời <code>this week</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is working</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka đang làm việc tại nhà tuần này trong lúc hồi phục chấn thương mắt cá chân nhẹ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng thái tạm thời <code>this week</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is working</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>worked</code> (V-ed/pp: làm việc)<br>&nbsp;&nbsp;– <code>works</code> (V-s/es: làm việc)<br>&nbsp;&nbsp;– <code>had worked</code> (QKHT: đã làm việc)<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka đang làm việc tại nhà tuần này trong lúc hồi phục chấn thương mắt cá chân nhẹ.</em>"
   },
   {
     "id": 33,
@@ -496,7 +496,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will spend"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Việc dành nhiều tuần chỉnh sửa xảy ra trước lúc <code>rejected</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had spent</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hội đồng bác bỏ đề xuất ban đầu dù chuyên viên phân tích đã dành hàng tuần chỉnh sửa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Việc dành nhiều tuần chỉnh sửa xảy ra trước lúc <code>rejected</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had spent</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>spends</code> (V-s/es: chi tiêu)<br>&nbsp;&nbsp;– <code>has spent</code> (HTHT: đã chi tiêu)<br>&nbsp;&nbsp;– <code>will spend</code> (TLĐ: sẽ chi tiêu)<br><br><strong>Dịch câu:</strong><br><em>Hội đồng bác bỏ đề xuất ban đầu dù chuyên viên phân tích đã dành hàng tuần chỉnh sửa.</em>"
   },
   {
     "id": 34,
@@ -511,7 +511,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will pull"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>just as + quá khứ đơn</code> → hành động đang tiến hành chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was pulling</strong>.<br><br><strong>Dịch câu:</strong><br><em>Xe giao hàng đang rẽ vào lối đi thì đúng lúc ông Sato bước ra ngoài.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>just as + quá khứ đơn</code> → hành động đang tiến hành chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was pulling</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>pulls</code> (V-s/es: kéo)<br>&nbsp;&nbsp;– <code>has pulled</code> (HTHT: đã kéo)<br>&nbsp;&nbsp;– <code>will pull</code> (TLĐ: sẽ kéo)<br><br><strong>Dịch câu:</strong><br><em>Xe giao hàng đang rẽ vào lối đi thì đúng lúc ông Sato bước ra ngoài.</em>"
   },
   {
     "id": 35,
@@ -526,7 +526,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have been sourcing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xu hướng kéo dài từ mùa xuân năm ngoái đến nay (<code>since last spring</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been sourcing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các nhà hàng địa phương đã liên tục nhập nhiều nông sản hữu cơ hơn từ các trang trại trong vùng từ mùa xuân năm ngoái.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xu hướng kéo dài từ mùa xuân năm ngoái đến nay (<code>since last spring</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been sourcing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>source</code> (V: tìm nguồn cung)<br>&nbsp;&nbsp;– <code>sourced</code> (V-ed/pp: tìm nguồn cung)<br>&nbsp;&nbsp;– <code>will source</code> (TLĐ: sẽ tìm nguồn cung)<br><br><strong>Dịch câu:</strong><br><em>Các nhà hàng địa phương đã liên tục nhập nhiều nông sản hữu cơ hơn từ các trang trại trong vùng từ mùa xuân năm ngoái.</em>"
   },
   {
     "id": 36,
@@ -541,7 +541,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is approving"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sự kiện đã kết thúc trong quá khứ (<code>at the special meeting in June</code>) → chia <strong>thì quá khứ đơn</strong> → <strong>approved</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hội đồng quản trị đã nhất trí thông qua thỏa thuận sáp nhập tại cuộc họp đặc biệt hồi tháng Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sự kiện đã kết thúc trong quá khứ (<code>at the special meeting in June</code>) → chia <strong>thì quá khứ đơn</strong> → <strong>approved</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>approves</code> (V-s/es: phê duyệt)<br>&nbsp;&nbsp;– <code>has approved</code> (HTHT: đã phê duyệt)<br>&nbsp;&nbsp;– <code>is approving</code> (HTTD: đang phê duyệt)<br><br><strong>Dịch câu:</strong><br><em>Hội đồng quản trị đã nhất trí thông qua thỏa thuận sáp nhập tại cuộc họp đặc biệt hồi tháng Sáu.</em>"
   },
   {
     "id": 37,
@@ -556,7 +556,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "runs"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lịch trình cố định <code>once every hour</code> + chủ ngữ số ít <code>The ferry</code> → chia <strong>thì hiện tại đơn</strong> → <strong>runs</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phà ra đảo Harbor chạy mỗi giờ một chuyến trong mùa đông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lịch trình cố định <code>once every hour</code> + chủ ngữ số ít <code>The ferry</code> → chia <strong>thì hiện tại đơn</strong> → <strong>runs</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>ran</code> (V-ed/pp: chạy, vận hành)<br>&nbsp;&nbsp;– <code>running</code> (V-ing: chạy, vận hành)<br><br><strong>Dịch câu:</strong><br><em>Phà ra đảo Harbor chạy mỗi giờ một chuyến trong mùa đông.</em>"
   },
   {
     "id": 38,
@@ -571,7 +571,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will grow"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>ever since</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has grown</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chương trình xe đạp công cộng của thành phố ngày càng được ưa chuộng kể từ khi ra mắt năm 2020.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>ever since</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has grown</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>grows</code> (V-s/es: tăng trưởng)<br>&nbsp;&nbsp;– <code>grew</code> (V-ed/pp: tăng trưởng)<br>&nbsp;&nbsp;– <code>will grow</code> (TLĐ: sẽ tăng trưởng)<br><br><strong>Dịch câu:</strong><br><em>Chương trình xe đạp công cộng của thành phố ngày càng được ưa chuộng kể từ khi ra mắt năm 2020.</em>"
   },
   {
     "id": 39,
@@ -586,7 +586,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had planned"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự định/kế hoạch đang triển khai cho tối nay (<code>tonight</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are planning</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang lên kế hoạch tạm dừng bảo trì ngắn tối nay để khách hàng dùng thử cổng thông tin nhanh hơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự định/kế hoạch đang triển khai cho tối nay (<code>tonight</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are planning</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>scheduled</code> (V-ed/pp: lên lịch)<br>&nbsp;&nbsp;– <code>plans</code> (V-s/es: lên kế hoạch)<br>&nbsp;&nbsp;– <code>had planned</code> (QKHT: đã lên kế hoạch)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang lên kế hoạch tạm dừng bảo trì ngắn tối nay để khách hàng dùng thử cổng thông tin nhanh hơn.</em>"
   },
   {
     "id": 40,
@@ -601,7 +601,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will opt"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian <code>yesterday</code> → chia <strong>thì quá khứ đơn</strong> → <strong>opted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Do cuộc đình công đường sắt hôm qua, nhiều người đi làm đã chọn làm việc từ xa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian <code>yesterday</code> → chia <strong>thì quá khứ đơn</strong> → <strong>opted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have opted</code> (HTHT: đã lựa chọn)<br>&nbsp;&nbsp;– <code>will opt</code> (TLĐ: sẽ lựa chọn)<br><br><strong>Dịch câu:</strong><br><em>Do cuộc đình công đường sắt hôm qua, nhiều người đi làm đã chọn làm việc từ xa.</em>"
   },
   {
     "id": 41,
@@ -616,7 +616,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "adds"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện loại 1 (<code>If + HTĐ, S + will + V₀</code>) → chia <strong>thì tương lai đơn</strong> → <strong>will add</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nếu nhu cầu tiếp tục cao, nhà máy của chúng tôi sẽ bổ sung thêm một ca cuối tuần tháng tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện loại 1 (<code>If + HTĐ, S + will + V₀</code>) → chia <strong>thì tương lai đơn</strong> → <strong>will add</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has added</code> (HTHT: đã thêm vào)<br>&nbsp;&nbsp;– <code>added</code> (V-ed/pp: thêm vào)<br>&nbsp;&nbsp;– <code>adds</code> (V-s/es: thêm vào)<br><br><strong>Dịch câu:</strong><br><em>Nếu nhu cầu tiếp tục cao, nhà máy của chúng tôi sẽ bổ sung thêm một ca cuối tuần tháng tới.</em>"
   },
   {
     "id": 42,
@@ -646,7 +646,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had renovated"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tạm thời diễn ra trong khoảng thời gian hiện tại <code>this month</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is renovating</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách sạn Crestview đang cải tạo sân thượng tháng này nên khu ăn tối tạm thời đóng cửa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tạm thời diễn ra trong khoảng thời gian hiện tại <code>this month</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is renovating</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>renovates</code> (V-s/es: cải tạo)<br>&nbsp;&nbsp;– <code>renovated</code> (V-ed/pp: cải tạo)<br>&nbsp;&nbsp;– <code>had renovated</code> (QKHT: đã cải tạo)<br><br><strong>Dịch câu:</strong><br><em>Khách sạn Crestview đang cải tạo sân thượng tháng này nên khu ăn tối tạm thời đóng cửa.</em>"
   },
   {
     "id": 44,
@@ -661,7 +661,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had reviewed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Hành động xảy ra trước một hành động khác trong quá khứ (<code>before the client arrived</code>) yêu cầu chia ở thì Quá khứ hoàn thành <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>had reviewed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">had reviewed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Người giám sát của chúng tôi đã xem xét bản đề xuất trước khi khách hàng đến.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Hành động xảy ra trước một hành động khác trong quá khứ (<code>before the client arrived</code>) yêu cầu chia ở thì Quá khứ hoàn thành <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>had reviewed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">had reviewed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviews</code> (V-s/es: xem xét)<br>&nbsp;&nbsp;– <code>has reviewed</code> (HTHT: đã xem xét)<br>&nbsp;&nbsp;– <code>is reviewing</code> (HTTD: đang xem xét)<br><br><strong>Dịch câu:</strong><br><em>Người giám sát của chúng tôi đã xem xét bản đề xuất trước khi khách hàng đến.</em>"
   },
   {
     "id": 45,
@@ -691,7 +691,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will replace"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề sau <code>While</code> diễn tả hành động nền đang diễn ra song song với <code>entered</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were replacing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong lúc nhân viên bảo trì đang thay đèn sảnh, khách tham quan đi vào bằng cửa phía tây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề sau <code>While</code> diễn tả hành động nền đang diễn ra song song với <code>entered</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were replacing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>replace</code> (V: thay thế)<br>&nbsp;&nbsp;– <code>have replaced</code> (HTHT: đã thay thế)<br>&nbsp;&nbsp;– <code>will replace</code> (TLĐ: sẽ thay thế)<br><br><strong>Dịch câu:</strong><br><em>Trong lúc nhân viên bảo trì đang thay đèn sảnh, khách tham quan đi vào bằng cửa phía tây.</em>"
   },
   {
     "id": 47,
@@ -706,7 +706,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will rain"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since dawn</code> + hệ quả hiện tại (<code>are delayed</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been raining</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trời mưa to liên tục từ rạng sáng, điều đó giải thích vì sao các xe chở hàng bị trễ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since dawn</code> + hệ quả hiện tại (<code>are delayed</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been raining</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>rains</code> (V-s/es: mưa)<br>&nbsp;&nbsp;– <code>rained</code> (V-ed/pp: mưa)<br>&nbsp;&nbsp;– <code>will rain</code> (TLĐ: sẽ mưa)<br><br><strong>Dịch câu:</strong><br><em>Trời mưa to liên tục từ rạng sáng, điều đó giải thích vì sao các xe chở hàng bị trễ.</em>"
   },
   {
     "id": 48,
@@ -721,7 +721,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will be speaking"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm xác định trong tương lai <code>At 10:00 A.M. tomorrow</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be speaking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào lúc 10 giờ sáng mai, tổng giám đốc sẽ đang phát biểu trước các nhà đầu tư tại diễn đàn Frankfurt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm xác định trong tương lai <code>At 10:00 A.M. tomorrow</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be speaking</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has spoken</code> (HTHT: đã nói)<br>&nbsp;&nbsp;– <code>spoke</code> (V-ed/pp: nói)<br>&nbsp;&nbsp;– <code>speaks</code> (V-s/es: nói)<br><br><strong>Dịch câu:</strong><br><em>Vào lúc 10 giờ sáng mai, tổng giám đốc sẽ đang phát biểu trước các nhà đầu tư tại diễn đàn Frankfurt.</em>"
   },
   {
     "id": 49,
@@ -736,7 +736,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "analyse"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dựa vào dấu hiệu thời gian <code>yesterday</code> (hôm qua), động từ chính chia ở thì Quá khứ đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>analyzed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">analyzed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm nghiên cứu phòng thí nghiệm đã phân tích dung dịch hóa chất rất cẩn thận vào hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Dựa vào dấu hiệu thời gian <code>yesterday</code> (hôm qua), động từ chính chia ở thì Quá khứ đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>analyzed</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">analyzed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>analyzing</code> (V-ing: đang phân tích)<br>&nbsp;&nbsp;– <code>analyses</code> (V-s/es: phân tích)<br>&nbsp;&nbsp;– <code>analyse</code> (V: phân tích)<br><br><strong>Dịch câu:</strong><br><em>Nhóm nghiên cứu phòng thí nghiệm đã phân tích dung dịch hóa chất rất cẩn thận vào hôm qua.</em>"
   },
   {
     "id": 50,
@@ -751,7 +751,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has opened"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Giờ mở cửa định kỳ <code>every Tuesday through Sunday</code> → chia <strong>thì hiện tại đơn</strong> → <strong>opens</strong>.<br><br><strong>Dịch câu:</strong><br><em>Phòng triển lãm mở cửa đúng 9 giờ sáng từ thứ Ba đến Chủ nhật hàng tuần.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Giờ mở cửa định kỳ <code>every Tuesday through Sunday</code> → chia <strong>thì hiện tại đơn</strong> → <strong>opens</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>opened</code> (V-ed/pp: mở)<br>&nbsp;&nbsp;– <code>is opening</code> (HTTD: đang mở)<br>&nbsp;&nbsp;– <code>has opened</code> (HTHT: đã mở)<br><br><strong>Dịch câu:</strong><br><em>Phòng triển lãm mở cửa đúng 9 giờ sáng từ thứ Ba đến Chủ nhật hàng tuần.</em>"
   },
   {
     "id": 51,
@@ -766,7 +766,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>recently</code> + chủ ngữ số nhiều → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một vài nhà bán lẻ lớn gần đây đã công bố kế hoạch loại bỏ túi ni lông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>recently</code> + chủ ngữ số nhiều → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are</code> (HT số nhiều: thì, là, ở)<br>&nbsp;&nbsp;– <code>will</code> (modal: sẽ)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Một vài nhà bán lẻ lớn gần đây đã công bố kế hoạch loại bỏ túi ni lông.</em>"
   },
   {
     "id": 52,
@@ -781,7 +781,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "are reviewing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>right now</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are reviewing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các chuyên viên tài chính của chúng tôi đang xem xét báo cáo chênh lệch chi phí quý 2 ngay lúc này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>right now</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are reviewing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviewed</code> (V-ed/pp: xem xét)<br>&nbsp;&nbsp;– <code>reviews</code> (V-s/es: xem xét)<br><br><strong>Dịch câu:</strong><br><em>Các chuyên viên tài chính của chúng tôi đang xem xét báo cáo chênh lệch chi phí quý 2 ngay lúc này.</em>"
   },
   {
     "id": 53,
@@ -796,7 +796,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "collects"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>After + had V3, V2</code> nhấn mạnh hành động trước sau rõ rệt → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had collected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sau khi đội ngũ thu thập hết phản hồi khách hàng, họ đã tung ra giao diện di động gọn hơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>After + had V3, V2</code> nhấn mạnh hành động trước sau rõ rệt → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had collected</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has collected</code> (HTHT: đã thu thập)<br>&nbsp;&nbsp;– <code>will collect</code> (TLĐ: sẽ thu thập)<br>&nbsp;&nbsp;– <code>collects</code> (V-s/es: thu thập)<br><br><strong>Dịch câu:</strong><br><em>Sau khi đội ngũ thu thập hết phản hồi khách hàng, họ đã tung ra giao diện di động gọn hơn.</em>"
   },
   {
     "id": 54,
@@ -811,7 +811,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "were undergoing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian cụ thể trong quá khứ <code>Between 9:00 and 11:00 A.M. yesterday</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were undergoing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Từ 9 giờ đến 11 giờ sáng hôm qua, mọi đường dây điện thoại đều đang chạy kiểm thử phần mềm định kỳ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian cụ thể trong quá khứ <code>Between 9:00 and 11:00 A.M. yesterday</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were undergoing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have undergone</code> (HTHT: đã trải qua)<br>&nbsp;&nbsp;– <code>will undergo</code> (TLĐ: sẽ trải qua)<br><br><strong>Dịch câu:</strong><br><em>Từ 9 giờ đến 11 giờ sáng hôm qua, mọi đường dây điện thoại đều đang chạy kiểm thử phần mềm định kỳ.</em>"
   },
   {
     "id": 55,
@@ -826,7 +826,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will stay"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề trước chia quá khứ <code>closed</code> → chia <strong>thì quá khứ đơn</strong> → <strong>stayed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi thương vụ sáp nhập hoàn tất, các nhà sáng lập ở lại làm cố vấn độc lập trong sáu tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề trước chia quá khứ <code>closed</code> → chia <strong>thì quá khứ đơn</strong> → <strong>stayed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have stayed</code> (HTHT: đã ở lại)<br>&nbsp;&nbsp;– <code>will stay</code> (TLĐ: sẽ ở lại)<br><br><strong>Dịch câu:</strong><br><em>Khi thương vụ sáp nhập hoàn tất, các nhà sáng lập ở lại làm cố vấn độc lập trong sáu tháng.</em>"
   },
   {
     "id": 56,
@@ -841,7 +841,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had begun"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề thời gian sau <code>Before</code> chỉ tương lai → chia <strong>thì hiện tại đơn</strong> → <strong>begins</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi hội nghị bắt đầu, nhân viên kỹ thuật sẽ kiểm tra tất cả micro không dây.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề thời gian sau <code>Before</code> chỉ tương lai → chia <strong>thì hiện tại đơn</strong> → <strong>begins</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>began</code> (V-ed/pp: bắt đầu)<br>&nbsp;&nbsp;– <code>will begin</code> (TLĐ: sẽ bắt đầu)<br>&nbsp;&nbsp;– <code>had begun</code> (QKHT: đã bắt đầu)<br><br><strong>Dịch câu:</strong><br><em>Trước khi hội nghị bắt đầu, nhân viên kỹ thuật sẽ kiểm tra tất cả micro không dây.</em>"
   },
   {
     "id": 57,
@@ -856,7 +856,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is going to"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự đoán có bằng chứng trực quan ngay trước mắt (<code>Look at those dark clouds</code>) → dùng <code>be going to</code> (<strong>thì tương lai gần</strong>) → <strong>is going to</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhìn những đám mây đen trên kia kìa; buổi hòa nhạc ngoài trời gần như chắc chắn sẽ bị hoãn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự đoán có bằng chứng trực quan ngay trước mắt (<code>Look at those dark clouds</code>) → dùng <code>be going to</code> (<strong>thì tương lai gần</strong>) → <strong>is going to</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Nhìn những đám mây đen trên kia kìa; buổi hòa nhạc ngoài trời gần như chắc chắn sẽ bị hoãn.</em>"
   },
   {
     "id": 58,
@@ -871,7 +871,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>By the time + V2, S + had + already + V3</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào lúc chúng tôi gọi cho đơn vị vận chuyển, kiện hàng đã rời kho phân loại rồi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>By the time + V2, S + had + already + V3</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br><br><strong>Dịch câu:</strong><br><em>Vào lúc chúng tôi gọi cho đơn vị vận chuyển, kiện hàng đã rời kho phân loại rồi.</em>"
   },
   {
     "id": 59,
@@ -886,7 +886,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is answering"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu quá khứ <code>last evening</code> → chia <strong>thì quá khứ đơn</strong> → <strong>answered</strong>.<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính đã trả lời hơn bốn mươi câu hỏi từ khán giả tối hôm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu quá khứ <code>last evening</code> → chia <strong>thì quá khứ đơn</strong> → <strong>answered</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>answers</code> (V-s/es: trả lời)<br>&nbsp;&nbsp;– <code>has answered</code> (HTHT: đã trả lời)<br>&nbsp;&nbsp;– <code>is answering</code> (HTTD: đang trả lời)<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính đã trả lời hơn bốn mươi câu hỏi từ khán giả tối hôm qua.</em>"
   },
   {
     "id": 60,
@@ -901,7 +901,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động vừa hoàn tất có kết quả ở hiện tại (<code>so the website goes live Friday</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhóm chúng tôi đã hoàn tất mọi đợt kiểm toán trước khi ra mắt nên trang web sẽ hoạt động vào thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động vừa hoàn tất có kết quả ở hiện tại (<code>so the website goes live Friday</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Nhóm chúng tôi đã hoàn tất mọi đợt kiểm toán trước khi ra mắt nên trang web sẽ hoạt động vào thứ Sáu.</em>"
   },
   {
     "id": 61,
@@ -931,7 +931,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had inspected"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đang diễn ra <code>today</code> + chủ ngữ số nhiều <code>maintenance crews</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are inspecting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đi cầu thang phụ vì đội bảo trì đang kiểm tra thang máy chính hôm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đang diễn ra <code>today</code> + chủ ngữ số nhiều <code>maintenance crews</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are inspecting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>inspected</code> (V-ed/pp: kiểm tra)<br>&nbsp;&nbsp;– <code>had inspected</code> (QKHT: đã kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đi cầu thang phụ vì đội bảo trì đang kiểm tra thang máy chính hôm nay.</em>"
   },
   {
     "id": 63,
@@ -946,7 +946,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "serving"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Diễn tả một hành động xảy ra và kéo dài liên tục trước một hành động khác trong quá khứ (before she retired) → chia động từ ở thì quá khứ hoàn thành.<br>- Chọn động từ <strong class=\"hl-vocab\">had served</strong> (đã phục vụ/làm việc trước đó).<br><br><strong>Dịch câu:</strong><br><em>Bà Lopez đã làm việc với tư cách là giám đốc bán hàng khu vực trong mười năm trước khi bà nghỉ hưu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Diễn tả một hành động xảy ra và kéo dài liên tục trước một hành động khác trong quá khứ (before she retired) → chia động từ ở thì quá khứ hoàn thành.<br>- Chọn động từ <strong class=\"hl-vocab\">had served</strong> (đã phục vụ/làm việc trước đó).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>serves</code> (V-s/es: phục vụ)<br>&nbsp;&nbsp;– <code>has served</code> (HTHT: đã phục vụ)<br>&nbsp;&nbsp;– <code>serving</code> (V-ing: phục vụ)<br><br><strong>Dịch câu:</strong><br><em>Bà Lopez đã làm việc với tư cách là giám đốc bán hàng khu vực trong mười năm trước khi bà nghỉ hưu.</em>"
   },
   {
     "id": 64,
@@ -961,7 +961,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "are attending"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the close of the summit</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have attended</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đến lúc hội nghị khép lại, hơn 1.200 đại biểu sẽ đã tham dự các phiên phát biểu chính của chúng tôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the close of the summit</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have attended</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are attending</code> (HTTD: đang tham dự)<br><br><strong>Dịch câu:</strong><br><em>Đến lúc hội nghị khép lại, hơn 1.200 đại biểu sẽ đã tham dự các phiên phát biểu chính của chúng tôi.</em>"
   },
   {
     "id": 65,
@@ -976,7 +976,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will review"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>This time last Tuesday</code> (giờ này thứ Ba tuần trước) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was reviewing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giờ này thứ Ba tuần trước, đội thiết kế đang xem xét các mẫu cuối cùng với nhà máy dệt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>This time last Tuesday</code> (giờ này thứ Ba tuần trước) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was reviewing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviews</code> (V-s/es: xem xét)<br>&nbsp;&nbsp;– <code>has reviewed</code> (HTHT: đã xem xét)<br>&nbsp;&nbsp;– <code>will review</code> (TLĐ: sẽ xem xét)<br><br><strong>Dịch câu:</strong><br><em>Giờ này thứ Ba tuần trước, đội thiết kế đang xem xét các mẫu cuối cùng với nhà máy dệt.</em>"
   },
   {
     "id": 66,
@@ -991,7 +991,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have been interviewing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>all week</code> nhấn mạnh quá trình diễn ra suốt tuần → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been interviewing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận tuyển dụng đã phỏng vấn ứng viên song ngữ cho trung tâm chăm sóc khách hàng suốt tuần này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>all week</code> nhấn mạnh quá trình diễn ra suốt tuần → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been interviewing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>interviewed</code> (V-ed/pp: phỏng vấn)<br>&nbsp;&nbsp;– <code>will interview</code> (TLĐ: sẽ phỏng vấn)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận tuyển dụng đã phỏng vấn ứng viên song ngữ cho trung tâm chăm sóc khách hàng suốt tuần này.</em>"
   },
   {
     "id": 67,
@@ -1006,7 +1006,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "meet"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>This time next week</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be meeting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giờ này tuần tới, các đại diện bán hàng sẽ đang gặp gỡ các nhà phân phối tiềm năng ở Singapore.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>This time next week</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be meeting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>met</code> (V-ed/pp: gặp gỡ)<br>&nbsp;&nbsp;– <code>have met</code> (HTHT: đã gặp gỡ)<br><br><strong>Dịch câu:</strong><br><em>Giờ này tuần tới, các đại diện bán hàng sẽ đang gặp gỡ các nhà phân phối tiềm năng ở Singapore.</em>"
   },
   {
     "id": 68,
@@ -1021,7 +1021,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will add"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian quá khứ xác định <code>Last quarter</code> → chia <strong>thì quá khứ đơn</strong> → <strong>added</strong>.<br><br><strong>Dịch câu:</strong><br><em>Quý trước, BrightLine Telecom đã có thêm hơn 120.000 thuê bao cáp quang mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian quá khứ xác định <code>Last quarter</code> → chia <strong>thì quá khứ đơn</strong> → <strong>added</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>adds</code> (V-s/es: thêm vào)<br>&nbsp;&nbsp;– <code>has added</code> (HTHT: đã thêm vào)<br>&nbsp;&nbsp;– <code>will add</code> (TLĐ: sẽ thêm vào)<br><br><strong>Dịch câu:</strong><br><em>Quý trước, BrightLine Telecom đã có thêm hơn 120.000 thuê bao cáp quang mới.</em>"
   },
   {
     "id": 69,
@@ -1036,7 +1036,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "stops"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong mệnh đề thời gian sau <code>until</code> diễn tả hành động tương lai → chia <strong>thì hiện tại đơn</strong> → <strong>stops</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng ngồi yên cho đến khi đoàn tàu dừng hẳn tại sân ga trung tâm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trong mệnh đề thời gian sau <code>until</code> diễn tả hành động tương lai → chia <strong>thì hiện tại đơn</strong> → <strong>stops</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will stop</code> (TLĐ: sẽ dừng lại)<br>&nbsp;&nbsp;– <code>stopped</code> (V-ed/pp: dừng lại)<br>&nbsp;&nbsp;– <code>has stopped</code> (HTHT: đã dừng lại)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng ngồi yên cho đến khi đoàn tàu dừng hẳn tại sân ga trung tâm.</em>"
   },
   {
     "id": 70,
@@ -1051,7 +1051,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "delivers"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời hứa (<code>I promise</code>) + <code>tomorrow</code> → chia <strong>thì tương lai đơn</strong> → <strong>will deliver</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tôi hứa sẽ chuyển tận tay bộ góp ý của bạn cho bà Chen vào đầu giờ ngày mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời hứa (<code>I promise</code>) + <code>tomorrow</code> → chia <strong>thì tương lai đơn</strong> → <strong>will deliver</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>delivered</code> (V-ed/pp: giao hàng)<br>&nbsp;&nbsp;– <code>have delivered</code> (HTHT: đã giao hàng)<br>&nbsp;&nbsp;– <code>delivers</code> (V-s/es: giao hàng)<br><br><strong>Dịch câu:</strong><br><em>Tôi hứa sẽ chuyển tận tay bộ góp ý của bạn cho bà Chen vào đầu giờ ngày mai.</em>"
   },
   {
     "id": 71,
@@ -1066,7 +1066,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will have installed"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>Currently</code> + chủ ngữ số nhiều → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are installing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, ba nhà thầu phụ đang lắp đặt các tấm kính mặt ngoài trên tòa tháp phía bắc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>Currently</code> + chủ ngữ số nhiều → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are installing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>installed</code> (V-ed/pp: lắp đặt)<br>&nbsp;&nbsp;– <code>will have installed</code> (TLHT: sẽ đã lắp đặt)<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, ba nhà thầu phụ đang lắp đặt các tấm kính mặt ngoài trên tòa tháp phía bắc.</em>"
   },
   {
     "id": 72,
@@ -1081,7 +1081,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will build"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc <code>By + năm quá khứ</code> (<code>By 2021</code>) → bắt buộc chia <strong>thì quá khứ hoàn thành</strong> → <strong>had built</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến năm 2021, tổ chức phi lợi nhuận đã xây dựng hệ thống nước sạch cho bốn mươi làng quê.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc <code>By + năm quá khứ</code> (<code>By 2021</code>) → bắt buộc chia <strong>thì quá khứ hoàn thành</strong> → <strong>had built</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>builds</code> (V-s/es: xây dựng)<br>&nbsp;&nbsp;– <code>has built</code> (HTHT: đã xây dựng)<br>&nbsp;&nbsp;– <code>will build</code> (TLĐ: sẽ xây dựng)<br><br><strong>Dịch câu:</strong><br><em>Tính đến năm 2021, tổ chức phi lợi nhuận đã xây dựng hệ thống nước sạch cho bốn mươi làng quê.</em>"
   },
   {
     "id": 73,
@@ -1096,7 +1096,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will take"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động nền sau <code>While</code> + sự kiện <code>voted</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was taking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong khi bà Chen đang ghi biên bản, hội đồng quản trị đã bỏ phiếu về mức cổ tức mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động nền sau <code>While</code> + sự kiện <code>voted</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was taking</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>takes</code> (V-s/es: lấy, nhận)<br>&nbsp;&nbsp;– <code>has taken</code> (HTHT: đã lấy, nhận)<br>&nbsp;&nbsp;– <code>will take</code> (TLĐ: sẽ lấy, nhận)<br><br><strong>Dịch câu:</strong><br><em>Trong khi bà Chen đang ghi biên bản, hội đồng quản trị đã bỏ phiếu về mức cổ tức mới.</em>"
   },
   {
     "id": 74,
@@ -1111,7 +1111,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will test"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề sau <code>before ... began</code> (quá khứ) → hành động xảy ra và hoàn tất trong quá khứ → chia <strong>thì quá khứ đơn</strong> → <strong>tested</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội kỹ thuật đã kiểm tra từng micro trước khi buổi họp báo bắt đầu lúc trưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề sau <code>before ... began</code> (quá khứ) → hành động xảy ra và hoàn tất trong quá khứ → chia <strong>thì quá khứ đơn</strong> → <strong>tested</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has tested</code> (HTHT: đã kiểm tra)<br>&nbsp;&nbsp;– <code>tests</code> (V-s/es: kiểm tra)<br>&nbsp;&nbsp;– <code>will test</code> (TLĐ: sẽ kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Đội kỹ thuật đã kiểm tra từng micro trước khi buổi họp báo bắt đầu lúc trưa.</em>"
   },
   {
     "id": 75,
@@ -1126,7 +1126,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "preferring"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả thói quen/sở thích chung với chủ ngữ số nhiều <code>Most corporate clients</code> → chia <strong>thì hiện tại đơn</strong> → <strong>prefer</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hầu hết khách hàng doanh nghiệp ưa chuộng thanh toán theo năm vì được giảm mười lăm phần trăm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả thói quen/sở thích chung với chủ ngữ số nhiều <code>Most corporate clients</code> → chia <strong>thì hiện tại đơn</strong> → <strong>prefer</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>prefers</code> (V-s/es: thích hơn)<br>&nbsp;&nbsp;– <code>preferred</code> (V-ed/pp: thích hơn)<br>&nbsp;&nbsp;– <code>preferring</code> (V-ing: thích hơn)<br><br><strong>Dịch câu:</strong><br><em>Hầu hết khách hàng doanh nghiệp ưa chuộng thanh toán theo năm vì được giảm mười lăm phần trăm.</em>"
   },
   {
     "id": 76,
@@ -1141,7 +1141,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ dự đoán <code>likely</code> + động từ nguyên mẫu <code>approve</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì lợi nhuận vượt dự báo nên hội đồng nhiều khả năng sẽ phê duyệt thêm thưởng cho nhân viên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ dự đoán <code>likely</code> + động từ nguyên mẫu <code>approve</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Vì lợi nhuận vượt dự báo nên hội đồng nhiều khả năng sẽ phê duyệt thêm thưởng cho nhân viên.</em>"
   },
   {
     "id": 77,
@@ -1156,7 +1156,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has transformed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>In the last decade</code> (trong thập kỷ qua tính tới hiện tại) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has transformed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, làm việc từ xa đã thay đổi cách các công ty tuyển dụng nhân tài chuyên môn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>In the last decade</code> (trong thập kỷ qua tính tới hiện tại) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has transformed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>transforms</code> (V-s/es: chuyển đổi)<br>&nbsp;&nbsp;– <code>will transform</code> (TLĐ: sẽ chuyển đổi)<br><br><strong>Dịch câu:</strong><br><em>Trong thập kỷ qua, làm việc từ xa đã thay đổi cách các công ty tuyển dụng nhân tài chuyên môn.</em>"
   },
   {
     "id": 78,
@@ -1171,7 +1171,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will check"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu tường thuật lùi thì sau <code>mentioned</code> (<code>checked</code> → <code>had checked</code>) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had checked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Park nhắc rằng bà đã kiểm tra bộ slide bài phát biểu hai lần với Bộ phận Pháp chế trước buổi trưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu tường thuật lùi thì sau <code>mentioned</code> (<code>checked</code> → <code>had checked</code>) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had checked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>checks</code> (V-s/es: kiểm tra)<br>&nbsp;&nbsp;– <code>has checked</code> (HTHT: đã kiểm tra)<br>&nbsp;&nbsp;– <code>will check</code> (TLĐ: sẽ kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Bà Park nhắc rằng bà đã kiểm tra bộ slide bài phát biểu hai lần với Bộ phận Pháp chế trước buổi trưa.</em>"
   },
   {
     "id": 79,
@@ -1186,7 +1186,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will select"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kể lại sự kiện đã diễn ra thứ Hai vừa qua → chia <strong>thì quá khứ đơn</strong> → <strong>selected</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào thứ Hai, hội đồng tuyển dụng đã chọn ba ứng viên chung khảo cho vị trí đào tạo khu vực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kể lại sự kiện đã diễn ra thứ Hai vừa qua → chia <strong>thì quá khứ đơn</strong> → <strong>selected</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>selects</code> (V-s/es: lựa chọn)<br>&nbsp;&nbsp;– <code>has selected</code> (HTHT: đã lựa chọn)<br>&nbsp;&nbsp;– <code>will select</code> (TLĐ: sẽ lựa chọn)<br><br><strong>Dịch câu:</strong><br><em>Vào thứ Hai, hội đồng tuyển dụng đã chọn ba ứng viên chung khảo cho vị trí đào tạo khu vực.</em>"
   },
   {
     "id": 80,
@@ -1201,7 +1201,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has remained"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>Ever since + quá khứ đơn</code> → mệnh đề chính chia <strong>thì hiện tại hoàn thành</strong> → <strong>has remained</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi ông Cho gia nhập công ty, tỷ lệ giữ chân khách hàng hàng năm luôn trên 92 phần trăm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>Ever since + quá khứ đơn</code> → mệnh đề chính chia <strong>thì hiện tại hoàn thành</strong> → <strong>has remained</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>remains</code> (V-s/es: vẫn còn)<br>&nbsp;&nbsp;– <code>will remain</code> (TLĐ: sẽ vẫn còn)<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi ông Cho gia nhập công ty, tỷ lệ giữ chân khách hàng hàng năm luôn trên 92 phần trăm.</em>"
   },
   {
     "id": 81,
@@ -1216,7 +1216,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "seeks"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tạm thời song song với <code>while</code> ở hiện tại → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is seeking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Patel đang tìm nhà cung cấp thay thế trong lúc đối tác quen thuộc khắc phục hậu quả lũ lụt.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động tạm thời song song với <code>while</code> ở hiện tại → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is seeking</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sought</code> (V-ed/pp: tìm kiếm)<br>&nbsp;&nbsp;– <code>had sought</code> (QKHT: đã tìm kiếm)<br>&nbsp;&nbsp;– <code>seeks</code> (V-s/es: tìm kiếm)<br><br><strong>Dịch câu:</strong><br><em>Bà Patel đang tìm nhà cung cấp thay thế trong lúc đối tác quen thuộc khắc phục hậu quả lũ lụt.</em>"
   },
   {
     "id": 82,
@@ -1231,7 +1231,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will leave"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc chỉ thời gian <code>By the time + mệnh đề quá khứ đơn</code>, mệnh đề chính phải chia thì quá khứ hoàn thành để chỉ hành động đã xảy ra trước thời điểm đó.<br>- Chọn động từ quá khứ hoàn thành <strong class=\"hl-vocab\">had left</strong> (đã rời đi).<br><br><strong>Dịch câu:</strong><br><em>Vào lúc ông Gomez đến ga, đoàn tàu của ông ấy đã rời đi rồi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc chỉ thời gian <code>By the time + mệnh đề quá khứ đơn</code>, mệnh đề chính phải chia thì quá khứ hoàn thành để chỉ hành động đã xảy ra trước thời điểm đó.<br>- Chọn động từ quá khứ hoàn thành <strong class=\"hl-vocab\">had left</strong> (đã rời đi).<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>leaves</code> (V-s/es: rời đi)<br>&nbsp;&nbsp;– <code>has left</code> (HTHT: đã rời đi)<br>&nbsp;&nbsp;– <code>will leave</code> (TLĐ: sẽ rời đi)<br><br><strong>Dịch câu:</strong><br><em>Vào lúc ông Gomez đến ga, đoàn tàu của ông ấy đã rời đi rồi.</em>"
   },
   {
     "id": 83,
@@ -1246,7 +1246,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has shipped"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By this time next month</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have shipped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào giờ này tháng tới, nhà kho sẽ giao đi xong toàn bộ hàng tồn mùa đông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By this time next month</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have shipped</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>ships</code> (V-s/es: vận chuyển)<br>&nbsp;&nbsp;– <code>has shipped</code> (HTHT: đã vận chuyển)<br><br><strong>Dịch câu:</strong><br><em>Vào giờ này tháng tới, nhà kho sẽ giao đi xong toàn bộ hàng tồn mùa đông.</em>"
   },
   {
     "id": 84,
@@ -1261,7 +1261,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was running"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang chạy sao lưu thì bị ngắt kết nối (<code>disconnected</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was running</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên đang chạy sao lưu phần mềm thì mạng Wi-Fi văn phòng bất ngờ mất kết nối.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang chạy sao lưu thì bị ngắt kết nối (<code>disconnected</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was running</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>runs</code> (V-s/es: chạy, vận hành)<br>&nbsp;&nbsp;– <code>ran</code> (V-ed/pp: chạy, vận hành)<br>&nbsp;&nbsp;– <code>has run</code> (HTHT: đã chạy, vận hành)<br><br><strong>Dịch câu:</strong><br><em>Kỹ thuật viên đang chạy sao lưu phần mềm thì mạng Wi-Fi văn phòng bất ngờ mất kết nối.</em>"
   },
   {
     "id": 85,
@@ -1276,7 +1276,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will work"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>since early Monday</code> + quá trình đang làm → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been working</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chuyên viên thiết kế đồ họa đã làm việc liên tục trên bố cục catalogue mùa xuân từ sáng sớm thứ Hai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>since early Monday</code> + quá trình đang làm → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been working</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>works</code> (V-s/es: làm việc)<br>&nbsp;&nbsp;– <code>worked</code> (V-ed/pp: làm việc)<br>&nbsp;&nbsp;– <code>will work</code> (TLĐ: sẽ làm việc)<br><br><strong>Dịch câu:</strong><br><em>Chuyên viên thiết kế đồ họa đã làm việc liên tục trên bố cục catalogue mùa xuân từ sáng sớm thứ Hai.</em>"
   },
   {
     "id": 86,
@@ -1291,7 +1291,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have cleaned"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động sẽ đang diễn ra trong lúc khách ra vào ngày mai → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be cleaning</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đi lối phụ vào ngày mai vì đội vệ sinh sẽ đang lau mái kính chính.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động sẽ đang diễn ra trong lúc khách ra vào ngày mai → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be cleaning</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>cleaned</code> (V-ed/pp: dọn dẹp)<br>&nbsp;&nbsp;– <code>have cleaned</code> (HTHT: đã dọn dẹp)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng đi lối phụ vào ngày mai vì đội vệ sinh sẽ đang lau mái kính chính.</em>"
   },
   {
     "id": 87,
@@ -1306,7 +1306,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will complete"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm quá khứ <code>in 2019</code> → bắt buộc chia <strong>thì quá khứ đơn</strong> → <strong>completed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty kiến trúc đã hoàn thành nhà triển lãm ven cảng từng đoạt giải vào năm 2019.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm quá khứ <code>in 2019</code> → bắt buộc chia <strong>thì quá khứ đơn</strong> → <strong>completed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has completed</code> (HTHT: đã hoàn thành)<br>&nbsp;&nbsp;– <code>completes</code> (V-s/es: hoàn thành)<br>&nbsp;&nbsp;– <code>will complete</code> (TLĐ: sẽ hoàn thành)<br><br><strong>Dịch câu:</strong><br><em>Công ty kiến trúc đã hoàn thành nhà triển lãm ven cảng từng đoạt giải vào năm 2019.</em>"
   },
   {
     "id": 88,
@@ -1321,7 +1321,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "prepared"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Trạng từ chỉ tần suất <code>usually</code> (thường xuyên) chỉ hành động lặp đi lặp lại ở Hiện tại đơn. Chủ ngữ <code>The accounting department</code> là số ít nên động từ chia thêm <code>-s/-es</code> <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> <code>prepares</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">prepares</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận kế toán thường chuẩn bị báo cáo ngân sách vào các ngày thứ Sáu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Trạng từ chỉ tần suất <code>usually</code> (thường xuyên) chỉ hành động lặp đi lặp lại ở Hiện tại đơn. Chủ ngữ <code>The accounting department</code> là số ít nên động từ chia thêm <code>-s/-es</code> <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> <code>prepares</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">prepares</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is preparing</code> (HTTD: đang chuẩn bị)<br>&nbsp;&nbsp;– <code>prepared</code> (V-ed/pp: chuẩn bị)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận kế toán thường chuẩn bị báo cáo ngân sách vào các ngày thứ Sáu.</em>"
   },
   {
     "id": 89,
@@ -1336,7 +1336,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will cut"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự đoán kết quả tương lai → chia <strong>thì tương lai đơn</strong> → <strong>will cut</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tuyến tàu điện ngầm trung tâm mở rộng sẽ rút ngắn thời gian đi lại khoảng mười lăm phút.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự đoán kết quả tương lai → chia <strong>thì tương lai đơn</strong> → <strong>will cut</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has cut</code> (HTHT: đã cắt giảm)<br>&nbsp;&nbsp;– <code>cuts</code> (V-s/es: cắt giảm)<br><br><strong>Dịch câu:</strong><br><em>Tuyến tàu điện ngầm trung tâm mở rộng sẽ rút ngắn thời gian đi lại khoảng mười lăm phút.</em>"
   },
   {
     "id": 90,
@@ -1351,7 +1351,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will file"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu kinh điển TOEIC <code>Over the past five years</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has filed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong suốt năm năm qua, Oakridge Labs đã nộp ba bằng sáng chế về màng lọc nước.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu kinh điển TOEIC <code>Over the past five years</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has filed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>files</code> (V-s/es: nộp, lưu hồ sơ)<br>&nbsp;&nbsp;– <code>will file</code> (TLĐ: sẽ nộp, lưu hồ sơ)<br><br><strong>Dịch câu:</strong><br><em>Trong suốt năm năm qua, Oakridge Labs đã nộp ba bằng sáng chế về màng lọc nước.</em>"
   },
   {
     "id": 91,
@@ -1366,7 +1366,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will complete"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xảy ra trước <code>thanked</code> và <code>returned</code> (quá khứ đơn) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had completed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka cảm ơn nhân viên vì họ đã hoàn thành mọi đơn hàng khẩn trước khi ông quay về.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Xảy ra trước <code>thanked</code> và <code>returned</code> (quá khứ đơn) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had completed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have completed</code> (HTHT: đã hoàn thành)<br>&nbsp;&nbsp;– <code>will complete</code> (TLĐ: sẽ hoàn thành)<br><br><strong>Dịch câu:</strong><br><em>Ông Tanaka cảm ơn nhân viên vì họ đã hoàn thành mọi đơn hàng khẩn trước khi ông quay về.</em>"
   },
   {
     "id": 92,
@@ -1381,7 +1381,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will load"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang cẩu hàng thì cơn bão ập tới (<code>reached</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were loading</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi cơn bão tràn tới cảng, các cần cẩu đang chất những container hàng cuối cùng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang cẩu hàng thì cơn bão ập tới (<code>reached</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were loading</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have loaded</code> (HTHT: đã chất, tải)<br>&nbsp;&nbsp;– <code>will load</code> (TLĐ: sẽ chất, tải)<br><br><strong>Dịch câu:</strong><br><em>Khi cơn bão tràn tới cảng, các cần cẩu đang chất những container hàng cuối cùng.</em>"
   },
   {
     "id": 93,
@@ -1396,7 +1396,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "dropped"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian quá khứ <code>last November</code> → chia <strong>thì quá khứ đơn</strong> → <strong>dropped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Doanh số áo khoác mùa đông giảm ngoài dự kiến tháng 11 năm ngoái do thời tiết ấm bất thường.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian quá khứ <code>last November</code> → chia <strong>thì quá khứ đơn</strong> → <strong>dropped</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have dropped</code> (HTHT: đã giảm, thả)<br>&nbsp;&nbsp;– <code>will drop</code> (TLĐ: sẽ giảm, thả)<br><br><strong>Dịch câu:</strong><br><em>Doanh số áo khoác mùa đông giảm ngoài dự kiến tháng 11 năm ngoái do thời tiết ấm bất thường.</em>"
   },
   {
     "id": 94,
@@ -1411,7 +1411,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will boil"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả sự thật khoa học hiển nhiên → chia <strong>thì hiện tại đơn</strong> → <strong>boils</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nước sôi ở 100 độ C dưới áp suất khí quyển tiêu chuẩn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả sự thật khoa học hiển nhiên → chia <strong>thì hiện tại đơn</strong> → <strong>boils</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>boiled</code> (V-ed/pp: đun sôi)<br>&nbsp;&nbsp;– <code>is boiling</code> (HTTD: đang đun sôi)<br>&nbsp;&nbsp;– <code>will boil</code> (TLĐ: sẽ đun sôi)<br><br><strong>Dịch câu:</strong><br><em>Nước sôi ở 100 độ C dưới áp suất khí quyển tiêu chuẩn.</em>"
   },
   {
     "id": 95,
@@ -1426,7 +1426,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "were"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>remain</code> (nguyên mẫu) nói về thời hạn sau sự kiện → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tất cả bản ghi hình hội thảo sẽ vẫn truy cập được trên cổng thông tin trong chín mươi ngày sau sự kiện.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đứng trước <code>remain</code> (nguyên mẫu) nói về thời hạn sau sự kiện → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are</code> (HT số nhiều: thì, là, ở)<br>&nbsp;&nbsp;– <code>have</code> (HT số nhiều: có)<br>&nbsp;&nbsp;– <code>were</code> (QK số nhiều: đã)<br><br><strong>Dịch câu:</strong><br><em>Tất cả bản ghi hình hội thảo sẽ vẫn truy cập được trên cổng thông tin trong chín mươi ngày sau sự kiện.</em>"
   },
   {
     "id": 96,
@@ -1441,7 +1441,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kết quả tính đến hiện tại (trước phân từ <code>reached</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chưa có khiếu nại chính thức nào gửi tới bộ phận quan hệ khách hàng liên quan đến ứng dụng mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kết quả tính đến hiện tại (trước phân từ <code>reached</code>) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Chưa có khiếu nại chính thức nào gửi tới bộ phận quan hệ khách hàng liên quan đến ứng dụng mới.</em>"
   },
   {
     "id": 97,
@@ -1456,7 +1456,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had recorded"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời nhắc <code>Please be quiet</code> báo hành động đang diễn ra ngay lúc này → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is recording</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vui lòng giữ yên lặng gần Studio B vì ê-kíp đang quay video đào tạo sản phẩm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lời nhắc <code>Please be quiet</code> báo hành động đang diễn ra ngay lúc này → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is recording</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>recorded</code> (V-ed/pp: ghi lại)<br>&nbsp;&nbsp;– <code>records</code> (V-s/es: ghi lại)<br>&nbsp;&nbsp;– <code>had recorded</code> (QKHT: đã ghi lại)<br><br><strong>Dịch câu:</strong><br><em>Vui lòng giữ yên lặng gần Studio B vì ê-kíp đang quay video đào tạo sản phẩm.</em>"
   },
   {
     "id": 98,
@@ -1471,7 +1471,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "presenting"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thói quen định kỳ <code>at the Monday morning meeting</code> + <code>Every branch manager</code> (số ít) → chia <strong>thì hiện tại đơn</strong> → <strong>presents</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mỗi quản lý chi nhánh đều trình bày bản tóm tắt doanh số ngắn gọn tại cuộc họp sáng thứ Hai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thói quen định kỳ <code>at the Monday morning meeting</code> + <code>Every branch manager</code> (số ít) → chia <strong>thì hiện tại đơn</strong> → <strong>presents</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>presented</code> (V-ed/pp: trình bày)<br>&nbsp;&nbsp;– <code>will present</code> (TLĐ: sẽ trình bày)<br>&nbsp;&nbsp;– <code>presenting</code> (V-ing: trình bày)<br><br><strong>Dịch câu:</strong><br><em>Mỗi quản lý chi nhánh đều trình bày bản tóm tắt doanh số ngắn gọn tại cuộc họp sáng thứ Hai.</em>"
   },
   {
     "id": 99,
@@ -1486,7 +1486,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "confirms"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc nghi vấn <code>Have + S + V3/ed</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>confirmed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các điều phối viên ẩm thực đã xác nhận số lượng suất ăn chay cho đêm tiệc ngày mai chưa?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc nghi vấn <code>Have + S + V3/ed</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>confirmed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>confirming</code> (V-ing: xác nhận)<br>&nbsp;&nbsp;– <code>confirms</code> (V-s/es: xác nhận)<br><br><strong>Dịch câu:</strong><br><em>Các điều phối viên ẩm thực đã xác nhận số lượng suất ăn chay cho đêm tiệc ngày mai chưa?</em>"
   },
   {
     "id": 100,
@@ -1501,7 +1501,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đảo ngữ <code>No sooner had + S + V3 + than + V2</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi vừa phát thông cáo báo chí xong thì các nhà báo đã bắt đầu gọi điện.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đảo ngữ <code>No sooner had + S + V3 + than + V2</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi vừa phát thông cáo báo chí xong thì các nhà báo đã bắt đầu gọi điện.</em>"
   },
   {
     "id": 101,
@@ -1516,7 +1516,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will confirm"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động xác nhận xảy ra trước một mốc quá khứ (<code>Before ... landed</code>) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had confirmed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi giám đốc khu vực hạ cánh tại Seoul, trợ lý đã xác nhận xong xe đưa đón khách sạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động xác nhận xảy ra trước một mốc quá khứ (<code>Before ... landed</code>) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had confirmed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>confirms</code> (V-s/es: xác nhận)<br>&nbsp;&nbsp;– <code>has confirmed</code> (HTHT: đã xác nhận)<br>&nbsp;&nbsp;– <code>will confirm</code> (TLĐ: sẽ xác nhận)<br><br><strong>Dịch câu:</strong><br><em>Trước khi giám đốc khu vực hạ cánh tại Seoul, trợ lý đã xác nhận xong xe đưa đón khách sạn.</em>"
   },
   {
     "id": 102,
@@ -1531,7 +1531,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "opens"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc <code>By + mốc thời gian trong tương lai</code> (Tính đến thời điểm này năm tới) yêu cầu chia thì Tương lai hoàn thành <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>will have opened</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will have opened</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến thời điểm này năm tới, công ty sẽ đã mở được ba chi nhánh mới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cấu trúc <code>By + mốc thời gian trong tương lai</code> (Tính đến thời điểm này năm tới) yêu cầu chia thì Tương lai hoàn thành <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>will have opened</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will have opened</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has opened</code> (HTHT: đã mở)<br>&nbsp;&nbsp;– <code>will open</code> (TLĐ: sẽ mở)<br>&nbsp;&nbsp;– <code>opens</code> (V-s/es: mở)<br><br><strong>Dịch câu:</strong><br><em>Tính đến thời điểm này năm tới, công ty sẽ đã mở được ba chi nhánh mới.</em>"
   },
   {
     "id": 103,
@@ -1546,7 +1546,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have looked"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang tìm kiếm (<code>While</code>) thì tình cờ phát hiện (<code>discovered</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was looking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong khi đang tìm qua các thùng lưu trữ, tôi đã phát hiện hồ sơ thuế năm 2018 bị thất lạc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang tìm kiếm (<code>While</code>) thì tình cờ phát hiện (<code>discovered</code>) → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was looking</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>looked</code> (V-ed/pp: nhìn, xem)<br>&nbsp;&nbsp;– <code>have looked</code> (HTHT: đã nhìn, xem)<br><br><strong>Dịch câu:</strong><br><em>Trong khi đang tìm qua các thùng lưu trữ, tôi đã phát hiện hồ sơ thuế năm 2018 bị thất lạc.</em>"
   },
   {
     "id": 104,
@@ -1561,7 +1561,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will collect"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>lately</code> (gần đây, liên tục) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been collecting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận tiếp thị gần đây vẫn đang thu thập phản hồi khách hàng cho trang web thiết kế lại.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>lately</code> (gần đây, liên tục) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been collecting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>collects</code> (V-s/es: thu thập)<br>&nbsp;&nbsp;– <code>collected</code> (V-ed/pp: thu thập)<br>&nbsp;&nbsp;– <code>will collect</code> (TLĐ: sẽ thu thập)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận tiếp thị gần đây vẫn đang thu thập phản hồi khách hàng cho trang web thiết kế lại.</em>"
   },
   {
     "id": 105,
@@ -1576,7 +1576,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will be performing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian cụ thể tương lai <code>Between 2:00 and 4:00 P.M. Friday</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be performing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Từ 2 giờ đến 4 giờ chiều thứ Sáu, bộ phận CNTT sẽ đang cập nhật định kỳ cổng thanh toán.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Khoảng thời gian cụ thể tương lai <code>Between 2:00 and 4:00 P.M. Friday</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be performing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>performs</code> (V-s/es: thực hiện)<br>&nbsp;&nbsp;– <code>performed</code> (V-ed/pp: thực hiện)<br>&nbsp;&nbsp;– <code>has performed</code> (HTHT: đã thực hiện)<br><br><strong>Dịch câu:</strong><br><em>Từ 2 giờ đến 4 giờ chiều thứ Sáu, bộ phận CNTT sẽ đang cập nhật định kỳ cổng thanh toán.</em>"
   },
   {
     "id": 106,
@@ -1591,7 +1591,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is delivering"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu quá khứ <code>three days ago</code> → chia <strong>thì quá khứ đơn</strong> → <strong>delivered</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Davis đã trình bày bài thuyết trình cho khách hàng cách đây ba ngày tại hội nghị Osaka.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu quá khứ <code>three days ago</code> → chia <strong>thì quá khứ đơn</strong> → <strong>delivered</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has delivered</code> (HTHT: đã giao hàng)<br>&nbsp;&nbsp;– <code>delivers</code> (V-s/es: giao hàng)<br>&nbsp;&nbsp;– <code>is delivering</code> (HTTD: đang giao hàng)<br><br><strong>Dịch câu:</strong><br><em>Ông Davis đã trình bày bài thuyết trình cho khách hàng cách đây ba ngày tại hội nghị Osaka.</em>"
   },
   {
     "id": 107,
@@ -1606,7 +1606,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "conduct"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ <code>The security guards</code> là số nhiều, và trạng từ tần suất <code>every night</code> chỉ thói quen nên chia động từ nguyên mẫu ở Hiện tại đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>conduct</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">conduct</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các nhân viên bảo vệ thực hiện việc tuần tra tòa nhà mỗi tối.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Chủ ngữ <code>The security guards</code> là số nhiều, và trạng từ tần suất <code>every night</code> chỉ thói quen nên chia động từ nguyên mẫu ở Hiện tại đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>conduct</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">conduct</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>conducts</code> (V-s/es: tiến hành)<br>&nbsp;&nbsp;– <code>conducted</code> (V-ed/pp: tiến hành)<br>&nbsp;&nbsp;– <code>conducting</code> (V-ing: tiến hành)<br><br><strong>Dịch câu:</strong><br><em>Các nhân viên bảo vệ thực hiện việc tuần tra tòa nhà mỗi tối.</em>"
   },
   {
     "id": 108,
@@ -1621,7 +1621,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "moving"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện loại 1 (<code>if heavy rain develops</code>) → chia <strong>thì tương lai đơn</strong> → <strong>will move</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi sẽ chuyển tiệc trao giải ngoài trời vào trong sảnh lớn nếu trời mưa to.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện loại 1 (<code>if heavy rain develops</code>) → chia <strong>thì tương lai đơn</strong> → <strong>will move</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>moved</code> (V-ed/pp: di chuyển)<br>&nbsp;&nbsp;– <code>have moved</code> (HTHT: đã di chuyển)<br>&nbsp;&nbsp;– <code>moving</code> (V-ing: di chuyển)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi sẽ chuyển tiệc trao giải ngoài trời vào trong sảnh lớn nếu trời mưa to.</em>"
   },
   {
     "id": 109,
@@ -1636,7 +1636,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will sell"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>So far this month</code> (tính đến nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has sold</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến nay trong tháng này, cửa hàng trực tuyến của chúng tôi đã bán gần 4.000 ly giữ nhiệt tái sử dụng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>So far this month</code> (tính đến nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has sold</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sells</code> (V-s/es: bán)<br>&nbsp;&nbsp;– <code>will sell</code> (TLĐ: sẽ bán)<br><br><strong>Dịch câu:</strong><br><em>Tính đến nay trong tháng này, cửa hàng trực tuyến của chúng tôi đã bán gần 4.000 ly giữ nhiệt tái sử dụng.</em>"
   },
   {
     "id": 110,
@@ -1651,7 +1651,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have met"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu kinh điển <code>At the moment</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are meeting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, tất cả giám đốc khu vực đang họp tại Tokyo để chốt chiến lược năm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu kinh điển <code>At the moment</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are meeting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>met</code> (V-ed/pp: gặp gỡ)<br>&nbsp;&nbsp;– <code>have met</code> (HTHT: đã gặp gỡ)<br><br><strong>Dịch câu:</strong><br><em>Hiện tại, tất cả giám đốc khu vực đang họp tại Tokyo để chốt chiến lược năm.</em>"
   },
   {
     "id": 111,
@@ -1666,7 +1666,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will have checked"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước <code>arrives Monday</code> (mốc tương lai) → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have checked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi kiểm toán viên tới thứ Hai, Phòng Tài chính sẽ kiểm tra xong mọi chứng từ quý ba.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước <code>arrives Monday</code> (mốc tương lai) → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have checked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>checks</code> (V-s/es: kiểm tra)<br>&nbsp;&nbsp;– <code>has checked</code> (HTHT: đã kiểm tra)<br><br><strong>Dịch câu:</strong><br><em>Trước khi kiểm toán viên tới thứ Hai, Phòng Tài chính sẽ kiểm tra xong mọi chứng từ quý ba.</em>"
   },
   {
     "id": 112,
@@ -1681,7 +1681,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will fly"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả hành động diễn ra liên tục suốt chiều qua → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was flying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Xin lỗi vì tôi lỡ tin nhắn của bạn — suốt buổi chiều tôi đang trên chuyến bay từ triển lãm Frankfurt về.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả hành động diễn ra liên tục suốt chiều qua → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was flying</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have flown</code> (HTHT: đã bay)<br>&nbsp;&nbsp;– <code>will fly</code> (TLĐ: sẽ bay)<br><br><strong>Dịch câu:</strong><br><em>Xin lỗi vì tôi lỡ tin nhắn của bạn — suốt buổi chiều tôi đang trên chuyến bay từ triển lãm Frankfurt về.</em>"
   },
   {
     "id": 113,
@@ -1696,7 +1696,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will award"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm quá khứ <code>of 2022</code> → chia <strong>thì quá khứ đơn</strong> → <strong>awarded</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hội đồng thành phố đã trao khoản tài trợ mở rộng giao thông trong phiên họp cuối năm 2022.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc năm quá khứ <code>of 2022</code> → chia <strong>thì quá khứ đơn</strong> → <strong>awarded</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>awards</code> (V-s/es: trao thưởng)<br>&nbsp;&nbsp;– <code>has awarded</code> (HTHT: đã trao thưởng)<br>&nbsp;&nbsp;– <code>will award</code> (TLĐ: sẽ trao thưởng)<br><br><strong>Dịch câu:</strong><br><em>Hội đồng thành phố đã trao khoản tài trợ mở rộng giao thông trong phiên họp cuối năm 2022.</em>"
   },
   {
     "id": 114,
@@ -1711,7 +1711,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have verified"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu lặp lại định kỳ <code>every second Friday</code> + chủ ngữ số nhiều <code>Accounting staff</code> → chia <strong>thì hiện tại đơn</strong> → <strong>verify</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên kế toán kiểm tra tất cả phiếu công tác vào mỗi thứ Sáu thứ hai trong tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu lặp lại định kỳ <code>every second Friday</code> + chủ ngữ số nhiều <code>Accounting staff</code> → chia <strong>thì hiện tại đơn</strong> → <strong>verify</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>verified</code> (V-ed/pp: xác minh)<br>&nbsp;&nbsp;– <code>verifying</code> (V-ing: xác minh)<br>&nbsp;&nbsp;– <code>have verified</code> (HTHT: đã xác minh)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên kế toán kiểm tra tất cả phiếu công tác vào mỗi thứ Sáu thứ hai trong tháng.</em>"
   },
   {
     "id": 115,
@@ -1726,7 +1726,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Phối thì <code>As soon as + HTĐ, S + will + V₀</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngay khi hợp đồng qua khâu rà soát pháp lý, bộ phận thu mua sẽ phát hành đơn đặt hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Phối thì <code>As soon as + HTĐ, S + will + V₀</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br><br><strong>Dịch câu:</strong><br><em>Ngay khi hợp đồng qua khâu rà soát pháp lý, bộ phận thu mua sẽ phát hành đơn đặt hàng.</em>"
   },
   {
     "id": 116,
@@ -1741,7 +1741,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will attract"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since reopening</code> (kéo dài đến nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has attracted</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bảo tàng Harbor đã thu hút hơn nửa triệu lượt khách kể từ khi mở lại khu phía đông.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since reopening</code> (kéo dài đến nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has attracted</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>attracts</code> (V-s/es: thu hút)<br>&nbsp;&nbsp;– <code>will attract</code> (TLĐ: sẽ thu hút)<br><br><strong>Dịch câu:</strong><br><em>Bảo tàng Harbor đã thu hút hơn nửa triệu lượt khách kể từ khi mở lại khu phía đông.</em>"
   },
   {
     "id": 117,
@@ -1756,7 +1756,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is expanding"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả thay đổi đang diễn ra (hiện tại chủ động) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is expanding</strong>.<br><br><strong>Dịch câu:</strong><br><em>Công ty đang mở rộng tiêu chí tuyển dụng để thu hút thêm nhân viên chăm sóc khách hàng đa ngôn ngữ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả thay đổi đang diễn ra (hiện tại chủ động) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is expanding</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will have expanded</code> (TLHT: sẽ đã mở rộng)<br>&nbsp;&nbsp;– <code>expanded</code> (V-ed/pp: mở rộng)<br>&nbsp;&nbsp;– <code>has been expanded</code> (HTHT bị động: đã được mở rộng)<br><br><strong>Dịch câu:</strong><br><em>Công ty đang mở rộng tiêu chí tuyển dụng để thu hút thêm nhân viên chăm sóc khách hàng đa ngôn ngữ.</em>"
   },
   {
     "id": 118,
@@ -1771,7 +1771,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will be"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nguyên nhân xảy ra trước <code>arrived</code> (quá khứ) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had been</strong>.<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính tới nơi hớt hải vì chuyến bay nối chuyến của bà đã bị hoãn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nguyên nhân xảy ra trước <code>arrived</code> (quá khứ) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had been</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has been</code> (HTHT: đã là)<br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>will be</code> (TLĐ: sẽ là)<br><br><strong>Dịch câu:</strong><br><em>Diễn giả chính tới nơi hớt hải vì chuyến bay nối chuyến của bà đã bị hoãn.</em>"
   },
   {
     "id": 119,
@@ -1786,7 +1786,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "covers"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nêu điều khoản hiện hành của giấy bảo hành → chia <strong>thì hiện tại đơn</strong> → <strong>covers</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giấy bảo hành này bao gồm cả linh kiện và công sửa chữa trong hai mươi bốn tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nêu điều khoản hiện hành của giấy bảo hành → chia <strong>thì hiện tại đơn</strong> → <strong>covers</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>covering</code> (V-ing: bao gồm, chi trả)<br>&nbsp;&nbsp;– <code>covered</code> (V-ed/pp: bao gồm, chi trả)<br>&nbsp;&nbsp;– <code>will cover</code> (TLĐ: sẽ bao gồm, chi trả)<br><br><strong>Dịch câu:</strong><br><em>Giấy bảo hành này bao gồm cả linh kiện và công sửa chữa trong hai mươi bốn tháng.</em>"
   },
   {
     "id": 120,
@@ -1801,7 +1801,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>during the past two years</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cơ quan giao thông đã xây dựng ba nhà ga mới cho người đi làm trong hai năm qua.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>during the past two years</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Cơ quan giao thông đã xây dựng ba nhà ga mới cho người đi làm trong hai năm qua.</em>"
   },
   {
     "id": 121,
@@ -1816,7 +1816,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will have completed"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đặc trưng <code>By next Friday</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have completed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước thứ Sáu tới, đội thiết kế sẽ hoàn tất toàn bộ các bản chỉnh sửa bao bì.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu đặc trưng <code>By next Friday</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have completed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>completes</code> (V-s/es: hoàn thành)<br>&nbsp;&nbsp;– <code>has completed</code> (HTHT: đã hoàn thành)<br><br><strong>Dịch câu:</strong><br><em>Trước thứ Sáu tới, đội thiết kế sẽ hoàn tất toàn bộ các bản chỉnh sửa bao bì.</em>"
   },
   {
     "id": 122,
@@ -1831,7 +1831,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have filed"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang tiếp diễn làm nền cho <code>began</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were filing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khách mời đang lần lượt bước vào phòng tiệc khi nhóm tứ tấu bắt đầu bản nhạc khai mạc.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang tiếp diễn làm nền cho <code>began</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were filing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>filed</code> (V-ed/pp: nộp, lưu hồ sơ)<br>&nbsp;&nbsp;– <code>file</code> (V: nộp, lưu hồ sơ)<br>&nbsp;&nbsp;– <code>have filed</code> (HTHT: đã nộp, lưu hồ sơ)<br><br><strong>Dịch câu:</strong><br><em>Khách mời đang lần lượt bước vào phòng tiệc khi nhóm tứ tấu bắt đầu bản nhạc khai mạc.</em>"
   },
   {
     "id": 123,
@@ -1846,7 +1846,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will fix"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh tính liên tục suốt từ sáng đến nay (<code>all morning</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been fixing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội hỗ trợ CNTT đã sửa các lỗi mạng liên tục suốt buổi sáng mà không nghỉ giải lao.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh tính liên tục suốt từ sáng đến nay (<code>all morning</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been fixing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>fixes</code> (V-s/es: sửa chữa)<br>&nbsp;&nbsp;– <code>fixed</code> (V-ed/pp: sửa chữa)<br>&nbsp;&nbsp;– <code>will fix</code> (TLĐ: sẽ sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Đội hỗ trợ CNTT đã sửa các lỗi mạng liên tục suốt buổi sáng mà không nghỉ giải lao.</em>"
   },
   {
     "id": 124,
@@ -1861,7 +1861,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has waited"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động sẽ đang diễn ra đúng lúc <code>When you land</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be waiting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi bạn hạ cánh xuống Zurich tối nay, tài xế sẽ đang cầm bảng chờ sẵn gần cửa ra.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động sẽ đang diễn ra đúng lúc <code>When you land</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be waiting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>waited</code> (V-ed/pp: chờ đợi)<br>&nbsp;&nbsp;– <code>waits</code> (V-s/es: chờ đợi)<br>&nbsp;&nbsp;– <code>has waited</code> (HTHT: đã chờ đợi)<br><br><strong>Dịch câu:</strong><br><em>Khi bạn hạ cánh xuống Zurich tối nay, tài xế sẽ đang cầm bảng chờ sẵn gần cửa ra.</em>"
   },
   {
     "id": 125,
@@ -1876,7 +1876,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "shipped"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề trước chia quá khứ <code>arrived</code> → hành động nối tiếp ngay sau đó chia <strong>thì quá khứ đơn</strong> → <strong>shipped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vì lô hàng tới nơi bị hư hại, nhà bán lẻ đã lập tức gửi ngay một sản phẩm thay thế.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề trước chia quá khứ <code>arrived</code> → hành động nối tiếp ngay sau đó chia <strong>thì quá khứ đơn</strong> → <strong>shipped</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>ships</code> (V-s/es: vận chuyển)<br>&nbsp;&nbsp;– <code>has shipped</code> (HTHT: đã vận chuyển)<br>&nbsp;&nbsp;– <code>will ship</code> (TLĐ: sẽ vận chuyển)<br><br><strong>Dịch câu:</strong><br><em>Vì lô hàng tới nơi bị hư hại, nhà bán lẻ đã lập tức gửi ngay một sản phẩm thay thế.</em>"
   },
   {
     "id": 126,
@@ -1891,7 +1891,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "updating"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm chỉ tần suất <code>every Sunday night</code> chỉ hành động lặp lại định kỳ ở Hiện tại đơn. Chủ ngữ <code>The software program</code> là danh từ số ít nên chia động từ thêm <code>-s/-es</code> <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> <code>updates</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">updates</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chương trình phần mềm tự động cập nhật vào mỗi tối Chủ Nhật.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm chỉ tần suất <code>every Sunday night</code> chỉ hành động lặp lại định kỳ ở Hiện tại đơn. Chủ ngữ <code>The software program</code> là danh từ số ít nên chia động từ thêm <code>-s/-es</code> <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> <code>updates</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">updates</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>updated</code> (V-ed/pp: cập nhật)<br>&nbsp;&nbsp;– <code>will update</code> (TLĐ: sẽ cập nhật)<br>&nbsp;&nbsp;– <code>updating</code> (V-ing: cập nhật)<br><br><strong>Dịch câu:</strong><br><em>Chương trình phần mềm tự động cập nhật vào mỗi tối Chủ Nhật.</em>"
   },
   {
     "id": 127,
@@ -1906,7 +1906,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu tương lai <code>within two minutes</code> + động từ nguyên mẫu <code>appear</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một đường dẫn xác nhận sẽ tự động xuất hiện trong hộp thư của bạn trong vòng hai phút.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu tương lai <code>within two minutes</code> + động từ nguyên mẫu <code>appear</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br><br><strong>Dịch câu:</strong><br><em>Một đường dẫn xác nhận sẽ tự động xuất hiện trong hộp thư của bạn trong vòng hai phút.</em>"
   },
   {
     "id": 128,
@@ -1921,7 +1921,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has worked"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since + mốc quá khứ</code> (kéo dài đến hiện tại) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has worked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Hoffman đã làm việc tại bộ phận pháp chế kể từ khi tốt nghiệp trường luật năm 2017.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>since + mốc quá khứ</code> (kéo dài đến hiện tại) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has worked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>works</code> (V-s/es: làm việc)<br>&nbsp;&nbsp;– <code>will work</code> (TLĐ: sẽ làm việc)<br><br><strong>Dịch câu:</strong><br><em>Bà Hoffman đã làm việc tại bộ phận pháp chế kể từ khi tốt nghiệp trường luật năm 2017.</em>"
   },
   {
     "id": 129,
@@ -1936,7 +1936,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had developed"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>currently</code> báo hành động đang tiến hành → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is currently developing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bộ phận nghiên cứu và phát triển hiện đang chế tạo nguyên mẫu pin nhẹ hơn sạc nhanh gấp đôi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>currently</code> báo hành động đang tiến hành → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is currently developing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>developed</code> (V-ed/pp: phát triển)<br>&nbsp;&nbsp;– <code>develops</code> (V-s/es: phát triển)<br>&nbsp;&nbsp;– <code>had developed</code> (QKHT: đã phát triển)<br><br><strong>Dịch câu:</strong><br><em>Bộ phận nghiên cứu và phát triển hiện đang chế tạo nguyên mẫu pin nhẹ hơn sạc nhanh gấp đôi.</em>"
   },
   {
     "id": 130,
@@ -1951,7 +1951,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have replaced"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>By the time + S + V2/ed, S + had + V3/ed</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had replaced</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vào lúc thanh tra an toàn đến, các kỹ thuật viên đã thay xong chiếc van bị lỗi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>By the time + S + V2/ed, S + had + V3/ed</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had replaced</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have replaced</code> (HTHT: đã thay thế)<br><br><strong>Dịch câu:</strong><br><em>Vào lúc thanh tra an toàn đến, các kỹ thuật viên đã thay xong chiếc van bị lỗi.</em>"
   },
   {
     "id": 131,
@@ -1966,7 +1966,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will study"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>for over two years now</code> → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been studying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Santos đã học tiếng Anh đàm phán thương mại hơn hai năm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>for over two years now</code> → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been studying</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>studies</code> (V-s/es: nghiên cứu)<br>&nbsp;&nbsp;– <code>studied</code> (V-ed/pp: nghiên cứu)<br>&nbsp;&nbsp;– <code>will study</code> (TLĐ: sẽ nghiên cứu)<br><br><strong>Dịch câu:</strong><br><em>Ông Santos đã học tiếng Anh đàm phán thương mại hơn hai năm nay.</em>"
   },
   {
     "id": 132,
@@ -1981,7 +1981,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will email"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đi sau <code>returned</code> (quá khứ đơn) → chia <strong>thì quá khứ đơn</strong> → <strong>emailed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Patel đã gửi email cho tôi hợp đồng cập nhật ngay sau khi ông quay lại từ bữa trưa.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đi sau <code>returned</code> (quá khứ đơn) → chia <strong>thì quá khứ đơn</strong> → <strong>emailed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>emails</code> (V-s/es: gửi email)<br>&nbsp;&nbsp;– <code>has emailed</code> (HTHT: đã gửi email)<br>&nbsp;&nbsp;– <code>will email</code> (TLĐ: sẽ gửi email)<br><br><strong>Dịch câu:</strong><br><em>Ông Patel đã gửi email cho tôi hợp đồng cập nhật ngay sau khi ông quay lại từ bữa trưa.</em>"
   },
   {
     "id": 133,
@@ -1996,7 +1996,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had finished"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau liên từ thời gian <code>Once</code> (một khi, chỉ tương lai) → chia <strong>thì hiện tại đơn</strong> → <strong>finishes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một khi thực tập sinh mới hoàn tất buổi định hướng, phòng nhân sự sẽ cấp thẻ an ninh cho cô ấy.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau liên từ thời gian <code>Once</code> (một khi, chỉ tương lai) → chia <strong>thì hiện tại đơn</strong> → <strong>finishes</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will finish</code> (TLĐ: sẽ hoàn thành)<br>&nbsp;&nbsp;– <code>finished</code> (V-ed/pp: hoàn thành)<br>&nbsp;&nbsp;– <code>had finished</code> (QKHT: đã hoàn thành)<br><br><strong>Dịch câu:</strong><br><em>Một khi thực tập sinh mới hoàn tất buổi định hướng, phòng nhân sự sẽ cấp thẻ an ninh cho cô ấy.</em>"
   },
   {
     "id": 134,
@@ -2011,7 +2011,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Phối thì <code>Once + HTĐ, S + will + V₀</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Một khi sảnh cải tạo xong, khách hàng sẽ đi thẳng vào qua quảng trường phía nam.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Phối thì <code>Once + HTĐ, S + will + V₀</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have</code> (HT số nhiều: có)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br>&nbsp;&nbsp;– <code>were</code> (QK số nhiều: đã)<br><br><strong>Dịch câu:</strong><br><em>Một khi sảnh cải tạo xong, khách hàng sẽ đi thẳng vào qua quảng trường phía nam.</em>"
   },
   {
     "id": 135,
@@ -2026,7 +2026,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>never</code> nói về trải nghiệm tính đến nay → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi chưa từng chứng kiến nhu cầu mua sắm dịp lễ sôi động như vậy trong lịch sử cửa hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>never</code> nói về trải nghiệm tính đến nay → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>had</code> (QK: đã)<br>&nbsp;&nbsp;– <code>were</code> (QK số nhiều: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi chưa từng chứng kiến nhu cầu mua sắm dịp lễ sôi động như vậy trong lịch sử cửa hàng.</em>"
   },
   {
     "id": 136,
@@ -2041,7 +2041,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "are buying"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động biến đổi song song với <code>as gasoline prices continue to climb</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are buying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ngày càng nhiều người đi làm mua vé tàu xe theo tháng khi giá xăng tiếp tục tăng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động biến đổi song song với <code>as gasoline prices continue to climb</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are buying</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>bought</code> (V-ed/pp: mua)<br>&nbsp;&nbsp;– <code>had bought</code> (QKHT: đã mua)<br><br><strong>Dịch câu:</strong><br><em>Ngày càng nhiều người đi làm mua vé tàu xe theo tháng khi giá xăng tiếp tục tăng.</em>"
   },
   {
     "id": 137,
@@ -2056,7 +2056,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "does"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đảo ngữ cố định <code>Hardly had + S + V3 + when + V2</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hội thảo trực tuyến vừa mới bắt đầu thì sự cố kỹ thuật đã làm gián đoạn chia sẻ màn hình.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc đảo ngữ cố định <code>Hardly had + S + V3 + when + V2</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>does</code> (trợ ĐT HT số ít: làm)<br><br><strong>Dịch câu:</strong><br><em>Hội thảo trực tuyến vừa mới bắt đầu thì sự cố kỹ thuật đã làm gián đoạn chia sẻ màn hình.</em>"
   },
   {
     "id": 138,
@@ -2071,7 +2071,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is reaching"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By next quarter</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have reached</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến quý tới, ứng dụng di động của chúng tôi sẽ đạt mốc hơn hai triệu người dùng hoạt động toàn cầu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By next quarter</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have reached</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reaches</code> (V-s/es: đạt tới)<br>&nbsp;&nbsp;– <code>is reaching</code> (HTTD: đang đạt tới)<br><br><strong>Dịch câu:</strong><br><em>Tính đến quý tới, ứng dụng di động của chúng tôi sẽ đạt mốc hơn hai triệu người dùng hoạt động toàn cầu.</em>"
   },
   {
     "id": 139,
@@ -2086,7 +2086,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will flag"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sự thật/quy trình luôn xảy ra mỗi khi nhập liệu (<code>whenever</code>) → chia <strong>thì hiện tại đơn</strong> → <strong>flags</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cơ sở dữ liệu tự động của chúng tôi gắn cờ các hồ sơ khách hàng trùng lặp mỗi khi dữ liệu được nhập vào.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sự thật/quy trình luôn xảy ra mỗi khi nhập liệu (<code>whenever</code>) → chia <strong>thì hiện tại đơn</strong> → <strong>flags</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>flagged</code> (V-ed/pp: đánh dấu)<br>&nbsp;&nbsp;– <code>flagging</code> (V-ing: đánh dấu)<br>&nbsp;&nbsp;– <code>will flag</code> (TLĐ: sẽ đánh dấu)<br><br><strong>Dịch câu:</strong><br><em>Cơ sở dữ liệu tự động của chúng tôi gắn cờ các hồ sơ khách hàng trùng lặp mỗi khi dữ liệu được nhập vào.</em>"
   },
   {
     "id": 140,
@@ -2101,7 +2101,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu khoảng thời gian <code>for more than fifteen years</code> kéo dài đến nay → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ông Rivera đã giảng dạy các khóa viết thư tín thương mại hơn mười lăm năm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu khoảng thời gian <code>for more than fifteen years</code> kéo dài đến nay → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>had</code> (QK: đã)<br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br><br><strong>Dịch câu:</strong><br><em>Ông Rivera đã giảng dạy các khóa viết thư tín thương mại hơn mười lăm năm nay.</em>"
   },
   {
     "id": 141,
@@ -2116,7 +2116,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will track"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm cụ thể trong quá khứ <code>At midnight last night</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were tracking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Lúc nửa đêm hôm qua, hai điều phối viên hậu cần đang theo dõi các lô hàng đang về.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm cụ thể trong quá khứ <code>At midnight last night</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were tracking</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have tracked</code> (HTHT: đã theo dõi)<br>&nbsp;&nbsp;– <code>will track</code> (TLĐ: sẽ theo dõi)<br><br><strong>Dịch câu:</strong><br><em>Lúc nửa đêm hôm qua, hai điều phối viên hậu cần đang theo dõi các lô hàng đang về.</em>"
   },
   {
     "id": 142,
@@ -2131,7 +2131,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will wait"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động chờ đợi bắt đầu lúc 9 giờ sáng và còn đang tiếp tục (<code>since 9:00 A.M.</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been waiting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Kim đã đợi chữ ký của giám đốc khu vực từ lúc 9 giờ sáng đến giờ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động chờ đợi bắt đầu lúc 9 giờ sáng và còn đang tiếp tục (<code>since 9:00 A.M.</code>) → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been waiting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>waits</code> (V-s/es: chờ đợi)<br>&nbsp;&nbsp;– <code>waited</code> (V-ed/pp: chờ đợi)<br>&nbsp;&nbsp;– <code>will wait</code> (TLĐ: sẽ chờ đợi)<br><br><strong>Dịch câu:</strong><br><em>Bà Kim đã đợi chữ ký của giám đốc khu vực từ lúc 9 giờ sáng đến giờ.</em>"
   },
   {
     "id": 143,
@@ -2146,7 +2146,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will be displaying"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Suốt một giai đoạn tương lai (<code>Throughout next month</code>) → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be displaying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong suốt tháng tới, phòng trưng bày sẽ trưng bày các bản phác thảo kiến trúc hiếm của nghệ sĩ địa phương.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Suốt một giai đoạn tương lai (<code>Throughout next month</code>) → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be displaying</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>displayed</code> (V-ed/pp: trưng bày)<br>&nbsp;&nbsp;– <code>displays</code> (V-s/es: trưng bày)<br>&nbsp;&nbsp;– <code>has displayed</code> (HTHT: đã trưng bày)<br><br><strong>Dịch câu:</strong><br><em>Trong suốt tháng tới, phòng trưng bày sẽ trưng bày các bản phác thảo kiến trúc hiếm của nghệ sĩ địa phương.</em>"
   },
   {
     "id": 144,
@@ -2161,7 +2161,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will perform"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian quá khứ <code>Yesterday morning</code> → chia <strong>thì quá khứ đơn</strong> → <strong>performed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Sáng hôm qua, công ty điện lực đã tiến hành bảo trì định kỳ dọc đại lộ Oak.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc thời gian quá khứ <code>Yesterday morning</code> → chia <strong>thì quá khứ đơn</strong> → <strong>performed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>performs</code> (V-s/es: thực hiện)<br>&nbsp;&nbsp;– <code>has performed</code> (HTHT: đã thực hiện)<br>&nbsp;&nbsp;– <code>will perform</code> (TLĐ: sẽ thực hiện)<br><br><strong>Dịch câu:</strong><br><em>Sáng hôm qua, công ty điện lực đã tiến hành bảo trì định kỳ dọc đại lộ Oak.</em>"
   },
   {
     "id": 145,
@@ -2191,7 +2191,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "installing"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm chỉ thời gian tương lai <code>next Monday morning</code> (sáng thứ Hai tới) yêu cầu chia thì Tương lai đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>will install</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will install</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi sẽ cài đặt hệ thống phần mềm mới vào sáng thứ Hai tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm chỉ thời gian tương lai <code>next Monday morning</code> (sáng thứ Hai tới) yêu cầu chia thì Tương lai đơn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>will install</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">will install</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>installed</code> (V-ed/pp: lắp đặt)<br>&nbsp;&nbsp;– <code>installing</code> (V-ing: lắp đặt)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi sẽ cài đặt hệ thống phần mềm mới vào sáng thứ Hai tới.</em>"
   },
   {
     "id": 147,
@@ -2206,7 +2206,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "receives"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu hỏi <code>Have you + V3/ed</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>received</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bạn đã nhận được lịch trình sửa đổi mà công ty du lịch gửi sáng nay chưa?</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu hỏi <code>Have you + V3/ed</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>received</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>receiving</code> (V-ing: nhận được)<br>&nbsp;&nbsp;– <code>receives</code> (V-s/es: nhận được)<br><br><strong>Dịch câu:</strong><br><em>Bạn đã nhận được lịch trình sửa đổi mà công ty du lịch gửi sáng nay chưa?</em>"
   },
   {
     "id": 148,
@@ -2221,7 +2221,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "accept"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang mở nhận hồ sơ tạm thời trong tuần này (<code>through the end of this week</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are accepting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang nhận hồ sơ ứng tuyển vị trí trợ lý kiến trúc sư cho đến hết tuần này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang mở nhận hồ sơ tạm thời trong tuần này (<code>through the end of this week</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are accepting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have accepted</code> (HTHT: đã chấp nhận)<br>&nbsp;&nbsp;– <code>accepted</code> (V-ed/pp: chấp nhận)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đang nhận hồ sơ ứng tuyển vị trí trợ lý kiến trúc sư cho đến hết tuần này.</em>"
   },
   {
     "id": 149,
@@ -2236,7 +2236,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will leave"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Việc để quên xảy ra trước hành động <code>realized</code> (quá khứ đơn) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had left</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Diaz nhận ra bà đã để quên phụ lục đã ký trên bàn sau khi tới sân bay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Việc để quên xảy ra trước hành động <code>realized</code> (quá khứ đơn) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had left</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>leaves</code> (V-s/es: rời đi)<br>&nbsp;&nbsp;– <code>has left</code> (HTHT: đã rời đi)<br>&nbsp;&nbsp;– <code>will leave</code> (TLĐ: sẽ rời đi)<br><br><strong>Dịch câu:</strong><br><em>Bà Diaz nhận ra bà đã để quên phụ lục đã ký trên bàn sau khi tới sân bay.</em>"
   },
   {
     "id": 150,
@@ -2251,7 +2251,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will have funded"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of this fiscal year</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have funded</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến cuối năm tài chính này, công ty sẽ tài trợ xong hơn năm mươi dự án năng lượng tái tạo.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of this fiscal year</code> → chia <strong>thì tương lai hoàn thành</strong> → <strong>will have funded</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has funded</code> (HTHT: đã cấp vốn)<br>&nbsp;&nbsp;– <code>funds</code> (V-s/es: cấp vốn)<br><br><strong>Dịch câu:</strong><br><em>Tính đến cuối năm tài chính này, công ty sẽ tài trợ xong hơn năm mươi dự án năng lượng tái tạo.</em>"
   },
   {
     "id": 151,
@@ -2266,7 +2266,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "lay"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>since Tuesday morning</code> nhấn mạnh việc đang làm dở → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been laying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã lắp đặt cáp quang dọc đại lộ Harbor liên tục từ sáng thứ Ba.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>since Tuesday morning</code> nhấn mạnh việc đang làm dở → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been laying</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>laid</code> (V-ed/pp: đặt, trải)<br>&nbsp;&nbsp;– <code>will lay</code> (TLĐ: sẽ đặt, trải)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ thuật viên đã lắp đặt cáp quang dọc đại lộ Harbor liên tục từ sáng thứ Ba.</em>"
   },
   {
     "id": 152,
@@ -2281,7 +2281,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is switching"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu quá khứ <code>Two years ago</code> → chia <strong>thì quá khứ đơn</strong> → <strong>switched</strong>.<br><br><strong>Dịch câu:</strong><br><em>Hai năm trước, Harbor Foods đã chuyển hoàn toàn sang các hợp tác xã nông nghiệp hữu cơ.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu quá khứ <code>Two years ago</code> → chia <strong>thì quá khứ đơn</strong> → <strong>switched</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has switched</code> (HTHT: đã chuyển đổi)<br>&nbsp;&nbsp;– <code>switches</code> (V-s/es: chuyển đổi)<br>&nbsp;&nbsp;– <code>is switching</code> (HTTD: đang chuyển đổi)<br><br><strong>Dịch câu:</strong><br><em>Hai năm trước, Harbor Foods đã chuyển hoàn toàn sang các hợp tác xã nông nghiệp hữu cơ.</em>"
   },
   {
     "id": 153,
@@ -2296,7 +2296,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "features"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>regularly</code> + chủ ngữ số ít <code>This quarterly newsletter</code> → chia <strong>thì hiện tại đơn</strong> → <strong>features</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bản tin quý này thường xuyên đăng các mẹo tiết kiệm chi phí điện nước văn phòng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ tần suất <code>regularly</code> + chủ ngữ số ít <code>This quarterly newsletter</code> → chia <strong>thì hiện tại đơn</strong> → <strong>features</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>featured</code> (V-ed/pp: nêu bật, có)<br>&nbsp;&nbsp;– <code>is featuring</code> (HTTD: đang nêu bật, có)<br>&nbsp;&nbsp;– <code>will feature</code> (TLĐ: sẽ nêu bật, có)<br><br><strong>Dịch câu:</strong><br><em>Bản tin quý này thường xuyên đăng các mẹo tiết kiệm chi phí điện nước văn phòng.</em>"
   },
   {
     "id": 154,
@@ -2311,7 +2311,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm sắp tới <code>later this afternoon</code> + động từ nguyên mẫu <code>announce</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý sẽ công bố lịch nghỉ lễ chính thức vào cuối chiều nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm sắp tới <code>later this afternoon</code> + động từ nguyên mẫu <code>announce</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Ban quản lý sẽ công bố lịch nghỉ lễ chính thức vào cuối chiều nay.</em>"
   },
   {
     "id": 155,
@@ -2326,7 +2326,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will show"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>This is the third time + S + have/has + V3</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has shown</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đây là lần thứ ba máy in hiện thông báo kẹt giấy trong chiều nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc <code>This is the third time + S + have/has + V3</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has shown</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>shows</code> (V-s/es: cho thấy)<br>&nbsp;&nbsp;– <code>showed</code> (V-ed/pp: cho thấy)<br>&nbsp;&nbsp;– <code>will show</code> (TLĐ: sẽ cho thấy)<br><br><strong>Dịch câu:</strong><br><em>Đây là lần thứ ba máy in hiện thông báo kẹt giấy trong chiều nay.</em>"
   },
   {
     "id": 156,
@@ -2341,7 +2341,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "directs"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tạm thời đang diễn ra (<code>while the lobby doors are painted</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are directing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Biển báo tạm thời đang hướng dẫn khách đi lối vào phía đông trong lúc cửa sảnh được sơn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Tạm thời đang diễn ra (<code>while the lobby doors are painted</code>) → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are directing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>directed</code> (V-ed/pp: chỉ đạo)<br>&nbsp;&nbsp;– <code>had directed</code> (QKHT: đã chỉ đạo)<br>&nbsp;&nbsp;– <code>directs</code> (V-s/es: chỉ đạo)<br><br><strong>Dịch câu:</strong><br><em>Biển báo tạm thời đang hướng dẫn khách đi lối vào phía đông trong lúc cửa sảnh được sơn.</em>"
   },
   {
     "id": 157,
@@ -2356,7 +2356,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will open"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of last year</code> → bắt buộc chia <strong>thì quá khứ hoàn thành</strong> → <strong>had opened</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến cuối năm ngoái, BrightPath đã mở ba văn phòng khu vực tại châu Âu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>By the end of last year</code> → bắt buộc chia <strong>thì quá khứ hoàn thành</strong> → <strong>had opened</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>opens</code> (V-s/es: mở)<br>&nbsp;&nbsp;– <code>has opened</code> (HTHT: đã mở)<br>&nbsp;&nbsp;– <code>will open</code> (TLĐ: sẽ mở)<br><br><strong>Dịch câu:</strong><br><em>Tính đến cuối năm ngoái, BrightPath đã mở ba văn phòng khu vực tại châu Âu.</em>"
   },
   {
     "id": 158,
@@ -2386,7 +2386,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "releases"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc tương lai <code>Next spring</code> → chia <strong>thì tương lai đơn</strong> → <strong>will release</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mùa xuân tới, Oakwood Publishing sẽ phát hành tuyển tập thường niên thứ mười về các bài luận kinh doanh ngắn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc tương lai <code>Next spring</code> → chia <strong>thì tương lai đơn</strong> → <strong>will release</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>released</code> (V-ed/pp: phát hành)<br>&nbsp;&nbsp;– <code>has released</code> (HTHT: đã phát hành)<br>&nbsp;&nbsp;– <code>releases</code> (V-s/es: phát hành)<br><br><strong>Dịch câu:</strong><br><em>Mùa xuân tới, Oakwood Publishing sẽ phát hành tuyển tập thường niên thứ mười về các bài luận kinh doanh ngắn.</em>"
   },
   {
     "id": 160,
@@ -2401,7 +2401,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>To date</code> (tính đến hôm nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tính đến hôm nay, chưa tới mười ứng viên vượt qua kỳ thi an ninh mạng nâng cao.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>To date</code> (tính đến hôm nay) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>have</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>are</code> (HT số nhiều: thì, là, ở)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br>&nbsp;&nbsp;– <code>were</code> (QK số nhiều: đã)<br><br><strong>Dịch câu:</strong><br><em>Tính đến hôm nay, chưa tới mười ứng viên vượt qua kỳ thi an ninh mạng nâng cao.</em>"
   },
   {
     "id": 161,
@@ -2416,7 +2416,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will resurface"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh sự liên tục <code>for three consecutive weeks</code> → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been resurfacing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội xây dựng đã trải nhựa lại bãi đỗ xe phía đông liên tục trong ba tuần liền.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nhấn mạnh sự liên tục <code>for three consecutive weeks</code> → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been resurfacing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>resurfaced</code> (V-ed/pp: trải lại mặt)<br>&nbsp;&nbsp;– <code>resurfaces</code> (V-s/es: trải lại mặt)<br>&nbsp;&nbsp;– <code>will resurface</code> (TLĐ: sẽ trải lại mặt)<br><br><strong>Dịch câu:</strong><br><em>Đội xây dựng đã trải nhựa lại bãi đỗ xe phía đông liên tục trong ba tuần liền.</em>"
   },
   {
     "id": 162,
@@ -2431,7 +2431,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have handed"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn ra xuyên suốt sự kiện tương lai (<code>During Monday's trade fair</code>) → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be handing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong hội chợ thứ Hai, các tình nguyện viên sẽ phát mẫu thử miễn phí gần Cổng A.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn ra xuyên suốt sự kiện tương lai (<code>During Monday's trade fair</code>) → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be handing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>handed</code> (V-ed/pp: giao tận tay)<br>&nbsp;&nbsp;– <code>have handed</code> (HTHT: đã giao tận tay)<br><br><strong>Dịch câu:</strong><br><em>Trong hội chợ thứ Hai, các tình nguyện viên sẽ phát mẫu thử miễn phí gần Cổng A.</em>"
   },
   {
     "id": 163,
@@ -2446,7 +2446,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is introducing"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Earlier this year</code> chỉ thời điểm đã qua → chia <strong>thì quá khứ đơn</strong> → <strong>introduced</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đầu năm nay, tiệm bánh của chúng tôi đã ra mắt ba hương vị theo mùa dựa trên bình chọn của khách.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Earlier this year</code> chỉ thời điểm đã qua → chia <strong>thì quá khứ đơn</strong> → <strong>introduced</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>introduces</code> (V-s/es: giới thiệu)<br>&nbsp;&nbsp;– <code>will introduce</code> (TLĐ: sẽ giới thiệu)<br>&nbsp;&nbsp;– <code>is introducing</code> (HTTD: đang giới thiệu)<br><br><strong>Dịch câu:</strong><br><em>Đầu năm nay, tiệm bánh của chúng tôi đã ra mắt ba hương vị theo mùa dựa trên bình chọn của khách.</em>"
   },
   {
     "id": 164,
@@ -2461,7 +2461,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will have departed"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu lịch trình cố định <code>every twenty minutes</code> + chủ ngữ số ít <code>The express shuttle</code> → chia <strong>thì hiện tại đơn</strong> → <strong>departs</strong>.<br><br><strong>Dịch câu:</strong><br><em>Xe buýt đưa đón tốc hành khởi hành từ Nhà ga 2 cứ hai mươi phút một lần suốt cả ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu lịch trình cố định <code>every twenty minutes</code> + chủ ngữ số ít <code>The express shuttle</code> → chia <strong>thì hiện tại đơn</strong> → <strong>departs</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>departed</code> (V-ed/pp: khởi hành)<br>&nbsp;&nbsp;– <code>will have departed</code> (TLHT: sẽ đã khởi hành)<br><br><strong>Dịch câu:</strong><br><em>Xe buýt đưa đón tốc hành khởi hành từ Nhà ga 2 cứ hai mươi phút một lần suốt cả ngày.</em>"
   },
   {
     "id": 165,
@@ -2492,7 +2492,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc cố định <code>have/has yet to V</code> (= vẫn chưa làm gì) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Văn phòng khu vực vẫn chưa nhận được xác nhận từ đại lý hải quan.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cấu trúc cố định <code>have/has yet to V</code> (= vẫn chưa làm gì) → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>will</code> (modal: sẽ)<br><br><strong>Dịch câu:</strong><br><em>Văn phòng khu vực vẫn chưa nhận được xác nhận từ đại lý hải quan.</em>"
   },
   {
     "id": 167,
@@ -2507,7 +2507,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "is trying"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu xảy ra ngay lúc nói <code>Listen</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is trying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nghe kìa — có ai đó đang cố gọi tới máy lẻ 204 từ điện thoại lễ tân.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu xảy ra ngay lúc nói <code>Listen</code> → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>is trying</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>tries</code> (V-s/es: thử, cố gắng)<br>&nbsp;&nbsp;– <code>tried</code> (V-ed/pp: thử, cố gắng)<br>&nbsp;&nbsp;– <code>had tried</code> (QKHT: đã thử, cố gắng)<br><br><strong>Dịch câu:</strong><br><em>Nghe kìa — có ai đó đang cố gọi tới máy lẻ 204 từ điện thoại lễ tân.</em>"
   },
   {
     "id": 168,
@@ -2522,7 +2522,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "works"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc trước một sự kiện quá khứ (<code>Prior to joining</code> + ngầm hiểu đã gia nhập) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had worked</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trước khi gia nhập Apex Motors, ông Okafor đã làm việc trong kiểm soát chất lượng ô tô tám năm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc trước một sự kiện quá khứ (<code>Prior to joining</code> + ngầm hiểu đã gia nhập) → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had worked</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has worked</code> (HTHT: đã làm việc)<br>&nbsp;&nbsp;– <code>will work</code> (TLĐ: sẽ làm việc)<br>&nbsp;&nbsp;– <code>works</code> (V-s/es: làm việc)<br><br><strong>Dịch câu:</strong><br><em>Trước khi gia nhập Apex Motors, ông Okafor đã làm việc trong kiểm soát chất lượng ô tô tám năm.</em>"
   },
   {
     "id": 169,
@@ -2552,7 +2552,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has reviewed"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang diễn ra trong quá khứ (<code>While</code>) bị cắt ngang bởi <code>went off</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was reviewing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong lúc giám đốc tài chính đang xem dự báo quý, chuông báo cháy bỗng vang lên.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động đang diễn ra trong quá khứ (<code>While</code>) bị cắt ngang bởi <code>went off</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was reviewing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviews</code> (V-s/es: xem xét)<br>&nbsp;&nbsp;– <code>reviewed</code> (V-ed/pp: xem xét)<br>&nbsp;&nbsp;– <code>has reviewed</code> (HTHT: đã xem xét)<br><br><strong>Dịch câu:</strong><br><em>Trong lúc giám đốc tài chính đang xem dự báo quý, chuông báo cháy bỗng vang lên.</em>"
   },
   {
     "id": 171,
@@ -2567,7 +2567,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "left"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>ten minutes before you called</code> → chia <strong>thì quá khứ đơn</strong> → <strong>left</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên giao hàng đã để kiện hàng tại bàn bảo vệ mười phút trước khi bạn gọi.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mốc quá khứ <code>ten minutes before you called</code> → chia <strong>thì quá khứ đơn</strong> → <strong>left</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>leaves</code> (V-s/es: rời đi)<br>&nbsp;&nbsp;– <code>has left</code> (HTHT: đã rời đi)<br>&nbsp;&nbsp;– <code>will leave</code> (TLĐ: sẽ rời đi)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên giao hàng đã để kiện hàng tại bàn bảo vệ mười phút trước khi bạn gọi.</em>"
   },
   {
     "id": 172,
@@ -2582,7 +2582,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will have baked"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thói quen hàng ngày <code>each morning</code> → chia <strong>thì hiện tại đơn</strong> → <strong>bakes</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tiệm bánh nướng những ổ bánh mì men tự nhiên tươi ngon trước 6 giờ sáng mỗi ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thói quen hàng ngày <code>each morning</code> → chia <strong>thì hiện tại đơn</strong> → <strong>bakes</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>baked</code> (V-ed/pp: nướng)<br>&nbsp;&nbsp;– <code>is baking</code> (HTTD: đang nướng)<br>&nbsp;&nbsp;– <code>will have baked</code> (TLHT: sẽ đã nướng)<br><br><strong>Dịch câu:</strong><br><em>Tiệm bánh nướng những ổ bánh mì men tự nhiên tươi ngon trước 6 giờ sáng mỗi ngày.</em>"
   },
   {
     "id": 173,
@@ -2597,7 +2597,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will attract"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự đoán tương lai dựa trên dữ kiện đặt vé sớm → chia <strong>thì tương lai đơn</strong> → <strong>will attract</strong>.<br><br><strong>Dịch câu:</strong><br><em>Dựa trên lượng đặt vé sớm, triển lãm thiết kế mùa thu sẽ thu hút lượng khách kỷ lục năm nay.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dự đoán tương lai dựa trên dữ kiện đặt vé sớm → chia <strong>thì tương lai đơn</strong> → <strong>will attract</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>attracted</code> (V-ed/pp: thu hút)<br>&nbsp;&nbsp;– <code>has attracted</code> (HTHT: đã thu hút)<br>&nbsp;&nbsp;– <code>attracting</code> (V-ing: thu hút)<br><br><strong>Dịch câu:</strong><br><em>Dựa trên lượng đặt vé sớm, triển lãm thiết kế mùa thu sẽ thu hút lượng khách kỷ lục năm nay.</em>"
   },
   {
     "id": 174,
@@ -2612,7 +2612,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "releases"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Throughout the past year</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has released</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong suốt năm qua, bộ phận kỹ thuật đã phát hành mười hai bản cập nhật phần mềm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>Throughout the past year</code> → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has released</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will release</code> (TLĐ: sẽ phát hành)<br>&nbsp;&nbsp;– <code>releases</code> (V-s/es: phát hành)<br><br><strong>Dịch câu:</strong><br><em>Trong suốt năm qua, bộ phận kỹ thuật đã phát hành mười hai bản cập nhật phần mềm.</em>"
   },
   {
     "id": 175,
@@ -2627,7 +2627,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "gives"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lịch trình đã chốt cho ngày mai (<code>tomorrow morning's</code>) → dùng <strong>thì hiện tại tiếp diễn</strong> → <strong>is giving</strong>.<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Sato sẽ trình bày bài phát biểu chính tại hội nghị công nghệ sinh học sáng mai.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Lịch trình đã chốt cho ngày mai (<code>tomorrow morning's</code>) → dùng <strong>thì hiện tại tiếp diễn</strong> → <strong>is giving</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>gave</code> (V-ed/pp: đưa, trao)<br>&nbsp;&nbsp;– <code>had given</code> (QKHT: đã đưa, trao)<br>&nbsp;&nbsp;– <code>gives</code> (V-s/es: đưa, trao)<br><br><strong>Dịch câu:</strong><br><em>Tiến sĩ Sato sẽ trình bày bài phát biểu chính tại hội nghị công nghệ sinh học sáng mai.</em>"
   },
   {
     "id": 176,
@@ -2642,7 +2642,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will change"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Việc đổi mật mã xảy ra trước lúc <code>could not enter</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had changed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Họ không thể vào phòng lưu trữ vì ai đó đã đổi mật mã truy cập.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Việc đổi mật mã xảy ra trước lúc <code>could not enter</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had changed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>changes</code> (V-s/es: thay đổi)<br>&nbsp;&nbsp;– <code>has changed</code> (HTHT: đã thay đổi)<br>&nbsp;&nbsp;– <code>will change</code> (TLĐ: sẽ thay đổi)<br><br><strong>Dịch câu:</strong><br><em>Họ không thể vào phòng lưu trữ vì ai đó đã đổi mật mã truy cập.</em>"
   },
   {
     "id": 177,
@@ -2657,7 +2657,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "was briefing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bị cắt ngang bởi <code>asked</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was briefing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Giám đốc đang thông tin với báo chí về kế hoạch mở rộng thì có người hỏi về việc cắt giảm nhân sự.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Bị cắt ngang bởi <code>asked</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>was briefing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>briefs</code> (V-s/es: phổ biến nhanh)<br>&nbsp;&nbsp;– <code>briefed</code> (V-ed/pp: phổ biến nhanh)<br>&nbsp;&nbsp;– <code>has briefed</code> (HTHT: đã phổ biến nhanh)<br><br><strong>Dịch câu:</strong><br><em>Giám đốc đang thông tin với báo chí về kế hoạch mở rộng thì có người hỏi về việc cắt giảm nhân sự.</em>"
   },
   {
     "id": 178,
@@ -2672,7 +2672,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will try"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>recently</code> + hành động cố gắng kéo dài → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been trying</strong>.<br><br><strong>Dịch câu:</strong><br><em>Gần đây chúng tôi vẫn đang cố gắng đàm phán giảm cước vận chuyển với ba đơn vị khu vực.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>recently</code> + hành động cố gắng kéo dài → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been trying</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>tried</code> (V-ed/pp: thử, cố gắng)<br>&nbsp;&nbsp;– <code>will try</code> (TLĐ: sẽ thử, cố gắng)<br><br><strong>Dịch câu:</strong><br><em>Gần đây chúng tôi vẫn đang cố gắng đàm phán giảm cước vận chuyển với ba đơn vị khu vực.</em>"
   },
   {
     "id": 179,
@@ -2687,7 +2687,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Analysts predict that...</code> + <code>over the next three years</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các nhà phân tích dự báo số lượng xe tải điện giao đi sẽ tăng gấp đôi trong ba năm tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>Analysts predict that...</code> + <code>over the next three years</code> → chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have</code> (HT số nhiều: có)<br>&nbsp;&nbsp;– <code>are</code> (HT số nhiều: thì, là, ở)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Các nhà phân tích dự báo số lượng xe tải điện giao đi sẽ tăng gấp đôi trong ba năm tới.</em>"
   },
   {
     "id": 180,
@@ -2702,7 +2702,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>since introducing</code> → mệnh đề chính chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cửa hàng đã tăng gấp đôi doanh số trực tuyến kể từ khi áp dụng giao hàng miễn phí trong hai ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Sau <code>since introducing</code> → mệnh đề chính chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Cửa hàng đã tăng gấp đôi doanh số trực tuyến kể từ khi áp dụng giao hàng miễn phí trong hai ngày.</em>"
   },
   {
     "id": 181,
@@ -2717,7 +2717,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has hosted"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm tương lai <code>around noon tomorrow</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be hosting</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đừng gọi cho bà Grant vào khoảng trưa mai; lúc đó bà sẽ đang chủ trì cuộc họp quý của hội đồng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Thời điểm tương lai <code>around noon tomorrow</code> → chia <strong>thì tương lai tiếp diễn</strong> → <strong>will be hosting</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>hosts</code> (V-s/es: đăng cai)<br>&nbsp;&nbsp;– <code>hosted</code> (V-ed/pp: đăng cai)<br>&nbsp;&nbsp;– <code>has hosted</code> (HTHT: đã đăng cai)<br><br><strong>Dịch câu:</strong><br><em>Đừng gọi cho bà Grant vào khoảng trưa mai; lúc đó bà sẽ đang chủ trì cuộc họp quý của hội đồng.</em>"
   },
   {
     "id": 182,
@@ -2732,7 +2732,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will assume"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>two months ago</code> → chia <strong>thì quá khứ đơn</strong> → <strong>assumed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Kim đã đảm nhận vị trí phó chủ tịch vận hành cách đây hai tháng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>two months ago</code> → chia <strong>thì quá khứ đơn</strong> → <strong>assumed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>has assumed</code> (HTHT: đã đảm nhận)<br>&nbsp;&nbsp;– <code>assumes</code> (V-s/es: đảm nhận)<br>&nbsp;&nbsp;– <code>will assume</code> (TLĐ: sẽ đảm nhận)<br><br><strong>Dịch câu:</strong><br><em>Bà Kim đã đảm nhận vị trí phó chủ tịch vận hành cách đây hai tháng.</em>"
   },
   {
     "id": 183,
@@ -2747,7 +2747,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "applying"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả quy định luôn đúng với chủ ngữ số nhiều <code>All refund policies</code> → chia <strong>thì hiện tại đơn</strong> → <strong>apply</strong>.<br><br><strong>Dịch câu:</strong><br><em>Mọi chính sách hoàn tiền tại Meridian Retail chỉ áp dụng cho các giao dịch mua trong vòng ba mươi ngày.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Diễn tả quy định luôn đúng với chủ ngữ số nhiều <code>All refund policies</code> → chia <strong>thì hiện tại đơn</strong> → <strong>apply</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>applies</code> (V-s/es: áp dụng; nộp đơn)<br>&nbsp;&nbsp;– <code>applied</code> (V-ed/pp: áp dụng; nộp đơn)<br>&nbsp;&nbsp;– <code>applying</code> (V-ing: áp dụng; nộp đơn)<br><br><strong>Dịch câu:</strong><br><em>Mọi chính sách hoàn tiền tại Meridian Retail chỉ áp dụng cho các giao dịch mua trong vòng ba mươi ngày.</em>"
   },
   {
     "id": 184,
@@ -2778,7 +2778,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have dropped"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>Since + V-ing</code> → mệnh đề chính chia <strong>thì hiện tại hoàn thành</strong> → <strong>have dropped</strong>.<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi áp dụng đặt lịch tự động, thời gian chờ ở phòng khám đã giảm ba mươi phần trăm.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề <code>Since + V-ing</code> → mệnh đề chính chia <strong>thì hiện tại hoàn thành</strong> → <strong>have dropped</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will drop</code> (TLĐ: sẽ giảm, thả)<br><br><strong>Dịch câu:</strong><br><em>Kể từ khi áp dụng đặt lịch tự động, thời gian chờ ở phòng khám đã giảm ba mươi phần trăm.</em>"
   },
   {
     "id": 186,
@@ -2793,7 +2793,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will fix"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm trạng ngữ thời gian <code>at the moment</code> (ngay lúc này) chỉ hành động đang diễn ra nên động từ chính chia ở thì Hiện tại tiếp diễn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>are fixing</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are fixing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư phần mềm đang sửa một lỗi trong mã nguồn vào lúc này.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>- Cụm trạng ngữ thời gian <code>at the moment</code> (ngay lúc này) chỉ hành động đang diễn ra nên động từ chính chia ở thì Hiện tại tiếp diễn <i class=\"fa-solid fa-arrow-right\" style=\"color: var(--color-cyan); margin: 0 4px;\"></i> chọn <code>are fixing</code>.<br>- Do đó, ta chọn phương án <strong class=\"hl-vocab\">are fixing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>fixed</code> (V-ed/pp: sửa chữa)<br>&nbsp;&nbsp;– <code>will fix</code> (TLĐ: sẽ sửa chữa)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư phần mềm đang sửa một lỗi trong mã nguồn vào lúc này.</em>"
   },
   {
     "id": 187,
@@ -2808,7 +2808,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have sold"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước mốc quá khứ <code>three weeks before ... started</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had sold</strong>.<br><br><strong>Dịch câu:</strong><br><em>Vé hội nghị đã bán hết sạch từ ba tuần trước khi sự kiện bắt đầu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hoàn tất trước mốc quá khứ <code>three weeks before ... started</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had sold</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>sell</code> (V: bán)<br>&nbsp;&nbsp;– <code>have sold</code> (HTHT: đã bán)<br><br><strong>Dịch câu:</strong><br><em>Vé hội nghị đã bán hết sạch từ ba tuần trước khi sự kiện bắt đầu.</em>"
   },
   {
     "id": 188,
@@ -2838,7 +2838,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have installed"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang thực hiện thì bị <code>struck</code> cắt ngang → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were installing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư đang lắp đặt giá máy chủ mới thì mất điện xảy ra ở tầng bốn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Đang thực hiện thì bị <code>struck</code> cắt ngang → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were installing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>installed</code> (V-ed/pp: lắp đặt)<br>&nbsp;&nbsp;– <code>have installed</code> (HTHT: đã lắp đặt)<br><br><strong>Dịch câu:</strong><br><em>Các kỹ sư đang lắp đặt giá máy chủ mới thì mất điện xảy ra ở tầng bốn.</em>"
   },
   {
     "id": 190,
@@ -2853,7 +2853,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have been tracking"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động theo dõi liên tục từ khi đổi giá đến hiện tại → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been tracking</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các chuyên viên phân tích đã liên tục theo dõi sát tỷ lệ rời bỏ của khách hàng từ khi cập nhật giá.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Hành động theo dõi liên tục từ khi đổi giá đến hiện tại → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>have been tracking</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>tracked</code> (V-ed/pp: theo dõi)<br>&nbsp;&nbsp;– <code>will track</code> (TLĐ: sẽ theo dõi)<br><br><strong>Dịch câu:</strong><br><em>Các chuyên viên phân tích đã liên tục theo dõi sát tỷ lệ rời bỏ của khách hàng từ khi cập nhật giá.</em>"
   },
   {
     "id": 191,
@@ -2868,7 +2868,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will process"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dịp cụ thể đã qua (<code>on the first morning of the clearance sale</code>) → chia <strong>thì quá khứ đơn</strong> → <strong>processed</strong>.<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xử lý số lượng đơn trực tuyến kỷ lục trong buổi sáng đầu tiên của đợt xả hàng.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dịp cụ thể đã qua (<code>on the first morning of the clearance sale</code>) → chia <strong>thì quá khứ đơn</strong> → <strong>processed</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>have processed</code> (HTHT: đã xử lý)<br>&nbsp;&nbsp;– <code>will process</code> (TLĐ: sẽ xử lý)<br><br><strong>Dịch câu:</strong><br><em>Chúng tôi đã xử lý số lượng đơn trực tuyến kỷ lục trong buổi sáng đầu tiên của đợt xả hàng.</em>"
   },
   {
     "id": 192,
@@ -2883,7 +2883,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "have arrived"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề thời gian sau <code>When</code> đi với câu mệnh lệnh → chia <strong>thì hiện tại đơn</strong> → <strong>arrive</strong>.<br><br><strong>Dịch câu:</strong><br><em>Khi bạn đến quầy lễ tân tự động, hãy quét mã QR in trên thẻ của bạn.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề thời gian sau <code>When</code> đi với câu mệnh lệnh → chia <strong>thì hiện tại đơn</strong> → <strong>arrive</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will arrive</code> (TLĐ: sẽ đến nơi)<br>&nbsp;&nbsp;– <code>arrived</code> (V-ed/pp: đến nơi)<br>&nbsp;&nbsp;– <code>have arrived</code> (HTHT: đã đến nơi)<br><br><strong>Dịch câu:</strong><br><em>Khi bạn đến quầy lễ tân tự động, hãy quét mã QR in trên thẻ của bạn.</em>"
   },
   {
     "id": 193,
@@ -2898,7 +2898,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "brings"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Quyết định tức thời ngay lúc nói → chia <strong>thì tương lai đơn</strong> → <strong>will bring</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đừng lo về cáp máy chiếu — tôi sẽ mang bộ chuyển đổi dự phòng từ Phòng 3B sang.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Quyết định tức thời ngay lúc nói → chia <strong>thì tương lai đơn</strong> → <strong>will bring</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>brought</code> (V-ed/pp: mang lại)<br>&nbsp;&nbsp;– <code>have brought</code> (HTHT: đã mang lại)<br>&nbsp;&nbsp;– <code>brings</code> (V-s/es: mang lại)<br><br><strong>Dịch câu:</strong><br><em>Đừng lo về cáp máy chiếu — tôi sẽ mang bộ chuyển đổi dự phòng từ Phòng 3B sang.</em>"
   },
   {
     "id": 194,
@@ -2913,7 +2913,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>yet</code> ở cuối câu phủ định → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><br><strong>Dịch câu:</strong><br><em>Bà Patel vẫn chưa nộp các hóa đơn chi phí cuối cùng của mình.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Trạng từ <code>yet</code> ở cuối câu phủ định → chia <strong>thì hiện tại hoàn thành</strong> → <strong>has</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>is</code> (HT số ít: thì, là, ở)<br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Bà Patel vẫn chưa nộp các hóa đơn chi phí cuối cùng của mình.</em>"
   },
   {
     "id": 195,
@@ -2928,7 +2928,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "opens"
     },
     "answer": "B",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kế hoạch chắc chắn đã sắp xếp trong tương lai gần (<code>next Saturday</code>) → dùng <strong>thì hiện tại tiếp diễn</strong> → <strong>is opening</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ tiếp thị sẽ mở gian hàng trải nghiệm tại khu chợ trung tâm vào thứ Bảy tới.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Kế hoạch chắc chắn đã sắp xếp trong tương lai gần (<code>next Saturday</code>) → dùng <strong>thì hiện tại tiếp diễn</strong> → <strong>is opening</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>opened</code> (V-ed/pp: mở)<br>&nbsp;&nbsp;– <code>had opened</code> (QKHT: đã mở)<br>&nbsp;&nbsp;– <code>opens</code> (V-s/es: mở)<br><br><strong>Dịch câu:</strong><br><em>Đội ngũ tiếp thị sẽ mở gian hàng trải nghiệm tại khu chợ trung tâm vào thứ Bảy tới.</em>"
   },
   {
     "id": 196,
@@ -2943,7 +2943,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "had studied"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nguyên nhân hoàn tất trước thời điểm <code>felt confident</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had studied</strong>.<br><br><strong>Dịch câu:</strong><br><em>Cô ấy cảm thấy tự tin trong buổi phỏng vấn vì đã nghiên cứu kỹ báo cáo thường niên của công ty.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Nguyên nhân hoàn tất trước thời điểm <code>felt confident</code> → chia <strong>thì quá khứ hoàn thành</strong> → <strong>had studied</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>will study</code> (TLĐ: sẽ nghiên cứu)<br>&nbsp;&nbsp;– <code>studies</code> (V-s/es: nghiên cứu)<br>&nbsp;&nbsp;– <code>has studied</code> (HTHT: đã nghiên cứu)<br><br><strong>Dịch câu:</strong><br><em>Cô ấy cảm thấy tự tin trong buổi phỏng vấn vì đã nghiên cứu kỹ báo cáo thường niên của công ty.</em>"
   },
   {
     "id": 197,
@@ -2958,7 +2958,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "will negotiate"
     },
     "answer": "A",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề sau <code>While</code> + động từ nền quá khứ <code>prepared</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were negotiating</strong>.<br><br><strong>Dịch câu:</strong><br><em>Trong lúc các nhân viên thu mua đang đàm phán ở Milan, đội trụ sở chính chuẩn bị khu trưng bày mùa xuân.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Mệnh đề sau <code>While</code> + động từ nền quá khứ <code>prepared</code> → chia <strong>thì quá khứ tiếp diễn</strong> → <strong>were negotiating</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>negotiate</code> (V: đàm phán)<br>&nbsp;&nbsp;– <code>have negotiated</code> (HTHT: đã đàm phán)<br>&nbsp;&nbsp;– <code>will negotiate</code> (TLĐ: sẽ đàm phán)<br><br><strong>Dịch câu:</strong><br><em>Trong lúc các nhân viên thu mua đang đàm phán ở Milan, đội trụ sở chính chuẩn bị khu trưng bày mùa xuân.</em>"
   },
   {
     "id": 198,
@@ -2973,7 +2973,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "has been reviewing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>for nearly four hours straight</code> → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been reviewing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Đội kiểm toán đã kiểm tra biên lai chi tiêu lặt vặt suốt gần bốn tiếng liền.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Cụm <code>for nearly four hours straight</code> → chia <strong>thì hiện tại hoàn thành tiếp diễn</strong> → <strong>has been reviewing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>reviews</code> (V-s/es: xem xét)<br>&nbsp;&nbsp;– <code>reviewed</code> (V-ed/pp: xem xét)<br>&nbsp;&nbsp;– <code>will review</code> (TLĐ: sẽ xem xét)<br><br><strong>Dịch câu:</strong><br><em>Đội kiểm toán đã kiểm tra biên lai chi tiêu lặt vặt suốt gần bốn tiếng liền.</em>"
   },
   {
     "id": 199,
@@ -2988,7 +2988,7 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "did"
     },
     "answer": "C",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện tương lai với <code>unless + HTĐ</code> → mệnh đề chính chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><br><strong>Dịch câu:</strong><br><em>Nhân viên giao hàng sẽ tới trước 5 giờ chiều trừ khi kẹt xe bất ngờ chắn ngang cầu.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Câu điều kiện tương lai với <code>unless + HTĐ</code> → mệnh đề chính chia <strong>thì tương lai đơn</strong> → <strong>will</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>was</code> (QK số ít: đã)<br>&nbsp;&nbsp;– <code>has</code> (HT số ít: có)<br>&nbsp;&nbsp;– <code>did</code> (trợ ĐT QK: đã)<br><br><strong>Dịch câu:</strong><br><em>Nhân viên giao hàng sẽ tới trước 5 giờ chiều trừ khi kẹt xe bất ngờ chắn ngang cầu.</em>"
   },
   {
     "id": 200,
@@ -3003,6 +3003,6 @@ window.TOEIC_GRAMMAR_BANKS[4] = [
       "D": "are experiencing"
     },
     "answer": "D",
-    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>ongoing</code> ('đang tiếp diễn') → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are experiencing</strong>.<br><br><strong>Dịch câu:</strong><br><em>Các đối tác hậu cần của chúng tôi đang gặp chậm trễ tại cảng do hệ thống hải quan đang nâng cấp.</em>"
+    "explanation": "<strong>Giải thích chi tiết:</strong><br>• Dấu hiệu <code>ongoing</code> ('đang tiếp diễn') → chia <strong>thì hiện tại tiếp diễn</strong> → <strong>are experiencing</strong>.<br><strong>• Nghĩa các phương án khác:</strong><br>&nbsp;&nbsp;– <code>had experienced</code> (QKHT: đã trải nghiệm)<br>&nbsp;&nbsp;– <code>experienced</code> (V-ed/pp: trải nghiệm)<br>&nbsp;&nbsp;– <code>experience</code> (V: trải nghiệm)<br><br><strong>Dịch câu:</strong><br><em>Các đối tác hậu cần của chúng tôi đang gặp chậm trễ tại cảng do hệ thống hải quan đang nâng cấp.</em>"
   }
 ];
