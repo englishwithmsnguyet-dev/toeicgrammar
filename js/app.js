@@ -956,7 +956,7 @@
     if (sidebarStudentRole) {
       sidebarStudentRole.textContent = auth.isTeacher ? "Giáo viên • GV" : `Học viên • ${auth.classCode}`;
     }
-    if (profileAvatar) profileAvatar.textContent = auth.name.trim().charAt(0).toUpperCase() || "H";
+    if (profileAvatar) profileAvatar.innerHTML = '<i class="fa-solid fa-user-graduate" style="font-size: 0.95rem;"></i>';
   }
 
   function shakeInput(el) {
